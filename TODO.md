@@ -53,8 +53,12 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 通信技術 | `CommunicationTechnologies.md` |
 | OSI参照モデル | `OSIReferenceModel.md` |
+| RPC | `RPC.md` |
+| Binding (ネットワーク) | `NetworkBinding.md` |
+| HttpClientの類の使い方 | `HttpClientUsage.md` |
+| Exponential Backoff（指数バックオフ） | `ExponentialBackoff.md` |
+| Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback) | `Polly.md` |
 | ネットワーク機器一覧 | `NetworkDeviceList.md` |
 | ネットワーク略語一覧 | `NetworkAbbreviationList.md` |
 | NICの設定について | `NICSettings.md` |
@@ -88,16 +92,50 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Windows | `Windows.md` |
-| Linux | `Linux.md` |
-| プロダクト | `Products.md` |
-| クラウド | `Cloud.md` |
-| バックアップのいろいろ | `BackupVariations.md` |
-| ウィルススキャン | `VirusScanning.md` |
 | RAID | `RAID.md` |
 | NLB | `NLB.md` |
 | MSCS/WSFC | `MSCSWSFC.md` |
 | RDP | `RDP.md` |
+| VHD | `VHD.md` |
+| VPN | `VPN.md` |
+| SSH | `SSH.md` |
+| DFS | `DFS.md` |
+| robocopy | `Robocopy.md` |
+| 仮想化アーキテクチャ | `VirtualizationArchitecture.md` |
+| Windows OSの設計思想 | `WindowsOSDesignPhilosophy.md` |
+| Windows OSの基礎的トピック | `WindowsOSBasicTopics.md` |
+| Windows OSの機能と役割 | `WindowsOSFeaturesAndRoles.md` |
+| Windowsの系統とバージョン | `WindowsLineageAndVersions.md` |
+| 組み込み系のWindowsを調査 | `EmbeddedWindows.md` |
+| 組み込み系のLinuxを調査 | `EmbeddedLinux.md` |
+| Windows上で動くLinux | `LinuxOnWindows.md` |
+
+### バックアップ
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| バックアップの基礎知識 | `BackupBasics.md` |
+| Windows Server のバックアップ | `WindowsServerBackup.md` |
+| Hyper-V バックアップ | `HyperVBackup.md` |
+| Active Directory（バックアップ） | `ActiveDirectoryBackup.md` |
+| SQL Server のバックアップ | `SQLServerBackup.md` |
+| SharePoint のバックアップ | `SharePointBackup.md` |
+| CRMの展開の管理とトラブルシューティング | `CRMDeploymentManagement.md` |
+| Volume Shadow Copy Service (VSS) | `VolumeShadowCopyService.md` |
+| Azureの障害復旧 | `AzureDisasterRecovery.md` |
+| 大量データの処理方式 | `LargeDataProcessing.md` |
+
+### クラウド
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| Azure | `Azure.md` |
+| メガクラウドサービス | `MegaCloudServices.md` |
+| Azure Container Instances (ACI) | `AzureContainerInstances.md` |
+| クラウド利用時の注意事項 | `CloudUsageConsiderations.md` |
+| 認証基盤 | `AuthenticationInfrastructure.md` |
+| SAML | `SAML.md` |
+| OpenID / OAuth / OpenID Connect | `OpenIDOAuth.md` |
 
 ### ミドルウェア（SQL Server）
 
@@ -114,16 +152,102 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Visual Basic | `VisualBasic.md` |
-| .NET開発 | `DotNetDevelopment.md` |
-| .NET言語 | `DotNetLanguages.md` |
 | .NET Core | `DotNetCore.md` |
+| .NET Standard | `DotNetStandard.md` |
+| Mono | `Mono.md` |
+| .NETバージョンアップ | `DotNetVersionUpgrade.md` |
 | ReadyToRun + Tiered Compilation | `ReadyToRunAndTieredCompilation.md` |
-| ASP.NET ViewState | `ASPNETViewState.md` |
 | 証明書失効リスト (CRL) | `CertificateRevocationList.md` |
 | モバイル系開発 | `MobileDevelopment.md` |
 | クラウド系開発 | `CloudDevelopment.md` |
 | その他、開発の色々 | `MiscDevelopmentTopics.md` |
+| 開発ツール | `DevelopmentTools.md` |
+| パッケージ名と名前空間の違い | `PackageNameVsNamespace.md` |
+| VSソリューション プロジェクトの構成検討 | `VSSolutionStructure.md` |
+
+#### .NET言語・VB系
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| C Sharp | `CSharp.md` |
+| VB.NET | `VBNET.md` |
+| VB 6.0 | `VB6.md` |
+| Visual Basic for Applications (VBA) | `VBA.md` |
+| VBS | `VBS.md` |
+| WSH | `WSH.md` |
+| F Sharp | `FSharp.md` |
+| VC++ | `VCPlusPlus.md` |
+| VB ⇔ C Sharp 変換 | `VBToCSharpConversion.md` |
+| VB6.0からVB（.NET）へのコンバージョン | `VB6ToVBNETConversion.md` |
+| IISバージョンアップ(ASP移行) | `IISUpgradeASPMigration.md` |
+
+#### .NET 基礎・高度トピック
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| .NETのログ | `DotNetLogging.md` |
+| .NET config | `DotNetConfig.md` |
+| 数値の計算方法 | `NumericCalculation.md` |
+| セキュリティ | `Security.md` |
+| .NETアセンブリ | `DotNetAssembly.md` |
+| デプロイ | `Deploy.md` |
+| データアクセスのいろいろ | `DataAccessVariations.md` |
+| リソースファイル | `ResourceFiles.md` |
+| 非同期処理 | `AsynchronousProcessing.md` |
+| .NET の Serialize | `DotNetSerialize.md` |
+| .NET の Reflection | `DotNetReflection.md` |
+| 動的言語ランタイム (DLR) | `DLR.md` |
+| LINQ | `LINQ.md` |
+| ラムダ式って | `LambdaExpressions.md` |
+| 式木（Expression Tree） | `ExpressionTree.md` |
+| 列挙型(Enum)の定義 | `EnumDefinition.md` |
+| 各種パスを取得する方法 | `GettingVariousPaths.md` |
+| アプリケーションの様々なパスを取得する方法 | `GettingApplicationPaths.md` |
+| Webサイトのパスを取得する方法 | `GettingWebSitePaths.md` |
+| マネージドコードとアンマネージドコードのブリッジ | `ManagedUnmanagedBridge.md` |
+| 自作CUI（CLI）の話 | `BuildingYourOwnCLI.md` |
+| 拡張メソッド | `ExtensionMethods.md` |
+| クロスDB対応 | `CrossDBSupport.md` |
+| 国際化対応項目 | `InternationalizationItems.md` |
+| カルチャ | `Culture.md` |
+| 文字コード | `CharacterEncoding.md` |
+| デザイン・パターン | `DesignPatterns.md` |
+| 帳票出力 | `ReportOutput.md` |
+| .NETのメモリ・リーク | `DotNetMemoryLeak.md` |
+| ASP.NET の Modernization | `ASPNETModernization.md` |
+| .NETのクロスプラットフォーム対応 | `DotNetCrossPlatform.md` |
+
+#### UI サブシステム
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| SPAとMPA | `SPAAndMPA.md` |
+| ASP.NET | `ASPNET.md` |
+| ASP.NET Web Forms | `ASPNETWebForms.md` |
+| ASP.NET MVC | `ASPNETMVC.md` |
+| ASP.NET SPA | `ASPNETSPA.md` |
+| ASP.NET ViewState | `ASPNETViewState.md` |
+| Single-page application | `SinglePageApplication.md` |
+| Blazor | `Blazor.md` |
+| デスクトップ・アプリ | `DesktopApplications.md` |
+| Windows Forms | `WindowsForms.md` |
+| WPF/Silverlight | `WPFSilverlight.md` |
+| WPF | `WPF.md` |
+| UWP | `UWP.md` |
+| Xamarin | `Xamarin.md` |
+| .NETコントロールのカスタマイズ方法 | `DotNetControlCustomization.md` |
+
+#### DX系
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| IoT | `IoT.md` |
+| IoT関連の通信プロトコル | `IoTCommunicationProtocols.md` |
+| .NET for Apache Spark | `DotNetForApacheSpark.md` |
+| Azure Databricks | `AzureDatabricks.md` |
+| ML.NET | `MLNET.md` |
+| Azure Cognitive Services | `AzureCognitiveServices.md` |
+| Azure Machine Learning | `AzureMachineLearning.md` |
 
 ### テスト
 
@@ -165,6 +289,9 @@
 | --- | --- |
 | 事務作業系 | `ClericalWork.md` |
 | Microsoft Office | `MicrosoftOffice.md` |
+| Exchange | `Exchange.md` |
+| SharePoint | `SharePoint.md` |
+| Office 365 | `Office365.md` |
 | Excel、Excel VBA | `ExcelAndExcelVBA.md` |
 | Access、Access VBA | `AccessAndAccessVBA.md` |
 | Copilot | `Copilot.md` |

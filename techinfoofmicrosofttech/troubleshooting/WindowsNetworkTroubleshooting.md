@@ -6,7 +6,7 @@
   - [Windowsネットワーク編](WindowsNetworking)
   - [監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)
 
-※ 元 Wiki では「通信技術」（`CommunicationTechnologies.md`）が親ページ。
+※ 元 Wiki では[通信技術](CommunicationTechnologies)が親ページ。
 
 ## 概要
 

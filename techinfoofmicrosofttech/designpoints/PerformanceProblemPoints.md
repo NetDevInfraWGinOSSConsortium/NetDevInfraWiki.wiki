@@ -254,7 +254,7 @@ SQL Server の管理（`SQLServerAdministration.md`）
 
 ### ウィルススキャン
 
-（`VirusScanning.md`）
+（[ウィルススキャン](VirusScanning)）
 
 ---
 

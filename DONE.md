@@ -37,6 +37,27 @@
 | Windowsネットワーク編 | `techinfoofmicrosofttech/WindowsNetworking.md` | 2017-05-04 | `WindowsNetworking_1..3.png` |
 | 監視・パケット解析編 | `techinfoofmicrosofttech/NetworkMonitoringAndPacketAnalysis.md` | 2020-10-12 | `NetworkMonitoringAndPacketAnalysis_1..9.png` |
 
+※ フェーズ1・2 の一部は、その後の人手の階層化により
+`techinfoofmicrosofttech/designpoints/` `techinfoofmicrosofttech/troubleshooting/` へ移動済み。
+GitHub Wiki はファイル名で解決するため、リンクの張り替えは不要。
+
+### フェーズ3（10ページ・図なし）
+
+| 元ページ名 | 移行先 | 元の更新日 |
+| --- | --- | --- |
+| Windows | `techinfoofmicrosofttech/Windows.md` | 2022-02-24 |
+| Linux | `techinfoofmicrosofttech/MS_Linux.md` ※1 | 2025-09-18 |
+| 通信技術 | `techinfoofmicrosofttech/CommunicationTechnologies.md` | 2020-03-13 |
+| プロダクト | `techinfoofmicrosofttech/Products.md` | 2024-12-17 |
+| クラウド | `techinfoofmicrosofttech/MS_Cloud.md` ※1 | 2020-10-20 |
+| バックアップのいろいろ | `techinfoofmicrosofttech/BackupVariations.md` | 2024-12-21 |
+| ウィルススキャン | `techinfoofmicrosofttech/VirusScanning.md` | 2020-10-20 |
+| Visual Basic | `techinfoofmicrosofttech/VisualBasic.md` | 2025-04-18 |
+| .NET開発 | `techinfoofmicrosofttech/DotNetDevelopment.md` | 2026-05-25 |
+| .NET言語 | `techinfoofmicrosofttech/DotNetLanguages.md` | 2020-06-20 |
+
+※1 `Linux` `クラウド` は dotnetdevelopmentinfrastructure に同名ページが存在するため、`MS_` プレフィックスを付与。
+
 ## opentouryo
 
 （未着手）
