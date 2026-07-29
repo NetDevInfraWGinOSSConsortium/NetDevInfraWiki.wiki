@@ -11,7 +11,7 @@
 
 | 元ページ名 | 移行先 | 元の更新日 |
 | --- | --- | --- |
-| FrontPage | `techinfoofmicrosofttech/MicrosoftTechInfoWiki.md` | 2024-05-28 |
+| FrontPage | `techinfoofmicrosofttech/MS_FrontPage.md` | 2024-05-28 |
 | 設計のポイント | `techinfoofmicrosofttech/DesignPoints.md` | 2020-03-20 |
 | トラブルシュート | `techinfoofmicrosofttech/Troubleshooting.md` | 2020-04-13 |
 | インフラストラクチャ | `techinfoofmicrosofttech/Infrastructure.md` | 2019-05-09 |
@@ -20,7 +20,22 @@
 | ドキュメンテーション | `techinfoofmicrosofttech/Documentation.md` | 2022-02-17 |
 | 移行・マイグレーション | `techinfoofmicrosofttech/Migration.md` | 2026-07-05 |
 | 事務とかOfficeとかのトピック | `techinfoofmicrosofttech/OfficeAndClericalTopics.md` | 2021-06-11 |
-| カテゴリ一覧 | `techinfoofmicrosofttech/CategoryList.md` | 2020-11-27 |
+| カテゴリ一覧 | `techinfoofmicrosofttech/MS_CategoryList.md` | 2020-11-27 |
+
+### フェーズ2（10ページ）
+
+| 元ページ名 | 移行先 | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| アーキテクチャ設計 | `techinfoofmicrosofttech/ArchitectureDesign.md` | 2021-02-09 | － |
+| 高信頼性設計のポイント | `techinfoofmicrosofttech/HighReliabilityDesignPoints.md` | 2020-03-20 | `HighReliabilityDesignPoints_1..6.png` |
+| 性能問題のポイント | `techinfoofmicrosofttech/PerformanceProblemPoints.md` | 2026-03-29 | － |
+| あるある | `techinfoofmicrosofttech/CommonPitfalls.md` | 2024-07-26 | － |
+| 障害発生時の分析 | `techinfoofmicrosofttech/FailureAnalysis.md` | 2020-04-13 | － |
+| 初回が遅い！ | `techinfoofmicrosofttech/SlowFirstRequest.md` | 2025-06-26 | － ※添付 `pingWebApp.vbs` は本文にコード ブロックで取込 |
+| Windowsネットワークの基礎知識、設定・トラブルシュート | `techinfoofmicrosofttech/WindowsNetworkTroubleshooting.md` | 2019-10-27 | － |
+| ネットワークの基礎編 | `techinfoofmicrosofttech/NetworkBasics.md` | 2021-06-23 | `NetworkBasics_1..16.png` |
+| Windowsネットワーク編 | `techinfoofmicrosofttech/WindowsNetworking.md` | 2017-05-04 | `WindowsNetworking_1..3.png` |
+| 監視・パケット解析編 | `techinfoofmicrosofttech/NetworkMonitoringAndPacketAnalysis.md` | 2020-10-12 | `NetworkMonitoringAndPacketAnalysis_1..9.png` |
 
 ## opentouryo
 

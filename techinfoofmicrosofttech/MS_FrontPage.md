@@ -32,4 +32,4 @@
   - 問合せ時、入力頂きたい情報（`SupportInquiryChecklist.md`）
 - ビジネス・アプリケーション（`BusinessApplications.md`）
 
-### [カテゴリ一覧](CategoryList)
+### [カテゴリ一覧](MS_CategoryList)

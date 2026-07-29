@@ -8,9 +8,9 @@
 
 ## 内部リンク
 
-- アーキテクチャ設計（`ArchitectureDesign.md`）
-- 高信頼性設計のポイント（`HighReliabilityDesignPoints.md`）
-- 性能問題のポイント（`PerformanceProblemPoints.md`）
+- [アーキテクチャ設計](ArchitectureDesign)
+- [高信頼性設計のポイント](HighReliabilityDesignPoints)
+- [性能問題のポイント](PerformanceProblemPoints)
 
 ## 外部リンク
 
