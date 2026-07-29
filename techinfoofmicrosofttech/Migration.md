@@ -1,7 +1,5 @@
 # 移行・マイグレーション
 
-「[マイクロソフト系技術情報 Wiki](https://techinfoofmicrosofttech.osscons.jp/)」は、「[Open棟梁Project](https://github.com/OpenTouryoProject/)」,「[OSSコンソーシアム .NET開発基盤部会](https://www.osscons.jp/dotNetDevelopmentInfrastructure/)」によって運営されています。
-
 - [戻る](MicrosoftTechInfoWiki.md)
   - 移行・コンバージョン方式（`MigrationAndConversionMethods.md`）
   - 各種、技術毎の移行性（`MigratabilityByTechnology.md`）

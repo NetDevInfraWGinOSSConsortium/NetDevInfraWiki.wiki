@@ -1,7 +1,5 @@
 # カテゴリ一覧
 
-「[マイクロソフト系技術情報 Wiki](https://techinfoofmicrosofttech.osscons.jp/)」は、「[Open棟梁Project](https://github.com/OpenTouryoProject/)」,「[OSSコンソーシアム .NET開発基盤部会](https://www.osscons.jp/dotNetDevelopmentInfrastructure/)」によって運営されています。
-
 - [戻る](MicrosoftTechInfoWiki.md)
 
 最近メンテしてないので、モット増えてるかも...。

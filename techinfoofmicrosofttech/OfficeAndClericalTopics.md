@@ -1,8 +1,6 @@
 # 事務とかOfficeとかのトピック
 
-「[マイクロソフト系技術情報 Wiki](https://techinfoofmicrosofttech.osscons.jp/)」は、「[Open棟梁Project](https://github.com/OpenTouryoProject/)」,「[OSSコンソーシアム .NET開発基盤部会](https://www.osscons.jp/dotNetDevelopmentInfrastructure/)」によって運営されています。
-
-- [戻る](MicrosoftTechInfoWiki.md)（元 Wiki では Windows ページが親）
+- [戻る](_FrontPage.md)（元 Wiki では Windows ページが親）
 
 ## 概要
 
