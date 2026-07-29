@@ -1,0 +1,60 @@
+# プロジェクト ポリシー
+主に以下の内容を、
+
+- https://techinfoofmicrosofttech.osscons.jp/
+- https://opentouryo.osscons.jp/
+- https://dotnetdevelopmentinfrastructure.osscons.jp/
+
+当該リポジトリに移行する作業を行う。
+
+コンテンツに関しては、HTTPアクセスせず、ローカルのダンプを参照する。
+
+.\_dump
+
+コンテンツは其々以下のフォルダ以下に格納する。
+
+- .\techinfoofmicrosofttech
+- .\opentouryo
+- .\dotnetdevelopmentinfrastructure
+
+## コンテンツ作成
+
+- 基本的に*.mdファイルに移行する。ファイル名は英名で付与する。
+- 作者の文脈（主張の核）を尊重しつつ、正誤チェック、補足、最新化などを行う。
+- 図がある場合、*.mdファイルと同じフォルダに、同一ファイル名称 + _連番で出力する。
+- トップページからリンク辿っていき、１フェーズ毎に、10ファイルづつに区切って移行する。
+- フォルダ階層は作成しない。階層化は人手で行うので、人手の git mv を追跡し、必要に応じてリンクを張り替える。
+- なお、作成済みのフォルダ階層に同列と考えられるコンテンツを配置することは許可される。
+- リンク先のページがまだ存在しない場合、ファイル名を決めておき TODO.md ファイルに記録する。
+
+- ファイル一覧は以下から取得する。
+  - https://techinfoofmicrosofttech.osscons.jp/index.php?cmd=list
+  - https://opentouryo.osscons.jp/index.php?cmd=list
+  - https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?cmd=list
+
+  - 更新チェックを指示された場合、日付情報から更新ファイルをチェックする。
+  - 移行済みのファイルは、DONE.md に記録しておく。
+
+## GitHubの操作
+人の作業状態や未保存の作業を壊すので、以下の操作は行わない。
+
+- `git checkout` / `switch` / `branch` / `reset` / `restore` / `stash`
+
+**新規作成時を除き、更新操作においてMarkdownファイルの検収は人が行う。**
+
+エージェントは作業結果をワーキング ツリーに残すところまでを担当し、Git 操作は人が手動で行う。
+
+従って、Markdownファイル更新操作において指示がない限り次を実行して検収前・未レビューの変更を確定・送信しない。
+
+- `git commit` / `push`
+
+修正作業が完了したら**何を変更したかを報告するに留める**。コミットの要否とタイミングは人が判断する。
+
+<!--
+  補足（執筆者向け）:
+  インストラクションは「文脈」であって強制力を持たない。上記は遵守されやすい書き方に
+  しているが、確実に阻止したい場合は仕組み側で塞ぐ必要がある。
+    - Claude Code : PreToolUse フックで Bash(git commit:*) 等を deny する
+    - 各プロダクト: 同等の機構があればそれを使う
+-->
+
