@@ -1,6 +1,6 @@
 # カテゴリ一覧
 
-- [戻る](MicrosoftTechInfoWiki.md)
+- [戻る](MS_FrontPage)
 
 最近メンテしてないので、モット増えてるかも...。
 

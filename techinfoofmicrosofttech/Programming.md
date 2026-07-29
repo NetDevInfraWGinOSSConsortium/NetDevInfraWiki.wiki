@@ -1,6 +1,6 @@
 # プログラミング
 
-- [戻る](_FrontPage.md)
+- [戻る](MS_FrontPage)
 
 ## 概要
 

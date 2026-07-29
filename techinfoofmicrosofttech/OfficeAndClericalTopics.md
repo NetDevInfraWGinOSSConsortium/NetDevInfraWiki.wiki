@@ -1,6 +1,6 @@
 # 事務とかOfficeとかのトピック
 
-- [戻る](_FrontPage.md)（元 Wiki では Windows ページが親）
+- [戻る](MS_FrontPage)（元 Wiki では Windows ページが親）
 
 ## 概要
 

@@ -1,25 +1,27 @@
 # マイクロソフト系技術情報 Wiki
 
-### [設計のポイント](DesignPoints.md)
+- [戻る](HOME)
 
-### [トラブルシュート](Troubleshooting.md)
+### [設計のポイント](DesignPoints)
 
-### [インフラストラクチャ](Infrastructure.md)
+### [トラブルシュート](Troubleshooting)
 
-### [プログラミング](Programming.md)
+### [インフラストラクチャ](Infrastructure)
 
-### （ソフトウェアの）[テスト](Testing.md)
+### [プログラミング](Programming)
 
-### [ドキュメンテーション](Documentation.md)
+### （ソフトウェアの）[テスト](Testing)
 
-### [移行・マイグレーション](Migration.md)
+### [ドキュメンテーション](Documentation)
 
-### [事務とかOfficeとかのトピック](OfficeAndClericalTopics.md)
+### [移行・マイグレーション](Migration)
+
+### [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
 
 - 事務作業系（`ClericalWork.md`）
 - Microsoft Office（`MicrosoftOffice.md`）
 - Copilot（`Copilot.md`）
-- リモワ・動画関連（[事務とかOfficeとかのトピック](OfficeAndClericalTopics.md) 内）
+- リモワ・動画関連（[事務とかOfficeとかのトピック](OfficeAndClericalTopics) 内）
 
 ### その他
 
@@ -30,4 +32,4 @@
   - 問合せ時、入力頂きたい情報（`SupportInquiryChecklist.md`）
 - ビジネス・アプリケーション（`BusinessApplications.md`）
 
-### [カテゴリ一覧](CategoryList.md)
+### [カテゴリ一覧](CategoryList)
