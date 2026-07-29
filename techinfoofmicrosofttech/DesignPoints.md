@@ -1,6 +1,6 @@
 # 設計のポイント
 
-- [戻る](_FrontPage.md)
+- [戻る](FrontPage)
 
 ## 概要
 
