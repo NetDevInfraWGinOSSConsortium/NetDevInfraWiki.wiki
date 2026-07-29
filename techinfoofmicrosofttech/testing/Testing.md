@@ -12,31 +12,25 @@
 
 #### 単体・結合テスト
 
-- 単体・結合テスト方式（`UnitAndIntegrationTestMethods.md`）
-- 使用APIの一覧、関数コールグラフ、単体テストのエビデンス（`ApiListCallGraphAndTestEvidence.md`）
+- [単体・結合テスト方式](UnitAndIntegrationTestMethods)
+- [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](ApiListCallGraphAndTestEvidence)
 
 #### 総合テスト
 
-- 負荷テストのポイント（`LoadTestingPoints.md`）
-- 脆弱性対策のポイント（`VulnerabilityCountermeasurePoints.md`）
-- Azure上でのテスト（`TestingOnAzure.md`）
+- [負荷テストのポイント](MS_LoadTestingPoints)
+- [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
+- [Azure上でのテスト](TestingOnAzure)
 
 #### 移行関係
 
-- 異種環境への移行時のテスト・ポリシー（`CrossPlatformMigrationTestPolicy.md`）
-- クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト（`LibraryUpgradeConsumerTesting.md`）
+- [異種環境への移行時のテスト・ポリシー](CrossPlatformMigrationTestPolicy)
+- [クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト](LibraryUpgradeConsumerTesting)
 
-### テスト自動化
+### [テスト自動化](TestAutomation)
 
-（`TestAutomation.md`）
+### [CI/CD](CICD)
 
-### CI/CD
-
-（`CICD.md`）
-
-### DevOps
-
-（`DevOps.md`）
+### [DevOps](DevOps)
 
 ## テスト・ツール
 
@@ -50,7 +44,7 @@ CI（`CI.md`）内の CIツール を参照。
 
 ### NW系
 
-- 負荷テスト・ツール（負荷テストのポイント: `LoadTestingPoints.md`）
+- 負荷テスト・ツール（[負荷テストのポイント](MS_LoadTestingPoints)）
 - 電文を確認する方法（パケット・キャプチャ）（`PacketCapture.md`）
 
 ### 運用系
@@ -61,7 +55,7 @@ CI（`CI.md`）内の CIツール を参照。
 ### その他
 
 - [テスト・ツール類の歴史 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E3%83%84%E3%83%BC%E3%83%AB%E9%A1%9E%E3%81%AE%E6%AD%B4%E5%8F%B2)
-- 使用APIの一覧、関数コールグラフ、単体テストのエビデンス（`ApiListCallGraphAndTestEvidence.md`）
+- [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](ApiListCallGraphAndTestEvidence)
 
 ---
 

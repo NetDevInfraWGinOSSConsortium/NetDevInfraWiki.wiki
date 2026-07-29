@@ -58,6 +58,25 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 ※1 `Linux` `クラウド` は dotnetdevelopmentinfrastructure に同名ページが存在するため、`MS_` プレフィックスを付与。
 
+### フェーズ4（10ページ）
+
+配置先: `techinfoofmicrosofttech/testing/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| 単体・結合テスト方式 | `UnitAndIntegrationTestMethods.md` | 2020-02-12 | － |
+| 使用APIの一覧、関数コールグラフ、単体テストのエビデンス | `ApiListCallGraphAndTestEvidence.md` | 2020-02-12 | － |
+| 負荷テストのポイント | `MS_LoadTestingPoints.md` ※2 | 2021-03-16 | `MS_LoadTestingPoints_1.png` |
+| 脆弱性対策のポイント | `MS_VulnerabilityCountermeasurePoints.md` ※2 | 2021-02-11 | － |
+| Azure上でのテスト | `TestingOnAzure.md` | 2021-05-11 | － |
+| 異種環境への移行時のテスト・ポリシー | `CrossPlatformMigrationTestPolicy.md` | 2026-01-15 | － |
+| クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト | `LibraryUpgradeConsumerTesting.md` | 2017-04-24 | － |
+| テスト自動化 | `TestAutomation.md` | 2021-02-17 | － |
+| CI/CD | `CICD.md` | 2020-11-28 | － |
+| DevOps | `DevOps.md` | 2021-11-25 | － |
+
+※2 `負荷テストのポイント` `脆弱性対策のポイント` は opentouryo に同名ページが存在するため、`MS_` プレフィックスを付与。
+
 ## opentouryo
 
 （未着手）

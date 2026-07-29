@@ -253,18 +253,25 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 単体・結合テスト方式 | `UnitAndIntegrationTestMethods.md` |
-| 使用APIの一覧、関数コールグラフ、単体テストのエビデンス | `ApiListCallGraphAndTestEvidence.md` |
-| 負荷テストのポイント | `LoadTestingPoints.md` |
-| 脆弱性対策のポイント | `VulnerabilityCountermeasurePoints.md` |
-| Azure上でのテスト | `TestingOnAzure.md` |
-| 異種環境への移行時のテスト・ポリシー | `CrossPlatformMigrationTestPolicy.md` |
-| クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト | `LibraryUpgradeConsumerTesting.md` |
-| テスト自動化 | `TestAutomation.md` |
-| CI/CD | `CICD.md` |
-| DevOps | `DevOps.md` |
 | テスティング・フレームワーク | `TestingFrameworks.md` |
+| UIオートメーション | `UIAutomation.md` |
 | CI | `CI.md` |
+| CD | `CD.md` |
+| CI/CD パイプライン | `CICDPipeline.md` |
+| コンテナのチェーン | `ContainerChain.md` |
+| コンテナ技術 | `ContainerTechnology.md` |
+| Jenkins | `Jenkins.md` |
+| Apache Jmeter | `ApacheJMeter.md` |
+| クラウド・インフラ自動化 | `CloudInfraAutomation.md` |
+| ネットワーク脆弱性対策 | `NetworkVulnerabilityCountermeasures.md` |
+| Webアプリケーション脆弱性対策 | `WebAppVulnerabilityCountermeasures.md` |
+| CSRF(XSRF)対策の実装方針 | `CSRFCountermeasures.md` |
+| ASP.NET Session | `ASPNETSession.md` |
+| WCF | `WCF.md` |
+| （ログオン）セッション | `LogonSession.md` |
+| Windowを前面に出す | `BringWindowToFront.md` |
+| Windows, IE移行 | `WindowsAndIEMigration.md` |
+| 64bit対応 | `Support64bit.md` |
 
 ### ドキュメンテーション
 
@@ -303,7 +310,7 @@
 
 | 元ページ名 | 状況 |
 | --- | --- |
-| 新アーキテクチャ設計ガイド補足（アプリケーション・アーキテクチャ） | 3サイトのダンプいずれにも実体なし。`SlowFirstRequest.md` からのリンクは外した。 |
+| 新アーキテクチャ設計ガイド補足（アプリケーション・アーキテクチャ） | 3サイトのダンプいずれにも実体なし。移行済みの「初回が遅い！」からのリンクは外した。 |
 
 ## opentouryo
 
