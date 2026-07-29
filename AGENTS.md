@@ -32,16 +32,23 @@
 - トップページからリンク辿っていき、１フェーズ毎に、10ファイルづつに区切って移行する。
 - フォルダ階層は作成しない。階層化は人手で行うので、人手の git mv を追跡し、必要に応じてリンクを張り替える。
 - なお、作成済みのフォルダ階層に同列と考えられるコンテンツを配置することは許可される。
-- リンク先のページがまだ存在しない場合、ファイル名を決めておき TODO.md ファイルに記録する。
-- リンクを作成する際は、`.md`(拡張子） を省略して記述する。
 
-- ファイル一覧は以下から取得する。
+- リンク先のページが以下に該当する場合、URLを移行先のファイル名に置換する。
+  - https://techinfoofmicrosofttech.osscons.jp/
+  - https://opentouryo.osscons.jp/
+  - https://dotnetdevelopmentinfrastructure.osscons.jp/
+
+- リンク先のページがまだ存在しない場合、ファイル名を決めておき TODO.md ファイルに記録する。
+
+- リンクを作成する際は、`.md`(拡張子） を省略して記述する(GitHub Wikiの仕様）。
+
+- ファイル一覧は以下から取得し、
   - https://techinfoofmicrosofttech.osscons.jp/index.php?cmd=list
   - https://opentouryo.osscons.jp/index.php?cmd=list
   - https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?cmd=list
 
-  - 更新チェックを指示された場合、日付情報から更新ファイルをチェックする。
   - 移行済みのファイルは、DONE.md に記録しておく。
+  - また、更新チェックを指示された場合、日付情報から更新ファイルをチェックする。
 
 ## GitHubの操作
 人の作業状態や未保存の作業を壊すので、以下の操作は行わない。
