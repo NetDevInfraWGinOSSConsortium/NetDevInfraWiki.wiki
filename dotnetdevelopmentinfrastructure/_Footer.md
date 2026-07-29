@@ -5,5 +5,5 @@
 
 姉妹 Wiki
 
-- [MS系技術情報 Wiki]](MS_FrontPage)
-- [Open 棟梁 Wiki]](OTR_FrontPage)
+- [MS系技術情報 Wiki](MS_FrontPage)
+- [Open 棟梁 Wiki](OTR_FrontPage)

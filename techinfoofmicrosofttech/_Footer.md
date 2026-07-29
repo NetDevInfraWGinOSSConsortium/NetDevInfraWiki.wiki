@@ -5,5 +5,5 @@
 
 姉妹 Wiki
 
-- [Open 棟梁 Wiki]](OTR_FrontPage)
-- [開発基盤部会 Wiki]](DNET_FrontPage)
+- [Open 棟梁 Wiki](OTR_FrontPage)
+- [開発基盤部会 Wiki](DNET_FrontPage)
