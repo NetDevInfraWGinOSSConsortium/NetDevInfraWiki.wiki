@@ -13,7 +13,7 @@
 
 Doxygen、Sandcastle、A HotDocumentでメソッド一覧を作成できます。
 
-- ドキュメンテーション・ツール（`DocumentationTools.md`）
+- [ドキュメンテーション・ツール](DocumentationTools)
 
 ＃ 使用しているランタイム（.NET、CRT、Win32）のAPIを一覧する機能はないようです。
 
@@ -47,7 +47,7 @@ CLR プロファイラでも動的な関数コールグラフを取得できそ�
 
 #### Doxygen
 
-Doxygen（`Doxygen.md`）は、異なる名前空間は解析しない等、解析範囲が限られそうです。\
+[Doxygen](Doxygen)は、異なる名前空間は解析しない等、解析範囲が限られそうです。\
 （UPからの共通部品の呼び出しなどは出力されない）
 
 - [無為空間 コールグラフを出してみる（Doxygen）](http://idlysphere.blog66.fc2.com/blog-entry-176.html)

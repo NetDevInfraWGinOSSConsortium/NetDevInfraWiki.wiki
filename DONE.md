@@ -3,6 +3,17 @@
 元 Wiki のページ名と、移行先 Markdown ファイルの対応表。\
 「元の更新日」は PukiWiki ダンプ（`_dump/`）上のページ更新日時で、更新チェック時の基準にする。
 
+## 添付ファイルの命名規則
+
+| 種別 | 命名 | 例 |
+| --- | --- | --- |
+| 図 | `<移行先ファイル名>_<連番>.<拡張子>` | `Doxygen_1.png` |
+| 図以外の添付（ZIP等） | `<移行先ファイル名>_<元の添付ファイル名>` | `Doxygen_doxygen.zip` |
+
+- 図以外の添付は元ファイル名を保つ（連番は振らない）。
+- 同一ファイルが複数ページに添付されている場合は 1 つだけ配置し、他ページからはそれを参照する。
+  GitHub Wiki はファイル名で解決するため、パスの相違は問題にならない。
+
 ## techinfoofmicrosofttech
 
 ダンプ: `_dump/techinfoofmicrosofttech_20260729`（全 1296 ページ）
@@ -91,6 +102,25 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | 電文を確認する方法（パケット・キャプチャ） | `troubleshooting/PacketCapture.md` | 2018-01-10 |
 | 障害対応に使用するツールの一覧 | `troubleshooting/TroubleshootingToolsList.md` | 2023-12-13 |
 | ダンプ取得に使用するツールの一覧 | `troubleshooting/DumpCollectionToolsList.md` | 2019-11-05 |
+
+### フェーズ6（10ページ）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| 設計書作成と作業形骸化 | `documentation/DesignDocumentsAndFormalism.md` | 2022-02-18 | － |
+| リエンジ用途でリバース・ツールを利用 | `documentation/ReverseEngineeringToolsForReengineering.md` | 2024-12-24 | － |
+| ドキュメンテーション・ツール | `documentation/DocumentationTools.md` | 2024-12-24 | `DocumentationTools_1.png` ※3 |
+| Doxygen | `documentation/Doxygen.md` | 2017-10-05 | `Doxygen_1.png` ※3 |
+| 移行・コンバージョン方式 | `migration/MigrationAndConversionMethods.md` | 2026-01-15 | － |
+| 各種、技術毎の移行性 | `migration/MigratabilityByTechnology.md` | 2026-01-15 | － |
+| 移行見積もりの概要 | `migration/MigrationEstimationOverview.md` | 2026-01-16 | － |
+| つながらない！ | `troubleshooting/ConnectionFailure.md` | 2025-06-09 | － |
+| 検索サイトで効率的に情報を得る方法 | `troubleshooting/EfficientWebSearch.md` | 2020-04-14 | － |
+| 問合せ時、入力頂きたい情報 | `troubleshooting/SupportInquiryChecklist.md` | 2020-12-16 | － |
+
+※3 `Doxygen` と `ドキュメンテーション・ツール` には、図のほかに `doxygen.zip`（135,866 B、Doxyfile 雛形一式）が
+添付されていた。両ページの添付は sha256 一致の同一ファイルのため、`documentation/Doxygen_doxygen.zip` として
+1 つだけ配置し、`DocumentationTools.md` からも同じファイルを参照している。
 
 ## opentouryo
 

@@ -131,8 +131,8 @@
 [セルフ・サポート](#セルフサポート)で対応できなかった場合、\
 下記に留意し、サポート提供元にサポート依頼を行います。
 
-- 検索サイトで効率的に情報を得る方法（`EfficientWebSearch.md`）
-- 問合せ時、入力頂きたい情報（`SupportInquiryChecklist.md`）
+- [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
+- [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
 
 ## 参考
 

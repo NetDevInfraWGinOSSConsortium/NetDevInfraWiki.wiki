@@ -20,7 +20,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| つながらない！ | `ConnectionFailure.md` |
 | ASP.NETで考慮すべきタイムアウト値 | `ASPNETTimeoutValues.md` |
 | サービス・タスク系のいろいろ | `ServiceAndTaskTopics.md` |
 | サービス・タスク系のアカウント問題 | `ServiceAndTaskAccountIssues.md` |
@@ -44,6 +43,11 @@
 | SQL Server 問題の分析方法 | `SQLServerProblemAnalysis.md` |
 | デスクトップ・ヒープ | `DesktopHeap.md` |
 | ウィンドウ・システム | `WindowSystem.md` |
+| STOPエラー | `StopError.md` |
+| 実行コンテキスト | `ExecutionContext.md` |
+| ビルトイン システム アカウント | `BuiltInSystemAccounts.md` |
+| SQL Server の認証 | `SQLServerAuthentication.md` |
+| WOW64 | `WOW64.md` |
 
 #### ダンプ・デバッグ ツール
 
@@ -65,8 +69,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 検索サイトで効率的に情報を得る方法 | `EfficientWebSearch.md` |
-| 問合せ時、入力頂きたい情報 | `SupportInquiryChecklist.md` |
 | セルフ・サポートのすゝめ | `SelfSupportRecommendation.md` |
 | 最小セット開発のすゝめ | `MinimalSetDevelopment.md` |
 
@@ -327,18 +329,38 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 設計書作成と作業形骸化 | `DesignDocumentsAndFormalism.md` |
-| リエンジ用途でリバース・ツールを利用 | `ReverseEngineeringToolsForReengineering.md` |
-| ドキュメンテーション・ツール | `DocumentationTools.md` |
-| Doxygen | `Doxygen.md` |
 
 ### 移行・マイグレーション
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 移行・コンバージョン方式 | `MigrationAndConversionMethods.md` |
-| 各種、技術毎の移行性 | `MigratabilityByTechnology.md` |
-| 移行見積もりの概要 | `MigrationEstimationOverview.md` |
+| 移行性評価作業の作業内容 | `MigratabilityAssessmentTasks.md` |
+| 移行時のテスト工程の工数 | `MigrationTestEffort.md` |
+| VC++バージョンアップ | `VCPlusPlusUpgrade.md` |
+| VB6の保守 | `VB6Maintenance.md` |
+| VBA移行 | `VBAMigration.md` |
+| Accessバージョンアップ | `AccessUpgrade.md` |
+| IEバージョンアップ情報 | `IEUpgradeInfo.md` |
+| シェル（スクリプト）の移行 | `ShellScriptMigration.md` |
+| サーバ更改（バージョン・アップ移行） | `ServerReplacement.md` |
+| Active Directory（移行） | `ActiveDirectoryMigration.md` |
+| SQL Server のアップグレードと移行 | `SQLServerUpgradeAndMigration.md` |
+| ASP.NET MVC の Modernization | `ASPNETMVCModernization.md` |
+| ASP.NET Web Forms の Modernization | `ASPNETWebFormsModernization.md` |
+| .NET Standardへの移行 | `MigrationToDotNetStandard.md` |
+| .NET Coreへの移行 | `MigrationToDotNetCore.md` |
+| ASP.NET Coreへの移行 | `MigrationToASPNETCore.md` |
+| .NET 5への移行 | `MigrationToDotNet5.md` |
+| .NET Coreバージョンアップ | `DotNetCoreUpgrade.md` |
+| P2V | `P2V.md` |
+| ターミナルサービス系への移行 | `MigrationToTerminalServices.md` |
+| OSバージョンアップ時のプロダクトの対応 | `OSUpgradeProductSupport.md` |
+| サポート切れOSの延命処置 | `EOLOSWorkaround.md` |
+| データプロバイダ | `DataProvider.md` |
+| ADO.NETデータプロバイダ | `ADONETDataProvider.md` |
+| ADO.NET以外のデータプロバイダ | `NonADONETDataProvider.md` |
+| 逆コンパイル・難読化 | `DecompileAndObfuscate.md` |
+| GitHub Copilot | `GitHubCopilot.md` |
 
 ### 事務・Office・その他
 
@@ -355,6 +377,18 @@
 | ツール類（インデックス） | `ToolsIndex.md` |
 | End User Computing (EUC) | `EndUserComputing.md` |
 | ビジネス・アプリケーション | `BusinessApplications.md` |
+
+### 図以外の添付ファイルを持つ未移行ページ
+
+該当ページの移行時は、DONE.md の「添付ファイルの命名規則」に従い
+`<移行先ファイル名>_<元の添付ファイル名>` で取り込むこと。
+
+| 元ページ名 | 添付ファイル | サイズ |
+| --- | --- | --- |
+| 大量データの処理方式2 | `ConsoleApplication.zip` | 945,898 B |
+| クラッシュ・ダンプ | `net45_exception.zip` | 53,512 B |
+| LINQ | `LINQtoObject.zip` | 36,413 B |
+| .NETにおいてAOPを実現する透過プロキシ | `RealProxy.zip` | 6,757 B |
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
 

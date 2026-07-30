@@ -31,8 +31,8 @@
 
 ## 参考
 
-- 検索サイトで効率的に情報を得る方法（`EfficientWebSearch.md`）
-- 問合せ時、入力頂きたい情報（`SupportInquiryChecklist.md`）
+- [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
+- [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
 
 ### ｘｘｘのすゝめ
 

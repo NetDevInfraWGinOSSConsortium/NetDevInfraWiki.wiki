@@ -4,7 +4,7 @@
   - 異種環境への移行時のテスト・ポリシー
   - [クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト](LibraryUpgradeConsumerTesting)
 
-※ 元 Wiki の「戻る」は `テスト` と `移行見積もりの概要`（`MigrationEstimationOverview.md`）の 2 つ。
+※ 元 Wiki の「戻る」は `テスト` と [移行見積もりの概要](MigrationEstimationOverview) の 2 つ。
 
 ## 概要
 

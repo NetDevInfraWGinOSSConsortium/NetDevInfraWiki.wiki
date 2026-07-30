@@ -9,7 +9,7 @@
 
 ## 詳細
 
-- つながらない！（`ConnectionFailure.md`）
+- [つながらない！](ConnectionFailure)
 - [初回が遅い！](SlowFirstRequest)
 - タイムアウト系のいろいろ（ASP.NETで考慮すべきタイムアウト値: `ASPNETTimeoutValues.md`）
 - サービス・タスク系のいろいろ（`ServiceAndTaskTopics.md`）

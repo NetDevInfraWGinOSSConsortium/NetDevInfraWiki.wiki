@@ -139,7 +139,7 @@
 
 ### [移行・マイグレーション](Migration) > 各種、技術毎の移行性
 
-各種、技術毎の移行性（`MigratabilityByTechnology.md`）
+[各種、技術毎の移行性](MigratabilityByTechnology)
 
 - VB6.0からVB（.NET）へのコンバージョン（`VB6ToVBNETConversion.md`）
 - .NETバージョンアップ（`DotNetVersionUpgrade.md`）
