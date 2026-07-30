@@ -9,10 +9,10 @@
 
 ## 詳細
 
-- 事務作業系（`ClericalWork.md`）
-- Microsoft Office（`MicrosoftOffice.md`）
-  - Excel、Excel VBA（`ExcelAndExcelVBA.md`）
-  - Access、Access VBA（`AccessAndAccessVBA.md`）
+- [事務作業系](ClericalWork)
+- [Microsoft Office](MicrosoftOffice)
+  - [Excel、Excel VBA](ExcelAndExcelVBA)
+  - [Access、Access VBA](AccessAndAccessVBA)
 
 ---
 

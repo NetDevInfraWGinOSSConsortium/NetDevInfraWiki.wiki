@@ -20,9 +20,7 @@
 
 ※ 「Office 365」は 2020年4月に法人向けプランが **Microsoft 365** に名称変更されている。
 
-## ビジネス・アプリケーション
-
-（`BusinessApplications.md`）
+## [ビジネス・アプリケーション](BusinessApplications)
 
 ---
 

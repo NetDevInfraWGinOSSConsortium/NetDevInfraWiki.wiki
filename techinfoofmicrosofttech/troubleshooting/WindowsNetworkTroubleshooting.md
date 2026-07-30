@@ -14,9 +14,9 @@
 
 ## 基礎の基礎
 
-- OSI参照モデル（`OSIReferenceModel.md`）
-- ネットワーク機器一覧（`NetworkDeviceList.md`）
-- ネットワーク略語一覧（`NetworkAbbreviationList.md`）
+- [OSI参照モデル](OSIReferenceModel)
+- [ネットワーク機器一覧](NetworkDeviceList)
+- [ネットワーク略語一覧](NetworkAbbreviationList)
 
 ## 3部作
 
@@ -36,18 +36,18 @@ NetBIOSやIPネットワーク上での名前解決など。
 
 ## 補足
 
-- NICの設定について（`NICSettings.md`）
-- ネットワークの冗長化（`NetworkRedundancy.md`）
-  - NICチーミング（`NICTeaming.md`）
-  - スイッチの冗長化（`SwitchRedundancy.md`）
-  - ルーティング プロトコル（`RoutingProtocols.md`）
+- [NICの設定について](NICSettings)
+- [ネットワークの冗長化](NetworkRedundancy)
+  - [NICチーミング](NICTeaming)
+  - [スイッチの冗長化](SwitchRedundancy)
+  - [ルーティング プロトコル](RoutingProtocols)
 
 ## その他
 
 上記以外。
 
-- IPsec（`IPsec.md`）
-- SSTP（`SSTP.md`）
+- [IPsec](IPsec)
+- [SSTP](SSTP)
 
 ## 参考
 

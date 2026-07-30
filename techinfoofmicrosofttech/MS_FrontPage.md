@@ -18,18 +18,18 @@
 
 ### [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
 
-- 事務作業系（`ClericalWork.md`）
-- Microsoft Office（`MicrosoftOffice.md`）
-- Copilot（`Copilot.md`）
+- [事務作業系](ClericalWork)
+- [Microsoft Office](MicrosoftOffice)
+- [Copilot](Copilot)
 - リモワ・動画関連（[事務とかOfficeとかのトピック](OfficeAndClericalTopics) 内）
 
 ### その他
 
-- ツール類（インデックス）（`ToolsIndex.md`）
-- End User Computing (EUC)（`EndUserComputing.md`）
+- [ツール類（インデックス）](ToolsIndex)
+- [End User Computing (EUC)](EndUserComputing)
 - セルフ・サポート
   - [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
   - [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
-- ビジネス・アプリケーション（`BusinessApplications.md`）
+- [ビジネス・アプリケーション](BusinessApplications)
 
 ### [カテゴリ一覧](MS_CategoryList)

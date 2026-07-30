@@ -12,7 +12,7 @@
 
 ### バックアップの基礎知識
 
-バックアップの基礎知識（`BackupBasics.md`）にまとめました。
+[バックアップの基礎知識](BackupBasics)にまとめました。
 
 ### 対象毎のバックアップ
 
@@ -34,9 +34,7 @@
 
 ### 高度なトピック
 
-#### Volume Shadow Copy Service (VSS)
-
-（`VolumeShadowCopyService.md`）
+#### [Volume Shadow Copy Service (VSS)](VolumeShadowCopyService)
 
 #### Storage Area Network (SAN)
 

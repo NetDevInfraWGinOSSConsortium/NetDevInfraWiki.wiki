@@ -5,7 +5,7 @@
   - UIオートメーション
 
 ※ 元 Wiki の「戻る」は `テスト > テスト自動化`、`その他、開発の色々`（`MiscDevelopmentTopics.md`）、
-`Windows OSの基礎的トピック`（`WindowsOSBasicTopics.md`）の 3 つ。
+[Windows OSの基礎的トピック](WindowsOSBasicTopics) の 3 つ。
 
 ## 概要
 

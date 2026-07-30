@@ -69,28 +69,16 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| セルフ・サポートのすゝめ | `SelfSupportRecommendation.md` |
-| 最小セット開発のすゝめ | `MinimalSetDevelopment.md` |
 
 ### ネットワーク・通信技術
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| OSI参照モデル | `OSIReferenceModel.md` |
 | RPC | `RPC.md` |
 | Binding (ネットワーク) | `NetworkBinding.md` |
 | HttpClientの類の使い方 | `HttpClientUsage.md` |
 | Exponential Backoff（指数バックオフ） | `ExponentialBackoff.md` |
 | Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback) | `Polly.md` |
-| ネットワーク機器一覧 | `NetworkDeviceList.md` |
-| ネットワーク略語一覧 | `NetworkAbbreviationList.md` |
-| NICの設定について | `NICSettings.md` |
-| ネットワークの冗長化 | `NetworkRedundancy.md` |
-| NICチーミング | `NICTeaming.md` |
-| スイッチの冗長化 | `SwitchRedundancy.md` |
-| ルーティング プロトコル | `RoutingProtocols.md` |
-| IPsec | `IPsec.md` |
-| SSTP | `SSTP.md` |
 | TCP, UDP | `TCPUDP.md` |
 | IPv4, v6 | `IPv4v6.md` |
 | ICMP | `ICMP.md` |
@@ -124,27 +112,17 @@
 | SSH | `SSH.md` |
 | DFS | `DFS.md` |
 | robocopy | `Robocopy.md` |
-| 仮想化アーキテクチャ | `VirtualizationArchitecture.md` |
-| Windows OSの設計思想 | `WindowsOSDesignPhilosophy.md` |
-| Windows OSの基礎的トピック | `WindowsOSBasicTopics.md` |
-| Windows OSの機能と役割 | `WindowsOSFeaturesAndRoles.md` |
-| Windowsの系統とバージョン | `WindowsLineageAndVersions.md` |
-| 組み込み系のWindowsを調査 | `EmbeddedWindows.md` |
-| 組み込み系のLinuxを調査 | `EmbeddedLinux.md` |
-| Windows上で動くLinux | `LinuxOnWindows.md` |
 
 ### バックアップ
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| バックアップの基礎知識 | `BackupBasics.md` |
 | Windows Server のバックアップ | `WindowsServerBackup.md` |
 | Hyper-V バックアップ | `HyperVBackup.md` |
 | Active Directory（バックアップ） | `ActiveDirectoryBackup.md` |
 | SQL Server のバックアップ | `SQLServerBackup.md` |
 | SharePoint のバックアップ | `SharePointBackup.md` |
 | CRMの展開の管理とトラブルシューティング | `CRMDeploymentManagement.md` |
-| Volume Shadow Copy Service (VSS) | `VolumeShadowCopyService.md` |
 | Azureの障害復旧 | `AzureDisasterRecovery.md` |
 | 大量データの処理方式 | `LargeDataProcessing.md` |
 
@@ -366,17 +344,9 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 事務作業系 | `ClericalWork.md` |
-| Microsoft Office | `MicrosoftOffice.md` |
 | Exchange | `Exchange.md` |
 | SharePoint | `SharePoint.md` |
 | Office 365 | `Office365.md` |
-| Excel、Excel VBA | `ExcelAndExcelVBA.md` |
-| Access、Access VBA | `AccessAndAccessVBA.md` |
-| Copilot | `Copilot.md` |
-| ツール類（インデックス） | `ToolsIndex.md` |
-| End User Computing (EUC) | `EndUserComputing.md` |
-| ビジネス・アプリケーション | `BusinessApplications.md` |
 
 ### 図以外の添付ファイルを持つ未移行ページ
 
@@ -389,6 +359,136 @@
 | クラッシュ・ダンプ | `net45_exception.zip` | 53,512 B |
 | LINQ | `LINQtoObject.zip` | 36,413 B |
 | .NETにおいてAOPを実現する透過プロキシ | `RealProxy.zip` | 6,757 B |
+
+### Windows OS（基礎・機能）
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| Windowsのライセンス | `WindowsLicense.md` |
+| カーネルモード・ユーザモード | `KernelModeUserMode.md` |
+| ファイルシステム | `FileSystem.md` |
+| マルチタスク | `Multitasking.md` |
+| プリエンプティブ・マルチタスク | `PreemptiveMultitasking.md` |
+| ノンプリエンプティブ・マルチタスク | `NonPreemptiveMultitasking.md` |
+| リモートデスクトップサービス（旧ターミナルサービス） | `RemoteDesktopServices.md` |
+| ウィンドウステーション | `WindowStation.md` |
+| デスクトップ | `Desktop.md` |
+| SCM | `SCM.md` |
+| ACL・ACE | `ACLandACE.md` |
+| アカウント | `Account.md` |
+| ローカル・ポリシー | `LocalPolicy.md` |
+| シェル | `Shell.md` |
+| CMD | `CMD.md` |
+| BAT | `BAT.md` |
+| PowerShell | `PowerShell.md` |
+| Windows Terminal | `WindowsTerminal.md` |
+| WMI | `WMI.md` |
+| Sysprep | `Sysprep.md` |
+| SID | `SID.md` |
+| 環境変数の設定方法 | `EnvironmentVariables.md` |
+| プロキシの設定方法 | `ProxySettings.md` |
+| Windows 10のパッケージ・マネージャ | `WindowsPackageManager.md` |
+| WSUS | `WSUS.md` |
+| System Center | `SystemCenter.md` |
+| Windowsの帯域制御 | `WindowsBandwidthControl.md` |
+| 資格情報マネージャー | `CredentialManager.md` |
+| セーフモードで起動 | `SafeMode.md` |
+| Windowsの外字 | `WindowsGaiji.md` |
+| Windows 自動パラメタとチューニング | `WindowsAutoTuning.md` |
+| UAC | `UAC.md` |
+| IIS | `IIS.md` |
+| MS-DTC | `MSDTC.md` |
+| マイクロソフト管理コンソール（MMC） | `MMC.md` |
+| Microsoft Web Platform Installer | `WebPlatformInstaller.md` |
+| 冗長化アーキテクチャ | `RedundancyArchitecture.md` |
+| リモート・デスクトップ接続を許可する。 | `AllowRemoteDesktop.md` |
+| リモート操作におけるキーストローク | `RemoteKeystrokes.md` |
+| タスクスケジューラで「shutdown」する。 | `TaskSchedulerShutdown.md` |
+| WSL、WSL2 | `WSLAndWSL2.md` |
+| WSLg | `WSLg.md` |
+| Linuxサブシステム | `LinuxSubsystem.md` |
+
+### Windows 認証・AD 系
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| Active Directory | `ActiveDirectory.md` |
+| フェデレーション サービス (AD FS) | `ADFS.md` |
+| クレームベース認証 | `ClaimsBasedAuthentication.md` |
+| ベース クライアント セキュリティ モデル | `BaseClientSecurityModel.md` |
+| SPN | `SPN.md` |
+| gMSA | `gMSA.md` |
+| 証明書 | `Certificate.md` |
+| 暗号化アルゴリズム | `EncryptionAlgorithms.md` |
+| SSL/TLS | `SSLTLS.md` |
+| トンネリング | `Tunneling.md` |
+| PPTP | `PPTP.md` |
+| L2TP | `L2TP.md` |
+| VPN Gateway | `VPNGateway.md` |
+
+### 仮想化・Hyper-V
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| Hyper-V | `HyperV.md` |
+| Hyper-V 機能一覧 | `HyperVFeatures.md` |
+| SCVMM 機能一覧 | `SCVMMFeatures.md` |
+| Hyper-V ライブ・マイグレーション | `HyperVLiveMigration.md` |
+| Hyper-V 高可用性オプション | `HyperVHighAvailability.md` |
+| Hyper-V ネットワークの仮想化 | `HyperVNetworkVirtualization.md` |
+| Azureの仮想ネットワーク | `AzureVirtualNetwork.md` |
+| Azure Sphere | `AzureSphere.md` |
+| .NET On Raspbian | `DotNetOnRaspbian.md` |
+| .NET Core On Raspbian | `DotNetCoreOnRaspbian.md` |
+| Mono On Raspbian | `MonoOnRaspbian.md` |
+| Windows CE | `WindowsCE.md` |
+| Windows Embedded | `WindowsEmbedded.md` |
+| Windows Mobile | `WindowsMobile.md` |
+| Windows Phone | `WindowsPhone.md` |
+| Windows 10 IoT | `Windows10IoT.md` |
+
+### コンポーネント技術・UI
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| コンポーネント技術 | `ComponentTechnology.md` |
+| DLL | `DLL.md` |
+| DLL/COMユーザ | `DLLandCOMUser.md` |
+| DLL作成手順 | `DLLCreation.md` |
+| マーシャリング | `Marshaling.md` |
+| MTA | `MTA.md` |
+| STA | `STA.md` |
+| GDI | `GDI.md` |
+| ウィンドウ メッセージ | `WindowMessage.md` |
+| SendMessage | `SendMessage.md` |
+| PostMessage | `PostMessage.md` |
+| Application Request Routing (ARR) | `ARR.md` |
+
+### Office・EUC・ビジネス
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| クイック実行形式（C2R） | `ClickToRun.md` |
+| Office Script | `OfficeScript.md` |
+| Excel数式と関数 | `ExcelFormulasAndFunctions.md` |
+| Excel VBA | `ExcelVBA.md` |
+| Excelアドイン | `ExcelAddIn.md` |
+| Excelをフロントエンドとして使う | `ExcelAsFrontend.md` |
+| Excel ピボット・テーブル、ピボット・グラフ | `ExcelPivotTable.md` |
+| VBAは何故、最強EUCツールなのか？ | `WhyVBAIsTheBestEUCTool.md` |
+| Microsoft Power Platform | `PowerPlatform.md` |
+| Power Apps | `PowerApps.md` |
+| Power BI | `PowerBI.md` |
+| Dynamics | `Dynamics.md` |
+| Dynamics CRM | `DynamicsCRM.md` |
+| Dynamics AX | `DynamicsAX.md` |
+| 開発支援ツール | `DevelopmentSupportTools.md` |
+| 開発支援ツールの種類 | `DevelopmentSupportToolTypes.md` |
+| 構成管理ツール | `ConfigurationManagementTools.md` |
+| 便利ツール | `UtilityTools.md` |
+| PowerToys | `PowerToys.md` |
+| AzureのAI系サービス | `AzureAIServices.md` |
+| Azure OpenAI Service | `AzureOpenAIService.md` |
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
 

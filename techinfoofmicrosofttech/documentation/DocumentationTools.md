@@ -24,7 +24,7 @@
 最近、出現した、生成AIには可能性を感じる。
 
 - GitHub Copilot（`GitHubCopilot.md`）
-- Copilot（`Copilot.md`）
+- [Copilot](Copilot)
 - [ChatGPT - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ChatGPT)
 
 ## 納品、保守用のマニュアル生成

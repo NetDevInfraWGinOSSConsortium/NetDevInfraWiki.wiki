@@ -122,6 +122,55 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 添付されていた。両ページの添付は sha256 一致の同一ファイルのため、`documentation/Doxygen_doxygen.zip` として
 1 つだけ配置し、`DocumentationTools.md` からも同じファイルを参照している。
 
+### フェーズ7（10ページ・図なし）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| 事務作業系 | `ClericalWork.md` | 2026-04-24 |
+| Microsoft Office | `MicrosoftOffice.md` | 2025-04-18 |
+| Excel、Excel VBA | `ExcelAndExcelVBA.md` | 2025-04-18 |
+| Access、Access VBA | `AccessAndAccessVBA.md` | 2025-04-18 |
+| Copilot | `Copilot.md` | 2025-07-10 |
+| ツール類（インデックス） | `ToolsIndex.md` | 2025-08-04 |
+| End User Computing (EUC) | `EndUserComputing.md` | 2020-05-04 |
+| ビジネス・アプリケーション | `BusinessApplications.md` | 2017-04-24 |
+| セルフ・サポートのすゝめ | `troubleshooting/SelfSupportRecommendation.md` | 2019-11-19 |
+| 最小セット開発のすゝめ | `troubleshooting/MinimalSetDevelopment.md` | 2020-12-16 |
+
+### フェーズ8（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| Windows OSの設計思想 | `WindowsOSDesignPhilosophy.md` | 2022-02-24 | － |
+| Windows OSの基礎的トピック | `WindowsOSBasicTopics.md` | 2024-12-16 | － |
+| Windows OSの機能と役割 | `WindowsOSFeaturesAndRoles.md` | 2021-06-28 | － |
+| Windowsの系統とバージョン | `WindowsLineageAndVersions.md` | 2022-02-24 | － |
+| 組み込み系のWindowsを調査 | `EmbeddedWindows.md` | 2021-06-28 | － |
+| 組み込み系のLinuxを調査 | `EmbeddedLinux.md` | 2020-08-31 | － |
+| Windows上で動くLinux | `LinuxOnWindows.md` | 2022-02-02 | － |
+| 仮想化アーキテクチャ | `VirtualizationArchitecture.md` | 2021-10-07 | － |
+| バックアップの基礎知識 | `BackupBasics.md` | 2020-01-26 | `BackupBasics_1..8.png` |
+| Volume Shadow Copy Service (VSS) | `VolumeShadowCopyService.md` | 2018-02-03 | － |
+
+### フェーズ9（10ページ）
+
+配置先: `techinfoofmicrosofttech/troubleshooting/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| OSI参照モデル | `OSIReferenceModel.md` | 2021-06-23 | `OSIReferenceModel_1.png` |
+| ネットワーク機器一覧 | `NetworkDeviceList.md` | 2021-06-23 | － |
+| ネットワーク略語一覧 | `NetworkAbbreviationList.md` | 2021-06-23 | － |
+| NICの設定について | `NICSettings.md` | 2021-03-15 | `NICSettings_1..2.png` |
+| ネットワークの冗長化 | `NetworkRedundancy.md` | 2021-06-23 | － |
+| NICチーミング | `NICTeaming.md` | 2021-06-23 | － |
+| スイッチの冗長化 | `SwitchRedundancy.md` | 2021-06-23 | `SwitchRedundancy_1..4.png` |
+| ルーティング プロトコル | `RoutingProtocols.md` | 2021-06-23 | `RoutingProtocols_1.png` |
+| IPsec | `IPsec.md` | 2021-06-23 | － |
+| SSTP | `SSTP.md` | 2021-06-23 | － |
+
 ## opentouryo
 
 （未着手）

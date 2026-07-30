@@ -192,9 +192,7 @@ I/Oで切り分ける。
 
 ### [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
 
-### 最小セット開発のすゝめ
-
-（`MinimalSetDevelopment.md`）
+### [最小セット開発のすゝめ](MinimalSetDevelopment)
 
 ### 技術的なお問い合わせに関するガイドライン
 

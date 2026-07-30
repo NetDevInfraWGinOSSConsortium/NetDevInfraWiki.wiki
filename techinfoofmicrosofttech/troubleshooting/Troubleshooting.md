@@ -36,8 +36,8 @@
 
 ### ｘｘｘのすゝめ
 
-- セルフ・サポートのすゝめ（`SelfSupportRecommendation.md`）
-- 最小セット開発のすゝめ（`MinimalSetDevelopment.md`）
+- [セルフ・サポートのすゝめ](SelfSupportRecommendation)
+- [最小セット開発のすゝめ](MinimalSetDevelopment)
 
 ---
 

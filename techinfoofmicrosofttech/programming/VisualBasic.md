@@ -45,7 +45,7 @@
 
 （`VBA.md`）
 
-- Microsoft Office（`MicrosoftOffice.md`）のオートメーションなどで継続的に利用されている。
+- [Microsoft Office](MicrosoftOffice)のオートメーションなどで継続的に利用されている。
 - ただし、
   - Microsoft Office 以外へのライセンス提供は停止されている。
   - また、言語仕様の進化はなく、JavaScriptやPythonに移行されつつある。

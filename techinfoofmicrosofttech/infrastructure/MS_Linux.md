@@ -16,13 +16,9 @@ Linux 関連のまとめ。
 
 [Linuxを触ってみる。 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B%E3%80%82) を参照。
 
-#### Windows上で動くLinux
+#### [Windows上で動くLinux](LinuxOnWindows)
 
-（`LinuxOnWindows.md`）
-
-#### 組み込み系のLinux
-
-（組み込み系のLinuxを調査: `EmbeddedLinux.md`）
+#### [組み込み系のLinux](EmbeddedLinux)
 
 ### その他
 

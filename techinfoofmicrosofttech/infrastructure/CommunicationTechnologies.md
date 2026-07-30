@@ -14,7 +14,7 @@ FrontPage 上は[インフラストラクチャ](Infrastructure)配下のため�
 
 - メール（`Mail.md`）
 - VPN（`VPN.md`）
-- ネットワーク機器一覧（`NetworkDeviceList.md`）
+- [ネットワーク機器一覧](NetworkDeviceList)
 - [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
 
 ## 各種、通信プロトコル

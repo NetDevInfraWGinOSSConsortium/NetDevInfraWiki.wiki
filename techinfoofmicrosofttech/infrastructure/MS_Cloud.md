@@ -11,7 +11,7 @@
 
 ### 構成
 
-簡単に言うと、各種仮想化技術（仮想化アーキテクチャ: `VirtualizationArchitecture.md`）に、\
+簡単に言うと、各種[仮想化技術](VirtualizationArchitecture)に、\
 セルフサービス・ポータルを付けたサービスみたいな感じ。
 
 ### 提供形態
