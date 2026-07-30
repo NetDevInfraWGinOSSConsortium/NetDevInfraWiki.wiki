@@ -68,10 +68,10 @@ PCサーバが企業の基幹システムに食い込むようになってきま
 
 #### Active Directory
 
-（`ActiveDirectory.md`）と密に連携している点が大きく異なると思います。
+[Active Directory](ActiveDirectory)と密に連携している点が大きく異なると思います。
 
-- ドメイン サービス (AD DS)（`ADDS.md`）
-  - ケルベロス認証（`KerberosAuthentication.md`）
+- [ドメイン サービス (AD DS)](ADDS)
+  - [ケルベロス認証](KerberosAuthentication)
   - , etc.
 - ADFS（フェデレーション サービス (AD FS): `ADFS.md`）を使用したクレームベース認証（`ClaimsBasedAuthentication.md`）
 
@@ -80,7 +80,7 @@ PCサーバが企業の基幹システムに食い込むようになってきま
 上記に関連して、[アカウント](Account)系が違います。
 
 - ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`）
-- SPN（`SPN.md`）、gMSA（`gMSA.md`）
+- [SPN](SPN)、gMSA（`gMSA.md`）
 
 ### 設定方法の違い
 
@@ -190,7 +190,7 @@ CUIのインターフェイス変更は比較的少なく安定しているよ�
   - model データベース
   - Resource データベース
   - tempdb データベース
-- Active Directory（`ActiveDirectory.md`）で言えば
+- [Active Directory](ActiveDirectory)で言えば
   - NTDS
   - SYSVOL
 - .NETで言えば、`*.config` ファイル（.NET config: `DotNetConfig.md`）

@@ -190,7 +190,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
 - 電源管理とPnPでクライアントOSとして支持集める。
   - OSから詳細な電源管理ができるようになった。
   - プラグアンドプレイを安定した形で実現。
-- Active Directory（`ActiveDirectory.md`）のクライアントとサーバの実装
+- [Active Directory](ActiveDirectory)のクライアントとサーバの実装
 - この頃から、PCサーバで基幹系が動くようになってきた。
 
 #### Windows XP

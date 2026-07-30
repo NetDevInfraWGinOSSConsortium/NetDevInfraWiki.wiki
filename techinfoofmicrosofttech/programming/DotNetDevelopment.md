@@ -170,7 +170,7 @@
 - 組込系Linux（IoT: `IoT.md`）
 - 組込系ファームウェア（IoT: `IoT.md`）
 - Microsoft Azure IoT（IoT: `IoT.md`）
-- IoT関連の通信プロトコル（`IoTCommunicationProtocols.md`）
+- [IoT関連の通信プロトコル](IoTCommunicationProtocols)
 - , etc.
 - 参考：[開発基盤部会 Wiki > IoT](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?IoT)
 

@@ -164,7 +164,7 @@ TCPプロトコルは「コネクション型通信」のプロトコルであ�
 新しいOSでは変更などもあるかも。
 
 - Windows XP での TCP/IP と NBT の構成パラメータ（KB314053）
-  - TCPのチューニング パラメータ（Windows OSのレジストリ チューニング パラメータ: `RegistrySettings.md`）
+  - TCPのチューニング パラメータ（Windows OSの[レジストリ チューニング パラメータ](RegistrySettings)）
 
 | # | 項目 | 型 | 説明 |
 | --- | --- | --- | --- |
@@ -216,7 +216,7 @@ TCPプロトコルは「コネクション型通信」のプロトコルであ�
   回線速度 * pingが戻ってくる平均速度 = RWIN
   ```
 - 回線速度\
-  pingコマンド（`PingCommand.md`）でサイズの大きいIPパケットを送信して求める。
+  [pingコマンド](PingCommand)でサイズの大きいIPパケットを送信して求める。
 
   ```text
   ping xxx.xxx.xxx.xxx -l 50000

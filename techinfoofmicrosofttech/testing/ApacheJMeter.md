@@ -75,7 +75,7 @@ Jmeter用語（`JMeterTerminology.md`）
 
 - キャプチャについては、HTTP(HTTPS)のみサポート。
 - プロキシを使用してキャプチャするので、\
-  XML（`XML.md`）、JSON（`JSON.md`）等の WebAPI（`WebAPI.md`）でも利用可能。
+  XML（`XML.md`）、JSON（`JSON.md`）等の [WebAPI](WebAPI)でも利用可能。
 
 #### 実行
 

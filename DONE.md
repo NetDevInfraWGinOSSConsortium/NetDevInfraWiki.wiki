@@ -226,6 +226,59 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 ※ opentouryo 側に同名ページ「メール」があるため `MS_` プレフィックスを付与。
 
+### フェーズ13（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`（無線LAN・ipconfig・route print は `troubleshooting/`）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| ディレクトリ サービス | `DirectoryService.md` | 2018-10-09 | － |
+| ドメイン サービス (AD DS) | `ADDS.md` | 2021-01-29 | － |
+| DNSサーバ | `DNSServer.md` | 2021-03-03 | `DNSServer_1..15.png` |
+| LDAPプロトコルでのディレクトリ・エントリ検索処理 | `LDAPDirectorySearch.md` | 2018-10-09 | `LDAPDirectorySearch_1..11.png` |
+| ケルベロス認証 | `KerberosAuthentication.md` | 2020-05-15 | － |
+| pingコマンド | `PingCommand.md` | 2020-10-12 | － |
+| pathpingコマンド | `PathpingCommand.md` | 2020-10-12 | － |
+| 無線LAN | `WirelessLAN.md` | 2021-06-23 | － |
+| ipconfigコマンド | `IpconfigCommand.md` | 2018-02-03 | － |
+| route printコマンド | `RoutePrintCommand.md` | 2018-02-03 | － |
+
+### フェーズ14（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| tracertコマンド | `TracertCommand.md` | 2020-10-12 | － |
+| HTTPヘッダ | `HTTPHeader.md` | 2021-04-01 | － |
+| HTTPボディ | `HTTPBody.md` | 2020-06-30 | － |
+| WebSocket | `WebSocket.md` | 2020-08-11 | － |
+| IoT関連の通信プロトコル | `IoTCommunicationProtocols.md` | 2021-08-22 | － |
+| Binding (ネットワーク) | `NetworkBinding.md` | 2020-10-12 | － |
+| WebAPI | `WebAPI.md` | 2021-12-16 | － |
+| HttpClientの類の使い方 | `HttpClientUsage.md` | 2021-05-29 | － |
+| Exponential Backoff（指数バックオフ） | `ExponentialBackoff.md` | 2020-03-13 | － |
+| Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback) | `Polly.md` | 2020-03-21 | － |
+
+### フェーズ15（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| Active Directory | `ActiveDirectory.md` | 2021-06-28 | － |
+| グループ・ポリシー | `GroupPolicy.md` | 2021-07-07 | － |
+| レジストリの設定方法 | `RegistrySettings.md` | 2018-02-08 | － |
+| SAM | `SAM.md` | 2018-02-03 | － |
+| ローカル アカウント | `LocalAccount.md` | 2021-03-08 | － |
+| ドメイン アカウント | `DomainAccount.md` | 2021-03-08 | － |
+| グループ | `Group.md` | 2017-03-27 | － |
+| リソース アクセス ストラテジ | `ResourceAccessStrategy.md` | 2020-05-15 | － |
+| 委任 | `Delegation.md` | 2020-05-15 | － |
+| SPN | `SPN.md` | 2021-03-08 | － |
+
+※ フェーズ13〜15 は 3 サイト間でのページ名衝突なし（`MS_` プレフィックス不要）。
+
 ## opentouryo
 
 （未着手）

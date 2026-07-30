@@ -133,7 +133,7 @@ ARPテーブルの確認が必要になることもあります。
   hostsファイル、DNSサービスにより名前解決されます。
   - hostsファイル（`%SystemRoot%\System32\drivers\etc\hosts`）
     - [リモート・ネットワークの名前解決をhosts／lmhostsで行う － ＠IT](http://www.atmarkit.co.jp/fwin2k/win2ktips/445hosts/hosts.html)
-  - DNS（DNSサーバ: `DNSServer.md`）
+  - DNS（[DNSサーバ](DNSServer)）
     - DNSサーバが動作している事。
     - DNSクライアントが動作している事。
     - DNSを使用した名前解決を確認する。
@@ -232,7 +232,7 @@ TCPの通信の状態を調べるためにはnetstatコマンドが使用でき�
     - 基本認証
     - ダイジェスト認証
     - NTLM認証
-    - ケルベロス認証（`KerberosAuthentication.md`）
+    - [ケルベロス認証](KerberosAuthentication)
     - .etc
 
 #### プロキシ・サーバ
@@ -294,7 +294,7 @@ Microsoft Edge の IEモードを使う場合も、ゾーン設定は同じ「�
 
 ### ケルベロス認証
 
-（`KerberosAuthentication.md`）
+[ケルベロス認証](KerberosAuthentication)
 
 #### ゾーンの設定
 

@@ -137,7 +137,7 @@ Windows OSにおける名前解決方法について説明する。
 
 名前解決を調査する際は、初めにローカル設定を確認する必要がある。
 
-ローカル設定の調査には、「`ipconfig -all`」（ipconfigコマンド: `IpconfigCommand.md`）コマンドを使用できる。
+ローカル設定の調査には、「`ipconfig -all`」（[ipconfigコマンド](IpconfigCommand)）コマンドを使用できる。
 
 ### 優先順位
 
@@ -263,7 +263,7 @@ WindowsでWINSクライアントを構成する手順を以下に示す。
 
 Windowsネットワークの機能にWindows OSの「名前解決の機能」を含めているので、DNSサーバについても解説する。
 
-DNSサーバ（`DNSServer.md`）を参照。
+[DNSサーバ](DNSServer)を参照。
 
 ## 参考
 

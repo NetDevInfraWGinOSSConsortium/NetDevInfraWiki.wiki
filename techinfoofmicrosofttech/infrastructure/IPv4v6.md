@@ -254,7 +254,7 @@ IPアドレスの動的割り当ての仕組み
 
 #### 割当られたIPアドレスの確認（ipconfigコマンド）
 
-（`IpconfigCommand.md`）
+[ipconfigコマンド](IpconfigCommand)
 
 ### ネットワーク アドレス
 

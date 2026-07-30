@@ -15,7 +15,7 @@ Windowsの「機能と役割」系の機能と役割について纏めました�
 - IIS（`IIS.md`）
 - 冗長化（冗長化アーキテクチャ: `RedundancyArchitecture.md`）
 - [仮想化](VirtualizationArchitecture)
-- Active Directory（`ActiveDirectory.md`）
+- [Active Directory](ActiveDirectory)
 
 ### その他
 

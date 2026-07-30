@@ -112,7 +112,7 @@ DCOMは、COM+としても提供されている（VB6などでも利用可能）
 
 - Windowsプラットフォーム(.NET)上でのデファクトの通信サブシステム。
 - ABCによって、[DCE/RPC](#dcerpc)、[Webサービス](#webサービス)の様々な\
-  Binding（`NetworkBinding.md`）を用いた通信を定義できる。
+  [Binding](NetworkBinding)を用いた通信を定義できる。
 - ただし、Web界隈@.NETでは、ASP.NET Web API（`ASPNETWebAPI.md`）が主流となっている。
 
 ---

@@ -184,7 +184,7 @@
 
 #### SPF（Sender Policy Framework）
 
-- 送信元の[SMTP](#smtp)サーバの正当性をDNSのレコード（`DNSServer.md`）を使用して検証する。
+- 送信元の[SMTP](#smtp)サーバの正当性をDNSのレコード（[DNSサーバ](DNSServer)）を使用して検証する。
 - [SMTP](#smtp)サーバへの設定も必要になる（ソフトウェアの設定で有効化）。
 - エンベロープFromのドメインのTXTレコードにIPアドレスの記載がある。
 
@@ -202,7 +202,7 @@
 DomainKeysとDKIMがある。
 
 - DomainKeys
-  - DNSサーバ（`DNSServer.md`）上にドメインに対応する公開鍵を公開する。
+  - [DNSサーバ](DNSServer)上にドメインに対応する公開鍵を公開する。
   - 送信元の[SMTP](#smtp)サーバが秘密鍵でヘッダを署名する。
   - 送信先の[SMTP](#smtp)サーバがドメインの公開鍵を取得し、署名検証して送信元の[SMTP](#smtp)サーバを認証する。
 - DKIM
@@ -218,7 +218,7 @@ DomainKeysとDKIMがある。
 #### DMARC（Domain-based Message Authentication, Reporting, and Conformance）
 
 - [SPF](#spfsender-policy-framework) + [DKIM](#dkimdomainkeys-identified-mail)
-- ＋ ポリシをDNSのレコード（`DNSServer.md`）を使用して表明する。
+- ＋ ポリシをDNSのレコード（[DNSサーバ](DNSServer)）を使用して表明する。
 
 > **補足（最新化）**: DMARC は SPF / DKIM の結果に加えて
 > **ヘッダ From ドメインとの一致（alignment）** を要求する点が要。

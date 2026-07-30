@@ -38,7 +38,7 @@
 
 #### DNSサーバ
 
-（`DNSServer.md`）
+[DNSサーバ](DNSServer)
 
 - [FQDN名](#fqdn名)を[IPアドレス](#ipv4-v6)に変換する。
 - NetBIOS名・[ホスト名](#ホスト名)が対象の場合は利用できない。
@@ -75,14 +75,14 @@
 
 #### ドメイン環境
 
-- DNSサーバ（`DNSServer.md`）
-- ディレクトリ サービス（`DirectoryService.md`）
-- LDAPサーバ（LDAPプロトコルでのディレクトリ・エントリ検索処理: `LDAPDirectorySearch.md`）
-- KDCサーバ（ケルベロス認証: `KerberosAuthentication.md`）
+- [DNSサーバ](DNSServer)
+- [ディレクトリ サービス](DirectoryService)
+- [LDAPサーバ](LDAPDirectorySearch)
+- KDCサーバ（[ケルベロス認証](KerberosAuthentication)）
 
 の機能を有する
 
-> 「Active Directory(AD)のドメイン コントローラ(DC)」（ドメイン サービス (AD DS): `ADDS.md`）
+> 「Active Directory(AD)のドメイン コントローラ(DC)」（[ドメイン サービス (AD DS)](ADDS)）
 
 に管理された、より高度な\
 ネットワーク資源のグループ化の仕組み。
@@ -298,7 +298,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
 
 #### ルーティング テーブルの確認（route printコマンド）
 
-（`RoutePrintCommand.md`）
+[route printコマンド](RoutePrintCommand)
 
 ### ICMPを使用したルーティングの確認
 
@@ -306,14 +306,14 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
   あるノードから別のノードへの経路は一本だけでなく複数存在するため、\
   経路上のルータなどが故障した際、どこに原因があるか調査が必要になる。
 - この場合、[ICMP](#icmp)を利用した\
-  pingコマンド（`PingCommand.md`）、pathpingコマンド（`PathpingCommand.md`）、tracertコマンド（`TracertCommand.md`）\
+  [pingコマンド](PingCommand)、[pathpingコマンド](PathpingCommand)、[tracertコマンド](TracertCommand)\
   などのコマンドを使用することでルーティングを調査できる。
 
 ## 補足
 
 ### 無線LAN
 
-（`WirelessLAN.md`）
+[無線LAN](WirelessLAN)
 
 ### イーサネット
 
@@ -595,7 +595,7 @@ TCP/IPモデルの上位プロトコル（アプリケーション層）
     ファイル転送
 - アプリケーション層
   - [HTTP](HTTP)
-  - X.500（LDAPプロトコルでのディレクトリ・エントリ検索処理: `LDAPDirectorySearch.md`）
+  - X.500（[LDAPプロトコルでのディレクトリ・エントリ検索処理](LDAPDirectorySearch)）
 
 ### その他
 

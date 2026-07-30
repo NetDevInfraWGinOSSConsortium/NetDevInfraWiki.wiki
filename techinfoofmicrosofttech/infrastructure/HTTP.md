@@ -66,11 +66,11 @@ HTTP関連の技術情報。
 
 ### HTTPヘッダ
 
-（`HTTPHeader.md`）
+[HTTPヘッダ](HTTPHeader)
 
 ### HTTPボディ
 
-（`HTTPBody.md`）
+[HTTPボディ](HTTPBody)
 
 ## アプリケーション開発
 
@@ -103,8 +103,8 @@ HTTP関連の技術情報。
 
 ### プロトコル
 
-- WebAPI（`WebAPI.md`）
-- WebSocket（`WebSocket.md`）
+- [WebAPI](WebAPI)
+- [WebSocket](WebSocket)
 
 ## その他
 

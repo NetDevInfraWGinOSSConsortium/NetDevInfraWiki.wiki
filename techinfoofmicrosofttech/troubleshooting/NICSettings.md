@@ -15,7 +15,7 @@ NICのオプション設定（通信モード、MACアドレス・IPアドレス
 ### 通常、NICのROMに設定されているものをそのまま使用
 
 - 通常MACアドレスはNICのROMに設定されているものをそのまま使用する。\
-  NICのROMに書き込まれているMACアドレスは「`ipconfig /all`」（ipconfigコマンド: `IpconfigCommand.md`）コマンドを使用して確認できる。
+  NICのROMに書き込まれているMACアドレスは「`ipconfig /all`」（[ipconfigコマンド](IpconfigCommand)）コマンドを使用して確認できる。
 
 ### NIC、NICのドライバによっては変更可能。
 

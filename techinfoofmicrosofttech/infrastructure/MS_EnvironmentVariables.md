@@ -8,7 +8,7 @@
 
 以下の方法がある
 
-- レジストリを使用する方法（レジストリの設定方法: `RegistrySettings.md`）
+- レジストリを使用する方法（[レジストリの設定方法](RegistrySettings)）
 - Win32APIを使用する方法
 - WMIを使用する方法
 - Microsoft Windows Installer（`WindowsInstaller.md`）を使用する方法

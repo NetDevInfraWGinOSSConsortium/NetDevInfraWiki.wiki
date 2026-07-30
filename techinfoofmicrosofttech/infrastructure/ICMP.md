@@ -96,9 +96,9 @@ IPルーティングを調査するために使用するICMPメッセージの�
 
 ### 用例
 
-- pingコマンド（`PingCommand.md`）
-- pathpingコマンド（`PathpingCommand.md`）
-- tracertコマンド（`TracertCommand.md`）
+- [pingコマンド](PingCommand)
+- [pathpingコマンド](PathpingCommand)
+- [tracertコマンド](TracertCommand)
 
 ※ ICMPv6（IPv6 用）は、上記に加えて
 **近隣探索（NDP）** や **ルータ広告（RA）** といった IPv4 では ARP / DHCP が担っていた

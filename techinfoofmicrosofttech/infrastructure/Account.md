@@ -17,17 +17,17 @@
 
 ### SAM
 
-（`SAM.md`）
+[SAM](SAM)
 
 #### ユーザー
 
-- ローカル アカウント（`LocalAccount.md`）
+- [ローカル アカウント](LocalAccount)
   - ミラーアカウント（`MirrorAccount.md`）
-- ドメイン アカウント（`DomainAccount.md`）
+- [ドメイン アカウント](DomainAccount)
 
 #### グループ
 
-（`Group.md`）
+[グループ](Group)
 
 - ローカル グループ（`LocalGroup.md`）
 - ドメインのグループ（`DomainGroup.md`）
@@ -44,7 +44,7 @@
 
 #### ドメイン アカウント
 
-（`DomainAccount.md`）
+[ドメイン アカウント](DomainAccount)
 
 #### 新しいアカウント
 
@@ -53,11 +53,11 @@
 
 ### リソース アクセス ストラテジ
 
-（`ResourceAccessStrategy.md`）
+[リソース アクセス ストラテジ](ResourceAccessStrategy)
 
 - サーバ信頼セキュリティ モデル（`ServerTrustSecurityModel.md`）
 - ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`）
-  - ケルベロス認証（`KerberosAuthentication.md`） > 委任（`Delegation.md`） > SPN（`SPN.md`）
+  - [ケルベロス認証](KerberosAuthentication) > [委任](Delegation) > [SPN](SPN)
 
 > **補足（最新化）**: 現在は、ローカル / ドメイン アカウントに加えて
 > **Microsoft アカウント**（コンシューマ）と **Microsoft Entra ID**（旧 Azure AD）の

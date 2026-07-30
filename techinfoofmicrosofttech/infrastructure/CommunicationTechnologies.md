@@ -40,20 +40,20 @@ FrontPage 上は[インフラストラクチャ](Infrastructure)配下のため�
 
 ### IoT関連の通信プロトコル
 
-（`IoTCommunicationProtocols.md`）
+[IoT関連の通信プロトコル](IoTCommunicationProtocols)
 
 ## その他
 
 ### Binding (ネットワーク)
 
-（`NetworkBinding.md`）
+[Binding (ネットワーク)](NetworkBinding)
 
 ### HttpClientの類の使い方
 
-（`HttpClientUsage.md`）
+[HttpClientの類の使い方](HttpClientUsage)
 
-- Exponential Backoff（指数バックオフ）（`ExponentialBackoff.md`）
-- Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback)（`Polly.md`）
+- [Exponential Backoff（指数バックオフ）](ExponentialBackoff)
+- [Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback)](Polly)
 
 ---
 
