@@ -4,7 +4,7 @@
   - IPsec
   - [SSTP](SSTP)
 
-※ 元 Wiki の「戻る」は `VPN`（`VPN.md`）と
+※ 元 Wiki の「戻る」は [VPN](VPN) と
 `Windowsネットワークの基礎知識、設定・トラブルシュート` の 2 つ。
 
 ## 概要

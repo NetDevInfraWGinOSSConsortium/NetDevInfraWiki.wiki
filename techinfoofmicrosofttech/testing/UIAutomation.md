@@ -78,7 +78,7 @@ UIオートメーションのライブラリを自作する場合、UIサブシ�
 
 - ウィンドウ・メッセージ方式\
   UI要素の構造を直接認識せず、ウィンドウ・メッセージで処理\
-  （ウィンドウ・システムのDLL注入とAPIフック: `WindowSystem.md` を使用する）。
+  （[ウィンドウ・システムのDLL注入とAPIフック](WindowSystem)を使用する）。
   - UIイベント監視：SetWindowsHookExでフックして操作をキャプチャ。\
     （近年は SendInput や PostMessage を組み合わせることが多い）
   - UI操作の強制：SendMessage / PostMessage を使って、操作を自動化。

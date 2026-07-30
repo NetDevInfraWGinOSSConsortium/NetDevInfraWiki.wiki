@@ -17,7 +17,7 @@
 
 ![説明の範囲](WindowsNetworking_1.png)
 
-- NetBIOS（`NetBIOS.md`）を使用するネットワーク サーバ機能
+- [NetBIOS](NetBIOS)を使用するネットワーク サーバ機能
   - NetBIOSのブラウジング機能\
     ワークグループのグループ化のネットワーク サービス機能。
   - ファイル・プリンタ共有サービス\
@@ -41,8 +41,8 @@
 
 ## NetBIOSを使用するネットワーク サーバ機能
 
-- ブラウジング機能（NetBIOS: `NetBIOS.md`）
-- ファイル・プリンタ共有サービス（NetBIOS: `NetBIOS.md`）
+- [ブラウジング機能](NetBIOS)
+- [ファイル・プリンタ共有サービス](NetBIOS)
 
 ## 名前解決
 

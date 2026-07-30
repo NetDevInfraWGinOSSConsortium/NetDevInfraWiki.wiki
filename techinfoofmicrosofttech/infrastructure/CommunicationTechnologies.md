@@ -12,8 +12,8 @@ FrontPage 上は[インフラストラクチャ](Infrastructure)配下のため�
 
 ## ネットワークインフラ
 
-- メール（`Mail.md`）
-- VPN（`VPN.md`）
+- [メール](MS_Mail)
+- [VPN](VPN)
 - [ネットワーク機器一覧](NetworkDeviceList)
 - [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
 
@@ -21,18 +21,18 @@ FrontPage 上は[インフラストラクチャ](Infrastructure)配下のため�
 
 ### HTTP
 
-（`HTTP.md`）
+[HTTP](HTTP)
 
 ### FTP
 
-（`FTP.md`）
+[FTP](FTP)
 
 ### RPC
 
-（`RPC.md`）
+[RPC](RPC)
 
-- DCOM（RPC: `RPC.md`）
-- .NET Remoting（RPC: `RPC.md`）
+- [DCOM](RPC)
+- [.NET Remoting](RPC)
 
 > **補足**: DCOM / .NET Remoting はいずれもレガシー。
 > .NET Remoting は .NET Framework 限定で、現行の .NET には移植されていない

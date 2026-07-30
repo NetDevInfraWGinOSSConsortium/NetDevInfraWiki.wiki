@@ -33,7 +33,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
 - デバイスドライバをOSから分離
 - FDを対象としたファイルシステムFATのサポート
 - ネットワーク
-  - NetBIOS（`NetBIOS.md`）
+  - [NetBIOS](NetBIOS)
   - TCP/IP
 - MS-DOSとセットになったIBM PCは、PC市場を大きく拡大
 
@@ -67,7 +67,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
 
 - DOS系
 - MS-DOSにGUI環境を追加するアドオン
-- ノンプリエンプティブ・マルチタスク（`NonPreemptiveMultitasking.md`）
+- [ノンプリエンプティブ・マルチタスク](NonPreemptiveMultitasking)
 - 当初はあまり評判が良くなかった。
 
 #### Windows 2.x
@@ -152,7 +152,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
   - GUI改善
   - NW機能充実
   - Win32 API
-  - プリエンプティブ・マルチタスク（`PreemptiveMultitasking.md`）
+  - [プリエンプティブ・マルチタスク](PreemptiveMultitasking)
 - インターネットが一般に広まりはじめた時期に、\
   業務用だけでなく、一般家庭にも急速な普及を\
   見せた画期的なOS（私も買いました）。

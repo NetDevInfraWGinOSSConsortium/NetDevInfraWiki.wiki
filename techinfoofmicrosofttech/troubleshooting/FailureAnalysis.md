@@ -159,9 +159,7 @@
 
 （`DumpOverview.md`）
 
-#### メモリ管理
-
-（`MemoryManagement.md`）
+#### [メモリ管理](MemoryManagement)
 
 #### [監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)
 

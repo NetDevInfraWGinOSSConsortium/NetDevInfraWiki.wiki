@@ -171,6 +171,61 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | IPsec | `IPsec.md` | 2021-06-23 | － |
 | SSTP | `SSTP.md` | 2021-06-23 | － |
 
+### フェーズ10（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| カーネルモード・ユーザモード | `KernelModeUserMode.md` | 2018-09-07 | － |
+| メモリ管理 | `MemoryManagement.md` | 2019-10-04 | － |
+| ファイルシステム | `FileSystem.md` | 2019-08-30 | － |
+| ウィンドウ・システム | `WindowSystem.md` | 2020-03-07 | － |
+| マルチタスク | `Multitasking.md` | 2021-06-23 | － |
+| プリエンプティブ・マルチタスク | `PreemptiveMultitasking.md` | 2021-06-28 | － |
+| ノンプリエンプティブ・マルチタスク | `NonPreemptiveMultitasking.md` | 2021-06-28 | － |
+| （ログオン）セッション | `LogonSession.md` | 2020-04-13 | － |
+| ウィンドウステーション | `WindowStation.md` | 2017-08-10 | － |
+| デスクトップ | `Desktop.md` | 2017-08-10 | － |
+
+### フェーズ11（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| ACL・ACE | `ACLandACE.md` | 2018-09-07 | － |
+| アカウント | `Account.md` | 2021-03-08 | － |
+| ローカル・ポリシー | `LocalPolicy.md` | 2021-07-07 | － |
+| シェル | `Shell.md` | 2026-05-13 | － |
+| Sysprep | `Sysprep.md` | 2024-12-16 | － |
+| SID | `SID.md` | 2024-12-16 | － |
+| 環境変数の設定方法 | `MS_EnvironmentVariables.md` ※ | 2021-06-22 | － |
+| プロキシの設定方法 | `MS_ProxySettings.md` ※ | 2025-07-31 | － |
+| Windowsのライセンス | `WindowsLicense.md` | 2020-02-14 | － |
+| 実行コンテキスト | `ExecutionContext.md` | 2018-02-03 | － |
+
+※ dotnetdevelopmentinfrastructure 側に同名ページがあるため `MS_` プレフィックスを付与。
+
+### フェーズ12（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| TCP, UDP | `TCPUDP.md` | 2021-06-23 | `TCPUDP_1..4.png` |
+| IPv4, v6 | `IPv4v6.md` | 2021-06-24 | `IPv4v6_1.png` |
+| ICMP | `ICMP.md` | 2021-06-23 | － |
+| PPP | `PPP.md` | 2021-06-23 | － |
+| HTTP | `HTTP.md` | 2021-06-23 | － |
+| FTP | `FTP.md` | 2021-06-23 | － |
+| メール | `MS_Mail.md` ※ | 2021-08-31 | － |
+| NetBIOS | `NetBIOS.md` | 2020-10-12 | `NetBIOS_1..3.png` |
+| VPN | `VPN.md` | 2021-06-23 | － |
+| RPC | `RPC.md` | 2020-04-19 | － |
+
+※ opentouryo 側に同名ページ「メール」があるため `MS_` プレフィックスを付与。
+
 ## opentouryo
 
 （未着手）

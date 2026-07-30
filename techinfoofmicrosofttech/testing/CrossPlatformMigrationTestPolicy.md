@@ -44,7 +44,7 @@
 OSバージョンの移行パスによっては、
 
 - 動いたり動かなかったり、
-  - Session 0 分離の仕様変更（（ログオン）セッション: `LogonSession.md`）
+  - [Session 0 分離の仕様変更](LogonSession)
 - Win32APIを変更したり、
   - Windowを前面に出す（`BringWindowToFront.md`）
 

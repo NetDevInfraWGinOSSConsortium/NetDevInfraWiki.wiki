@@ -4,7 +4,7 @@
   - [IPsec](IPsec)
   - SSTP
 
-※ 元 Wiki の「戻る」は `VPN`（`VPN.md`）、`SSL/TLS`（`SSLTLS.md`）、
+※ 元 Wiki の「戻る」は [VPN](VPN)、`SSL/TLS`（`SSLTLS.md`）、
 `Windowsネットワークの基礎知識、設定・トラブルシュート` の 3 つ。
 
 ## 概要
@@ -33,7 +33,7 @@ MS-SSTP : Microsoft Secure Socket Tunneling Protocol
 
 ### VPN
 
-（`VPN.md`）
+[VPN](VPN)
 
 ### トンネリング
 
