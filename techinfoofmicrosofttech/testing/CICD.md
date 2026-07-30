@@ -20,16 +20,16 @@
 
 #### CI
 
-継続的インテグレーション（`CI.md`）
+継続的インテグレーション（[CI](CI)）
 
 #### CD
 
-継続的デリバリー（`CD.md`）
+継続的デリバリー（[CD](CD)）
 
 ### 機能
 
-- パイプライン（ワークフロー）（CI/CD パイプライン: `CICDPipeline.md`）
-- コンテナのチェーン（`ContainerChain.md`）
+- [パイプライン（ワークフロー）](CICDPipeline)
+- [コンテナのチェーン](ContainerChain)
 
 ## 参考
 
@@ -38,8 +38,8 @@
 
 ### CI, CD
 
-- CI（`CI.md`）
-- CD（`CD.md`）
+- [CI](CI)
+- [CD](CD)
 
 ### [DevOps](DevOps)
 

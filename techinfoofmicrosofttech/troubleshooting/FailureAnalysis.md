@@ -141,7 +141,7 @@
 #### ログ収集
 
 - ログ収集いろいろ（`LogCollection.md`）
-- 電文を確認する方法（パケット・キャプチャ）（`PacketCapture.md`）
+- [電文を確認する方法（パケット・キャプチャ）](PacketCapture)
 
 #### サーバーの監視
 
@@ -151,9 +151,7 @@
 
 （`CausalAnalysisExamples.md`）
 
-#### 障害対応に使用するツールの一覧
-
-（`TroubleshootingToolsList.md`）
+#### [障害対応に使用するツールの一覧](TroubleshootingToolsList)
 
 ### 前提となる技術情報
 

@@ -123,7 +123,7 @@ post、url、htmlなどに含まれる値。
 - エラーが発生した際は、見極めが必要になる場合がある。
   - アプリケーション・エラーか？
   - それ以外のアプリケーション上の問題か？
-- デバッグ機能が無い場合は、再生したスクリプトを、FiddlerなどのHTTPデバッグ・プロキシでキャプチャ（`PacketCapture.md`）して、\
+- デバッグ機能が無い場合は、再生したスクリプトを、FiddlerなどのHTTPデバッグ・プロキシで[キャプチャ](PacketCapture)して、\
   どこに問題があるかを確認・分析する必要がある。コレを行うには、アプリケーションの内部実装位を理解している必要がある。
 
 ### 仮想ユーザ毎のスクリプト実行機能
@@ -235,7 +235,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 
 #### バイナリ電文
 
-- バイナリ電文を再送するだけのテストであれば、Apache JMeter（`ApacheJMeter.md`）などの負荷テストツールが使える。
+- バイナリ電文を再送するだけのテストであれば、[Apache JMeter](ApacheJMeter)などの負荷テストツールが使える。
 - 「可変値の追跡」が必要であれば、シミュレータやスクリプトを作成してサーバー側の負荷テストを実行する。
   - バイナリ電文はC構造体や.NETオブジェクトのバイナリ表現になっている事が多い。\
     （e.g. HTTP＋バイナリ、WCF（`WCF.md`）-TCP/IPなど独自プロトコル＋バイナリ）
@@ -260,7 +260,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 負荷テスト・ツールを使用できる。\
 ただし、ワークロードの記録ができない。
 
-→ 参考：Apache JMeter > 実施 > 2層C/Sの場合（`ApacheJMeter.md`）
+→ 参考：[Apache JMeter](ApacheJMeter) > 実施 > 2層C/Sの場合
 
 #### シミュレータやスクリプト
 
@@ -355,9 +355,7 @@ NLB（`NLB.md`）
 
 ### 要約
 
-#### Apache JMeter
-
-（`ApacheJMeter.md`）
+#### [Apache JMeter](ApacheJMeter)
 
 - OSSなので
   - 無償である。
@@ -429,7 +427,7 @@ NLB（`NLB.md`）
 
 ## 参考
 
-- Apache JMeter（`ApacheJMeter.md`）
+- [Apache JMeter](ApacheJMeter)
 - [Azure上でのテスト](TestingOnAzure)
 - [負荷テストのポイント - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?%E8%B2%A0%E8%8D%B7%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
 

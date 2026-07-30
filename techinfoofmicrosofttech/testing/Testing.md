@@ -34,23 +34,21 @@
 
 ## テスト・ツール
 
-### テスティング・フレームワーク
-
-（`TestingFrameworks.md`）
+### [テスティング・フレームワーク](TestingFrameworks)
 
 ### CIツール
 
-CI（`CI.md`）内の CIツール を参照。
+[CI](CI)内の CIツール を参照。
 
 ### NW系
 
 - 負荷テスト・ツール（[負荷テストのポイント](MS_LoadTestingPoints)）
-- 電文を確認する方法（パケット・キャプチャ）（`PacketCapture.md`）
+- [電文を確認する方法（パケット・キャプチャ）](PacketCapture)
 
 ### 運用系
 
-- 障害対応に使用するツールの一覧（`TroubleshootingToolsList.md`）
-- ダンプ取得に使用するツールの一覧（`DumpCollectionToolsList.md`）
+- [障害対応に使用するツールの一覧](TroubleshootingToolsList)
+- [ダンプ取得に使用するツールの一覧](DumpCollectionToolsList)
 
 ### その他
 

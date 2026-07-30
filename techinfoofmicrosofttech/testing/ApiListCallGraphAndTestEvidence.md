@@ -84,7 +84,7 @@ Understand（未評価）は、Doxygen より精度が高いようです。
 
 ### カバレッジ・ツール
 
-テスティング・フレームワーク（`TestingFrameworks.md`）を参照。
+[テスティング・フレームワーク](TestingFrameworks)を参照。
 
 ### 各種トレース機能
 

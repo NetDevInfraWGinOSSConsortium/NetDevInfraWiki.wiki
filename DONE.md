@@ -77,6 +77,21 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 ※2 `負荷テストのポイント` `脆弱性対策のポイント` は opentouryo に同名ページが存在するため、`MS_` プレフィックスを付与。
 
+### フェーズ5（10ページ・図なし）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| テスティング・フレームワーク | `testing/TestingFrameworks.md` | 2022-08-04 |
+| CI | `testing/CI.md` | 2020-07-14 |
+| CD | `testing/CD.md` | 2020-06-30 |
+| CI/CD パイプライン | `testing/CICDPipeline.md` | 2020-06-26 |
+| コンテナのチェーン | `testing/ContainerChain.md` | 2026-05-21 |
+| UIオートメーション | `testing/UIAutomation.md` | 2025-12-22 |
+| Apache Jmeter | `testing/ApacheJMeter.md` | 2021-03-16 |
+| 電文を確認する方法（パケット・キャプチャ） | `troubleshooting/PacketCapture.md` | 2018-01-10 |
+| 障害対応に使用するツールの一覧 | `troubleshooting/TroubleshootingToolsList.md` | 2023-12-13 |
+| ダンプ取得に使用するツールの一覧 | `troubleshooting/DumpCollectionToolsList.md` | 2019-11-05 |
+
 ## opentouryo
 
 （未着手）

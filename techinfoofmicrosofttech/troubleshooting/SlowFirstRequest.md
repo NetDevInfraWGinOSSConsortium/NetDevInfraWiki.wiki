@@ -212,7 +212,7 @@ LDAPアクセスに使用しているAPI（ADSI）は、
 
   > のsvnクライアント側で遅くなっていることを確認できた。
 - このため、svn.exe内部で問題が起きていると考え、\
-  ProcessMonitor（障害対応に使用するツールの一覧: `TroubleshootingToolsList.md`）を使用してプロセス内を確認すると、
+  ProcessMonitor（[障害対応に使用するツールの一覧](TroubleshootingToolsList)）を使用してプロセス内を確認すると、
 
   > `C:\Documents and Settings\Default User\Application Data\Subversion`
   >
