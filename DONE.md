@@ -334,6 +334,60 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 ※ 図以外の添付ファイル（`CrashDump_net45_exception.zip`、`DotNetMemoryLeak_Book1.xlsx`）は\
 上記「添付ファイルの命名規則」に従い `<移行先ファイル名>_<元の添付ファイル名>` で配置した。
 
+### フェーズ19（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/troubleshooting/dump/`（メモリ・リーク3件は `troubleshooting/memory/`）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| UMPD | [`UMPD.md`](UMPD) | 2019-11-06 |
+| ProcDump | [`ProcDump.md`](ProcDump) | 2019-11-07 |
+| ADPlus | [`ADPlus.md`](ADPlus) | 2018-06-01 |
+| Debug Diagnostic Tool | [`DebugDiagnosticTool.md`](DebugDiagnosticTool) | 2018-05-22 |
+| WinDbg | [`WinDbg.md`](WinDbg) | 2020-04-14 |
+| UMDH | [`UMDH.md`](UMDH) | 2018-01-16 |
+| WER(Windows Error Report) | [`WER.md`](WER) | 2020-03-17 |
+| VC++のメモリ・リーク | [`VCPlusPlusMemoryLeak.md`](VCPlusPlusMemoryLeak) | 2020-04-25 |
+| COMのメモリ・リーク | [`COMMemoryLeak.md`](COMMemoryLeak) | 2018-04-18 |
+| WWWブラウザのメモリ・リーク | [`BrowserMemoryLeak.md`](BrowserMemoryLeak) | 2018-09-10 |
+
+### フェーズ20（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| ミラーアカウント | [`MirrorAccount.md`](MirrorAccount) | 2021-03-08 | － |
+| 仮想アカウント | [`VirtualAccount.md`](VirtualAccount) | 2021-03-08 | － |
+| gMSA | [`gMSA.md`](gMSA) | 2021-03-08 | － |
+| ローカル グループ | [`LocalGroup.md`](LocalGroup) | 2021-03-08 | － |
+| ドメインのグループ | [`DomainGroup.md`](DomainGroup) | 2021-03-08 | － |
+| UPN | [`UPN.md`](UPN) | 2018-02-14 | － |
+| ベース クライアント セキュリティ モデル | [`BaseClientSecurityModel.md`](BaseClientSecurityModel) | 2020-05-15 | － |
+| サーバ信頼セキュリティ モデル | [`ServerTrustSecurityModel.md`](ServerTrustSecurityModel) | 2020-05-15 | － |
+| Active Directory（概要） | [`ActiveDirectoryOverview.md`](ActiveDirectoryOverview) | 2019-10-26 | `ActiveDirectoryOverview_1..5.png` |
+| グループポリシー設定リスト | [`GroupPolicySettingsList.md`](GroupPolicySettingsList) | 2019-08-06 | － |
+
+### フェーズ21（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`（トンネリング系4件は `infrastructure/network/`）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| 証明書 | [`Certificate.md`](Certificate) | 2021-08-25 | `Certificate_1..2.png` |
+| 暗号化アルゴリズム | [`EncryptionAlgorithms.md`](EncryptionAlgorithms) | 2025-02-07 | `EncryptionAlgorithms_1..5.png` |
+| SSL/TLS | [`SSLTLS.md`](SSLTLS) | 2021-06-23 | － |
+| PKCS | [`PKCS.md`](PKCS) | 2020-02-25 | － |
+| 証明書失効リスト (CRL) | [`CertificateRevocationList.md`](CertificateRevocationList) | 2020-10-14 | － |
+| 認証基盤 | [`MS_AuthenticationInfrastructure.md`](MS_AuthenticationInfrastructure) ※ | 2021-07-08 | － |
+| トンネリング | [`Tunneling.md`](Tunneling) | 2021-06-23 | － |
+| PPTP | [`PPTP.md`](PPTP) | 2021-06-23 | － |
+| L2TP | [`L2TP.md`](L2TP) | 2021-06-23 | － |
+| VPN Gateway | [`VPNGateway.md`](VPNGateway) | 2021-12-22 | － |
+
+※ dotnetdevelopmentinfrastructure 側に同名ページ「認証基盤」があるため `MS_` プレフィックスを付与。\
+※ フェーズ19・20 は 3 サイト間でのページ名衝突なし。
+
 ## opentouryo
 
 （未着手）

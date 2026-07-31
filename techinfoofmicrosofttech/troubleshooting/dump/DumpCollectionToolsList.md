@@ -21,20 +21,20 @@
 
 #### UMPD
 
-User Mode Process Damper（`UMPD.md`）
+User Mode Process [Damper](UMPD)
 
 #### ProcDump
 
 - sysinternalsのツールの一つ。
-- UMPDの後継ツール（？）（`ProcDump.md`）
+- [ProcDump](ProcDump)（UMPD の後継ツール（？））
 
 #### ADPlus
 
-Auto Dump+（`ADPlus.md`）
+Auto [Dump+](ADPlus)
 
 #### Debug Diagnostic Tool
 
-ADPlusの後継、デバッグ診断ツール（DebugDiag）とも呼ばれる。（`DebugDiagnosticTool.md`）
+[Debug Diagnostic Tool](DebugDiagnosticTool)（ADPlus の後継、DebugDiag とも呼ばれる）
 
 #### その他
 
@@ -62,7 +62,7 @@ WinDbg、CDB、NTSDでも取得可能
 | 2 | UMPD | ○ | × | × | ○ | ○ | ○ | × | × |
 | 3 | WER | × | ○(sp1以降) | ○ | × | × | × | ○ | ○ |
 
-（WER: WER(Windows Error Report) — `WER.md`）
+（[WER(Windows Error Report)](WER)）
 
 - ハング・ダンプ
 
@@ -92,7 +92,7 @@ WinDbg、CDB、NTSDでも取得可能
 
 ### Debug Diagnostic Tool
 
-メモリ ダンプ ファイルの分析も可能。（`DebugDiagnosticTool.md`）
+メモリ ダンプ ファイルの分析も可能（[Debug Diagnostic Tool](DebugDiagnosticTool)）。
 
 ## 参考
 

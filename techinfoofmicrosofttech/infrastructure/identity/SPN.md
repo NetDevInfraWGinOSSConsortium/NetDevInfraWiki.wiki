@@ -34,7 +34,7 @@ KDC は SPN に紐づくアカウントの鍵でチケットを暗号化する�
 
 - サーバファームの相互認証（ケルベロスなど）のサポート。
 
-  → gMSA（`gMSA.md`）などを使用して簡易にサポート可能になった。
+  → [gMSA](gMSA)などを使用して簡易にサポート可能になった。
 
 - [ケルベロスの制約付き委任](Delegation)
 
@@ -85,7 +85,7 @@ SPN が重複していると Kerberos 認証が失敗し、NTLM にフォール�
 
 ### ベース クライアント セキュリティ モデル
 
-（`BaseClientSecurityModel.md`）
+[ベース クライアント セキュリティ モデル](BaseClientSecurityModel)
 
 - [ケルベロスの制約付き委任](Delegation)
 - [ケルベロス認証](KerberosAuthentication)

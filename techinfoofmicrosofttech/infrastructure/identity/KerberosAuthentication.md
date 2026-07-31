@@ -1,6 +1,6 @@
 # ケルベロス認証
 
-- 戻る（[ドメイン サービス (AD DS)](ADDS)、[Windows](Windows)、認証基盤（`AuthenticationInfrastructure.md`））
+- 戻る（[ドメイン サービス (AD DS)](ADDS)、[Windows](Windows)、[認証基盤](MS_AuthenticationInfrastructure)）
   - ケルベロス認証
 
 ## 概要
@@ -141,7 +141,7 @@
 #### 信頼関係
 
 ドメイン間のフォレストの信頼関係を設定する必要がある\
-（Active Directory（概要）: `ActiveDirectoryOverview.md`）。
+（[Active Directory（概要）](ActiveDirectoryOverview)）。
 
 #### FIM/MIM
 
@@ -165,7 +165,7 @@
 
 ### 関連
 
-- ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`）
+- ベース クライアント セキュリティ [モデル](BaseClientSecurityModel)
 - [SPN](SPN)
 - [委任](Delegation)
 - [ドメイン アカウント](DomainAccount)

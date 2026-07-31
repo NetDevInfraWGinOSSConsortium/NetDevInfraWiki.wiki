@@ -246,7 +246,7 @@ ADMX を置くと、管理端末ごとにコピーする必要がなくなる。
 ### 関連
 
 - [ローカル・ポリシー](LocalPolicy)
-- グループポリシー設定リスト（`GroupPolicySettingsList.md`）
+- [グループポリシー設定リスト](GroupPolicySettingsList)
 
 ### 応用
 

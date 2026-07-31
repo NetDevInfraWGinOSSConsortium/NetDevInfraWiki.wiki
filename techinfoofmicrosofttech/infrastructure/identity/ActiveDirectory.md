@@ -16,7 +16,7 @@
 
 [ドメイン サービス (AD DS)](ADDS)
 
-- Active Directory（概要）（`ActiveDirectoryOverview.md`）
+- [Active Directory（概要）](ActiveDirectoryOverview)
 - Active Directory（用語）（`ActiveDirectoryTerms.md`）
 - Active Directory（参考情報）（`ActiveDirectoryReferences.md`）
 - , etc.

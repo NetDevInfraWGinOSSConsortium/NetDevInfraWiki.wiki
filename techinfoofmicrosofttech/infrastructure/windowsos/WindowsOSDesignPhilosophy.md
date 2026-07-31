@@ -79,8 +79,8 @@ PCサーバが企業の基幹システムに食い込むようになってきま
 
 上記に関連して、[アカウント](Account)系が違います。
 
-- ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`）
-- [SPN](SPN)、gMSA（`gMSA.md`）
+- ベース クライアント セキュリティ [モデル](BaseClientSecurityModel)
+- [SPN](SPN)、[gMSA](gMSA)
 
 ### 設定方法の違い
 

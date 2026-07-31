@@ -17,12 +17,12 @@
 
 - 暗号化通信
   - SSH（`SSH.md`）
-  - SSL/TLS（`SSLTLS.md`）
+  - [SSL/TLS](SSLTLS)
   - [IPsec](IPsec)
-- トンネリング（`Tunneling.md`）
-  - PPTP（`PPTP.md`）
+- [トンネリング](Tunneling)
+  - [PPTP](PPTP)
   - SSTP（[SSTP](SSTP)）
-  - L2TP（`L2TP.md`）
+  - [L2TP](L2TP)
   - L2F
 - その他：[MPLS](#mpls)
 
@@ -91,9 +91,9 @@
 
 ### SSL-VPN
 
-- SSL/TLS（`SSLTLS.md`）によるVPN
+- [SSL/TLS](SSLTLS)によるVPN
   - 特定ソフトウェアとSSL-VPNサーバ間のVPN
-  - SSL-VPNサーバ毎にデジタル証明書（`Certificate.md`）を組み込む必要がある。
+  - [SSL-VPNサーバ毎にデジタル証明書](Certificate)を組み込む必要がある。
 - [IPsec](IPsec) の NAT / NAPT問題が無い。
 
 #### 方式
@@ -104,7 +104,7 @@
   - SSL確立：Webブラウザを用いて、リモートアクセス端末とSSL-VPNサーバー間でSSLを確立。
   - 仕組み：Webブラウザでリモートアクセス端末のユーザ認証
   - 用途の制限：Webブラウザ上で動作するアプリケーションしか使用できない
-- ポート・フォワーディング（SSL/TLS: `SSLTLS.md`）\
+- ポート・フォワーディング（[SSL/TLS](SSLTLS)）\
   プロトコル毎のクライアント（専用アプリケーション）を使用する。\
   これが、ローカル・プロキシとして動作するようなケースもある。
   - SSL確立：JavaアプレットなどのクライアントとSSL-VPNサーバー間でSSLを確立。
@@ -122,7 +122,7 @@
 
 #### プロトコル
 
-SSL/TLSを使用するアプリケーション層プロトコル（`SSLTLS.md`）をサポート。
+[SSL/TLSを使用するアプリケーション層プロトコル](SSLTLS)をサポート。
 
 - HTTPSの場合\
   リバース・プロキシ的なSSL-VPNサーバーを配置すれば、ブラウザ（クライアント）から直接アクセス可能。
@@ -136,7 +136,7 @@ SSL/TLSを使用するアプリケーション層プロトコル（`SSLTLS.md`�
 
 ### VPN Gateway
 
-（Azure の VPN Gateway: `VPNGateway.md`）
+（[Azure の VPN Gateway](VPNGateway)）
 
 - [トンネル・モード](#トンネルモード)が用いられる。
 - [トランスポート・モード](#トランスポートモード)や、[SSL-VPN](#ssl-vpn)は用いられない。

@@ -157,8 +157,8 @@
 | --- | --- | --- |
 | 1 | AUTH LOGINコマンド | 平文 |
 | 2 | AUTH PLAINコマンド | 平文（RFCに無いので実装が異なるケースがある） |
-| 3 | AUTH CRAM-MD5コマンド | チャレンジ＆レスポンス認証（認証基盤: `AuthenticationInfrastructure.md`） |
-| 4 | AUTH DIGEST-MD5コマンド | ダイジェスト認証（認証基盤: `AuthenticationInfrastructure.md`） |
+| 3 | AUTH CRAM-MD5コマンド | チャレンジ＆レスポンス認証（[認証基盤](MS_AuthenticationInfrastructure)） |
+| 4 | AUTH DIGEST-MD5コマンド | ダイジェスト認証（[認証基盤](MS_AuthenticationInfrastructure)） |
 
 > **補足（最新化）**: CRAM-MD5 / DIGEST-MD5 は MD5 の弱化に伴い非推奨。
 > 現在は TLS 上での AUTH PLAIN、もしくは
@@ -277,10 +277,10 @@ DomainKeysとDKIMがある。
   - 証明書の公開鍵暗号基盤を使用する。
 - 特徴
   - MIMEを拡張したもので、添付ファイルなども暗号化が可能。
-  - 仕組 : 暗号化や署名には、PKCS #7（`PKCS.md`）を拡張したCMSを用いる。
+  - 仕組 : 暗号化や署名には、PKCS [#7](PKCS)を拡張したCMSを用いる。
   - バージョン
     - v2 : RSAを使用して鍵交換、暗号化自体には、3DESやRC2などを使用する。
-    - v3 : PKCS（`PKCS.md`）に従うためCA（認証局）が署名された公開鍵を発行することで、正当性を保証する。
+    - v3 : [PKCS](PKCS)に従うためCA（認証局）が署名された公開鍵を発行することで、正当性を保証する。
 
 #### PGP
 

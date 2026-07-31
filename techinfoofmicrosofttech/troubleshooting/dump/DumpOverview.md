@@ -60,7 +60,7 @@
 
 #### セルフ・ダンプ
 
-- UMPD（`UMPD.md`）や、WER(Windows Error Report)（`WER.md`）などのAPIを使用してダンプを取得可能。
+- [UMPD](UMPD)や、WER(Windows Error [Report)](WER)などのAPIを使用してダンプを取得可能。
 - アンマネージド・コード、マネージド・コードのクラッシュダンプ取得が可能。
 - アプリケーションでハンドル可能なので、より詳細なログを作成できる。
 

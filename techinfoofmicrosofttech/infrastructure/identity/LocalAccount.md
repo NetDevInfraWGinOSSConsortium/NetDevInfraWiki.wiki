@@ -3,7 +3,7 @@
 - [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - [SAM](SAM)
   - ローカル アカウント
-    - ミラーアカウント（`MirrorAccount.md`）
+    - [ミラーアカウント](MirrorAccount)
   - [ドメイン アカウント](DomainAccount)
 
 ## 概要
@@ -17,7 +17,7 @@
 - 有効範囲はそのコンピュータ内に閉じており、他のコンピュータからは別のアカウントとして扱われる。
 - このため、ワークグループ環境で複数マシンにまたがってリソース共有する場合、\
   各マシンに同名・同パスワードのアカウントを作る運用が使われた。\
-  これがミラーアカウント（`MirrorAccount.md`）。
+  [これがミラーアカウント](MirrorAccount)。
 - ビルトインのローカル アカウントには Administrator / Guest / DefaultAccount などがある\
   （[ビルトイン システム アカウント](BuiltInSystemAccounts) も参照）。
 - ドメインに参加していても、ローカル アカウントは残り、ローカル ログオンに使用できる。

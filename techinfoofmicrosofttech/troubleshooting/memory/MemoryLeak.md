@@ -34,9 +34,9 @@
   - ハンドルのリークという形で確認できる。
   - スレッドのリークは[スタック](ThreadStack)（メモリ）のリークにも繋がる。
 - メモリ・リーク
-  - VC++のメモリ・リーク（`VCPlusPlusMemoryLeak.md`）
+  - [VC++のメモリ・リーク](VCPlusPlusMemoryLeak)
   - [.NETのメモリ・リーク](DotNetMemoryLeak)
-  - COMのメモリ・リーク（`COMMemoryLeak.md`）
+  - [COMのメモリ・リーク](COMMemoryLeak)
 
 ### ヒープの断片化
 
@@ -108,16 +108,16 @@ DC で `lsass.exe` のワーキング セットが大きいこと自体は正常
 
 ### メモリ・リーク
 
-- VC++のメモリ・リーク（`VCPlusPlusMemoryLeak.md`）
+- [VC++のメモリ・リーク](VCPlusPlusMemoryLeak)
 - [.NETのメモリ・リーク](DotNetMemoryLeak)
-- COMのメモリ・リーク（`COMMemoryLeak.md`）
-- WWWブラウザのメモリ・リーク（`BrowserMemoryLeak.md`）
+- [COMのメモリ・リーク](COMMemoryLeak)
+- [WWWブラウザのメモリ・リーク](BrowserMemoryLeak)
 
 ### ツール
 
 - [障害対応に使用するツールの一覧](TroubleshootingToolsList)
-- WinDbg（`WinDbg.md`）
-- UMDH（`UMDH.md`）
+- [WinDbg](WinDbg)
+- [UMDH](UMDH)
 
 ### メモリ管理
 

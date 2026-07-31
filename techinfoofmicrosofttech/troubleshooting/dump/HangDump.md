@@ -50,7 +50,7 @@ Sysinternals の Process Explorer
 
 #### ProcDump
 
-（`ProcDump.md`）
+[ProcDump](ProcDump)
 
 コマンドラインから条件付き・複数回のダンプ取得ができるため、\
 ハング調査では実務上こちらが便利。

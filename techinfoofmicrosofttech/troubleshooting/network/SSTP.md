@@ -1,6 +1,6 @@
 # SSTP
 
-- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)、[VPN](VPN)、SSL/TLS（`SSLTLS.md`））
+- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)、[VPN](VPN)、[SSL/TLS](SSLTLS)）
   - [IPsec](IPsec)
   - SSTP
 
@@ -34,10 +34,10 @@ MS-SSTP : Microsoft Secure Socket Tunneling Protocol
 
 ### トンネリング
 
-（`Tunneling.md`）
+[トンネリング](Tunneling)
 
-- PPTP（`PPTP.md`）
-- L2TP（`L2TP.md`）
+- [PPTP](PPTP)
+- [L2TP](L2TP)
 - SSTP（本ページ）
 
 ---

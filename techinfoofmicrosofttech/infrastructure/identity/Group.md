@@ -2,13 +2,13 @@
 
 - [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - グループ
-    - ローカル グループ（`LocalGroup.md`）
-    - ドメインのグループ（`DomainGroup.md`）
+    - ローカル [グループ](LocalGroup)
+    - [ドメインのグループ](DomainGroup)
 
 ## 概要
 
-- ローカル グループ（`LocalGroup.md`）
-- ドメインのグループ（`DomainGroup.md`）
+- ローカル [グループ](LocalGroup)
+- [ドメインのグループ](DomainGroup)
 
 ## 詳細
 

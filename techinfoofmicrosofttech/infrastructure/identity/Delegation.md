@@ -1,6 +1,6 @@
 # 委任
 
-- 戻る（[リソース アクセス ストラテジ](ResourceAccessStrategy)、ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`））
+- 戻る（[リソース アクセス ストラテジ](ResourceAccessStrategy)、ベース クライアント セキュリティ [モデル](BaseClientSecurityModel)）
   - 委任
   - [SPN](SPN)
 
@@ -87,7 +87,7 @@
 
 ### ベース クライアント セキュリティ モデル
 
-（`BaseClientSecurityModel.md`）
+[ベース クライアント セキュリティ モデル](BaseClientSecurityModel)
 
 - [SPN](SPN)
 - [ケルベロス認証](KerberosAuthentication)

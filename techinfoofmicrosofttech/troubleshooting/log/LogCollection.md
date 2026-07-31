@@ -33,7 +33,7 @@
 #### Active Directory
 
 - [Active Directory](ActiveDirectory)
-  - グループポリシー設定リスト（`GroupPolicySettingsList.md`）
+  - [グループポリシー設定リスト](GroupPolicySettingsList)
 
 #### MPS_Report
 

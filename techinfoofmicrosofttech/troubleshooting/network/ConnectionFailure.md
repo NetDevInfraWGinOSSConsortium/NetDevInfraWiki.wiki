@@ -228,7 +228,7 @@ TCPの通信の状態を調べるためにはnetstatコマンドが使用でき�
   - サービス・アカウントでのアクセス
     - 通常はサービス・アカウントで実行されます。
     - 参考：ビルトイン システム [アカウント](BuiltInSystemAccounts)
-  - 認証されたユーザアカウントでのアクセス（参考：認証基盤 `AuthenticationInfrastructure.md`）
+  - 認証されたユーザアカウントでのアクセス（参考：[認証基盤](MS_AuthenticationInfrastructure)）
     - 基本認証
     - ダイジェスト認証
     - NTLM認証

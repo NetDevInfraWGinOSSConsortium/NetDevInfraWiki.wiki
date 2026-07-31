@@ -4,8 +4,8 @@
   - ビルトイン システム アカウント
   - [ドメイン アカウント](DomainAccount)
   - 新しいアカウント
-    - 仮想アカウント（`VirtualAccount.md`）
-    - gMSA（`gMSA.md`）
+    - [仮想アカウント](VirtualAccount)
+    - [gMSA](gMSA)
 
 ## 概要
 

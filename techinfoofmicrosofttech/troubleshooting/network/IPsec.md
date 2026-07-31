@@ -133,7 +133,7 @@
 IKE（Internet Key Exchange）という鍵交換プロトコルを使用する。
 
 - [ISAKMP/Oakley](#isakmpoakley) を元にして作られた。
-- 「Diffie-Hellman」方式（暗号化アルゴリズム: `EncryptionAlgorithms.md`）が利用される。
+- 「Diffie-Hellman」方式（[暗号化アルゴリズム](EncryptionAlgorithms)）が利用される。
 - それ自体で暗号化通信をサポートしている。
 - UDPポート番号500上で通信される。
 - [IKEv1](#ikev1) と [IKEv2](#ikev2) があるが互換性はない。
@@ -250,7 +250,7 @@ ISAKMP SAを確立するまでの、
 | # | 認証方式 | 説明 |
 | --- | --- | --- |
 | 1 | 事前共有鍵認証（pre-shared key 認証） | 事前に鍵交換する（もっとも簡便で広く利用されている） |
-| 2 | ディジタル署名認証 | 証明書（`Certificate.md`）を使用して相互認証 |
+| 2 | ディジタル署名認証 | [証明書](Certificate)を使用して相互認証 |
 | 3 | 公開鍵暗号認証 | ... |
 | 4 | 改良型公開鍵暗号認証 | ... |
 
@@ -441,7 +441,7 @@ Internet Key Exchange protocol version 2
 
 ### IPアドレスの動的割当
 
-- Point-to-Site VPN (P2S)（VPN Gateway: `VPNGateway.md`）などでポイントとなる端末にIPアドレスの動的割当を行う必要がある。
+- Point-to-Site VPN (P2S)（[VPN Gateway](VPNGateway)）などでポイントとなる端末にIPアドレスの動的割当を行う必要がある。
 - これには、ISAKMP Configuration Methodが使用され、以下の2つの方式がある。
   - イニシエータが要求した情報をレスポンダから受け取る。
   - イニシエータから情報をレスポンダに送り、了解を得る。

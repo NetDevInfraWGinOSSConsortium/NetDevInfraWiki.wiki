@@ -14,8 +14,8 @@ Webサーバ上の各種リソースに「誰として」アクセスを行な�
 
 推奨のセキュリティ モデルには以下のものがある。
 
-- サーバ信頼セキュリティ モデル（`ServerTrustSecurityModel.md`）
-- ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`）
+- サーバ信頼セキュリティ [モデル](ServerTrustSecurityModel)
+- ベース クライアント セキュリティ [モデル](BaseClientSecurityModel)
 
 ## セキュリティ モデルの比較表
 

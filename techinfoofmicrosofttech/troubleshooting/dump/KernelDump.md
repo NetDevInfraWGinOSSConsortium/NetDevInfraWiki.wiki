@@ -97,7 +97,7 @@ StartBlueScreen.exe 0x10 0x1111 0x2222 0x3333 0x4444
 
 #### WinDbg
 
-（`WinDbg.md`）
+[WinDbg](WinDbg)
 
 基本の流れは、シンボル パスを設定して `!analyze -v` を実行する。
 

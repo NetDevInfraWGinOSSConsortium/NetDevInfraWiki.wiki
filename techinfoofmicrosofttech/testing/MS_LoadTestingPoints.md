@@ -36,7 +36,7 @@ post、url、htmlなどに含まれる値。
 - ヘッダ部
   - Cookie
     - Session Cookie（ASP.NET Session: `ASPNETSession.md`）
-    - Cookie認証チケット（認証基盤: `AuthenticationInfrastructure.md`）
+    - Cookie認証チケット（[認証基盤](MS_AuthenticationInfrastructure)）
   - QueryStringコレクション
 - ボディ部
   - Formコレクション

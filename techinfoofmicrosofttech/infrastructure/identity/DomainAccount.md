@@ -3,7 +3,7 @@
 - [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - [SAM](SAM)
   - [ローカル アカウント](LocalAccount)
-    - ミラーアカウント（`MirrorAccount.md`）
+    - [ミラーアカウント](MirrorAccount)
   - ドメイン アカウント
 
 ## 概要
@@ -19,7 +19,7 @@
 
 ### グループ・アカウント
 
-ドメインのグループ（`DomainGroup.md`）を参照。
+[ドメインのグループ](DomainGroup)を参照。
 
 ### コンピュータ・アカウント
 
@@ -51,7 +51,7 @@ FQDNドメイン名\ユーザー名
 
 ### UPN形式
 
-（UPN: `UPN.md`）
+（[UPN](UPN)）
 
 ```
 ユーザー名@FQDNドメイン名
@@ -66,8 +66,8 @@ FQDNドメイン名\ユーザー名
 
 ## 関連
 
-- UPN（`UPN.md`）
-- ドメインのグループ（`DomainGroup.md`）
+- [UPN](UPN)
+- [ドメインのグループ](DomainGroup)
 
 ## 参考
 
@@ -75,7 +75,7 @@ FQDNドメイン名\ユーザー名
 
 ### ベース クライアント セキュリティ モデル
 
-（`BaseClientSecurityModel.md`）
+[ベース クライアント セキュリティ モデル](BaseClientSecurityModel)
 
 - [SPN](SPN)
 - [委任](Delegation)

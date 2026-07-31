@@ -171,7 +171,7 @@ SSLハンドシェークが問題になるケースがあります。
 
 #### 証明書失効リスト (CRL)
 
-証明書失効リスト (CRL)（`CertificateRevocationList.md`）にアクセスできないときに遅い場合があります。
+証明書失効リスト [(CRL)](CertificateRevocationList)にアクセスできないときに遅い場合があります。
 
 - [同じ SSL (https) 接続の速度が証明書によって異なる](https://support.microsoft.com/ja-jp/topic/kb295070)
 

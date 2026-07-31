@@ -108,7 +108,7 @@ HTTP関連の技術情報。
 
 ## その他
 
-- HTTPS（SSL/TLS: `SSLTLS.md`）
+- HTTPS（[SSL/TLS](SSLTLS)）
 - HTTP/2（`HTTP2.md`）
 - HTTP/3（`HTTP3.md`）
 

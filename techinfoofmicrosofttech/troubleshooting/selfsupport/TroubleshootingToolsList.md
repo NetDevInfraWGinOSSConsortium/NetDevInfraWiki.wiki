@@ -143,7 +143,7 @@ Windows OS付属の簡易的な各種リソース監視ツール。
 
 ### ライブ・デバッグ・ダンプ取得・分析
 
-- WinDbg（`WinDbg.md`）
+- [WinDbg](WinDbg)
 - CDB
 - NTSD
 - KD
@@ -151,11 +151,11 @@ Windows OS付属の簡易的な各種リソース監視ツール。
 
 ### IISライブ・デバッグ、ダンプ取得・分析
 
-- ADPlus（`ADPlus.md`） : Auto Dump+
+- [ADPlus](ADPlus) : Auto Dump+
 
 ### アンマネージド・ヒープ解析
 
-- UMDH（`UMDH.md`）：User Mode Dump Heap
+- [UMDH](UMDH)：User Mode Dump Heap
 
 ## プロファイラ
 
@@ -322,7 +322,7 @@ CPU 使用率・メモリ割り当て・.NET オブジェクト割り当てな�
 
 #### アンマネージド
 
-UMDH（`UMDH.md`）：User Mode Dump Heap
+[UMDH](UMDH)：User Mode Dump Heap
 
 #### マネージド
 

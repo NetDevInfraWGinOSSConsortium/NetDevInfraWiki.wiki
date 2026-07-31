@@ -40,16 +40,16 @@ OSや対象プロセス（マネージド、アンマネージド）によって
 
 #### WER(Windows Error Report)
 
-（`WER.md`）
+[WER(Windows Error Report)](WER)
 
 ### その他
 
-- UMPD（`UMPD.md`）
-- WinDbg（`WinDbg.md`）
-- ADPlus（`ADPlus.md`）
+- [UMPD](UMPD)
+- [WinDbg](WinDbg)
+- [ADPlus](ADPlus)
 - CDB
 - NTSD
-- ProcDump（`ProcDump.md`）
+- [ProcDump](ProcDump)
 
 #### マネージド・コードの場合
 
@@ -84,7 +84,7 @@ CLRの例外発生時のマネージコードのクラッシュダンプ取得�
 - この場合、ファーストチャンス例外発生後に、イベントログを出力しプロセスを終了するので、\
   セカンドチャンス例外が発生せず、クラッシュダンプをデバッガから取得できない。
 - このため、このようなケースではファーストチャンス例外の監視機能を持つ\
-  UMPD（`UMPD.md`）やADPlus（`ADPlus.md`）などのダンプ取得ツールを使用してクラッシュダンプを取得する。
+  [UMPD](UMPD)[やADPlus](ADPlus)などのダンプ取得ツールを使用してクラッシュダンプを取得する。
 
 > **移行メモ（誤記）**: 原文の `mccorwks.dll` は **`mscorwks.dll`** の誤記
 > （.NET Framework 2.0〜3.5 の CLR 本体。4.0 以降は `clr.dll`、

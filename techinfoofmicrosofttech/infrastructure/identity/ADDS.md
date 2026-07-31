@@ -9,7 +9,7 @@
 ## 概要
 
 Active Directory ドメイン サービス（AD DS）。\
-Active Directory（概要）（`ActiveDirectoryOverview.md`）を参照。
+[Active Directory（概要）](ActiveDirectoryOverview)を参照。
 
 ### 基礎
 
@@ -32,7 +32,7 @@ Active Directory（概要）（`ActiveDirectoryOverview.md`）を参照。
 - Active Directory（移行）（`ActiveDirectoryMigration.md`）
   - AD移行の注意点（`ADMigrationNotes.md`）
 - [グループ・ポリシー](GroupPolicy)
-  - グループポリシー設定リスト（`GroupPolicySettingsList.md`）
+  - [グループポリシー設定リスト](GroupPolicySettingsList)
 
 ### ディレクトリ サービス
 
@@ -54,7 +54,7 @@ Active Directory（概要）（`ActiveDirectoryOverview.md`）を参照。
 
 #### グループ・アカウントの種類
 
-- ドメインのグループ（`DomainGroup.md`）
+- [ドメインのグループ](DomainGroup)
 
 #### グローバル カタログ
 
@@ -84,7 +84,7 @@ Active Directory（概要）（`ActiveDirectoryOverview.md`）を参照。
 
 ### セキュリティ・ポリシー
 
-ミラーアカウント（`MirrorAccount.md`）からADのアカウントに移行することでIDの集中管理が可能
+[ミラーアカウント](MirrorAccount)からADのアカウントに移行することでIDの集中管理が可能
 
 #### Windowsログオン認証
 
@@ -114,7 +114,7 @@ Active Directory（概要）（`ActiveDirectoryOverview.md`）を参照。
 ポリシー設定、クライアント環境の集中管理が可能
 
 - [グループ・ポリシー](GroupPolicy)
-- グループポリシー設定リスト（`GroupPolicySettingsList.md`）
+- [グループポリシー設定リスト](GroupPolicySettingsList)
 
 > **補足（最新化）**: AD RMS は現在 Azure Information Protection /
 > Microsoft Purview Information Protection に統合され、
