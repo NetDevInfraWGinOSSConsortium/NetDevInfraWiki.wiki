@@ -1,9 +1,7 @@
 # Azure上でのテスト
 
-- [戻る](MS_FrontPage) > [テスト](Testing)
+- 戻る（[テスト](Testing)、Azure（`Azure.md`））
   - Azure上でのテスト
-
-※ 元 Wiki の「戻る」は `Azure`（`Azure.md`）と `テスト` の 2 つ。
 
 ## 概要
 

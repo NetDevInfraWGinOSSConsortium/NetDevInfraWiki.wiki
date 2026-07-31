@@ -1,6 +1,6 @@
 # 障害発生時の分析
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting)
   - 障害発生時の分析
 
 ## 概要
@@ -178,6 +178,10 @@
 #### OSフリーズ
 
 [OSフリーズ](OSFreeze)
+
+#### STOPエラー
+
+[STOPエラー](StopError)
 
 ---
 

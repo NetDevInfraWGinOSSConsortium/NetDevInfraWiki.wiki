@@ -1,10 +1,7 @@
 # Windows上で動くLinux
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Linux](MS_Linux)
+- 戻る（[Linux](MS_Linux)、[仮想化アーキテクチャ](VirtualizationArchitecture)、[Windows OSの基礎的トピック](WindowsOSBasicTopics)）
   - Windows上で動くLinux
-
-※ 元 Wiki の「戻る」は `Linux`、[仮想化アーキテクチャ](VirtualizationArchitecture)、
-[Windows OSの基礎的トピック](WindowsOSBasicTopics) の 3 つ。
 
 ## 概要
 

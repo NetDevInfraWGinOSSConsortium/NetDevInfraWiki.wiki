@@ -1,6 +1,6 @@
 # クラウド
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
   - クラウド
 
 ## 概要

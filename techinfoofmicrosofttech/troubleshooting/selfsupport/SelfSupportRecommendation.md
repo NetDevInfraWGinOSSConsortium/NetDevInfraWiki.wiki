@@ -1,6 +1,6 @@
 # セルフ・サポートのすゝめ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting)
   - セルフ・サポートのすゝめ
   - [最小セット開発のすゝめ](MinimalSetDevelopment)
 

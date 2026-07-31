@@ -1,6 +1,6 @@
 # ユーザモード・プロセス・ダンプ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ダンプの概要（種類と取得）](DumpOverview)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ダンプの概要（種類と取得）](DumpOverview)
   - ユーザモード・プロセス・ダンプ
     - [クラッシュ・ダンプ](CrashDump)
     - [ハング・ダンプ](HangDump)

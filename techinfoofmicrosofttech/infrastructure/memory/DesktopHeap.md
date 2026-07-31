@@ -1,6 +1,6 @@
 # デスクトップ・ヒープ
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [メモリ管理](MemoryManagement)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [メモリ管理](MemoryManagement)
   - デスクトップ・ヒープ
   - [ウィンドウステーション](WindowStation)
   - [デスクトップ](Desktop)

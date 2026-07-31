@@ -1,6 +1,6 @@
 # スレッドのスタック
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [仮想メモリ管理](VirtualMemoryManagement)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [仮想メモリ管理](VirtualMemoryManagement)
   - [仮想アドレス空間の確保のAPI](VirtualAddressSpaceAPI)
   - スレッドのスタック
 

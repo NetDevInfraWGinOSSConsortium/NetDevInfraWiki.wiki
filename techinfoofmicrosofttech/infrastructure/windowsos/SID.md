@@ -1,6 +1,6 @@
 # SID
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - [Sysprep](Sysprep)
   - SID
 

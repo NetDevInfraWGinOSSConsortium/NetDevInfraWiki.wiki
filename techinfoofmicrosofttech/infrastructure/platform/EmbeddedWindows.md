@@ -1,6 +1,6 @@
 # 組み込み系のWindowsを調査
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows)
   - [Windowsの系統とバージョン](WindowsLineageAndVersions)
   - 組み込み系のWindows
   - [組み込み系のLinux](EmbeddedLinux)

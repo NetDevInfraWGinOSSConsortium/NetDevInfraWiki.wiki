@@ -1,10 +1,8 @@
 # Visual Basic
 
-- [戻る](MS_FrontPage) > [プログラミング](Programming)
+- 戻る（[プログラミング](Programming)、その他、開発の色々（`MiscDevelopmentTopics.md`））
   - Visual Basic
   - [.NET開発](DotNetDevelopment)
-
-※ 元 Wiki の「戻る」は `その他、開発の色々`（`MiscDevelopmentTopics.md`）。
 
 ## 概要
 

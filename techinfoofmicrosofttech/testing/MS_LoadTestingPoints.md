@@ -1,6 +1,6 @@
 # 負荷テストのポイント
 
-- [戻る](MS_FrontPage) > [テスト](Testing)
+- [TOP](MS_FrontPage) > [テスト](Testing)
   - 負荷テストのポイント
   - [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
 

@@ -1,6 +1,6 @@
 # 実行コンテキスト
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - 実行コンテキスト
 
 ## 概要

@@ -1,9 +1,7 @@
 # IoT関連の通信プロトコル
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
+- 戻る（[通信技術](CommunicationTechnologies)、IoT（`IoT.md`））
   - IoT関連の通信プロトコル
-
-※ 元 Wiki の「戻る」は IoT（`IoT.md`）と [通信技術](CommunicationTechnologies) の 2 つ。
 
 ## 概要
 

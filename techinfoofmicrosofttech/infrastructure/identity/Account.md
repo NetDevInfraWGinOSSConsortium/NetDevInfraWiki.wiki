@@ -1,11 +1,9 @@
 # アカウント
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- 戻る（[Windows OSの基礎的トピック](WindowsOSBasicTopics)、セキュリティ（`Security.md`））
   - [ACL・ACE](ACLandACE)
   - アカウント
   - [ローカル・ポリシー](LocalPolicy)
-
-※ 元 Wiki の「戻る」は `セキュリティ`（`Security.md`）と `Windows OSの基礎的トピック` の 2 つ。
 
 ## 概要
 

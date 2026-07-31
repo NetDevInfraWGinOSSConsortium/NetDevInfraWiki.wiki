@@ -1,6 +1,6 @@
 # ビルトイン システム アカウント
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - ビルトイン システム アカウント
   - [ドメイン アカウント](DomainAccount)
   - 新しいアカウント

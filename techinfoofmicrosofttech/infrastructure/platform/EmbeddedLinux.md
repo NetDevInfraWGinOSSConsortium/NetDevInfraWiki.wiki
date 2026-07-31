@@ -1,10 +1,8 @@
 # 組み込み系のLinuxを調査
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Linux](MS_Linux)
+- 戻る（[Linux](MS_Linux)、IoT（`IoT.md`））
   - [組み込み系のWindows](EmbeddedWindows)
   - 組み込み系のLinux
-
-※ 元 Wiki の「戻る」は `IoT`（`IoT.md`）と `Linux` の 2 つ。
 
 ## 概要
 

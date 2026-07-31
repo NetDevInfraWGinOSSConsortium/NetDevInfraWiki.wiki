@@ -1,10 +1,7 @@
 # .NETのメモリ・リーク
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [メモリ・リーク](MemoryLeak)
+- 戻る（[メモリ・リーク](MemoryLeak)、[.NET開発](DotNetDevelopment)）
   - .NETのメモリ・リーク
-
-※ 元 Wiki の「戻る」は [メモリ・リーク](MemoryLeak) と
-[.NET開発](DotNetDevelopment) の 2 つ。
 
 ## 概要
 

@@ -1,11 +1,8 @@
 # Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback)
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies) > [HttpClientの類の使い方](HttpClientUsage)
+- 戻る（[HttpClientの類の使い方](HttpClientUsage)、クラウド設計パターン（`CloudDesignPatterns.md`））
   - [Exponential Backoff（指数バックオフ）](ExponentialBackoff)
   - Polly
-
-※ 元 Wiki の「戻る」は クラウド設計パターン（`CloudDesignPatterns.md`）と
-[HttpClientの類の使い方](HttpClientUsage) の 2 つ。
 
 ## 概要
 

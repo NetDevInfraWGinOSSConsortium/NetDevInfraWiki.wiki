@@ -1,10 +1,7 @@
 # ケルベロス認証
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ドメイン サービス (AD DS)](ADDS)
+- 戻る（[ドメイン サービス (AD DS)](ADDS)、[Windows](Windows)、認証基盤（`AuthenticationInfrastructure.md`））
   - ケルベロス認証
-
-※ 元 Wiki の「戻る」は 認証基盤（`AuthenticationInfrastructure.md`）、[Windows](Windows)、
-[ドメイン サービス (AD DS)](ADDS) の 3 つ。
 
 ## 概要
 

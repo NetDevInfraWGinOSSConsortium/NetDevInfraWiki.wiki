@@ -1,6 +1,6 @@
 # 検索サイトで効率的に情報を得る方法
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting)
   - 検索サイトで効率的に情報を得る方法
   - [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
 

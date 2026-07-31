@@ -1,6 +1,6 @@
 # ローカル アカウント
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - [SAM](SAM)
   - ローカル アカウント
     - ミラーアカウント（`MirrorAccount.md`）

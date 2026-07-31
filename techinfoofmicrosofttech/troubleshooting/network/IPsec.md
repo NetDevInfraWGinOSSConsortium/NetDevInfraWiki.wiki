@@ -1,11 +1,8 @@
 # IPsec
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
+- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)、[VPN](VPN)）
   - IPsec
   - [SSTP](SSTP)
-
-※ 元 Wiki の「戻る」は [VPN](VPN) と
-`Windowsネットワークの基礎知識、設定・トラブルシュート` の 2 つ。
 
 ## 概要
 

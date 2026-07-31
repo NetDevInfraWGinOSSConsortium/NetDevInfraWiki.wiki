@@ -1,6 +1,6 @@
 # グループ・ポリシー
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ドメイン サービス (AD DS)](ADDS)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ドメイン サービス (AD DS)](ADDS)
   - グループ・ポリシー
   - [ローカル・ポリシー](LocalPolicy)
 

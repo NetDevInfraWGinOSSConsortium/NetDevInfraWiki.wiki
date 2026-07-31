@@ -1,11 +1,9 @@
 # UAC
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- 戻る（[Windows OSの基礎的トピック](WindowsOSBasicTopics)、セキュリティ（`Security.md`））
   - UAC
   - [実行コンテキスト](ExecutionContext)
   - [ビルトイン システム アカウント](BuiltInSystemAccounts)
-
-※ 元 Wiki の「戻る」は セキュリティ（`Security.md`）。
 
 ## 概要
 

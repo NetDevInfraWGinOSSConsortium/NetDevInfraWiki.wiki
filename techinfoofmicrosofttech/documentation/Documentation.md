@@ -1,6 +1,6 @@
 # ドキュメンテーション
 
-- [戻る](MS_FrontPage)
+- [TOP](MS_FrontPage)
 
 ## 概要
 

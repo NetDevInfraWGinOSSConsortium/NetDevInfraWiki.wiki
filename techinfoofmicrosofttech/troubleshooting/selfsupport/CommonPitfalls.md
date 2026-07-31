@@ -1,6 +1,6 @@
 # あるある
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting)
   - あるある
 
 ## 概要

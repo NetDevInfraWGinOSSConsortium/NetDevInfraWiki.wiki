@@ -1,6 +1,6 @@
 # .NET言語
 
-- [戻る](MS_FrontPage) > [プログラミング](Programming) > [.NET開発](DotNetDevelopment)
+- [TOP](MS_FrontPage) > [プログラミング](Programming) > [.NET開発](DotNetDevelopment)
   - .NET言語
 
 ## 概要

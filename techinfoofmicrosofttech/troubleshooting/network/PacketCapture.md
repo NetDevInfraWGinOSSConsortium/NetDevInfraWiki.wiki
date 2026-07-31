@@ -1,9 +1,7 @@
 # 電文を確認する方法（パケット・キャプチャ）
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)
+- 戻る（[監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)、[テスト](Testing)）
   - 電文を確認する方法（パケット・キャプチャ）
-
-※ 元 Wiki の「戻る」は `テスト`（[テスト](Testing)）と `監視・パケット解析編` の 2 つ。
 
 ## 概要
 

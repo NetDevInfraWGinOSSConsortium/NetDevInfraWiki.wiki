@@ -1,6 +1,6 @@
 # 初回が遅い！
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [あるある](CommonPitfalls)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [あるある](CommonPitfalls)
   - 初回が遅い！
 
 ## 概要

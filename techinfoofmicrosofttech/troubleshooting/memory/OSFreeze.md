@@ -1,6 +1,6 @@
 # OSフリーズ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
   - [STOPエラー](StopError)
   - OSフリーズ
 

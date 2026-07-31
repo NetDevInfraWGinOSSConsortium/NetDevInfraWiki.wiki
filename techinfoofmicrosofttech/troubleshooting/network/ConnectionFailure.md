@@ -1,6 +1,6 @@
 # つながらない！
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [あるある](CommonPitfalls)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [あるある](CommonPitfalls)
   - つながらない！
   - [初回が遅い！](SlowFirstRequest)
 

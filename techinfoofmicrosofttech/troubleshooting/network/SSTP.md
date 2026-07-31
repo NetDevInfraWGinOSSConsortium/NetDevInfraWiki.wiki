@@ -1,11 +1,8 @@
 # SSTP
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
+- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)、[VPN](VPN)、SSL/TLS（`SSLTLS.md`））
   - [IPsec](IPsec)
   - SSTP
-
-※ 元 Wiki の「戻る」は [VPN](VPN)、`SSL/TLS`（`SSLTLS.md`）、
-`Windowsネットワークの基礎知識、設定・トラブルシュート` の 3 つ。
 
 ## 概要
 

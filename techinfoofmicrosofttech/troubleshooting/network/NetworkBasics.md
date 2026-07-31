@@ -1,6 +1,6 @@
 # ネットワークの基礎編
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
   - ネットワークの基礎編
   - [Windowsネットワーク編](WindowsNetworking)
   - [監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)
@@ -598,6 +598,11 @@ TCP/IPモデルの上位プロトコル（アプリケーション層）
   - X.500（[LDAPプロトコルでのディレクトリ・エントリ検索処理](LDAPDirectorySearch)）
 
 ### その他
+
+#### NICの設定と冗長化
+
+- [NICの設定について](NICSettings)
+- [ネットワークの冗長化](NetworkRedundancy)
 
 #### ブロードキャスト
 

@@ -1,6 +1,6 @@
 # 障害対応に使用するツールの一覧
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
   - 障害対応に使用するツールの一覧
   - [ダンプ取得に使用するツールの一覧](DumpCollectionToolsList)
 

@@ -1,6 +1,6 @@
 # インフラストラクチャ
 
-- [戻る](MS_FrontPage)
+- [TOP](MS_FrontPage)
 
 ## 概要
 
@@ -18,6 +18,15 @@
 ### [プロダクト](Products)
 
 ### [クラウド](MS_Cloud)
+
+### 仮想化
+
+- [仮想化アーキテクチャ](VirtualizationArchitecture)
+
+### ディレクトリ サービス
+
+- [ディレクトリ サービス](DirectoryService)
+- [ドメイン サービス (AD DS)](ADDS)
 
 ### その他
 

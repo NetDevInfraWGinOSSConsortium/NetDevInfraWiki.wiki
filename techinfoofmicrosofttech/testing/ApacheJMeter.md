@@ -1,6 +1,6 @@
 # Apache JMeter
 
-- [戻る](MS_FrontPage) > [テスト](Testing) > [負荷テストのポイント](MS_LoadTestingPoints)
+- [TOP](MS_FrontPage) > [テスト](Testing) > [負荷テストのポイント](MS_LoadTestingPoints)
   - Apache JMeter
 
 ## 概要

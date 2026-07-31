@@ -1,6 +1,6 @@
 # グループ
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - グループ
     - ローカル グループ（`LocalGroup.md`）
     - ドメインのグループ（`DomainGroup.md`）

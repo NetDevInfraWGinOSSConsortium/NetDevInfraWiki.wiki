@@ -1,10 +1,8 @@
 # ドキュメンテーション・ツール
 
-- [戻る](MS_FrontPage) > [ドキュメンテーション](Documentation)
+- 戻る（[ドキュメンテーション](Documentation)、開発ツール（`DevelopmentTools.md`））
   - ドキュメンテーション・ツール
   - [Doxygen](Doxygen)
-
-※ 元 Wiki の「戻る」は `開発ツール`（`DevelopmentTools.md`）と `ドキュメンテーション` の 2 つ。
 
 ## 概要
 

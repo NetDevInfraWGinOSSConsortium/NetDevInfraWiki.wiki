@@ -1,6 +1,6 @@
 # HttpClientの類の使い方
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies) > [WebAPI](WebAPI)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies) > [WebAPI](WebAPI)
   - HttpClientの類の使い方
   - [Exponential Backoff（指数バックオフ）](ExponentialBackoff)
   - [Polly](Polly)

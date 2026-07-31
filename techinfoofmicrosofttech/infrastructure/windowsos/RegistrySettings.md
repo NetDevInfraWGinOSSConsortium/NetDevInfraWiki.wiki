@@ -1,6 +1,6 @@
 # レジストリの設定方法
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows)
   - レジストリの設定方法
   - [環境変数の設定方法](MS_EnvironmentVariables)
   - [プロキシの設定方法](MS_ProxySettings)

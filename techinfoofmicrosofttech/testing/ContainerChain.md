@@ -1,9 +1,7 @@
 # コンテナのチェーン
 
-- [戻る](MS_FrontPage) > [テスト](Testing) > [CI/CD](CICD) > [CI/CD パイプライン](CICDPipeline)
+- 戻る（[CI/CD パイプライン](CICDPipeline)、.NETアプリをコンテナにデプロイ（`DeployDotNetAppToContainer.md`））
   - コンテナのチェーン
-
-※ 元 Wiki の「戻る」は `CI/CD` と `.NETアプリをコンテナにデプロイ`（`DeployDotNetAppToContainer.md`）の 2 つ。
 
 ## 概要
 

@@ -1,6 +1,6 @@
 # LDAPプロトコルでのディレクトリ・エントリ検索処理
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ディレクトリ サービス](DirectoryService)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ディレクトリ サービス](DirectoryService)
   - [ドメイン サービス (AD DS)](ADDS)
   - [DNSサーバ](DNSServer)
   - LDAPプロトコルでのディレクトリ・エントリ検索処理

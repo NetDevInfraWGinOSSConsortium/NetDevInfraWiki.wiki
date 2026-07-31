@@ -1,10 +1,8 @@
 # 最小セット開発のすゝめ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting)
+- 戻る（[トラブルシュート](Troubleshooting)、[問合せ時、入力頂きたい情報](SupportInquiryChecklist)）
   - [セルフ・サポートのすゝめ](SelfSupportRecommendation)
   - 最小セット開発のすゝめ
-
-※ 元 Wiki の「戻る」は [問合せ時、入力頂きたい情報](SupportInquiryChecklist)。
 
 ## 概要
 

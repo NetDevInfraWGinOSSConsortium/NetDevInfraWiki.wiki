@@ -1,11 +1,9 @@
 # .NET開発
 
-- [戻る](MS_FrontPage) > [プログラミング](Programming)
+- 戻る（[プログラミング](Programming)、その他、開発の色々（`MiscDevelopmentTopics.md`））
   - [Visual Basic](VisualBasic)
   - .NET開発
   - [.NET言語](DotNetLanguages)
-
-※ 元 Wiki の「戻る」は `その他、開発の色々`（`MiscDevelopmentTopics.md`）。
 
 ## 概要
 

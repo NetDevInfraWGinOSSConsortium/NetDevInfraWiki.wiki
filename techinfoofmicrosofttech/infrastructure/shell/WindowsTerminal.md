@@ -1,6 +1,6 @@
 # Windows Terminal
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [シェル](Shell)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [シェル](Shell)
   - [CMD](CMD)
   - [PowerShell](PowerShell)
   - Windows Terminal

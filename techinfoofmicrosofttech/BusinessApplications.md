@@ -1,6 +1,6 @@
 # ビジネス・アプリケーション
 
-- [戻る](MS_FrontPage)
+- [TOP](MS_FrontPage)
   - [ツール類（インデックス）](ToolsIndex)
   - [End User Computing (EUC)](EndUserComputing)
   - ビジネス・アプリケーション

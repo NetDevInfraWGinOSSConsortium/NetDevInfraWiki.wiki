@@ -1,10 +1,8 @@
 # 委任
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [リソース アクセス ストラテジ](ResourceAccessStrategy)
+- 戻る（[リソース アクセス ストラテジ](ResourceAccessStrategy)、ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`））
   - 委任
   - [SPN](SPN)
-
-※ 元 Wiki の「戻る」は ベース クライアント セキュリティ モデル（`BaseClientSecurityModel.md`）。
 
 ## 概要
 

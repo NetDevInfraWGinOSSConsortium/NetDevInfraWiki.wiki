@@ -1,11 +1,9 @@
 # Access、Access VBA
 
-- [戻る](MS_FrontPage) > [事務とかOfficeとかのトピック](OfficeAndClericalTopics) > [Microsoft Office](MicrosoftOffice)
+- 戻る（[Microsoft Office](MicrosoftOffice)、Visual Basic for Applications (VBA)（`VBA.md`））
   - Office 365（`Office365.md`）
   - [Excel、Excel VBA](ExcelAndExcelVBA)
   - Access、Access VBA
-
-※ 元 Wiki の「戻る」は `Microsoft Office` と `VBA`（Visual Basic for Applications (VBA): `VBA.md`）。
 
 ## 概要
 

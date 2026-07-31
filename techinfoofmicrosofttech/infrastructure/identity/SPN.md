@@ -1,10 +1,8 @@
 # SPN
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [リソース アクセス ストラテジ](ResourceAccessStrategy)
+- 戻る（[リソース アクセス ストラテジ](ResourceAccessStrategy)、[委任](Delegation)）
   - [委任](Delegation)
   - SPN
-
-※ 元 Wiki の「戻る」は [委任](Delegation)。
 
 ## 概要
 

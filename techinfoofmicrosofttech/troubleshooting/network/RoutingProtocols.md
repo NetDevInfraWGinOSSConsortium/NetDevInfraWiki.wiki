@@ -1,12 +1,9 @@
 # ルーティング プロトコル
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting) > [ネットワークの冗長化](NetworkRedundancy)
+- 戻る（[ネットワークの冗長化](NetworkRedundancy)、[ネットワークの基礎編](NetworkBasics)）
   - [NICチーミング](NICTeaming)
   - [スイッチの冗長化](SwitchRedundancy)
   - ルーティング プロトコル
-
-※ 元 Wiki の「戻る」は [ネットワークの冗長化](NetworkRedundancy) と
-[ネットワークの基礎編](NetworkBasics) の 2 つ。
 
 ## 概要
 

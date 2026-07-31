@@ -1,6 +1,6 @@
 # Volume Shadow Copy Service (VSS)
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [バックアップのいろいろ](BackupVariations)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [バックアップのいろいろ](BackupVariations)
   - [バックアップの基礎知識](BackupBasics)
   - Volume Shadow Copy Service (VSS)
 

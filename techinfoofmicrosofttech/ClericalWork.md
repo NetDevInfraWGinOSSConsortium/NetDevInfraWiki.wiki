@@ -1,6 +1,6 @@
 # 事務作業系
 
-- [戻る](MS_FrontPage) > [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
+- [TOP](MS_FrontPage) > [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
   - 事務作業系
   - [Microsoft Office](MicrosoftOffice)
 

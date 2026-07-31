@@ -1,6 +1,6 @@
 # ダンプの概要（種類と取得）
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
   - ダンプの概要（種類と取得）
   - [ユーザモード・プロセス・ダンプ](UserModeProcessDump)
   - [カーネル・ダンプ](KernelDump)

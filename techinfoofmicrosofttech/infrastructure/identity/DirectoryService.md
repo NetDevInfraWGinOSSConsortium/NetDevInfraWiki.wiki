@@ -1,6 +1,6 @@
 # ディレクトリ サービス
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
   - ディレクトリ サービス
   - [ドメイン サービス (AD DS)](ADDS)
   - [DNSサーバ](DNSServer)

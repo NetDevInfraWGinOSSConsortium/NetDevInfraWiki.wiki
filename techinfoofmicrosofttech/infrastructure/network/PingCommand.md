@@ -1,6 +1,6 @@
 # pingコマンド
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ICMP](ICMP)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [ICMP](ICMP)
   - pingコマンド
   - [pathpingコマンド](PathpingCommand)
   - [tracertコマンド](TracertCommand)

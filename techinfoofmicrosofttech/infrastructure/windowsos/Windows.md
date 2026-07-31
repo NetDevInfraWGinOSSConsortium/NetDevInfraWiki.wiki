@@ -1,6 +1,6 @@
 # Windows
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
   - Windows
   - [Linux](MS_Linux)
 
@@ -15,6 +15,10 @@ Windows 関連のまとめ。
 ### [Windows OSの基礎的トピック](WindowsOSBasicTopics)
 
 ### [Windows OSの機能と役割](WindowsOSFeaturesAndRoles)
+
+### 認証
+
+- [ケルベロス認証](KerberosAuthentication)
 
 ### [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
 

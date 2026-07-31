@@ -1,11 +1,9 @@
 # IISのログ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ログ収集いろいろ](LogCollection)
+- 戻る（[ログ収集いろいろ](LogCollection)、IIS（`IIS.md`））
   - [パフォーマンス カウンタ](PerformanceCounters)
   - [イベント・ログ](EventLog)
   - IISのログ
-
-※ 元 Wiki の「戻る」は IIS（`IIS.md`）と [ログ収集いろいろ](LogCollection) の 2 つ。
 
 ## 概要
 

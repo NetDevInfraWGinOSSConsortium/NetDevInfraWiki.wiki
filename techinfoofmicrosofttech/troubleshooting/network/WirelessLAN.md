@@ -1,6 +1,6 @@
 # 無線LAN
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ネットワークの基礎編](NetworkBasics)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ネットワークの基礎編](NetworkBasics)
   - 無線LAN
 
 ## 概要

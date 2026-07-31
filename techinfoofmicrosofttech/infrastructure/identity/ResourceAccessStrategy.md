@@ -1,12 +1,9 @@
 # リソース アクセス ストラテジ
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
+- 戻る（[アカウント](Account)、[アーキテクチャ設計](ArchitectureDesign)）
   - リソース アクセス ストラテジ
   - [委任](Delegation)
   - [SPN](SPN)
-
-※ 元 Wiki の「戻る」は [アカウント](Account) と
-[アーキテクチャ設計](ArchitectureDesign) の 2 つ。
 
 ## 概要
 

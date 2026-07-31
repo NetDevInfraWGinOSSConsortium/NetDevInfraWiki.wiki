@@ -1,10 +1,8 @@
 # 仮想化アーキテクチャ
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- 戻る（[インフラストラクチャ](Infrastructure)、プラットフォーム・アーキテクチャ（`PlatformArchitecture.md`））
   - 仮想化アーキテクチャ
   - [Windows上で動くLinux](LinuxOnWindows)
-
-※ 元 Wiki の「戻る」は `プラットフォーム・アーキテクチャ`（`PlatformArchitecture.md`）。
 
 ## 概要
 

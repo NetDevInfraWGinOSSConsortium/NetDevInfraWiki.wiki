@@ -1,6 +1,6 @@
 # PowerShell
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [シェル](Shell)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [シェル](Shell)
   - [CMD](CMD)
   - PowerShell
   - [Windows Terminal](WindowsTerminal)

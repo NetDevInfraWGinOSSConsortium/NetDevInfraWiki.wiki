@@ -1,6 +1,6 @@
 # RPC
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
   - [HTTP](HTTP)
   - [FTP](FTP)
   - RPC

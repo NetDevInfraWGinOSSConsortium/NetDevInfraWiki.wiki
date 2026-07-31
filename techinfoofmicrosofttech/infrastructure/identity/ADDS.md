@@ -1,12 +1,10 @@
 # ドメイン サービス (AD DS)
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- 戻る（[インフラストラクチャ](Infrastructure)、Active Directory（機能一覧）（`ActiveDirectoryFeatures.md`））
   - [ディレクトリ サービス](DirectoryService)
   - ドメイン サービス (AD DS)
   - [DNSサーバ](DNSServer)
   - [LDAPプロトコルでのディレクトリ・エントリ検索処理](LDAPDirectorySearch)
-
-※ 元 Wiki の「戻る」は Active Directory（機能一覧）（`ActiveDirectoryFeatures.md`）。
 
 ## 概要
 

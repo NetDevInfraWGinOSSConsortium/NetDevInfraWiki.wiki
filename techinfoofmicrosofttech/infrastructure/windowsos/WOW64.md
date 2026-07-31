@@ -1,10 +1,7 @@
 # WOW64
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- 戻る（[Windows OSの基礎的トピック](WindowsOSBasicTopics)、64bit対応（`Support64bit.md`））
   - WOW64
-
-※ 元 Wiki の「戻る」は 64bit対応（`Support64bit.md`）と
-[Windows OSの基礎的トピック](WindowsOSBasicTopics) の 2 つ。
 
 ## 概要
 

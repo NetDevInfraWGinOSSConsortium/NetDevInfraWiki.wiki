@@ -1,10 +1,7 @@
 # 通信技術
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- 戻る（[インフラストラクチャ](Infrastructure)、[.NET開発](DotNetDevelopment)）
   - 通信技術
-
-※ 元 Wiki の「戻る」は [.NET開発](DotNetDevelopment)。
-FrontPage 上は[インフラストラクチャ](Infrastructure)配下のため、パンくずはそちらに合わせた。
 
 ## 概要
 
@@ -18,6 +15,15 @@ FrontPage 上は[インフラストラクチャ](Infrastructure)配下のため�
 - [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
 
 ## 各種、通信プロトコル
+
+### 下位層のプロトコル
+
+[ネットワークの基礎編](NetworkBasics)も参照。
+
+- [TCP, UDP](TCPUDP)
+- [IPv4, v6](IPv4v6)
+- [ICMP](ICMP)
+- [PPP](PPP)
 
 ### HTTP
 

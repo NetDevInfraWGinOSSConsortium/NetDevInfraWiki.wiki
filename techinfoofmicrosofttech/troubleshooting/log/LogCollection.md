@@ -1,13 +1,10 @@
 # ログ収集いろいろ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害対応に使用するツールの一覧](TroubleshootingToolsList)
+- 戻る（[障害対応に使用するツールの一覧](TroubleshootingToolsList)、[Windows OSの基礎的トピック](WindowsOSBasicTopics)）
   - ログ収集いろいろ
     - [パフォーマンス カウンタ](PerformanceCounters)
     - [イベント・ログ](EventLog)
     - [IISのログ](IISLog)
-
-※ 元 Wiki の「戻る」は [Windows OSの基礎的トピック](WindowsOSBasicTopics) と
-[障害対応に使用するツールの一覧](TroubleshootingToolsList) の 2 つ。
 
 ## 概要
 

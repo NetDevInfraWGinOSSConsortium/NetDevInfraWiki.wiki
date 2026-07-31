@@ -1,6 +1,6 @@
 # 高信頼性設計のポイント
 
-- [戻る](MS_FrontPage) > [設計のポイント](DesignPoints)
+- [TOP](MS_FrontPage) > [設計のポイント](DesignPoints)
   - [アーキテクチャ設計](ArchitectureDesign)
   - 高信頼性設計のポイント
   - [性能問題のポイント](PerformanceProblemPoints)

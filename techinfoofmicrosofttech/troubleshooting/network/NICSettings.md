@@ -1,10 +1,8 @@
 # NICの設定について
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
+- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)、[ネットワークの基礎編](NetworkBasics)）
   - NICの設定について
   - [ネットワークの冗長化](NetworkRedundancy)
-
-※ 元 Wiki の「戻る」は [ネットワークの基礎編](NetworkBasics)。
 
 ## 概要
 

@@ -1,6 +1,6 @@
 # Active Directory
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの機能と役割](WindowsOSFeaturesAndRoles)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの機能と役割](WindowsOSFeaturesAndRoles)
   - Active Directory
   - [ドメイン サービス (AD DS)](ADDS)
 

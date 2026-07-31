@@ -1,11 +1,9 @@
 # NICチーミング
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting) > [ネットワークの冗長化](NetworkRedundancy)
+- 戻る（[ネットワークの冗長化](NetworkRedundancy)、[NICの設定について](NICSettings)）
   - NICチーミング
   - [スイッチの冗長化](SwitchRedundancy)
   - [ルーティング プロトコル](RoutingProtocols)
-
-※ 元 Wiki の「戻る」は [NICの設定について](NICSettings) と [ネットワークの冗長化](NetworkRedundancy) の 2 つ。
 
 ## 概要
 

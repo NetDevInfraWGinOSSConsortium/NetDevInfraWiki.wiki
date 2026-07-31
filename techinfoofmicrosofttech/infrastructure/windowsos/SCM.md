@@ -1,6 +1,6 @@
 # SCM
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - SCM
 
 ## 概要

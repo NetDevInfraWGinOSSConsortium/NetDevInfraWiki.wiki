@@ -1,11 +1,9 @@
 # STOPエラー
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [障害発生時の分析](FailureAnalysis)
+- 戻る（[障害発生時の分析](FailureAnalysis)、[Windows OSの基礎的トピック](WindowsOSBasicTopics)）
   - STOPエラー
   - [カーネル・ダンプ](KernelDump)
   - [OSフリーズ](OSFreeze)
-
-※ 元 Wiki の「戻る」は [Windows OSの基礎的トピック](WindowsOSBasicTopics)。
 
 ## 概要
 

@@ -1,6 +1,6 @@
 # Windows OSの設計思想
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows)
   - Windows OSの設計思想
   - [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - [Windows OSの機能と役割](WindowsOSFeaturesAndRoles)

@@ -1,11 +1,8 @@
 # UIオートメーション
 
-- [戻る](MS_FrontPage) > [テスト](Testing) > [テスト自動化](TestAutomation)
+- 戻る（[テスト自動化](TestAutomation)、[Windows OSの基礎的トピック](WindowsOSBasicTopics)、その他、開発の色々（`MiscDevelopmentTopics.md`））
   - [テスティング・フレームワーク](TestingFrameworks)
   - UIオートメーション
-
-※ 元 Wiki の「戻る」は `テスト > テスト自動化`、`その他、開発の色々`（`MiscDevelopmentTopics.md`）、
-[Windows OSの基礎的トピック](WindowsOSBasicTopics) の 3 つ。
 
 ## 概要
 

@@ -1,6 +1,6 @@
 # マイクロソフト系技術情報 Wiki
 
-- [戻る](HOME)
+- [TOP](HOME)
 
 ### [設計のポイント](DesignPoints)
 

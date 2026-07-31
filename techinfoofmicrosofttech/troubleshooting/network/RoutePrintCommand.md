@@ -1,6 +1,6 @@
 # route printコマンド
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ネットワークの基礎編](NetworkBasics)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ネットワークの基礎編](NetworkBasics)
   - [ipconfigコマンド](IpconfigCommand)
   - route printコマンド
 

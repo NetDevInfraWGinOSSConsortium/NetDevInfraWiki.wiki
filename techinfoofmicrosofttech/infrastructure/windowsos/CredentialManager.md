@@ -1,6 +1,6 @@
 # 資格情報マネージャー
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - 資格情報マネージャー
 
 ## 概要

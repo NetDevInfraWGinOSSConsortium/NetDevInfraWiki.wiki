@@ -1,6 +1,6 @@
 # ヒープ
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [メモリ管理](MemoryManagement)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [メモリ管理](MemoryManagement)
   - [物理メモリ管理](PhysicalMemoryManagement)
   - [仮想メモリ管理](VirtualMemoryManagement)
   - ヒープ

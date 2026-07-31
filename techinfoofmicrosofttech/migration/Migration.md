@@ -1,6 +1,6 @@
 # 移行・マイグレーション
 
-- [戻る](MS_FrontPage)
+- [TOP](MS_FrontPage)
   - [移行・コンバージョン方式](MigrationAndConversionMethods)
   - [各種、技術毎の移行性](MigratabilityByTechnology)
   - [移行見積もりの概要](MigrationEstimationOverview)

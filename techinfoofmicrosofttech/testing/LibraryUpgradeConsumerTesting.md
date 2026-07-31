@@ -1,6 +1,6 @@
 # クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト
 
-- [戻る](MS_FrontPage) > [テスト](Testing)
+- [TOP](MS_FrontPage) > [テスト](Testing)
   - [異種環境への移行時のテスト・ポリシー](CrossPlatformMigrationTestPolicy)
   - クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト
 

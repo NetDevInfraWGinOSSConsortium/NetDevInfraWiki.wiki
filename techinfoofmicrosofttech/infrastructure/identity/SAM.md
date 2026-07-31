@@ -1,6 +1,6 @@
 # SAM
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
   - SAM
   - [ローカル アカウント](LocalAccount)
   - [ドメイン アカウント](DomainAccount)

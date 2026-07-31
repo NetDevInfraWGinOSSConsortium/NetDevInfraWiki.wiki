@@ -1,6 +1,6 @@
 # NetBIOS
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windowsネットワーク編](WindowsNetworking)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windowsネットワーク編](WindowsNetworking)
   - NetBIOS
 
 ## 概要

@@ -1,11 +1,9 @@
 # TCP, UDP
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
+- 戻る（[通信技術](CommunicationTechnologies)、[ネットワークの基礎編](NetworkBasics)）
   - TCP, UDP
   - [IPv4, v6](IPv4v6)
   - [ICMP](ICMP)
-
-※ 元 Wiki の「戻る」は [ネットワークの基礎編](NetworkBasics)。
 
 ## 概要
 

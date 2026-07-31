@@ -1,6 +1,6 @@
 # ウィンドウ・システム
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - [カーネルモード・ユーザモード](KernelModeUserMode)
   - [メモリ管理](MemoryManagement)
   - [ファイルシステム](FileSystem)

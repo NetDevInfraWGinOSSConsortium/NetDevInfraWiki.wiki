@@ -1,10 +1,8 @@
 # テスティング・フレームワーク
 
-- [戻る](MS_FrontPage) > [テスト](Testing)
+- 戻る（[テスト](Testing)、[CI](CI)、[テスト自動化](TestAutomation)）
   - テスティング・フレームワーク
   - [UIオートメーション](UIAutomation)
-
-※ 元 Wiki の「戻る」は [CI](CI) と [テスト自動化](TestAutomation) の 2 つ。
 
 ## 概要
 

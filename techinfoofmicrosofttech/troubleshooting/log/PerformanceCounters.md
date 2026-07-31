@@ -1,6 +1,6 @@
 # パフォーマンス カウンタ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ログ収集いろいろ](LogCollection)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ログ収集いろいろ](LogCollection)
   - パフォーマンス カウンタ
   - [イベント・ログ](EventLog)
   - [IISのログ](IISLog)

@@ -1,6 +1,6 @@
 # カーネル・ダンプ
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ダンプの概要（種類と取得）](DumpOverview)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [ダンプの概要（種類と取得）](DumpOverview)
   - [ユーザモード・プロセス・ダンプ](UserModeProcessDump)
   - カーネル・ダンプ
   - [STOPエラー](StopError)

@@ -1,6 +1,6 @@
 # 性能問題のポイント
 
-- [戻る](MS_FrontPage) > [設計のポイント](DesignPoints)
+- [TOP](MS_FrontPage) > [設計のポイント](DesignPoints)
   - [アーキテクチャ設計](ArchitectureDesign)
   - [高信頼性設計のポイント](HighReliabilityDesignPoints)
   - 性能問題のポイント

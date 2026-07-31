@@ -1,6 +1,6 @@
 # 事務とかOfficeとかのトピック
 
-- [戻る](MS_FrontPage)（元 Wiki では Windows ページが親）
+- [TOP](MS_FrontPage)（元 Wiki では Windows ページが親）
 
 ## 概要
 
@@ -11,6 +11,7 @@
 
 - [事務作業系](ClericalWork)
 - [Microsoft Office](MicrosoftOffice)
+- [Copilot](Copilot)
   - [Excel、Excel VBA](ExcelAndExcelVBA)
   - [Access、Access VBA](AccessAndAccessVBA)
 

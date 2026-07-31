@@ -1,6 +1,6 @@
 # プロダクト
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
   - プロダクト
 
 ## 概要

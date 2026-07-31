@@ -1,6 +1,6 @@
 # バックアップの基礎知識
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [バックアップのいろいろ](BackupVariations)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [バックアップのいろいろ](BackupVariations)
   - バックアップの基礎知識
   - [Volume Shadow Copy Service (VSS)](VolumeShadowCopyService)
 

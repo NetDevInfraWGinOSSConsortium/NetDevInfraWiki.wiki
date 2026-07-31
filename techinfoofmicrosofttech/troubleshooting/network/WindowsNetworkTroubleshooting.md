@@ -1,6 +1,6 @@
 # Windowsネットワークの基礎知識、設定・トラブルシュート
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting)
   - Windowsネットワークの基礎知識、設定・トラブルシュート
   - [ネットワークの基礎編](NetworkBasics)
   - [Windowsネットワーク編](WindowsNetworking)

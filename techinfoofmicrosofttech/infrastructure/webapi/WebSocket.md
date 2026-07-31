@@ -1,9 +1,7 @@
 # WebSocket
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [HTTP](HTTP)
+- 戻る（[HTTP](HTTP)、ASP.NET SignalR（`ASPNETSignalR.md`））
   - WebSocket
-
-※ 元 Wiki の「戻る」は [HTTP](HTTP) と ASP.NET SignalR（`ASPNETSignalR.md`）の 2 つ。
 
 ## 概要
 

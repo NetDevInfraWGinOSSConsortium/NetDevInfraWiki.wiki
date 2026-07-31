@@ -1,6 +1,6 @@
 # 環境変数の設定方法
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - 環境変数の設定方法
   - [プロキシの設定方法](MS_ProxySettings)
 

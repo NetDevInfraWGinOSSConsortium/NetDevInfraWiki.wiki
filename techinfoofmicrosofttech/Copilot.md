@@ -1,10 +1,7 @@
 # Copilot
 
-- [戻る](MS_FrontPage) > [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
+- 戻る（[事務とかOfficeとかのトピック](OfficeAndClericalTopics)、AzureのAI系サービス（`AzureAIServices.md`））
   - Copilot
-
-※ 元 Wiki の「戻る」は `AzureのAI系サービス`（`AzureAIServices.md`）。
-FrontPage 上は「事務とかOfficeとかのトピック」配下のため、パンくずはそちらに合わせた。
 
 ## 概要
 

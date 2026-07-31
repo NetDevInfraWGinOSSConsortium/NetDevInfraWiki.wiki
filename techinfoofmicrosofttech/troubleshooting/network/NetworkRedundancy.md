@@ -1,14 +1,11 @@
 # ネットワークの冗長化
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
+- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)、[ネットワークの基礎編](NetworkBasics)、冗長化アーキテクチャ（`RedundancyArchitecture.md`））
   - [NICの設定について](NICSettings)
   - ネットワークの冗長化
   - [NICチーミング](NICTeaming)
   - [スイッチの冗長化](SwitchRedundancy)
   - [ルーティング プロトコル](RoutingProtocols)
-
-※ 元 Wiki の「戻る」は [ネットワークの基礎編](NetworkBasics) と
-`冗長化アーキテクチャ`（`RedundancyArchitecture.md`）の 2 つ。
 
 ## 概要
 

@@ -1,6 +1,6 @@
 # スイッチの冗長化
 
-- [戻る](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting) > [ネットワークの冗長化](NetworkRedundancy)
+- [TOP](MS_FrontPage) > [トラブルシュート](Troubleshooting) > [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting) > [ネットワークの冗長化](NetworkRedundancy)
   - [NICチーミング](NICTeaming)
   - スイッチの冗長化
   - [ルーティング プロトコル](RoutingProtocols)

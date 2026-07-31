@@ -1,6 +1,6 @@
 # メール
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
   - メール
   - [VPN](VPN)
   - [ネットワーク機器一覧](NetworkDeviceList)

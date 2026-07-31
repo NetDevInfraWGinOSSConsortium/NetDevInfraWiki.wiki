@@ -1,6 +1,6 @@
 # バックアップのいろいろ
 
-- [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
   - バックアップのいろいろ
   - [ウィルススキャン](VirusScanning)
 
