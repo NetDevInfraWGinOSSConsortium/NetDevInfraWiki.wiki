@@ -140,12 +140,12 @@
 
 #### ログ収集
 
-- ログ収集いろいろ（`LogCollection.md`）
+- [ログ収集いろいろ](LogCollection)
 - [電文を確認する方法（パケット・キャプチャ）](PacketCapture)
 
 #### サーバーの監視
 
-（`ServerMonitoring.md`）
+[サーバーの監視](ServerMonitoring)
 
 #### 因果関係の分析例
 
@@ -157,7 +157,7 @@
 
 #### ダンプの概要（種類と取得）
 
-（`DumpOverview.md`）
+[ダンプの概要（種類と取得）](DumpOverview)
 
 #### [メモリ管理](MemoryManagement)
 
@@ -173,11 +173,11 @@
 
 #### メモリ・リーク
 
-（`MemoryLeak.md`）
+[メモリ・リーク](MemoryLeak)
 
 #### OSフリーズ
 
-（`OSFreeze.md`）
+[OSフリーズ](OSFreeze)
 
 ---
 

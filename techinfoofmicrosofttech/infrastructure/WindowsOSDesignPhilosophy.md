@@ -29,11 +29,11 @@ Windows OSのオペレーションはGUI中心であり、
 
 #### サーバーOS -> CUI
 
-逆にインタラクティブ・シェル、シェル・スクリプト的な役割を担う CMD（`CMD.md`）、BAT（`BAT.md`）の機能は弱く、
+逆にインタラクティブ・シェル、シェル・スクリプト的な役割を担う [CMD](CMD)、[BAT](BAT)の機能は弱く、
 
 - [UNIXライクなパス操作をwindowsのcmd.exeのバッチファイルのみで実現](http://pgkiss.web.fc2.com/windows/batch-file.html)
 
-後年、WSH（VBScript（`VBS.md`）、JScript）や PowerShell（`PowerShell.md`）、WSL（Windows Subsystem for Linux: `WSL.md`）、Windows Terminal（`WindowsTerminal.md`）が実装されました。
+後年、WSH（VBScript（`VBS.md`）、JScript）や [PowerShell](PowerShell)、WSL（Windows Subsystem for Linux: `WSL.md`）、Windows [Terminal](WindowsTerminal)が実装されました。
 
 ### PCサーバの普及
 
@@ -97,8 +97,8 @@ GUI経由の設定により、設定値が何処に反映されるかもわか�
 このため、Microsoftも、
 
 - コンソール・アプリケーション
-- WMI（`WMI.md`）
-- PowerShell（`PowerShell.md`）
+- [WMI](WMI)
+- [PowerShell](PowerShell)
 
 の等のCUIを用意（整備）し続けていますが、
 

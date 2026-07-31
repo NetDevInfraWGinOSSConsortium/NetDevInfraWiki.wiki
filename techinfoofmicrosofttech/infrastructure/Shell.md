@@ -2,9 +2,9 @@
 
 - [戻る](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
   - シェル
-  - CMD（`CMD.md`）
-  - PowerShell（`PowerShell.md`）
-  - Windows Terminal（`WindowsTerminal.md`）
+  - [CMD](CMD)
+  - [PowerShell](PowerShell)
+  - Windows [Terminal](WindowsTerminal)
   - Azureのシェル（`AzureShell.md`）
   - スクリプティング（`Scripting.md`）
 
@@ -22,9 +22,9 @@
 
 - OSと人間のUIがCUI ＝ CUIシェル
 - Windowsでは、
-  - CMD（`CMD.md`）
-  - PowerShell（`PowerShell.md`）
-  - Windows Terminal（`WindowsTerminal.md`）
+  - [CMD](CMD)
+  - [PowerShell](PowerShell)
+  - Windows [Terminal](WindowsTerminal)
 
 #### GUI
 
@@ -86,8 +86,8 @@ CUIシェルには、以下のものがある。
 #### CUIシェルを持つスクリプト言語
 
 - テキストベースのシェル言語、オブジェクトベースのシェル言語がある。
-  - テキストベース：BAT（`BAT.md`）
-  - オブジェクトベース：PowerShell（`PowerShell.md`）
+  - [テキストベース：BAT](BAT)
+  - [オブジェクトベース：PowerShell](PowerShell)
 - 変数に文字列 `"*.exe"` を代入して、\
   変数に入れた文字列（というか文字列しか入らない）を「使う」と、\
   あたかもコマンドを手打ちしたようにそのまま動いてしまう。
@@ -155,10 +155,10 @@ Perl、Python などの単なるスクリプト言語をシェル用に使うケ
 #### Windowsのターミナル
 
 - Windowsには、UNIX / Linux と異なり、多くのCUI系のターミナルのソフトウェアがある。
-  - CMD（`CMD.md`）
-  - PowerShell（`PowerShell.md`）
+  - [CMD](CMD)
+  - [PowerShell](PowerShell)
   - WSL（Windows Subsystem for Linux: `WSL.md`）
-  - Windows Terminal（`WindowsTerminal.md`）
+  - Windows [Terminal](WindowsTerminal)
 - 参考
   - [Windowsで使えるターミナルとシェルのまとめ - Qiita](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
@@ -210,9 +210,9 @@ PowerShell Remoting も SSH をトランスポートに使える。
 
 ### UI (CUI)
 
-- CMD（`CMD.md`）
-- PowerShell（`PowerShell.md`）
-- Windows Terminal（`WindowsTerminal.md`）
+- [CMD](CMD)
+- [PowerShell](PowerShell)
+- Windows [Terminal](WindowsTerminal)
 - Azureのシェル（`AzureShell.md`）
 
 ### UI (GUI)

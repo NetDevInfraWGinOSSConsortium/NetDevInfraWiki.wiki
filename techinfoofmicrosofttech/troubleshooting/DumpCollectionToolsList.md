@@ -5,17 +5,17 @@
 
 ## 概要
 
-ユーザモード・プロセス・ダンプ（`UserModeProcessDump.md`）の取得ツール一覧。
+[ユーザモード・プロセス・ダンプ](UserModeProcessDump)の取得ツール一覧。
 
 ## 詳細
 
 ### クラッシュ・ダンプ専用
 
-（`CrashDump.md`）
+[クラッシュ・ダンプ](CrashDump)
 
 ### ハング・ダンプ専用
 
-（`HangDump.md`）
+[ハング・ダンプ](HangDump)
 
 ### 併用可能なツール
 
@@ -96,8 +96,8 @@ WinDbg、CDB、NTSDでも取得可能
 
 ## 参考
 
-- ダンプの概要（種類と取得）（`DumpOverview.md`）
-- カーネル・ダンプ（`KernelDump.md`）
+- [ダンプの概要（種類と取得）](DumpOverview)
+- [カーネル・ダンプ](KernelDump)
 
 ---
 

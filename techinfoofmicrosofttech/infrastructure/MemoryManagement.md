@@ -14,24 +14,24 @@ Windows OSのメモリ管理について。
 
 ### 物理メモリ管理
 
-（`PhysicalMemoryManagement.md`）
+[物理メモリ管理](PhysicalMemoryManagement)
 
 ### 仮想メモリ管理
 
-（`VirtualMemoryManagement.md`）
+[仮想メモリ管理](VirtualMemoryManagement)
 
-- 仮想アドレス空間の確保のAPI（`VirtualAddressSpaceAPI.md`）
-- スレッドのスタック（`ThreadStack.md`）
-- ヒープ（`Heap.md`）
+- [仮想アドレス空間の確保のAPI](VirtualAddressSpaceAPI)
+- [スレッドのスタック](ThreadStack)
+- [ヒープ](Heap)
 
 ### デスクトップ・ヒープ
 
-（`DesktopHeap.md`）
+[デスクトップ・ヒープ](DesktopHeap)
 
 ## 障害
 
-- メモリ・リーク（`MemoryLeak.md`）
-- デスクトップ・ヒープ（`DesktopHeap.md`）
+- [メモリ・リーク](MemoryLeak)
+- [デスクトップ・ヒープ](DesktopHeap)
 
 ---
 

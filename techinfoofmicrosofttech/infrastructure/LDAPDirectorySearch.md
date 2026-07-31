@@ -521,7 +521,7 @@ attribute: cn address
 
 WindowsのActive Directoryには、以下の様なログがあるもよう。
 
-- イベント・ログ（`EventLog.md`）
+- [イベント・ログ](EventLog)
 - サーバーのトレース
   - [Active Directory のトレースログを取得 – at SE の雑記](http://blog.engineer-memo.com/2010/02/11/active-directory-のトレースログを取得-windows-server-2003/)
 - クライアントのトレース

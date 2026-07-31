@@ -19,7 +19,7 @@
   各マシンに同名・同パスワードのアカウントを作る運用が使われた。\
   これがミラーアカウント（`MirrorAccount.md`）。
 - ビルトインのローカル アカウントには Administrator / Guest / DefaultAccount などがある\
-  （ビルトイン システム アカウント: `BuiltInSystemAccounts.md` も参照）。
+  （[ビルトイン システム アカウント](BuiltInSystemAccounts) も参照）。
 - ドメインに参加していても、ローカル アカウントは残り、ローカル ログオンに使用できる。
 
 ---

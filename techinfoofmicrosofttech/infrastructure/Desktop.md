@@ -13,13 +13,13 @@
 ※ 正確には、デスクトップは[ウィンドウステーション](WindowStation)に属するオブジェクトで、
 1 つのウィンドウステーションが複数のデスクトップを持つ
 （対話型ウィンドウステーション `Winsta0` には `Default` / `Winlogon` / `ScreenSaver` がある）。
-デスクトップごとにデスクトップ・ヒープ（`DesktopHeap.md`）が割り当てられる。
+[デスクトップごとにデスクトップ・ヒープ](DesktopHeap)が割り当てられる。
 
 ## 関連
 
 - [（ログオン）セッション](LogonSession)
 - [ウィンドウステーション](WindowStation)
-- デスクトップ・ヒープ（`DesktopHeap.md`）
+- [デスクトップ・ヒープ](DesktopHeap)
 
 ---
 

@@ -130,7 +130,7 @@ Open棟梁のトレース・ログ機能。
 
 ### ログ収集いろいろ
 
-（`LogCollection.md`）
+[ログ収集いろいろ](LogCollection)
 
 ---
 

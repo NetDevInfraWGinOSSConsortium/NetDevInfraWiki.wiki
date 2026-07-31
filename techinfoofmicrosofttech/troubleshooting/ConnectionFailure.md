@@ -227,7 +227,7 @@ TCPの通信の状態を調べるためにはnetstatコマンドが使用でき�
       （匿名アカウントでの）偽装設定（サービス・タスク系のアカウント問題: `ServiceAndTaskAccountIssues.md`）が必要になります。
   - サービス・アカウントでのアクセス
     - 通常はサービス・アカウントで実行されます。
-    - 参考：ビルトイン システム アカウント（`BuiltInSystemAccounts.md`）
+    - 参考：ビルトイン システム [アカウント](BuiltInSystemAccounts)
   - 認証されたユーザアカウントでのアクセス（参考：認証基盤 `AuthenticationInfrastructure.md`）
     - 基本認証
     - ダイジェスト認証
@@ -417,7 +417,7 @@ ODP.NETのインストール後、ORACLE_HOMEが複数ある状態になるの�
 
 ### 32bit、64bit
 
-- 32bit用、64bit用データプロバイダに起因する問題（WOW64: `WOW64.md`）
+- 32bit用、64bit用データプロバイダに起因する問題（[WOW64](WOW64)）
 
 ---
 

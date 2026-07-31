@@ -38,7 +38,7 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 #### サービス
 
-- SCM（`SCM.md`）
+- [SCM](SCM)
 - サービス・タスク系のいろいろ（`ServiceAndTaskTopics.md`）
 
 ### セキュリティ
@@ -62,19 +62,19 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 ### ログ収集いろいろ
 
-（`LogCollection.md`）
+[ログ収集いろいろ](LogCollection)
 
-- イベント・ログ（`EventLog.md`）
-- パフォーマンス カウンタ（`PerformanceCounters.md`）
+- [イベント・ログ](EventLog)
+- パフォーマンス [カウンタ](PerformanceCounters)
 
 ### コンフィグ
 
 - Windowsの帯域制御（`WindowsBandwidthControl.md`）
-- 資格情報マネージャー（`CredentialManager.md`）
+- [資格情報マネージャー](CredentialManager)
 
 ### 障害対応
 
-- STOPエラー（`StopError.md`）
+- [STOPエラー](StopError)
 - セーフモードで起動（`SafeMode.md`）
 
 ## 開発
@@ -83,7 +83,7 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 - [実行コンテキスト](ExecutionContext)
 - [カーネルモード・ユーザモード](KernelModeUserMode)
-- 64bit対応（`Support64bit.md`） > WOW64（`WOW64.md`）
+- 64bit対応（`Support64bit.md`） > [WOW64](WOW64)
 
 ### コンポーネント技術
 

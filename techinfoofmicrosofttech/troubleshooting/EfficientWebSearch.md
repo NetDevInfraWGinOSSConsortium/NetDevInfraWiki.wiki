@@ -469,7 +469,7 @@ string C# 初期化
 
 ### 1: ブルースクリーンになった場合の検索方法
 
-ブルースクリーン（STOPエラー: `StopError.md`）になった場合は、
+ブルースクリーン（[STOPエラー](StopError)）になった場合は、
 
 ```text
 エラーコード(16 進表記) hang|blue|bsod|reboot

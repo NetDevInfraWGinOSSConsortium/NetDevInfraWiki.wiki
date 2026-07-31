@@ -38,7 +38,7 @@
 
 #### ビルトイン システム アカウント
 
-（`BuiltInSystemAccounts.md`）
+[ビルトイン システム アカウント](BuiltInSystemAccounts)
 
 - サービスで使用されるビルトイン システム アカウント
 

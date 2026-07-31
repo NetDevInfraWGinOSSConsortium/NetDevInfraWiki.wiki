@@ -27,7 +27,7 @@
 （[シェル](Shell)）
 
 - WSH（`VBS.md`）
-- PowerShell（`PowerShell.md`）
+- [PowerShell](PowerShell)
 
 ```powershell
 # PowerShell では レジストリを PSDrive として扱える
@@ -124,7 +124,7 @@ New-ItemProperty  'HKCU:\Software\Example' -Name 'Flag' -Value 1 -PropertyType D
 ### 64bit
 
 - 64bit Windows では、32bit アプリ向けに
-  `HKLM\Software\WOW6432Node` へのレジストリ リダイレクトが行われる（WOW64: `WOW64.md`）。
+  `HKLM\Software\WOW6432Node` へのレジストリ リダイレクトが行われる（[WOW64](WOW64)）。
 - [64 ビット バージョンの Windows でシステム レジストリを表示する方法](https://learn.microsoft.com/ja-jp/troubleshoot/windows-server/performance/view-system-registry-64-bit-windows)
 
 ## 参考

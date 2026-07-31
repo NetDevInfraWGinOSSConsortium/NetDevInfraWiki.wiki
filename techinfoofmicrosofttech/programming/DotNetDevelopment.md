@@ -195,7 +195,7 @@
 
 ### 障害対応
 
-- .NETのメモリ・リーク（`DotNetMemoryLeak.md`）
+- [.NETのメモリ・リーク](DotNetMemoryLeak)
 
 ---
 

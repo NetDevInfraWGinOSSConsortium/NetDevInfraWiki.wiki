@@ -25,35 +25,22 @@
 | サービス・タスク系のアカウント問題 | `ServiceAndTaskAccountIssues.md` |
 | Office サーバー サイド オートメーション | `OfficeServerSideAutomation.md` |
 | 管理特権が必要になる処理 | `OperationsRequiringAdminPrivileges.md` |
-| ログ収集いろいろ | `LogCollection.md` |
-| サーバーの監視 | `ServerMonitoring.md` |
 | 因果関係の分析例 | `CausalAnalysisExamples.md` |
-| ダンプの概要（種類と取得） | `DumpOverview.md` |
-| 物理メモリ管理 | `PhysicalMemoryManagement.md` |
-| 仮想メモリ管理 | `VirtualMemoryManagement.md` |
-| メモリ・リーク | `MemoryLeak.md` |
-| .NETのメモリ・リーク | `DotNetMemoryLeak.md` |
-| OSフリーズ | `OSFreeze.md` |
 | Wiresharkの操作方法 | `WiresharkUsage.md` |
-| パフォーマンス カウンタ | `PerformanceCounters.md` |
 | SQLプロファイラ（SQLトレース） | `SQLProfiler.md` |
-| イベント・ログ | `EventLog.md` |
-| IISのログ | `IISLog.md` |
 | SQL Server 問題の分析方法 | `SQLServerProblemAnalysis.md` |
-| デスクトップ・ヒープ | `DesktopHeap.md` |
-| STOPエラー | `StopError.md` |
-| ビルトイン システム アカウント | `BuiltInSystemAccounts.md` |
+| VC++のメモリ・リーク | `VCPlusPlusMemoryLeak.md` |
+| COMのメモリ・リーク | `COMMemoryLeak.md` |
+| WWWブラウザのメモリ・リーク | `BrowserMemoryLeak.md` |
+| SQL Server のログ | `SQLServerLog.md` |
+| IISのパフォーマンス カウンタ | `IISPerformanceCounters.md` |
+| Azureの監視と管理 | `AzureMonitoring.md` |
 | SQL Server の認証 | `SQLServerAuthentication.md` |
-| WOW64 | `WOW64.md` |
 
 #### ダンプ・デバッグ ツール
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| ユーザモード・プロセス・ダンプ | `UserModeProcessDump.md` |
-| クラッシュ・ダンプ | `CrashDump.md` |
-| ハング・ダンプ | `HangDump.md` |
-| カーネル・ダンプ | `KernelDump.md` |
 | UMPD | `UMPD.md` |
 | ProcDump | `ProcDump.md` |
 | ADPlus | `ADPlus.md` |
@@ -220,7 +207,6 @@
 | 文字コード | `CharacterEncoding.md` |
 | デザイン・パターン | `DesignPatterns.md` |
 | 帳票出力 | `ReportOutput.md` |
-| .NETのメモリ・リーク | `DotNetMemoryLeak.md` |
 | ASP.NET の Modernization | `ASPNETModernization.md` |
 | .NETのクロスプラットフォーム対応 | `DotNetCrossPlatform.md` |
 
@@ -359,30 +345,24 @@
 | 元ページ名 | 添付ファイル | サイズ |
 | --- | --- | --- |
 | 大量データの処理方式2 | `ConsoleApplication.zip` | 945,898 B |
-| クラッシュ・ダンプ | `net45_exception.zip` | 53,512 B |
 | LINQ | `LINQtoObject.zip` | 36,413 B |
 | .NETにおいてAOPを実現する透過プロキシ | `RealProxy.zip` | 6,757 B |
+
+※ 「クラッシュ・ダンプ」（`net45_exception.zip`）と\
+「.NETのメモリ・リーク」（`Book1.xlsx`）はフェーズ17で移行済み。
 
 ### Windows OS（基礎・機能）
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | リモートデスクトップサービス（旧ターミナルサービス） | `RemoteDesktopServices.md` |
-| SCM | `SCM.md` |
-| CMD | `CMD.md` |
-| BAT | `BAT.md` |
-| PowerShell | `PowerShell.md` |
-| Windows Terminal | `WindowsTerminal.md` |
-| WMI | `WMI.md` |
 | Windows 10のパッケージ・マネージャ | `WindowsPackageManager.md` |
 | WSUS | `WSUS.md` |
 | System Center | `SystemCenter.md` |
 | Windowsの帯域制御 | `WindowsBandwidthControl.md` |
-| 資格情報マネージャー | `CredentialManager.md` |
 | セーフモードで起動 | `SafeMode.md` |
 | Windowsの外字 | `WindowsGaiji.md` |
 | Windows 自動パラメタとチューニング | `WindowsAutoTuning.md` |
-| UAC | `UAC.md` |
 | IIS | `IIS.md` |
 | MS-DTC | `MSDTC.md` |
 | マイクロソフト管理コンソール（MMC） | `MMC.md` |
@@ -394,6 +374,17 @@
 | WSL、WSL2 | `WSLAndWSL2.md` |
 | WSLg | `WSLg.md` |
 | Linuxサブシステム | `LinuxSubsystem.md` |
+| Windowsサービス | `WindowsService.md` |
+| PowerShell オブジェクトベースのシェル | `PowerShellObjectBasedShell.md` |
+| PowerShell Module vs Snapin | `PowerShellModuleVsSnapin.md` |
+| PowerShellのPS1ファイルの作成と実行 | `PowerShellPS1File.md` |
+| PowerShell Cmdletの作り方 | `PowerShellCmdlet.md` |
+| PowerShell プロバイダとドライブ | `PowerShellProvider.md` |
+| PowerShellをリモートコンピューターで実行 | `PowerShellRemoting.md` |
+| PowerShell ISE | `PowerShellISE.md` |
+| PowerShell Core | `PowerShellCore.md` |
+| Python on Windows | `PythonOnWindows.md` |
+| コード・アクセス・セキュリティ | `CodeAccessSecurity.md` |
 | ミラーアカウント | `MirrorAccount.md` |
 | ローカル グループ | `LocalGroup.md` |
 | ドメインのグループ | `DomainGroup.md` |
@@ -402,9 +393,6 @@
 | Microsoft Windows Installer | `WindowsInstaller.md` |
 | ファイル・サイズとディスク使用領域の不一致 | `FileSizeVsDiskUsage.md` |
 | ファイルやパスの文字列長と文字コードの問題 | `PathLengthAndEncoding.md` |
-| 仮想アドレス空間の確保のAPI | `VirtualAddressSpaceAPI.md` |
-| スレッドのスタック | `ThreadStack.md` |
-| ヒープ | `Heap.md` |
 | クライアント・アクセス・ライセンス（CAL） | `CAL.md` |
 | サーバ・ライセンス | `ServerLicense.md` |
 | ライセンス・プログラム | `LicensingProgram.md` |

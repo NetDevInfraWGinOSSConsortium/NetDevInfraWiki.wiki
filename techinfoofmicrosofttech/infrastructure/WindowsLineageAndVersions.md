@@ -212,7 +212,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
 
 - NT系
 - セキュリティの強化
-  - UAC（`UAC.md`）
+  - [UAC](UAC)
   - Session0分離
   - Windowsファイアウォール標準装備
   - BitLockerドライブ暗号化

@@ -117,7 +117,7 @@ DBアプリケーションでは、DBMSの持つデータがキャッシュに�
 I/O処理時間がかかるため、初回起動時の性能が遅く感じられるケース。
 
 - 分析方法としては、ディスクIOを確認する。
-  - パフォーマンス カウンタ（`PerformanceCounters.md`）
+  - パフォーマンス [カウンタ](PerformanceCounters)
   - SQLプロファイラ（SQLトレース）（`SQLProfiler.md`）
 - この場合、
   - SQLのDMLを流すか、

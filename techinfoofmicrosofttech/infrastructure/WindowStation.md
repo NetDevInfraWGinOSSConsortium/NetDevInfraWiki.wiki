@@ -21,7 +21,7 @@
 
 ## 関連
 
-- デスクトップ・ヒープ（`DesktopHeap.md`）
+- [デスクトップ・ヒープ](DesktopHeap)
 
 ---
 

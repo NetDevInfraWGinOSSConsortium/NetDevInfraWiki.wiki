@@ -70,7 +70,7 @@
 
 - 64bit
 - 32bit
-  - WOW64（`WOW64.md`）
+  - [WOW64](WOW64)
     - 物理環境上
     - 仮想環境上
 
@@ -130,7 +130,7 @@ x86 / x64 アプリがエミュレーション（WOW64 / Prism）で動作する
 
 #### 特権
 
-- UAC（`UAC.md`）の有効・無効
+- [UAC](UAC)の有効・無効
 - 管理特権が必要になる処理（`OperationsRequiringAdminPrivileges.md`）
 
 #### DEP機能
