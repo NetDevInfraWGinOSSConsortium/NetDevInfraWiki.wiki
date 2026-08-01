@@ -4,13 +4,13 @@
   - [PKCS](PKCS)
   - 証明書失効リスト (CRL)
 
-※ 元 Wiki の「戻る」は 証明書で発生する問題（`CertificateProblems.md`）。
+※ 元 Wiki の「戻る」は [証明書で発生する問題](CertificateProblems)。
 
 ## 概要
 
 証明書失効リスト（CRL : Certificate Revocation List）
 
-- PKI（公開鍵暗号基盤）（`PKI.md`）における失効した（信頼できない）\
+- [PKI（公開鍵暗号基盤）](PKI)における失効した（信頼できない）\
   公開鍵証明書のリスト（正確には、証明書のシリアル番号のリスト）。
 - 実際の運用において証明書や鍵の管理に間違いがありうるため、\
   CRL や他の証明書の有効性検証技術は PKI に必須。

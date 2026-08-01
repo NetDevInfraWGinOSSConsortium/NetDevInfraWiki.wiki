@@ -59,7 +59,7 @@ Cookie 認証チケットを発行するタイプ
 
 ### クレームベース認証型
 
-（`ClaimsBasedAuthentication.md`）
+[クレームベース認証](ClaimsBasedAuthentication)
 
 - 認証連携（ID フェデレーション）を使用して認証。
 - クロスドメインの SSO を実現できる。
@@ -202,7 +202,7 @@ ID を格納するユーザストア間のマッピングと同期を行う。
 - LoA (Level of Assurance)（`LoA.md`）
 - トークン（`Token.md`）… JWT、SAML
 - 様々な認証
-  - WebAPIの認証（`WebAPIAuthentication.md`）
+  - [WebAPIの認証](WebAPIAuthentication)
   - SQL Server の認証（`SQLServerAuthentication.md`）
 
 ---

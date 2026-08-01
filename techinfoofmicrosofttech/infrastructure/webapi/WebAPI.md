@@ -86,8 +86,8 @@ WebAPIに関する情報リンクを纏めています。
 
 ### その他
 
-- クロス ドメイン接続（`CrossDomainConnection.md`）
-- WebAPIの認証（`WebAPIAuthentication.md`）
+- クロス [ドメイン接続](CrossDomainConnection)
+- [WebAPIの認証](WebAPIAuthentication)
 - API Gateway（`APIGateway.md`）
 
 ### ツール

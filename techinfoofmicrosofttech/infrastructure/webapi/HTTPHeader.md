@@ -67,11 +67,11 @@ HTTPヘッダには、いろいろある。
 
 #### Cache
 
-キャッシュ・コントロールのHTTPヘッダ（`HTTPCacheControlHeaders.md`）にページ分割。
+[キャッシュ・コントロールのHTTPヘッダ](HTTPCacheControlHeaders)にページ分割。
 
 #### Cookie
 
-Cookie（`Cookie.md`）にページ分割。
+[Cookie](Cookie)にページ分割。
 
 #### Security
 
@@ -80,7 +80,7 @@ Cookie（`Cookie.md`）にページ分割。
 - Upgrade-Insecure-Requests
 - X-Download-Options
 - X-Powered-By
-- セキュリティ強化のHTTPヘッダ（`SecurityHTTPHeaders.md`）にページ分割。
+- [セキュリティ強化のHTTPヘッダ](SecurityHTTPHeaders)にページ分割。
   - 主要なヘッダ
     - X-XSS-Protection
     - X-Frame-Options / Frame-Options
@@ -104,7 +104,7 @@ Cookie（`Cookie.md`）にページ分割。
 
 #### CORS
 
-クロス ドメイン接続（`CrossDomainConnection.md`）にページ分割。
+クロス [ドメイン接続](CrossDomainConnection)にページ分割。
 
 #### 本文情報
 
@@ -156,10 +156,10 @@ Cookie（`Cookie.md`）にページ分割。
 
 - [HTTP ヘッダー - MDN](https://developer.mozilla.org/ja/docs/Web/HTTP/Headers)
 - [RFC 9110 - HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110)
-- キャッシュ・コントロールのHTTPヘッダ（`HTTPCacheControlHeaders.md`）
-- セキュリティ強化のHTTPヘッダ（`SecurityHTTPHeaders.md`）
-- CORS (Cross-Origin Resource Sharing)（`CORS.md`）
-- SameSite属性の件（`SameSiteAttribute.md`）
+- [キャッシュ・コントロールのHTTPヘッダ](HTTPCacheControlHeaders)
+- [セキュリティ強化のHTTPヘッダ](SecurityHTTPHeaders)
+- CORS (Cross-Origin Resource [Sharing)](CORS)
+- [SameSite属性の件](SameSiteAttribute)
 
 ---
 

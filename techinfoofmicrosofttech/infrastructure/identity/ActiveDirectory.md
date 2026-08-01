@@ -10,27 +10,27 @@
 
 ## 機能
 
-（Active Directory（機能一覧）: `ActiveDirectoryFeatures.md`）
+（[Active Directory（機能一覧）](ActiveDirectoryFeatures)）
 
 ### ドメイン サービス (AD DS)
 
 [ドメイン サービス (AD DS)](ADDS)
 
 - [Active Directory（概要）](ActiveDirectoryOverview)
-- Active Directory（用語）（`ActiveDirectoryTerms.md`）
-- Active Directory（参考情報）（`ActiveDirectoryReferences.md`）
+- [Active Directory（用語）](ActiveDirectoryTerms)
+- [Active Directory（参考情報）](ActiveDirectoryReferences)
 - , etc.
 
 ### その他
 
-- ライトウェイト ディレクトリ サービス (AD LDS)（`ADLDS.md`）
-- 証明書サービス (AD CS)（`ADCS.md`）
-- フェデレーション サービス (AD FS)（`ADFS.md`）
-- Rights Management Services (AD RMS)（`ADRMS.md`）
+- [ライトウェイト ディレクトリ サービス (AD LDS)](ADLDS)
+- [証明書サービス (AD CS)](ADCS)
+- [フェデレーション サービス (AD FS)](ADFS)
+- [Rights Management Services (AD RMS)](ADRMS)
 
 ## Microsoft Azure Active Directory
 
-（`AzureActiveDirectory.md`）
+[Microsoft Azure Active Directory](AzureActiveDirectory)
 
 > **補足（最新化）**: Azure Active Directory は 2023年に **Microsoft Entra ID** に改称された
 > （機能・ライセンス・API 自体は継続。`AzureAD` PowerShell モジュールと

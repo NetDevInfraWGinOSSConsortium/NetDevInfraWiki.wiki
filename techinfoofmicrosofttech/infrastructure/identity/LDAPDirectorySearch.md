@@ -109,7 +109,7 @@ LDAPを実装した、ディレクトリ サービス（LDAPサーバ）は、\
 #### Active Directory、NTディレクトリ サービス
 
 - Windows Server に搭載されているディレクトリ サービス（LDAPサーバ）。\
-  （ライトウェイト ディレクトリ サービス (AD LDS): `ADLDS.md`）
+  （[ライトウェイト ディレクトリ サービス (AD LDS)](ADLDS)）
 - Windows OSの機能の多くはActive Directoryを前提に設計されており、重要な機能である。
 - Active Directoryは、Exchange 5.5で使用されていたディレクトリ サービスが原型である。
 - データベース エンジンは、Microsoft Accessなどでも使われているJET（Joint Engine Technology）の拡張版であり、\

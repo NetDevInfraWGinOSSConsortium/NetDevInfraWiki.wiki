@@ -137,7 +137,7 @@ HTTPS サイトの体感速度に効く重要な仕組み。
   - RFC 6797 で規定されたセキュリティ機構
   - Web サーバーが Web ブラウザに対して、次回以降 HTTPS の使用を強制する（max-age の期間まで）。\
     この通知には `Strict-Transport-Security` ヘッダを使用する\
-    （セキュリティ強化のHTTPヘッダ: `SecurityHTTPHeaders.md`）。
+    （[セキュリティ強化のHTTPヘッダ](SecurityHTTPHeaders)）。
   - ただし、HSTS でも**初回**の HTTP アクセスに MITM の可能性がある。
 
 ※ 初回問題の解決策が **HSTS プリロード**（ブラウザにドメインを事前登録する仕組み）。

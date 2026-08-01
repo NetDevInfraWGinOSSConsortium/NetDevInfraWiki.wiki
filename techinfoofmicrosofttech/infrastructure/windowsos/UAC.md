@@ -60,7 +60,7 @@
 ### 内部リンク
 
 - 権限 - UAC（サービス・タスク系のいろいろ: `ServiceAndTaskTopics.md`）
-- 管理特権が必要になる処理（`OperationsRequiringAdminPrivileges.md`）
+- [管理特権が必要になる処理](OperationsRequiringAdminPrivileges)
 
 ### 管理者として実行
 

@@ -131,7 +131,7 @@ x86 / x64 アプリがエミュレーション（WOW64 / Prism）で動作する
 #### 特権
 
 - [UAC](UAC)の有効・無効
-- 管理特権が必要になる処理（`OperationsRequiringAdminPrivileges.md`）
+- [管理特権が必要になる処理](OperationsRequiringAdminPrivileges)
 
 #### DEP機能
 

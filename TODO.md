@@ -20,12 +20,13 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| ASP.NETで考慮すべきタイムアウト値 | `ASPNETTimeoutValues.md` |
 | サービス・タスク系のいろいろ | `ServiceAndTaskTopics.md` |
 | サービス・タスク系のアカウント問題 | `ServiceAndTaskAccountIssues.md` |
 | Office サーバー サイド オートメーション | `OfficeServerSideAutomation.md` |
-| 管理特権が必要になる処理 | `OperationsRequiringAdminPrivileges.md` |
 | 因果関係の分析例 | `CausalAnalysisExamples.md` |
+| WCFのタイムアウト | `WCFTimeout.md` |
+| SQL Server でのロック・タイムアウト | `SQLServerLockTimeout.md` |
+| DBMSのロック・分離戦略と同時実行制御 | `DBMSLockingAndConcurrency.md` |
 | Wiresharkの操作方法 | `WiresharkUsage.md` |
 | SQLプロファイラ（SQLトレース） | `SQLProfiler.md` |
 | SQL Server 問題の分析方法 | `SQLServerProblemAnalysis.md` |
@@ -57,13 +58,8 @@
 | REST | `REST.md` |
 | ASP.NET Web API | `ASPNETWebAPI.md` |
 | CRMの電子メールの管理 | `CRMEmailManagement.md` |
-| Cookie | `Cookie.md` |
-| キャッシュ・コントロールのHTTPヘッダ | `HTTPCacheControlHeaders.md` |
-| セキュリティ強化のHTTPヘッダ | `SecurityHTTPHeaders.md` |
-| クロス ドメイン接続 | `CrossDomainConnection.md` |
-| CORS (Cross-Origin Resource Sharing) | `CORS.md` |
-| SameSite属性の件 | `SameSiteAttribute.md` |
-| WebAPIの認証 | `WebAPIAuthentication.md` |
+| Intelligent Tracking Prevention (ITP) | `IntelligentTrackingPrevention.md` |
+| Content Security Policy (CSP) | `ContentSecurityPolicy.md` |
 | API Gateway | `APIGateway.md` |
 | Swagger (OpenAPI) | `SwaggerOpenAPI.md` |
 | gRPC | `gRPC.md` |
@@ -81,7 +77,6 @@
 | Azure IoT Hub | `AzureIoTHub.md` |
 | Azure Event Hubs | `AzureEventHubs.md` |
 | Azureのメッセージング・サービス | `AzureMessagingServices.md` |
-| TCP,UDPの状態の確認（netstatコマンド） | `NetstatCommand.md` |
 
 ### インフラストラクチャ
 
@@ -119,6 +114,12 @@
 | クラウド利用時の注意事項 | `CloudUsageConsiderations.md` |
 | SAML | `SAML.md` |
 | OpenID / OAuth / OpenID Connect | `OpenIDOAuth.md` |
+| RBAC (Role Based Access Control) | `RBAC.md` |
+| Azure AD B2C | `AzureADB2C.md` |
+| Azure AD B2B | `AzureADB2B.md` |
+| Azure AD Domain Services | `AzureADDomainServices.md` |
+| Azure AD 条件付きアクセス | `AzureADConditionalAccess.md` |
+| Web Account Manager (WAM) API | `WebAccountManagerAPI.md` |
 
 ### ミドルウェア（SQL Server）
 
@@ -398,10 +399,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| PKI（公開鍵暗号基盤） | `PKI.md` |
-| 証明書で発生する問題 | `CertificateProblems.md` |
-| 証明書信頼リスト (CTL) | `CTL.md` |
-| OpenSSL | `OpenSSL.md` |
 | BouncyCastle | `BouncyCastle.md` |
 | .NETの署名・暗号化アルゴリズム | `DotNetCryptoAlgorithms.md` |
 | Pairwise Pseudonymous Identifier (PPID) | `PPID.md` |
@@ -412,27 +409,17 @@
 | ASP.NET Identity | `ASPNETIdentity.md` |
 | LoA(Level of Assurance) | `LoA.md` |
 | トークン | `Token.md` |
-| Active Directory（機能一覧） | `ActiveDirectoryFeatures.md` |
-| Active Directory（用語） | `ActiveDirectoryTerms.md` |
-| Active Directory（参考情報） | `ActiveDirectoryReferences.md` |
-| Active Directory（計画） | `ActiveDirectoryPlanning.md` |
-| Active Directory（操作マスタ・FSMO） | `ActiveDirectoryFSMO.md` |
-| Active Directory（機能レベル） | `ActiveDirectoryFunctionalLevel.md` |
-| Active Directory（レプリケーション） | `ActiveDirectoryReplication.md` |
-| Active Directory（正常性の確認） | `ActiveDirectoryHealthCheck.md` |
-| Active Directory（グローバル カタログ） | `ActiveDirectoryGlobalCatalog.md` |
 | AD移行の注意点 | `ADMigrationNotes.md` |
-| DCの冗長化 | `DCRedundancy.md` |
-| ライトウェイト ディレクトリ サービス (AD LDS) | `ADLDS.md` |
-| 証明書サービス (AD CS) | `ADCS.md` |
-| Rights Management Services (AD RMS) | `ADRMS.md` |
-| Microsoft Azure Active Directory | `AzureActiveDirectory.md` |
 | FIM/MIM | `FIMMIM.md` |
 | プログラムの配付技術 | `SoftwareDeploymentTechnology.md` |
-| nslookupコマンド | `NslookupCommand.md` |
-| DNSLintコマンド | `DNSLintCommand.md` |
-| フェデレーション サービス (AD FS) | `ADFS.md` |
-| クレームベース認証 | `ClaimsBasedAuthentication.md` |
+| SAML、WS-Federation | `SAMLWSFED.md` |
+| WS-Federation | `WSFederation.md` |
+| JWT (JSON Web Token) | `JWT.md` |
+| SCIM | `SCIM.md` |
+| STS（ミドルウェア） | `STSMiddleware.md` |
+| PMI (Privilege Management Infrastructure) | `PMI.md` |
+| ローカルマシンの証明書ストアの更新処理 | `LocalMachineCertificateStore.md` |
+| IISのSSL設定 | `IISSSLSettings.md` |
 
 ### 仮想化・Hyper-V
 
@@ -503,6 +490,8 @@
 | 元ページ名 | 状況 |
 | --- | --- |
 | 新アーキテクチャ設計ガイド補足（アプリケーション・アーキテクチャ） | 3サイトのダンプいずれにも実体なし。移行済みの「初回が遅い！」からのリンクは外した。 |
+| nslookupコマンド | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。`DNSサーバ` からのリンクは注記に変更した。 |
+| DNSLintコマンド | 同上。`DNSサーバ` からのリンクは注記に変更した。 |
 
 ## opentouryo
 

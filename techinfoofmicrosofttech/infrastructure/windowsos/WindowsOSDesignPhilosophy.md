@@ -73,7 +73,7 @@ PCサーバが企業の基幹システムに食い込むようになってきま
 - [ドメイン サービス (AD DS)](ADDS)
   - [ケルベロス認証](KerberosAuthentication)
   - , etc.
-- ADFS（フェデレーション サービス (AD FS): `ADFS.md`）を使用したクレームベース認証（`ClaimsBasedAuthentication.md`）
+- ADFS（[フェデレーション サービス (AD FS)](ADFS)）[を使用したクレームベース認証](ClaimsBasedAuthentication)
 
 #### アカウント
 

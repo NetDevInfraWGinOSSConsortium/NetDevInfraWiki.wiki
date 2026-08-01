@@ -143,7 +143,7 @@ TCPプロトコルは「コネクション型通信」のプロトコルであ�
 
 #### TCP,UDPの状態の確認（netstatコマンド）
 
-（`NetstatCommand.md`）
+[netstatコマンド](NetstatCommand)
 
 #### クライアントとサーバー
 

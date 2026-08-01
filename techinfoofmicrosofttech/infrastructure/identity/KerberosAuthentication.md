@@ -147,7 +147,7 @@
 
 - FIM/MIM（`FIMMIM.md`）などの統合ID管理ソリューションの、プロビジョニング機能を使用して、\
   異なるドメインで同じアカウントを使用して認証可能（ただし、OSSにならない）。
-- クレームベース認証（`ClaimsBasedAuthentication.md`）を使用するという手段も有効（こちらはSSOになる）。
+- [クレームベース認証](ClaimsBasedAuthentication)を使用するという手段も有効（こちらはSSOになる）。
 
 > **補足（最新化）**: FIM は 2021年、MIM 2016 も延長サポートが 2029年1月までとされている。
 > 現在の統合 ID 管理は Microsoft Entra ID Governance が後継。

@@ -17,7 +17,7 @@
 - 「デジタル証明書」は、このような方式により成り立っているので、\
   その信頼性は「認証局」の信頼性に依存する。
 
-※ PKI（公開鍵暗号基盤）（`PKI.md`）
+※ [PKI（公開鍵暗号基盤）](PKI)
 
 ## 詳細
 
@@ -233,9 +233,9 @@ DSA は事実上使われない。
 
 ## 証明書生成の方法
 
-- OpenSSL（`OpenSSL.md`）
+- [OpenSSL](OpenSSL)
 - IIS の機能（`IIS.md`）… 証明書チェーンがない自己（署名）証明書を生成できる。
-- 証明書サービス (AD CS)（`ADCS.md`）… 証明書チェーンがある自己（署名）証明書を生成できる。
+- [証明書サービス (AD CS)](ADCS)… 証明書チェーンがある自己（署名）証明書を生成できる。
 - EXE（ツール）… Windows SDK 同梱
   - `Makecert.exe`（証明書作成ツール）
   - `Pvk2Pfx.exe`（`*.cer`、`*.spc`、`*.pvk` を `*.pfx` にまとめる）
@@ -312,11 +312,11 @@ DSA は事実上使われない。
 ### 内部リンク
 
 - [PKCS](PKCS)
-- PKI（公開鍵暗号基盤）（`PKI.md`）
-- 証明書で発生する問題（`CertificateProblems.md`）
-- 証明書信頼リスト (CTL)（`CTL.md`）
+- [PKI（公開鍵暗号基盤）](PKI)
+- [証明書で発生する問題](CertificateProblems)
+- 証明書信頼リスト [(CTL)](CTL)
 - [証明書失効リスト (CRL)](CertificateRevocationList)
-- 証明書サービス (AD CS)（`ADCS.md`）
+- [証明書サービス (AD CS)](ADCS)
 
 ### 外部リンク
 

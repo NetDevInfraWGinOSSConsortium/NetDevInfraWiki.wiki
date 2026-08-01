@@ -388,6 +388,65 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 ※ dotnetdevelopmentinfrastructure 側に同名ページ「認証基盤」があるため `MS_` プレフィックスを付与。\
 ※ フェーズ19・20 は 3 サイト間でのページ名衝突なし。
 
+### フェーズ22（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| Active Directory（機能一覧） | [`ActiveDirectoryFeatures.md`](ActiveDirectoryFeatures) | 2021-01-29 | － |
+| Active Directory（機能レベル） | [`ActiveDirectoryFunctionalLevel.md`](ActiveDirectoryFunctionalLevel) | 2017-09-20 | － |
+| Active Directory（正常性の確認） | [`ActiveDirectoryHealthCheck.md`](ActiveDirectoryHealthCheck) | 2017-02-27 | － |
+| Active Directory（グローバル カタログ） | [`ActiveDirectoryGlobalCatalog.md`](ActiveDirectoryGlobalCatalog) | 2018-02-15 | － |
+| DCの冗長化 | [`DCRedundancy.md`](DCRedundancy) | 2020-10-20 | － |
+| Active Directory（レプリケーション） | [`ActiveDirectoryReplication.md`](ActiveDirectoryReplication) | 2017-04-29 | `ActiveDirectoryReplication_1..8.png` |
+| Active Directory（用語） | [`ActiveDirectoryTerms.md`](ActiveDirectoryTerms) | 2021-01-29 | － |
+| Active Directory（操作マスタ・FSMO） | [`ActiveDirectoryFSMO.md`](ActiveDirectoryFSMO) | 2017-04-29 | － |
+| Active Directory（計画） | [`ActiveDirectoryPlanning.md`](ActiveDirectoryPlanning) | 2021-03-04 | － |
+| Active Directory（参考情報） | [`ActiveDirectoryReferences.md`](ActiveDirectoryReferences) | 2017-04-28 | － |
+
+### フェーズ23（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図・添付 |
+| --- | --- | --- | --- |
+| ライトウェイト ディレクトリ サービス (AD LDS) | [`ADLDS.md`](ADLDS) | 2017-04-05 | － |
+| Rights Management Services (AD RMS) | [`ADRMS.md`](ADRMS) | 2017-03-03 | － |
+| 証明書信頼リスト (CTL) | [`CTL.md`](CTL) | 2019-10-30 | － |
+| 証明書サービス (AD CS) | [`ADCS.md`](ADCS) | 2021-06-03 | － |
+| フェデレーション サービス (AD FS) | [`ADFS.md`](ADFS) | 2019-06-20 | － |
+| クレームベース認証 | [`ClaimsBasedAuthentication.md`](ClaimsBasedAuthentication) | 2020-02-25 | `ClaimsBasedAuthentication_1.png`<br>`ClaimsBasedAuthentication_OAuth_And_OIDC.xlsx` |
+| Microsoft Azure Active Directory | [`AzureActiveDirectory.md`](AzureActiveDirectory) | 2021-12-02 | － |
+| PKI（公開鍵暗号基盤） | [`PKI.md`](PKI) | 2019-10-30 | － |
+| 証明書で発生する問題 | [`CertificateProblems.md`](CertificateProblems) | 2017-03-27 | － |
+| OpenSSL | [`OpenSSL.md`](OpenSSL) | 2021-08-22 | － |
+
+※ 元ページ「Rights Management Services (AD RMS)」は本文が「工事中」であったため、\
+　 移行メモを添えたスタブとして作成した。
+
+### フェーズ24（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/webapi/`（`NetstatCommand` は `troubleshooting/network/`、\
+`OperationsRequiringAdminPrivileges`・`ASPNETTimeoutValues` は `troubleshooting/selfsupport/`）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| Cookie | [`Cookie.md`](Cookie) | 2021-10-03 |
+| キャッシュ・コントロールのHTTPヘッダ | [`HTTPCacheControlHeaders.md`](HTTPCacheControlHeaders) | 2021-04-01 |
+| セキュリティ強化のHTTPヘッダ | [`SecurityHTTPHeaders.md`](SecurityHTTPHeaders) | 2021-04-01 |
+| CORS (Cross-Origin Resource Sharing) | [`CORS.md`](CORS) | 2021-10-03 |
+| SameSite属性の件 | [`SameSiteAttribute.md`](SameSiteAttribute) | 2020-11-27 |
+| クロス ドメイン接続 | [`CrossDomainConnection.md`](CrossDomainConnection) | 2020-09-24 |
+| WebAPIの認証 | [`WebAPIAuthentication.md`](WebAPIAuthentication) | 2018-11-10 |
+| netstatコマンド | [`NetstatCommand.md`](NetstatCommand) | 2020-04-25 |
+| 管理特権が必要になる処理 | [`OperationsRequiringAdminPrivileges.md`](OperationsRequiringAdminPrivileges) | 2018-06-14 |
+| ASP.NETで考慮すべきタイムアウト値 | [`ASPNETTimeoutValues.md`](ASPNETTimeoutValues) | 2020-07-02 |
+
+※ フェーズ22〜24 も 3 サイト間でのページ名衝突なし（`MS_` プレフィックス不要）。\
+※ 元 Wiki の「nslookupコマンド」「DNSLintコマンド」は 3 サイトのダンプいずれにも実体が無い\
+　 リンク切れであったため、[`DNSServer.md`](DNSServer) 内の節に統合した（TODO.md に記録）。
+
 ## opentouryo
 
 （未着手）

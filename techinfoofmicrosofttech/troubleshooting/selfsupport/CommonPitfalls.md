@@ -11,10 +11,10 @@
 
 - [つながらない！](ConnectionFailure)
 - [初回が遅い！](SlowFirstRequest)
-- タイムアウト系のいろいろ（ASP.NETで考慮すべきタイムアウト値: `ASPNETTimeoutValues.md`）
+- タイムアウト系のいろいろ（[ASP.NETで考慮すべきタイムアウト値](ASPNETTimeoutValues)）
 - サービス・タスク系のいろいろ（`ServiceAndTaskTopics.md`）
   - Office サーバー サイド オートメーション（`OfficeServerSideAutomation.md`）
-- 管理特権が必要になる処理（`OperationsRequiringAdminPrivileges.md`）
+- [管理特権が必要になる処理](OperationsRequiringAdminPrivileges)
 
 ---
 
