@@ -1,6 +1,6 @@
 # 負荷テストのポイント
 
-- [TOP](MS_FrontPage) > [テスト](Testing)
+- [TOP](MS_FrontPage) > [テスト](MS_Testing)
   - 負荷テストのポイント
   - [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
 
@@ -18,7 +18,7 @@
 ![負荷テストの概要図](MS_LoadTestingPoints_1.png)
 
 この場合、単純なリクエスト－レスポンス間の時間測定だけするのではなく、\
-各サーバーや機器のパフォーマンス [カウンタ](PerformanceCounters)などのパフォーマンス情報を収集し、\
+各サーバーや機器のパフォーマンス [カウンタ](MS_PerformanceCounters)などのパフォーマンス情報を収集し、\
 ボトルネックが無いか？などを調査する必要がある。
 
 ### 負荷テストのスクリプト作成
@@ -35,7 +35,7 @@ post、url、htmlなどに含まれる値。
 
 - ヘッダ部
   - Cookie
-    - Session Cookie（ASP.NET Session: `ASPNETSession.md`）
+    - Session Cookie（ASP.NET Session: `MS_ASPNETSession.md`）
     - Cookie認証チケット（[認証基盤](MS_AuthenticationInfrastructure)）
   - QueryStringコレクション
 - ボディ部
@@ -123,7 +123,7 @@ post、url、htmlなどに含まれる値。
 - エラーが発生した際は、見極めが必要になる場合がある。
   - アプリケーション・エラーか？
   - それ以外のアプリケーション上の問題か？
-- デバッグ機能が無い場合は、再生したスクリプトを、FiddlerなどのHTTPデバッグ・プロキシで[キャプチャ](PacketCapture)して、\
+- デバッグ機能が無い場合は、再生したスクリプトを、FiddlerなどのHTTPデバッグ・プロキシで[キャプチャ](MS_PacketCapture)して、\
   どこに問題があるかを確認・分析する必要がある。コレを行うには、アプリケーションの内部実装位を理解している必要がある。
 
 ### 仮想ユーザ毎のスクリプト実行機能
@@ -203,7 +203,7 @@ post、url、htmlなどに含まれる値。
 ### レポーティング機能
 
 - 経過時間と、仮想ユーザ数/平均レスポンスタイム/スループットのグラフ
-- パフォーマンス [カウンタ](PerformanceCounters)などのパフォーマンス情報を収集
+- パフォーマンス [カウンタ](MS_PerformanceCounters)などのパフォーマンス情報を収集
 
 ## アーキテクチャと負荷テスト
 
@@ -235,10 +235,10 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 
 #### バイナリ電文
 
-- バイナリ電文を再送するだけのテストであれば、[Apache JMeter](ApacheJMeter)などの負荷テストツールが使える。
+- バイナリ電文を再送するだけのテストであれば、[Apache JMeter](MS_ApacheJMeter)などの負荷テストツールが使える。
 - 「可変値の追跡」が必要であれば、シミュレータやスクリプトを作成してサーバー側の負荷テストを実行する。
   - バイナリ電文はC構造体や.NETオブジェクトのバイナリ表現になっている事が多い。\
-    （e.g. HTTP＋バイナリ、WCF（`WCF.md`）-TCP/IPなど独自プロトコル＋バイナリ）
+    （e.g. HTTP＋バイナリ、WCF（`MS_WCF.md`）-TCP/IPなど独自プロトコル＋バイナリ）
   - このため、バイナリ電文を使用するリッチクライアント・アプリケーションの負荷テストは、負荷テストツールでは実行が困難である。
     - 電文再送で負荷がかけられるような単純なサーバー機能でない限り、バイナリ電文は型情報が無いと上手く処理できない。
     - 殆どのビジネス・アプリケーションでは、その仕組み上、単純なバイナリの電文再送では負荷をシミュレートできない事が多い。
@@ -260,7 +260,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 負荷テスト・ツールを使用できる。\
 ただし、ワークロードの記録ができない。
 
-→ 参考：[Apache JMeter](ApacheJMeter) > 実施 > 2層C/Sの場合
+→ 参考：[Apache JMeter](MS_ApacheJMeter) > 実施 > 2層C/Sの場合
 
 #### シミュレータやスクリプト
 
@@ -282,7 +282,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 
 #### ASP.NET Web Forms
 
-（`ASPNETWebForms.md`）
+（`MS_ASPNETWebForms.md`）
 
 以下がポイントのもよう。
 
@@ -297,17 +297,17 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
   > Response・PostBack間で保存 → 復元される値が、\
   > 動的に変更になるような場合は、可変値を追跡する必要がある。
 - CSRF(XSRF)対策用のTokenの引継を設定
-  - CSRF(XSRF)対策の実装方針（`CSRFCountermeasures.md`）
+  - CSRF(XSRF)対策の実装方針（`MS_CSRFCountermeasures.md`）
 - 参考
   - [ASP.NET アプリケーションの過負荷試験を JMeter で行う。 - dunno logs](https://d.hatena.ne.jp/dany1468/20101209/1291906047)
   - [JMeter で ASP.NET の負荷試験検証した - minato128 blog](https://minato128.hateblo.jp/entry/2013/05/24/212016)
 
 #### ASP.NET MVC
 
-（`ASPNETMVC.md`）
+（`MS_ASPNETMVC.md`）
 
 - CSRF(XSRF)対策用のTokenの引継を設定
-  - CSRF(XSRF)対策の実装方針（`CSRFCountermeasures.md`）
+  - CSRF(XSRF)対策の実装方針（`MS_CSRFCountermeasures.md`）
 
 ### リッチクライアント
 
@@ -344,7 +344,7 @@ TcpTimedWaitDelayレジストリ・パラメタを短くする。
 
 ### 負荷分散時の考慮点
 
-NLB（`NLB.md`）
+NLB（`MS_NLB.md`）
 
 #### パーシステンスの考慮
 
@@ -355,7 +355,7 @@ NLB（`NLB.md`）
 
 ### 要約
 
-#### [Apache JMeter](ApacheJMeter)
+#### [Apache JMeter](MS_ApacheJMeter)
 
 - OSSなので
   - 無償である。
@@ -427,8 +427,8 @@ NLB（`NLB.md`）
 
 ## 参考
 
-- [Apache JMeter](ApacheJMeter)
-- [Azure上でのテスト](TestingOnAzure)
+- [Apache JMeter](MS_ApacheJMeter)
+- [Azure上でのテスト](MS_TestingOnAzure)
 - [負荷テストのポイント - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?%E8%B2%A0%E8%8D%B7%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
 
 ---

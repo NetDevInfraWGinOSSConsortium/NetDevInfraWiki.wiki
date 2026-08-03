@@ -1,12 +1,12 @@
 # 認証基盤
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [アカウント](Account)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [アカウント](MS_Account)
   - 認証基盤
-  - [ケルベロス認証](KerberosAuthentication)
-  - [証明書](Certificate)
+  - [ケルベロス認証](MS_KerberosAuthentication)
+  - [証明書](MS_Certificate)
 
 ※ 開発基盤部会 Wiki 側にも「認証基盤」ページがあるため、ファイル名は MS_AuthenticationInfrastructure.md とした。\
-※ 元 Wiki の「戻る」は セキュリティ（`Security.md`）。
+※ 元 Wiki の「戻る」は セキュリティ（`MS_Security.md`）。
 
 ## 概要
 
@@ -26,7 +26,7 @@
 | 基本認証 | ユーザー名とパスワードのダイアログを表示。アカウント情報は**暗号化されない Base64 文字列**でサーバに送られる |
 | ダイジェスト認証 | ハッシングを使用し、解読不能な方法でユーザー情報を送信する。[チャレンジ & レスポンス認証](#windows認証)と異なり、サーバ側に平文は不要 |
 
-> **補足（最新化）**: 基本認証は必ず[SSL/TLS](SSLTLS)と併用する（単体では平文同然）。
+> **補足（最新化）**: 基本認証は必ず[SSL/TLS](MS_SSLTLS)と併用する（単体では平文同然）。
 > ダイジェスト認証は MD5 ベースで現在は非推奨。
 > 現行の Web では **Bearer トークン（OAuth 2.0 / OIDC）** が標準。
 
@@ -39,11 +39,11 @@
 
 | 方式 | 内容 |
 | --- | --- |
-| NTLM認証 | チャレンジ & レスポンス認証方式を利用する。[ミラーアカウント](MirrorAccount)でも、[Active Directory](ActiveDirectory)でも可能 |
-| [ケルベロス認証](KerberosAuthentication) | 「Active Directory」が必要、インターネットに拡大できない |
+| NTLM認証 | チャレンジ & レスポンス認証方式を利用する。[ミラーアカウント](MS_MirrorAccount)でも、[Active Directory](MS_ActiveDirectory)でも可能 |
+| [ケルベロス認証](MS_KerberosAuthentication) | 「Active Directory」が必要、インターネットに拡大できない |
 
 いずれも（偽装をおこなえば）認証されたアカウントで実行される\
-（[ベース クライアント セキュリティ モデル](BaseClientSecurityModel)）。
+（[ベース クライアント セキュリティ モデル](MS_BaseClientSecurityModel)）。
 
 ※ **NTLM は段階的に廃止の方向**。Windows 11 24H2 以降で NTLMv1 は削除され、\
 NTLMv2 も監査・ブロックのポリシーが整備されている。新規は Kerberos を前提にする。
@@ -59,13 +59,13 @@ Cookie 認証チケットを発行するタイプ
 
 ### クレームベース認証型
 
-[クレームベース認証](ClaimsBasedAuthentication)
+[クレームベース認証](MS_ClaimsBasedAuthentication)
 
 - 認証連携（ID フェデレーション）を使用して認証。
 - クロスドメインの SSO を実現できる。
-  - SAML / WS-FED（`SAML.md`）
-  - OpenID / OAuth / OpenID Connect（`OpenIDOAuth.md`）
-  - Pairwise Pseudonymous Identifier (PPID)（`PPID.md`）
+  - SAML / WS-FED（`MS_SAML.md`）
+  - OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）
+  - Pairwise Pseudonymous Identifier (PPID)（`MS_PPID.md`）
 - Web 標準ではあるものの、プロダクト毎に方言が在る。\
   汎用的に実装するにはプロトコル知識とプロダクト仕様を知る必要がある。\
   このため、IdP/STS 毎（や言語毎）にライブラリは別になっているケースが多い。
@@ -102,9 +102,9 @@ Cookie 認証チケットを発行するタイプ
 
 ### その他
 
-- ワンタイム・パスワード（`OneTimePassword.md`）
-- 生体認証（`BiometricAuthentication.md`）
-- FIDO 認証（`FIDO.md`）\
+- [ワンタイム・パスワード](MS_OneTimePassword)
+- [生体認証](MS_BiometricAuthentication)
+- FIDO 認証（`MS_FIDO.md`）\
   FIDO は「Fast IDentity Online（素早いオンライン認証）」の略。\
   知識情報・所持情報・生体情報などを組み合わせて利用できる。
   - FIDO1、FIDO2、FIDO 認証器
@@ -126,12 +126,12 @@ HTTP の認証なので Web サーバでサポートされる。
 ### Windows認証
 
 Windows 環境であれば。NTLM 認証をサポートするクライアントも多い。\
-Samba で Linux 環境の[ケルベロス認証](KerberosAuthentication)も可能。
+Samba で Linux 環境の[ケルベロス認証](MS_KerberosAuthentication)も可能。
 
 | 方式 | 特徴 |
 | --- | --- |
-| NTLM認証 | [ミラーアカウント](MirrorAccount)でも AD でも可能。デスクトップへのログインと連動した SSO 認証が可能。**ベースクライアント認証でのダブルホップが不可能**。AD が無いので、別途 DB などを用意して追加の承認機能を実装できる |
-| [ケルベロス認証](KerberosAuthentication) | AD が存在する場合。SSO 認証が可能。**ダブルホップが可能**（[委任](Delegation)）。AD が有るので、各アプリに [LDAP](LDAPDirectorySearch) を使用した追加の承認機能を実装できる |
+| NTLM認証 | [ミラーアカウント](MS_MirrorAccount)でも AD でも可能。デスクトップへのログインと連動した SSO 認証が可能。**ベースクライアント認証でのダブルホップが不可能**。AD が無いので、別途 DB などを用意して追加の承認機能を実装できる |
+| [ケルベロス認証](MS_KerberosAuthentication) | AD が存在する場合。SSO 認証が可能。**ダブルホップが可能**（[委任](MS_Delegation)）。AD が有るので、各アプリに [LDAP](MS_LDAPDirectorySearch) を使用した追加の承認機能を実装できる |
 
 ### Cookie認証チケット型
 
@@ -143,10 +143,10 @@ Samba で Linux 環境の[ケルベロス認証](KerberosAuthentication)も可�
   ディレクトリ・サービスと連携している場合、各アプリケーションに追加の承認機能を実装できる。
 - ライブラリ型\
   各アプリケーション（や、使用しているフレームワーク）に認証処理を実装する場合、こちらの方式になる。\
-  ASP.NET（`ASPNET.md`）では、以下の様なライブラリ型を使用できる。
-  - Forms認証（`ASPNETFormsAuthentication.md`）
+  ASP.NET（`MS_ASPNET.md`）では、以下の様なライブラリ型を使用できる。
+  - Forms認証（`MS_ASPNETFormsAuthentication.md`）
   - ASP.NET MembershipProvider
-  - ASP.NET Identity（`ASPNETIdentity.md`）、ASP.NET Core Identity\
+  - ASP.NET Identity（`MS_ASPNETIdentity.md`）、ASP.NET Core Identity\
     Forms 認証ではなく、OWIN の認証用ミドルウェアを使用している。
 
 ### クレームベース認証
@@ -193,17 +193,17 @@ ID を格納するユーザストアで、ID を提供するため Identity Prov
 
 ID を格納するユーザストア間のマッピングと同期を行う。
 
-- FIM/MIM（`FIMMIM.md`）
+- FIM/MIM（`MS_FIMMIM.md`）
 - Azure AD Connect（現 Microsoft Entra Connect）
 
 ## 参考
 
-- チャレンジ & レスポンス認証（[暗号化アルゴリズム](EncryptionAlgorithms)）
-- LoA (Level of Assurance)（`LoA.md`）
-- トークン（`Token.md`）… JWT、SAML
+- チャレンジ & レスポンス認証（[暗号化アルゴリズム](MS_EncryptionAlgorithms)）
+- [LoA(Level of Assurance)](MS_LoA)
+- トークン（`MS_Token.md`）… JWT、SAML
 - 様々な認証
-  - [WebAPIの認証](WebAPIAuthentication)
-  - SQL Server の認証（`SQLServerAuthentication.md`）
+  - [WebAPIの認証](MS_WebAPIAuthentication)
+  - SQL Server の認証（`MS_SQLServerAuthentication.md`）
 
 ---
 

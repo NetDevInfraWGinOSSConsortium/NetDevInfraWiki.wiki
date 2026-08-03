@@ -1,9 +1,9 @@
 # メール
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [通信技術](CommunicationTechnologies)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [通信技術](MS_CommunicationTechnologies)
   - メール
-  - [VPN](VPN)
-  - [ネットワーク機器一覧](NetworkDeviceList)
+  - [VPN](MS_VPN)
+  - [ネットワーク機器一覧](MS_NetworkDeviceList)
 
 ※ Open棟梁側にも「メール」ページがあるため、ファイル名は MS_Mail.md とした。
 
@@ -93,7 +93,7 @@
   - [サブミッションポート番号 : 587](#smtp-auth)（利用者からの送信の受付に使用）
 - メール送信用プロトコル
   - 転送先のサーバを特定するために、DNS の MXレコードが使われる。
-  - [IPv6](IPv4v6)、[SPF](#spfsender-policy-framework)、[DKIM](#dkimdomainkeys-identified-mail)に対応。
+  - [IPv6](MS_IPv4v6)、[SPF](#spfsender-policy-framework)、[DKIM](#dkimdomainkeys-identified-mail)に対応。
 - [また、セキュリティが強化された、](#over-ssl)
   - SMTP over SSL : ポート465
   - SMTP over SSH
@@ -184,7 +184,7 @@
 
 #### SPF（Sender Policy Framework）
 
-- 送信元の[SMTP](#smtp)サーバの正当性をDNSのレコード（[DNSサーバ](DNSServer)）を使用して検証する。
+- 送信元の[SMTP](#smtp)サーバの正当性をDNSのレコード（[DNSサーバ](MS_DNSServer)）を使用して検証する。
 - [SMTP](#smtp)サーバへの設定も必要になる（ソフトウェアの設定で有効化）。
 - エンベロープFromのドメインのTXTレコードにIPアドレスの記載がある。
 
@@ -202,7 +202,7 @@
 DomainKeysとDKIMがある。
 
 - DomainKeys
-  - [DNSサーバ](DNSServer)上にドメインに対応する公開鍵を公開する。
+  - [DNSサーバ](MS_DNSServer)上にドメインに対応する公開鍵を公開する。
   - 送信元の[SMTP](#smtp)サーバが秘密鍵でヘッダを署名する。
   - 送信先の[SMTP](#smtp)サーバがドメインの公開鍵を取得し、署名検証して送信元の[SMTP](#smtp)サーバを認証する。
 - DKIM
@@ -218,7 +218,7 @@ DomainKeysとDKIMがある。
 #### DMARC（Domain-based Message Authentication, Reporting, and Conformance）
 
 - [SPF](#spfsender-policy-framework) + [DKIM](#dkimdomainkeys-identified-mail)
-- ＋ ポリシをDNSのレコード（[DNSサーバ](DNSServer)）を使用して表明する。
+- ＋ ポリシをDNSのレコード（[DNSサーバ](MS_DNSServer)）を使用して表明する。
 
 > **補足（最新化）**: DMARC は SPF / DKIM の結果に加えて
 > **ヘッダ From ドメインとの一致（alignment）** を要求する点が要。
@@ -277,10 +277,10 @@ DomainKeysとDKIMがある。
   - 証明書の公開鍵暗号基盤を使用する。
 - 特徴
   - MIMEを拡張したもので、添付ファイルなども暗号化が可能。
-  - 仕組 : 暗号化や署名には、PKCS [#7](PKCS)を拡張したCMSを用いる。
+  - 仕組 : 暗号化や署名には、PKCS [#7](MS_PKCS)を拡張したCMSを用いる。
   - バージョン
     - v2 : RSAを使用して鍵交換、暗号化自体には、3DESやRC2などを使用する。
-    - v3 : [PKCS](PKCS)に従うためCA（認証局）が署名された公開鍵を発行することで、正当性を保証する。
+    - v3 : [PKCS](MS_PKCS)に従うためCA（認証局）が署名された公開鍵を発行することで、正当性を保証する。
 
 #### PGP
 
@@ -417,7 +417,7 @@ client.Send(message);
 - メール受信処理は複雑なため、メール受信処理をシステム内に組み込まないようにするか、\
   若しくは、専用の製品を使用して処理を実装する。
 - ただし、Dynamicsなどの最近のパッケージでは、\
-  メール受信処理（メールボックスの監視サービスなど）（`CRMEmailManagement.md`）も実装している。さすがという感じ。
+  メール受信処理（メールボックスの監視サービスなど）（`MS_CRMEmailManagement.md`）も実装している。さすがという感じ。
 - [MailKit](#mailkit) は POP3 / IMAP4 クライアントを実装するので受信処理も実装可能。
 
 ## その他

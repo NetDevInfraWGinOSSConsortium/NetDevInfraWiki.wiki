@@ -1,7 +1,7 @@
 # Linux
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
-  - [Windows](Windows)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure)
+  - [Windows](MS_Windows)
   - Linux
 
 ## 概要
@@ -16,15 +16,15 @@ Linux 関連のまとめ。
 
 [Linuxを触ってみる。 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B%E3%80%82) を参照。
 
-#### [Windows上で動くLinux](LinuxOnWindows)
+#### [Windows上で動くLinux](MS_LinuxOnWindows)
 
-#### [組み込み系のLinux](EmbeddedLinux)
+#### [組み込み系のLinux](MS_EmbeddedLinux)
 
 ### その他
 
 #### Terminal（SSH）
 
-SSH（`SSH.md`）
+SSH（`MS_SSH.md`）
 
 ## 参考
 

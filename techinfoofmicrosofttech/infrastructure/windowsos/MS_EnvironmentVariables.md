@@ -1,6 +1,6 @@
 # 環境変数の設定方法
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [Windows](MS_Windows) > [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)
   - 環境変数の設定方法
   - [プロキシの設定方法](MS_ProxySettings)
 
@@ -8,10 +8,10 @@
 
 以下の方法がある
 
-- レジストリを使用する方法（[レジストリの設定方法](RegistrySettings)）
+- レジストリを使用する方法（[レジストリの設定方法](MS_RegistrySettings)）
 - Win32APIを使用する方法
 - WMIを使用する方法
-- Microsoft Windows Installer（`WindowsInstaller.md`）を使用する方法
+- Microsoft Windows Installer（`MS_WindowsInstaller.md`）を使用する方法
 
 ## 詳細
 
@@ -42,7 +42,7 @@ PowerShell の `[Environment]::SetEnvironmentVariable()` を使うのが安全�
 #### 例
 
 - [プロキシの設定方法](MS_ProxySettings)
-- .NET for Apache Sparkチュートリアル（`DotNetForApacheSparkTutorial.md`）
+- .NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`）
 - [AWS CLI - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?AWS%20CLI)
 
 ### REG_SZ、REG_EXPAND_SZ

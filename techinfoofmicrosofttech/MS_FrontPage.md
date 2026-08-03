@@ -2,34 +2,34 @@
 
 - [TOP](HOME)
 
-### [設計のポイント](DesignPoints)
+### [設計のポイント](MS_DesignPoints)
 
-### [トラブルシュート](Troubleshooting)
+### [トラブルシュート](MS_Troubleshooting)
 
-### [インフラストラクチャ](Infrastructure)
+### [インフラストラクチャ](MS_Infrastructure)
 
-### [プログラミング](Programming)
+### [プログラミング](MS_Programming)
 
-### （ソフトウェアの）[テスト](Testing)
+### （ソフトウェアの）[テスト](MS_Testing)
 
-### [ドキュメンテーション](Documentation)
+### [ドキュメンテーション](MS_Documentation)
 
-### [移行・マイグレーション](Migration)
+### [移行・マイグレーション](MS_Migration)
 
-### [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
+### [事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)
 
-- [事務作業系](ClericalWork)
-- [Microsoft Office](MicrosoftOffice)
-- [Copilot](Copilot)
-- リモワ・動画関連（[事務とかOfficeとかのトピック](OfficeAndClericalTopics) 内）
+- [事務作業系](MS_ClericalWork)
+- [Microsoft Office](MS_MicrosoftOffice)
+- [Copilot](MS_Copilot)
+- リモワ・動画関連（[事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics) 内）
 
 ### その他
 
-- [ツール類（インデックス）](ToolsIndex)
-- [End User Computing (EUC)](EndUserComputing)
+- [ツール類（インデックス）](MS_ToolsIndex)
+- [End User Computing (EUC)](MS_EndUserComputing)
 - セルフ・サポート
-  - [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
-  - [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
-- [ビジネス・アプリケーション](BusinessApplications)
+  - [検索サイトで効率的に情報を得る方法](MS_EfficientWebSearch)
+  - [問合せ時、入力頂きたい情報](MS_SupportInquiryChecklist)
+- [ビジネス・アプリケーション](MS_BusinessApplications)
 
 ### [カテゴリ一覧](MS_CategoryList)

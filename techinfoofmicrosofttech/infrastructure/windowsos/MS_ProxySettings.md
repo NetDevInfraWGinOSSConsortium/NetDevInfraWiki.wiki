@@ -1,6 +1,6 @@
 # プロキシの設定方法
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure) > [Windows](Windows) > [Windows OSの基礎的トピック](WindowsOSBasicTopics)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [Windows](MS_Windows) > [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)
   - [環境変数の設定方法](MS_EnvironmentVariables)
   - プロキシの設定方法
 
@@ -30,7 +30,7 @@
 
 #### 資格情報マネージャー
 
-[GUIで設定された認証プロキシの認証情報は「資格情報マネージャー」](CredentialManager)に設定される。
+[GUIで設定された認証プロキシの認証情報は「資格情報マネージャー」](MS_CredentialManager)に設定される。
 
 ### Linux仕草
 

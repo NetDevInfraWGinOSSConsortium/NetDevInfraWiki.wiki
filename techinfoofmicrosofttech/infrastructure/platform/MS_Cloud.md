@@ -1,6 +1,6 @@
 # クラウド
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](Infrastructure)
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure)
   - クラウド
 
 ## 概要
@@ -11,7 +11,7 @@
 
 ### 構成
 
-簡単に言うと、各種[仮想化技術](VirtualizationArchitecture)に、\
+簡単に言うと、各種[仮想化技術](MS_VirtualizationArchitecture)に、\
 セルフサービス・ポータルを付けたサービスみたいな感じ。
 
 ### 提供形態
@@ -25,7 +25,7 @@
 
 - セルフ・サービス・ポータルによる、\
   アプリケーション実行環境となるコンテナ貸し。的な。
-- 初期の Azure（`Azure.md`）は [.NET](DotNetLanguages)の PaaS しかなかったりした。
+- 初期の Azure（`MS_Azure.md`）は [.NET](MS_DotNetLanguages)の PaaS しかなかったりした。
 - OSSのPaaSとして、[Open PaaS](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS)というジャンルがある。
 
 #### CaaS
@@ -36,7 +36,7 @@
 - プロダクト
   - [OpenShift](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS#l45b0b87)
   - [Kubernetes](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Kubernetes)
-  - Azure Container Instances (ACI)（`AzureContainerInstances.md`）
+  - Azure Container Instances (ACI)（`MS_AzureContainerInstances.md`）
   - Elastic Container Service (ECS)
 
 #### FaaS
@@ -55,7 +55,7 @@
   RDBMSやNoSQLなど、データベースのマネージドサービス
 - IDMaaS
   - [認証基盤](MS_AuthenticationInfrastructure)（IdP＋STS）のマネージドサービス
-  - [ディレクトリ サービス](DirectoryService)と、SAML（`SAML.md`）、OpenID / OAuth / OpenID Connect（`OpenIDOAuth.md`）。
+  - [ディレクトリ サービス](MS_DirectoryService)と、SAML（`MS_SAML.md`）、OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）。
 - [mBaaS](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?mBaaS)
   - 上記 IDMaaS ＋ Resource Server 的な。
   - モバイル・アプリケーションのバックエンドのマネージドサービス
@@ -72,23 +72,23 @@
 
 ### メガクラウドサービス
 
-（`MegaCloudServices.md`）
+（`MS_MegaCloudServices.md`）
 
-- Azure（メガクラウドサービス: `MegaCloudServices.md`）
-- AWS（メガクラウドサービス: `MegaCloudServices.md`）
-- GCP（メガクラウドサービス: `MegaCloudServices.md`）
+- Azure（メガクラウドサービス: `MS_MegaCloudServices.md`）
+- AWS（メガクラウドサービス: `MS_MegaCloudServices.md`）
+- GCP（メガクラウドサービス: `MS_MegaCloudServices.md`）
 
 ### クラウド系開発
 
-（`CloudDevelopment.md`）
+（`MS_CloudDevelopment.md`）
 
-- コンテナ技術（クラウド系開発: `CloudDevelopment.md`）
-- クラウド設計パターン（クラウド系開発: `CloudDevelopment.md`）
-- クラウド・インフラ自動化ツール（クラウド系開発: `CloudDevelopment.md`）
+- コンテナ技術（クラウド系開発: `MS_CloudDevelopment.md`）
+- クラウド設計パターン（クラウド系開発: `MS_CloudDevelopment.md`）
+- クラウド・インフラ自動化ツール（クラウド系開発: `MS_CloudDevelopment.md`）
 
 ### クラウド利用時の注意事項
 
-（`CloudUsageConsiderations.md`）
+（`MS_CloudUsageConsiderations.md`）
 
 ---
 
