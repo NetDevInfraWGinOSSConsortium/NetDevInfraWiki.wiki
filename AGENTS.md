@@ -23,7 +23,7 @@
 - ファイル名には、`\ / : * ? " < > |` を使用しない。また、先頭が `_` だと特殊なファイルと認識されるので、しない。
 - トップページは、其々のルート・フォルダ以下の `XX_FrontPage.md` とする（`XX_` は下記のプレフィックス）。
 
-- GitHub Wiki は同一名称のファイルを配置できないので必要なら以下のプレフィックスを付与。
+- GitHub Wiki は同一名称のファイルを配置できないので（、重複時でなくても基本的に、）、以下のプレフィックスを付与。
   - MS_   .\techinfoofmicrosofttech
   - OTR_  .\opentouryo
   - DNET_ .\dotnetdevelopmentinfrastructure

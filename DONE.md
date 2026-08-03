@@ -14,6 +14,24 @@
 - 同一ファイルが複数ページに添付されている場合は 1 つだけ配置し、他ページからはそれを参照する。
   GitHub Wiki はファイル名で解決するため、パスの相違は問題にならない。
 
+## サイト別プレフィックスについて（ルール改訂）
+
+AGENTS.md の改訂により、**名称の重複が無くてもサイト別プレフィックスを必ず付与する**
+ルールになった。
+
+| サイト | プレフィックス | 配置フォルダ |
+| --- | --- | --- |
+| techinfoofmicrosofttech | `MS_` | `techinfoofmicrosofttech/` |
+| opentouryo | `OTR_` | `opentouryo/` |
+| dotnetdevelopmentinfrastructure | `DNET_` | `dotnetdevinfra/` |
+
+- 本表以下の各フェーズの「移行先ファイル」は、この改訂を反映済み（全ページが `MS_` 付き）。
+- 添付ファイル（図・ZIP 等）も、命名の基準となる `*.md` 名に追随して `MS_` 付きに改名した。
+- 各フェーズに残る「※ …に同名ページが存在するため `MS_` プレフィックスを付与」という注記は、
+  **改訂前の、衝突時のみ付与していた時期の記録**である。実際に衝突していた事実の記録として残す。
+- ルート直下の `Home.md` / `DONE.md` / `TODO.md` はサイト コンテンツではないため、
+  プレフィックスを付けない。
+
 ## techinfoofmicrosofttech
 
 ダンプ: `_dump/techinfoofmicrosofttech_20260729`（全 1296 ページ）
@@ -23,30 +41,30 @@
 | 元ページ名 | 移行先 | 元の更新日 |
 | --- | --- | --- |
 | FrontPage | [`techinfoofmicrosofttech/MS_FrontPage.md`](MS_FrontPage) | 2024-05-28 |
-| 設計のポイント | [`techinfoofmicrosofttech/DesignPoints.md`](DesignPoints) | 2020-03-20 |
-| トラブルシュート | [`techinfoofmicrosofttech/Troubleshooting.md`](Troubleshooting) | 2020-04-13 |
-| インフラストラクチャ | [`techinfoofmicrosofttech/Infrastructure.md`](Infrastructure) | 2019-05-09 |
-| プログラミング | [`techinfoofmicrosofttech/Programming.md`](Programming) | 2020-03-14 |
-| テスト | [`techinfoofmicrosofttech/Testing.md`](Testing) | 2021-02-17 |
-| ドキュメンテーション | [`techinfoofmicrosofttech/Documentation.md`](Documentation) | 2022-02-17 |
-| 移行・マイグレーション | [`techinfoofmicrosofttech/Migration.md`](Migration) | 2026-07-05 |
-| 事務とかOfficeとかのトピック | [`techinfoofmicrosofttech/OfficeAndClericalTopics.md`](OfficeAndClericalTopics) | 2021-06-11 |
+| 設計のポイント | [`techinfoofmicrosofttech/MS_DesignPoints.md`](MS_DesignPoints) | 2020-03-20 |
+| トラブルシュート | [`techinfoofmicrosofttech/MS_Troubleshooting.md`](MS_Troubleshooting) | 2020-04-13 |
+| インフラストラクチャ | [`techinfoofmicrosofttech/MS_Infrastructure.md`](MS_Infrastructure) | 2019-05-09 |
+| プログラミング | [`techinfoofmicrosofttech/MS_Programming.md`](MS_Programming) | 2020-03-14 |
+| テスト | [`techinfoofmicrosofttech/MS_Testing.md`](MS_Testing) | 2021-02-17 |
+| ドキュメンテーション | [`techinfoofmicrosofttech/MS_Documentation.md`](MS_Documentation) | 2022-02-17 |
+| 移行・マイグレーション | [`techinfoofmicrosofttech/MS_Migration.md`](MS_Migration) | 2026-07-05 |
+| 事務とかOfficeとかのトピック | [`techinfoofmicrosofttech/MS_OfficeAndClericalTopics.md`](MS_OfficeAndClericalTopics) | 2021-06-11 |
 | カテゴリ一覧 | [`techinfoofmicrosofttech/MS_CategoryList.md`](MS_CategoryList) | 2020-11-27 |
 
 ### フェーズ2（10ページ）
 
 | 元ページ名 | 移行先 | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| アーキテクチャ設計 | [`techinfoofmicrosofttech/ArchitectureDesign.md`](ArchitectureDesign) | 2021-02-09 | － |
-| 高信頼性設計のポイント | [`techinfoofmicrosofttech/HighReliabilityDesignPoints.md`](HighReliabilityDesignPoints) | 2020-03-20 | `HighReliabilityDesignPoints_1..6.png` |
-| 性能問題のポイント | [`techinfoofmicrosofttech/PerformanceProblemPoints.md`](PerformanceProblemPoints) | 2026-03-29 | － |
-| あるある | [`techinfoofmicrosofttech/CommonPitfalls.md`](CommonPitfalls) | 2024-07-26 | － |
-| 障害発生時の分析 | [`techinfoofmicrosofttech/FailureAnalysis.md`](FailureAnalysis) | 2020-04-13 | － |
-| 初回が遅い！ | [`techinfoofmicrosofttech/SlowFirstRequest.md`](SlowFirstRequest) | 2025-06-26 | － ※添付 `pingWebApp.vbs` は本文にコード ブロックで取込 |
-| Windowsネットワークの基礎知識、設定・トラブルシュート | [`techinfoofmicrosofttech/WindowsNetworkTroubleshooting.md`](WindowsNetworkTroubleshooting) | 2019-10-27 | － |
-| ネットワークの基礎編 | [`techinfoofmicrosofttech/NetworkBasics.md`](NetworkBasics) | 2021-06-23 | `NetworkBasics_1..16.png` |
-| Windowsネットワーク編 | [`techinfoofmicrosofttech/WindowsNetworking.md`](WindowsNetworking) | 2017-05-04 | `WindowsNetworking_1..3.png` |
-| 監視・パケット解析編 | [`techinfoofmicrosofttech/NetworkMonitoringAndPacketAnalysis.md`](NetworkMonitoringAndPacketAnalysis) | 2020-10-12 | `NetworkMonitoringAndPacketAnalysis_1..9.png` |
+| アーキテクチャ設計 | [`techinfoofmicrosofttech/MS_ArchitectureDesign.md`](MS_ArchitectureDesign) | 2021-02-09 | － |
+| 高信頼性設計のポイント | [`techinfoofmicrosofttech/MS_HighReliabilityDesignPoints.md`](MS_HighReliabilityDesignPoints) | 2020-03-20 | `HighReliabilityDesignPoints_1..6.png` |
+| 性能問題のポイント | [`techinfoofmicrosofttech/MS_PerformanceProblemPoints.md`](MS_PerformanceProblemPoints) | 2026-03-29 | － |
+| あるある | [`techinfoofmicrosofttech/MS_CommonPitfalls.md`](MS_CommonPitfalls) | 2024-07-26 | － |
+| 障害発生時の分析 | [`techinfoofmicrosofttech/MS_FailureAnalysis.md`](MS_FailureAnalysis) | 2020-04-13 | － |
+| 初回が遅い！ | [`techinfoofmicrosofttech/MS_SlowFirstRequest.md`](MS_SlowFirstRequest) | 2025-06-26 | － ※添付 `pingWebApp.vbs` は本文にコード ブロックで取込 |
+| Windowsネットワークの基礎知識、設定・トラブルシュート | [`techinfoofmicrosofttech/MS_WindowsNetworkTroubleshooting.md`](MS_WindowsNetworkTroubleshooting) | 2019-10-27 | － |
+| ネットワークの基礎編 | [`techinfoofmicrosofttech/MS_NetworkBasics.md`](MS_NetworkBasics) | 2021-06-23 | `NetworkBasics_1..16.png` |
+| Windowsネットワーク編 | [`techinfoofmicrosofttech/MS_WindowsNetworking.md`](MS_WindowsNetworking) | 2017-05-04 | `WindowsNetworking_1..3.png` |
+| 監視・パケット解析編 | [`techinfoofmicrosofttech/MS_NetworkMonitoringAndPacketAnalysis.md`](MS_NetworkMonitoringAndPacketAnalysis) | 2020-10-12 | `NetworkMonitoringAndPacketAnalysis_1..9.png` |
 
 ※ フェーズ1・2 の一部は、その後の人手の階層化により
 `techinfoofmicrosofttech/designpoints/` `techinfoofmicrosofttech/troubleshooting/` へ移動済み。
@@ -56,16 +74,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先 | 元の更新日 |
 | --- | --- | --- |
-| Windows | [`techinfoofmicrosofttech/Windows.md`](Windows) | 2022-02-24 |
+| Windows | [`techinfoofmicrosofttech/MS_Windows.md`](MS_Windows) | 2022-02-24 |
 | Linux | [`techinfoofmicrosofttech/MS_Linux.md`](MS_Linux) ※1 | 2025-09-18 |
-| 通信技術 | [`techinfoofmicrosofttech/CommunicationTechnologies.md`](CommunicationTechnologies) | 2020-03-13 |
-| プロダクト | [`techinfoofmicrosofttech/Products.md`](Products) | 2024-12-17 |
+| 通信技術 | [`techinfoofmicrosofttech/MS_CommunicationTechnologies.md`](MS_CommunicationTechnologies) | 2020-03-13 |
+| プロダクト | [`techinfoofmicrosofttech/MS_Products.md`](MS_Products) | 2024-12-17 |
 | クラウド | [`techinfoofmicrosofttech/MS_Cloud.md`](MS_Cloud) ※1 | 2020-10-20 |
-| バックアップのいろいろ | [`techinfoofmicrosofttech/BackupVariations.md`](BackupVariations) | 2024-12-21 |
-| ウィルススキャン | [`techinfoofmicrosofttech/VirusScanning.md`](VirusScanning) | 2020-10-20 |
-| Visual Basic | [`techinfoofmicrosofttech/VisualBasic.md`](VisualBasic) | 2025-04-18 |
-| .NET開発 | [`techinfoofmicrosofttech/DotNetDevelopment.md`](DotNetDevelopment) | 2026-05-25 |
-| .NET言語 | [`techinfoofmicrosofttech/DotNetLanguages.md`](DotNetLanguages) | 2020-06-20 |
+| バックアップのいろいろ | [`techinfoofmicrosofttech/MS_BackupVariations.md`](MS_BackupVariations) | 2024-12-21 |
+| ウィルススキャン | [`techinfoofmicrosofttech/MS_VirusScanning.md`](MS_VirusScanning) | 2020-10-20 |
+| Visual Basic | [`techinfoofmicrosofttech/MS_VisualBasic.md`](MS_VisualBasic) | 2025-04-18 |
+| .NET開発 | [`techinfoofmicrosofttech/MS_DotNetDevelopment.md`](MS_DotNetDevelopment) | 2026-05-25 |
+| .NET言語 | [`techinfoofmicrosofttech/MS_DotNetLanguages.md`](MS_DotNetLanguages) | 2020-06-20 |
 
 ※1 `Linux` `クラウド` は dotnetdevelopmentinfrastructure に同名ページが存在するため、`MS_` プレフィックスを付与。
 
@@ -75,16 +93,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| 単体・結合テスト方式 | [`UnitAndIntegrationTestMethods.md`](UnitAndIntegrationTestMethods) | 2020-02-12 | － |
-| 使用APIの一覧、関数コールグラフ、単体テストのエビデンス | [`ApiListCallGraphAndTestEvidence.md`](ApiListCallGraphAndTestEvidence) | 2020-02-12 | － |
+| 単体・結合テスト方式 | [`MS_UnitAndIntegrationTestMethods.md`](MS_UnitAndIntegrationTestMethods) | 2020-02-12 | － |
+| 使用APIの一覧、関数コールグラフ、単体テストのエビデンス | [`MS_ApiListCallGraphAndTestEvidence.md`](MS_ApiListCallGraphAndTestEvidence) | 2020-02-12 | － |
 | 負荷テストのポイント | [`MS_LoadTestingPoints.md`](MS_LoadTestingPoints) ※2 | 2021-03-16 | `MS_LoadTestingPoints_1.png` |
 | 脆弱性対策のポイント | [`MS_VulnerabilityCountermeasurePoints.md`](MS_VulnerabilityCountermeasurePoints) ※2 | 2021-02-11 | － |
-| Azure上でのテスト | [`TestingOnAzure.md`](TestingOnAzure) | 2021-05-11 | － |
-| 異種環境への移行時のテスト・ポリシー | [`CrossPlatformMigrationTestPolicy.md`](CrossPlatformMigrationTestPolicy) | 2026-01-15 | － |
-| クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト | [`LibraryUpgradeConsumerTesting.md`](LibraryUpgradeConsumerTesting) | 2017-04-24 | － |
-| テスト自動化 | [`TestAutomation.md`](TestAutomation) | 2021-02-17 | － |
-| CI/CD | [`CICD.md`](CICD) | 2020-11-28 | － |
-| DevOps | [`DevOps.md`](DevOps) | 2021-11-25 | － |
+| Azure上でのテスト | [`MS_TestingOnAzure.md`](MS_TestingOnAzure) | 2021-05-11 | － |
+| 異種環境への移行時のテスト・ポリシー | [`MS_CrossPlatformMigrationTestPolicy.md`](MS_CrossPlatformMigrationTestPolicy) | 2026-01-15 | － |
+| クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト | [`MS_LibraryUpgradeConsumerTesting.md`](MS_LibraryUpgradeConsumerTesting) | 2017-04-24 | － |
+| テスト自動化 | [`MS_TestAutomation.md`](MS_TestAutomation) | 2021-02-17 | － |
+| CI/CD | [`MS_CICD.md`](MS_CICD) | 2020-11-28 | － |
+| DevOps | [`MS_DevOps.md`](MS_DevOps) | 2021-11-25 | － |
 
 ※2 `負荷テストのポイント` `脆弱性対策のポイント` は opentouryo に同名ページが存在するため、`MS_` プレフィックスを付与。
 
@@ -92,50 +110,50 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 |
 | --- | --- | --- |
-| テスティング・フレームワーク | [`testing/TestingFrameworks.md`](TestingFrameworks) | 2022-08-04 |
-| CI | [`testing/CI.md`](CI) | 2020-07-14 |
-| CD | [`testing/CD.md`](CD) | 2020-06-30 |
-| CI/CD パイプライン | [`testing/CICDPipeline.md`](CICDPipeline) | 2020-06-26 |
-| コンテナのチェーン | [`testing/ContainerChain.md`](ContainerChain) | 2026-05-21 |
-| UIオートメーション | [`testing/UIAutomation.md`](UIAutomation) | 2025-12-22 |
-| Apache Jmeter | [`testing/ApacheJMeter.md`](ApacheJMeter) | 2021-03-16 |
-| 電文を確認する方法（パケット・キャプチャ） | [`troubleshooting/PacketCapture.md`](PacketCapture) | 2018-01-10 |
-| 障害対応に使用するツールの一覧 | [`troubleshooting/TroubleshootingToolsList.md`](TroubleshootingToolsList) | 2023-12-13 |
-| ダンプ取得に使用するツールの一覧 | [`troubleshooting/DumpCollectionToolsList.md`](DumpCollectionToolsList) | 2019-11-05 |
+| テスティング・フレームワーク | [`testing/MS_TestingFrameworks.md`](MS_TestingFrameworks) | 2022-08-04 |
+| CI | [`testing/MS_CI.md`](MS_CI) | 2020-07-14 |
+| CD | [`testing/MS_CD.md`](MS_CD) | 2020-06-30 |
+| CI/CD パイプライン | [`testing/MS_CICDPipeline.md`](MS_CICDPipeline) | 2020-06-26 |
+| コンテナのチェーン | [`testing/MS_ContainerChain.md`](MS_ContainerChain) | 2026-05-21 |
+| UIオートメーション | [`testing/MS_UIAutomation.md`](MS_UIAutomation) | 2025-12-22 |
+| Apache Jmeter | [`testing/MS_ApacheJMeter.md`](MS_ApacheJMeter) | 2021-03-16 |
+| 電文を確認する方法（パケット・キャプチャ） | [`troubleshooting/MS_PacketCapture.md`](MS_PacketCapture) | 2018-01-10 |
+| 障害対応に使用するツールの一覧 | [`troubleshooting/MS_TroubleshootingToolsList.md`](MS_TroubleshootingToolsList) | 2023-12-13 |
+| ダンプ取得に使用するツールの一覧 | [`troubleshooting/MS_DumpCollectionToolsList.md`](MS_DumpCollectionToolsList) | 2019-11-05 |
 
 ### フェーズ6（10ページ）
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| 設計書作成と作業形骸化 | [`documentation/DesignDocumentsAndFormalism.md`](DesignDocumentsAndFormalism) | 2022-02-18 | － |
-| リエンジ用途でリバース・ツールを利用 | [`documentation/ReverseEngineeringToolsForReengineering.md`](ReverseEngineeringToolsForReengineering) | 2024-12-24 | － |
-| ドキュメンテーション・ツール | [`documentation/DocumentationTools.md`](DocumentationTools) | 2024-12-24 | `DocumentationTools_1.png` ※3 |
-| Doxygen | [`documentation/Doxygen.md`](Doxygen) | 2017-10-05 | `Doxygen_1.png` ※3 |
-| 移行・コンバージョン方式 | [`migration/MigrationAndConversionMethods.md`](MigrationAndConversionMethods) | 2026-01-15 | － |
-| 各種、技術毎の移行性 | [`migration/MigratabilityByTechnology.md`](MigratabilityByTechnology) | 2026-01-15 | － |
-| 移行見積もりの概要 | [`migration/MigrationEstimationOverview.md`](MigrationEstimationOverview) | 2026-01-16 | － |
-| つながらない！ | [`troubleshooting/ConnectionFailure.md`](ConnectionFailure) | 2025-06-09 | － |
-| 検索サイトで効率的に情報を得る方法 | [`troubleshooting/EfficientWebSearch.md`](EfficientWebSearch) | 2020-04-14 | － |
-| 問合せ時、入力頂きたい情報 | [`troubleshooting/SupportInquiryChecklist.md`](SupportInquiryChecklist) | 2020-12-16 | － |
+| 設計書作成と作業形骸化 | [`documentation/MS_DesignDocumentsAndFormalism.md`](MS_DesignDocumentsAndFormalism) | 2022-02-18 | － |
+| リエンジ用途でリバース・ツールを利用 | [`documentation/MS_ReverseEngineeringToolsForReengineering.md`](MS_ReverseEngineeringToolsForReengineering) | 2024-12-24 | － |
+| ドキュメンテーション・ツール | [`documentation/MS_DocumentationTools.md`](MS_DocumentationTools) | 2024-12-24 | `DocumentationTools_1.png` ※3 |
+| Doxygen | [`documentation/MS_Doxygen.md`](MS_Doxygen) | 2017-10-05 | `Doxygen_1.png` ※3 |
+| 移行・コンバージョン方式 | [`migration/MS_MigrationAndConversionMethods.md`](MS_MigrationAndConversionMethods) | 2026-01-15 | － |
+| 各種、技術毎の移行性 | [`migration/MS_MigratabilityByTechnology.md`](MS_MigratabilityByTechnology) | 2026-01-15 | － |
+| 移行見積もりの概要 | [`migration/MS_MigrationEstimationOverview.md`](MS_MigrationEstimationOverview) | 2026-01-16 | － |
+| つながらない！ | [`troubleshooting/MS_ConnectionFailure.md`](MS_ConnectionFailure) | 2025-06-09 | － |
+| 検索サイトで効率的に情報を得る方法 | [`troubleshooting/MS_EfficientWebSearch.md`](MS_EfficientWebSearch) | 2020-04-14 | － |
+| 問合せ時、入力頂きたい情報 | [`troubleshooting/MS_SupportInquiryChecklist.md`](MS_SupportInquiryChecklist) | 2020-12-16 | － |
 
 ※3 `Doxygen` と `ドキュメンテーション・ツール` には、図のほかに `doxygen.zip`（135,866 B、Doxyfile 雛形一式）が
 添付されていた。両ページの添付は sha256 一致の同一ファイルのため、`documentation/Doxygen_doxygen.zip` として
-1 つだけ配置し、[`DocumentationTools.md`](DocumentationTools) からも同じファイルを参照している。
+1 つだけ配置し、[`MS_DocumentationTools.md`](MS_DocumentationTools) からも同じファイルを参照している。
 
 ### フェーズ7（10ページ・図なし）
 
 | 元ページ名 | 移行先ファイル | 元の更新日 |
 | --- | --- | --- |
-| 事務作業系 | [`ClericalWork.md`](ClericalWork) | 2026-04-24 |
-| Microsoft Office | [`MicrosoftOffice.md`](MicrosoftOffice) | 2025-04-18 |
-| Excel、Excel VBA | [`ExcelAndExcelVBA.md`](ExcelAndExcelVBA) | 2025-04-18 |
-| Access、Access VBA | [`AccessAndAccessVBA.md`](AccessAndAccessVBA) | 2025-04-18 |
-| Copilot | [`Copilot.md`](Copilot) | 2025-07-10 |
-| ツール類（インデックス） | [`ToolsIndex.md`](ToolsIndex) | 2025-08-04 |
-| End User Computing (EUC) | [`EndUserComputing.md`](EndUserComputing) | 2020-05-04 |
-| ビジネス・アプリケーション | [`BusinessApplications.md`](BusinessApplications) | 2017-04-24 |
-| セルフ・サポートのすゝめ | [`troubleshooting/SelfSupportRecommendation.md`](SelfSupportRecommendation) | 2019-11-19 |
-| 最小セット開発のすゝめ | [`troubleshooting/MinimalSetDevelopment.md`](MinimalSetDevelopment) | 2020-12-16 |
+| 事務作業系 | [`MS_ClericalWork.md`](MS_ClericalWork) | 2026-04-24 |
+| Microsoft Office | [`MS_MicrosoftOffice.md`](MS_MicrosoftOffice) | 2025-04-18 |
+| Excel、Excel VBA | [`MS_ExcelAndExcelVBA.md`](MS_ExcelAndExcelVBA) | 2025-04-18 |
+| Access、Access VBA | [`MS_AccessAndAccessVBA.md`](MS_AccessAndAccessVBA) | 2025-04-18 |
+| Copilot | [`MS_Copilot.md`](MS_Copilot) | 2025-07-10 |
+| ツール類（インデックス） | [`MS_ToolsIndex.md`](MS_ToolsIndex) | 2025-08-04 |
+| End User Computing (EUC) | [`MS_EndUserComputing.md`](MS_EndUserComputing) | 2020-05-04 |
+| ビジネス・アプリケーション | [`MS_BusinessApplications.md`](MS_BusinessApplications) | 2017-04-24 |
+| セルフ・サポートのすゝめ | [`troubleshooting/MS_SelfSupportRecommendation.md`](MS_SelfSupportRecommendation) | 2019-11-19 |
+| 最小セット開発のすゝめ | [`troubleshooting/MS_MinimalSetDevelopment.md`](MS_MinimalSetDevelopment) | 2020-12-16 |
 
 ### フェーズ8（10ページ）
 
@@ -143,16 +161,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| Windows OSの設計思想 | [`WindowsOSDesignPhilosophy.md`](WindowsOSDesignPhilosophy) | 2022-02-24 | － |
-| Windows OSの基礎的トピック | [`WindowsOSBasicTopics.md`](WindowsOSBasicTopics) | 2024-12-16 | － |
-| Windows OSの機能と役割 | [`WindowsOSFeaturesAndRoles.md`](WindowsOSFeaturesAndRoles) | 2021-06-28 | － |
-| Windowsの系統とバージョン | [`WindowsLineageAndVersions.md`](WindowsLineageAndVersions) | 2022-02-24 | － |
-| 組み込み系のWindowsを調査 | [`EmbeddedWindows.md`](EmbeddedWindows) | 2021-06-28 | － |
-| 組み込み系のLinuxを調査 | [`EmbeddedLinux.md`](EmbeddedLinux) | 2020-08-31 | － |
-| Windows上で動くLinux | [`LinuxOnWindows.md`](LinuxOnWindows) | 2022-02-02 | － |
-| 仮想化アーキテクチャ | [`VirtualizationArchitecture.md`](VirtualizationArchitecture) | 2021-10-07 | － |
-| バックアップの基礎知識 | [`BackupBasics.md`](BackupBasics) | 2020-01-26 | `BackupBasics_1..8.png` |
-| Volume Shadow Copy Service (VSS) | [`VolumeShadowCopyService.md`](VolumeShadowCopyService) | 2018-02-03 | － |
+| Windows OSの設計思想 | [`MS_WindowsOSDesignPhilosophy.md`](MS_WindowsOSDesignPhilosophy) | 2022-02-24 | － |
+| Windows OSの基礎的トピック | [`MS_WindowsOSBasicTopics.md`](MS_WindowsOSBasicTopics) | 2024-12-16 | － |
+| Windows OSの機能と役割 | [`MS_WindowsOSFeaturesAndRoles.md`](MS_WindowsOSFeaturesAndRoles) | 2021-06-28 | － |
+| Windowsの系統とバージョン | [`MS_WindowsLineageAndVersions.md`](MS_WindowsLineageAndVersions) | 2022-02-24 | － |
+| 組み込み系のWindowsを調査 | [`MS_EmbeddedWindows.md`](MS_EmbeddedWindows) | 2021-06-28 | － |
+| 組み込み系のLinuxを調査 | [`MS_EmbeddedLinux.md`](MS_EmbeddedLinux) | 2020-08-31 | － |
+| Windows上で動くLinux | [`MS_LinuxOnWindows.md`](MS_LinuxOnWindows) | 2022-02-02 | － |
+| 仮想化アーキテクチャ | [`MS_VirtualizationArchitecture.md`](MS_VirtualizationArchitecture) | 2021-10-07 | － |
+| バックアップの基礎知識 | [`MS_BackupBasics.md`](MS_BackupBasics) | 2020-01-26 | `BackupBasics_1..8.png` |
+| Volume Shadow Copy Service (VSS) | [`MS_VolumeShadowCopyService.md`](MS_VolumeShadowCopyService) | 2018-02-03 | － |
 
 ### フェーズ9（10ページ）
 
@@ -160,16 +178,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| OSI参照モデル | [`OSIReferenceModel.md`](OSIReferenceModel) | 2021-06-23 | `OSIReferenceModel_1.png` |
-| ネットワーク機器一覧 | [`NetworkDeviceList.md`](NetworkDeviceList) | 2021-06-23 | － |
-| ネットワーク略語一覧 | [`NetworkAbbreviationList.md`](NetworkAbbreviationList) | 2021-06-23 | － |
-| NICの設定について | [`NICSettings.md`](NICSettings) | 2021-03-15 | `NICSettings_1..2.png` |
-| ネットワークの冗長化 | [`NetworkRedundancy.md`](NetworkRedundancy) | 2021-06-23 | － |
-| NICチーミング | [`NICTeaming.md`](NICTeaming) | 2021-06-23 | － |
-| スイッチの冗長化 | [`SwitchRedundancy.md`](SwitchRedundancy) | 2021-06-23 | `SwitchRedundancy_1..4.png` |
-| ルーティング プロトコル | [`RoutingProtocols.md`](RoutingProtocols) | 2021-06-23 | `RoutingProtocols_1.png` |
-| IPsec | [`IPsec.md`](IPsec) | 2021-06-23 | － |
-| SSTP | [`SSTP.md`](SSTP) | 2021-06-23 | － |
+| OSI参照モデル | [`MS_OSIReferenceModel.md`](MS_OSIReferenceModel) | 2021-06-23 | `OSIReferenceModel_1.png` |
+| ネットワーク機器一覧 | [`MS_NetworkDeviceList.md`](MS_NetworkDeviceList) | 2021-06-23 | － |
+| ネットワーク略語一覧 | [`MS_NetworkAbbreviationList.md`](MS_NetworkAbbreviationList) | 2021-06-23 | － |
+| NICの設定について | [`MS_NICSettings.md`](MS_NICSettings) | 2021-03-15 | `NICSettings_1..2.png` |
+| ネットワークの冗長化 | [`MS_NetworkRedundancy.md`](MS_NetworkRedundancy) | 2021-06-23 | － |
+| NICチーミング | [`MS_NICTeaming.md`](MS_NICTeaming) | 2021-06-23 | － |
+| スイッチの冗長化 | [`MS_SwitchRedundancy.md`](MS_SwitchRedundancy) | 2021-06-23 | `SwitchRedundancy_1..4.png` |
+| ルーティング プロトコル | [`MS_RoutingProtocols.md`](MS_RoutingProtocols) | 2021-06-23 | `RoutingProtocols_1.png` |
+| IPsec | [`MS_IPsec.md`](MS_IPsec) | 2021-06-23 | － |
+| SSTP | [`MS_SSTP.md`](MS_SSTP) | 2021-06-23 | － |
 
 ### フェーズ10（10ページ）
 
@@ -177,16 +195,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| カーネルモード・ユーザモード | [`KernelModeUserMode.md`](KernelModeUserMode) | 2018-09-07 | － |
-| メモリ管理 | [`MemoryManagement.md`](MemoryManagement) | 2019-10-04 | － |
-| ファイルシステム | [`FileSystem.md`](FileSystem) | 2019-08-30 | － |
-| ウィンドウ・システム | [`WindowSystem.md`](WindowSystem) | 2020-03-07 | － |
-| マルチタスク | [`Multitasking.md`](Multitasking) | 2021-06-23 | － |
-| プリエンプティブ・マルチタスク | [`PreemptiveMultitasking.md`](PreemptiveMultitasking) | 2021-06-28 | － |
-| ノンプリエンプティブ・マルチタスク | [`NonPreemptiveMultitasking.md`](NonPreemptiveMultitasking) | 2021-06-28 | － |
-| （ログオン）セッション | [`LogonSession.md`](LogonSession) | 2020-04-13 | － |
-| ウィンドウステーション | [`WindowStation.md`](WindowStation) | 2017-08-10 | － |
-| デスクトップ | [`Desktop.md`](Desktop) | 2017-08-10 | － |
+| カーネルモード・ユーザモード | [`MS_KernelModeUserMode.md`](MS_KernelModeUserMode) | 2018-09-07 | － |
+| メモリ管理 | [`MS_MemoryManagement.md`](MS_MemoryManagement) | 2019-10-04 | － |
+| ファイルシステム | [`MS_FileSystem.md`](MS_FileSystem) | 2019-08-30 | － |
+| ウィンドウ・システム | [`MS_WindowSystem.md`](MS_WindowSystem) | 2020-03-07 | － |
+| マルチタスク | [`MS_Multitasking.md`](MS_Multitasking) | 2021-06-23 | － |
+| プリエンプティブ・マルチタスク | [`MS_PreemptiveMultitasking.md`](MS_PreemptiveMultitasking) | 2021-06-28 | － |
+| ノンプリエンプティブ・マルチタスク | [`MS_NonPreemptiveMultitasking.md`](MS_NonPreemptiveMultitasking) | 2021-06-28 | － |
+| （ログオン）セッション | [`MS_LogonSession.md`](MS_LogonSession) | 2020-04-13 | － |
+| ウィンドウステーション | [`MS_WindowStation.md`](MS_WindowStation) | 2017-08-10 | － |
+| デスクトップ | [`MS_Desktop.md`](MS_Desktop) | 2017-08-10 | － |
 
 ### フェーズ11（10ページ）
 
@@ -194,16 +212,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| ACL・ACE | [`ACLandACE.md`](ACLandACE) | 2018-09-07 | － |
-| アカウント | [`Account.md`](Account) | 2021-03-08 | － |
-| ローカル・ポリシー | [`LocalPolicy.md`](LocalPolicy) | 2021-07-07 | － |
-| シェル | [`Shell.md`](Shell) | 2026-05-13 | － |
-| Sysprep | [`Sysprep.md`](Sysprep) | 2024-12-16 | － |
-| SID | [`SID.md`](SID) | 2024-12-16 | － |
+| ACL・ACE | [`MS_ACLandACE.md`](MS_ACLandACE) | 2018-09-07 | － |
+| アカウント | [`MS_Account.md`](MS_Account) | 2021-03-08 | － |
+| ローカル・ポリシー | [`MS_LocalPolicy.md`](MS_LocalPolicy) | 2021-07-07 | － |
+| シェル | [`MS_Shell.md`](MS_Shell) | 2026-05-13 | － |
+| Sysprep | [`MS_Sysprep.md`](MS_Sysprep) | 2024-12-16 | － |
+| SID | [`MS_SID.md`](MS_SID) | 2024-12-16 | － |
 | 環境変数の設定方法 | [`MS_EnvironmentVariables.md`](MS_EnvironmentVariables) ※ | 2021-06-22 | － |
 | プロキシの設定方法 | [`MS_ProxySettings.md`](MS_ProxySettings) ※ | 2025-07-31 | － |
-| Windowsのライセンス | [`WindowsLicense.md`](WindowsLicense) | 2020-02-14 | － |
-| 実行コンテキスト | [`ExecutionContext.md`](ExecutionContext) | 2018-02-03 | － |
+| Windowsのライセンス | [`MS_WindowsLicense.md`](MS_WindowsLicense) | 2020-02-14 | － |
+| 実行コンテキスト | [`MS_ExecutionContext.md`](MS_ExecutionContext) | 2018-02-03 | － |
 
 ※ dotnetdevelopmentinfrastructure 側に同名ページがあるため `MS_` プレフィックスを付与。
 
@@ -213,16 +231,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| TCP, UDP | [`TCPUDP.md`](TCPUDP) | 2021-06-23 | `TCPUDP_1..4.png` |
-| IPv4, v6 | [`IPv4v6.md`](IPv4v6) | 2021-06-24 | `IPv4v6_1.png` |
-| ICMP | [`ICMP.md`](ICMP) | 2021-06-23 | － |
-| PPP | [`PPP.md`](PPP) | 2021-06-23 | － |
-| HTTP | [`HTTP.md`](HTTP) | 2021-06-23 | － |
-| FTP | [`FTP.md`](FTP) | 2021-06-23 | － |
+| TCP, UDP | [`MS_TCPUDP.md`](MS_TCPUDP) | 2021-06-23 | `TCPUDP_1..4.png` |
+| IPv4, v6 | [`MS_IPv4v6.md`](MS_IPv4v6) | 2021-06-24 | `IPv4v6_1.png` |
+| ICMP | [`MS_ICMP.md`](MS_ICMP) | 2021-06-23 | － |
+| PPP | [`MS_PPP.md`](MS_PPP) | 2021-06-23 | － |
+| HTTP | [`MS_HTTP.md`](MS_HTTP) | 2021-06-23 | － |
+| FTP | [`MS_FTP.md`](MS_FTP) | 2021-06-23 | － |
 | メール | [`MS_Mail.md`](MS_Mail) ※ | 2021-08-31 | － |
-| NetBIOS | [`NetBIOS.md`](NetBIOS) | 2020-10-12 | `NetBIOS_1..3.png` |
-| VPN | [`VPN.md`](VPN) | 2021-06-23 | － |
-| RPC | [`RPC.md`](RPC) | 2020-04-19 | － |
+| NetBIOS | [`MS_NetBIOS.md`](MS_NetBIOS) | 2020-10-12 | `NetBIOS_1..3.png` |
+| VPN | [`MS_VPN.md`](MS_VPN) | 2021-06-23 | － |
+| RPC | [`MS_RPC.md`](MS_RPC) | 2020-04-19 | － |
 
 ※ opentouryo 側に同名ページ「メール」があるため `MS_` プレフィックスを付与。
 
@@ -232,16 +250,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| ディレクトリ サービス | [`DirectoryService.md`](DirectoryService) | 2018-10-09 | － |
-| ドメイン サービス (AD DS) | [`ADDS.md`](ADDS) | 2021-01-29 | － |
-| DNSサーバ | [`DNSServer.md`](DNSServer) | 2021-03-03 | `DNSServer_1..15.png` |
-| LDAPプロトコルでのディレクトリ・エントリ検索処理 | [`LDAPDirectorySearch.md`](LDAPDirectorySearch) | 2018-10-09 | `LDAPDirectorySearch_1..11.png` |
-| ケルベロス認証 | [`KerberosAuthentication.md`](KerberosAuthentication) | 2020-05-15 | － |
-| pingコマンド | [`PingCommand.md`](PingCommand) | 2020-10-12 | － |
-| pathpingコマンド | [`PathpingCommand.md`](PathpingCommand) | 2020-10-12 | － |
-| 無線LAN | [`WirelessLAN.md`](WirelessLAN) | 2021-06-23 | － |
-| ipconfigコマンド | [`IpconfigCommand.md`](IpconfigCommand) | 2018-02-03 | － |
-| route printコマンド | [`RoutePrintCommand.md`](RoutePrintCommand) | 2018-02-03 | － |
+| ディレクトリ サービス | [`MS_DirectoryService.md`](MS_DirectoryService) | 2018-10-09 | － |
+| ドメイン サービス (AD DS) | [`MS_ADDS.md`](MS_ADDS) | 2021-01-29 | － |
+| DNSサーバ | [`MS_DNSServer.md`](MS_DNSServer) | 2021-03-03 | `DNSServer_1..15.png` |
+| LDAPプロトコルでのディレクトリ・エントリ検索処理 | [`MS_LDAPDirectorySearch.md`](MS_LDAPDirectorySearch) | 2018-10-09 | `LDAPDirectorySearch_1..11.png` |
+| ケルベロス認証 | [`MS_KerberosAuthentication.md`](MS_KerberosAuthentication) | 2020-05-15 | － |
+| pingコマンド | [`MS_PingCommand.md`](MS_PingCommand) | 2020-10-12 | － |
+| pathpingコマンド | [`MS_PathpingCommand.md`](MS_PathpingCommand) | 2020-10-12 | － |
+| 無線LAN | [`MS_WirelessLAN.md`](MS_WirelessLAN) | 2021-06-23 | － |
+| ipconfigコマンド | [`MS_IpconfigCommand.md`](MS_IpconfigCommand) | 2018-02-03 | － |
+| route printコマンド | [`MS_RoutePrintCommand.md`](MS_RoutePrintCommand) | 2018-02-03 | － |
 
 ### フェーズ14（10ページ）
 
@@ -249,16 +267,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| tracertコマンド | [`TracertCommand.md`](TracertCommand) | 2020-10-12 | － |
-| HTTPヘッダ | [`HTTPHeader.md`](HTTPHeader) | 2021-04-01 | － |
-| HTTPボディ | [`HTTPBody.md`](HTTPBody) | 2020-06-30 | － |
-| WebSocket | [`WebSocket.md`](WebSocket) | 2020-08-11 | － |
-| IoT関連の通信プロトコル | [`IoTCommunicationProtocols.md`](IoTCommunicationProtocols) | 2021-08-22 | － |
-| Binding (ネットワーク) | [`NetworkBinding.md`](NetworkBinding) | 2020-10-12 | － |
-| WebAPI | [`WebAPI.md`](WebAPI) | 2021-12-16 | － |
-| HttpClientの類の使い方 | [`HttpClientUsage.md`](HttpClientUsage) | 2021-05-29 | － |
-| Exponential Backoff（指数バックオフ） | [`ExponentialBackoff.md`](ExponentialBackoff) | 2020-03-13 | － |
-| Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback) | [`Polly.md`](Polly) | 2020-03-21 | － |
+| tracertコマンド | [`MS_TracertCommand.md`](MS_TracertCommand) | 2020-10-12 | － |
+| HTTPヘッダ | [`MS_HTTPHeader.md`](MS_HTTPHeader) | 2021-04-01 | － |
+| HTTPボディ | [`MS_HTTPBody.md`](MS_HTTPBody) | 2020-06-30 | － |
+| WebSocket | [`MS_WebSocket.md`](MS_WebSocket) | 2020-08-11 | － |
+| IoT関連の通信プロトコル | [`MS_IoTCommunicationProtocols.md`](MS_IoTCommunicationProtocols) | 2021-08-22 | － |
+| Binding (ネットワーク) | [`MS_NetworkBinding.md`](MS_NetworkBinding) | 2020-10-12 | － |
+| WebAPI | [`MS_WebAPI.md`](MS_WebAPI) | 2021-12-16 | － |
+| HttpClientの類の使い方 | [`MS_HttpClientUsage.md`](MS_HttpClientUsage) | 2021-05-29 | － |
+| Exponential Backoff（指数バックオフ） | [`MS_ExponentialBackoff.md`](MS_ExponentialBackoff) | 2020-03-13 | － |
+| Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback) | [`MS_Polly.md`](MS_Polly) | 2020-03-21 | － |
 
 ### フェーズ15（10ページ）
 
@@ -266,16 +284,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| Active Directory | [`ActiveDirectory.md`](ActiveDirectory) | 2021-06-28 | － |
-| グループ・ポリシー | [`GroupPolicy.md`](GroupPolicy) | 2021-07-07 | － |
-| レジストリの設定方法 | [`RegistrySettings.md`](RegistrySettings) | 2018-02-08 | － |
-| SAM | [`SAM.md`](SAM) | 2018-02-03 | － |
-| ローカル アカウント | [`LocalAccount.md`](LocalAccount) | 2021-03-08 | － |
-| ドメイン アカウント | [`DomainAccount.md`](DomainAccount) | 2021-03-08 | － |
-| グループ | [`Group.md`](Group) | 2017-03-27 | － |
-| リソース アクセス ストラテジ | [`ResourceAccessStrategy.md`](ResourceAccessStrategy) | 2020-05-15 | － |
-| 委任 | [`Delegation.md`](Delegation) | 2020-05-15 | － |
-| SPN | [`SPN.md`](SPN) | 2021-03-08 | － |
+| Active Directory | [`MS_ActiveDirectory.md`](MS_ActiveDirectory) | 2021-06-28 | － |
+| グループ・ポリシー | [`MS_GroupPolicy.md`](MS_GroupPolicy) | 2021-07-07 | － |
+| レジストリの設定方法 | [`MS_RegistrySettings.md`](MS_RegistrySettings) | 2018-02-08 | － |
+| SAM | [`MS_SAM.md`](MS_SAM) | 2018-02-03 | － |
+| ローカル アカウント | [`MS_LocalAccount.md`](MS_LocalAccount) | 2021-03-08 | － |
+| ドメイン アカウント | [`MS_DomainAccount.md`](MS_DomainAccount) | 2021-03-08 | － |
+| グループ | [`MS_Group.md`](MS_Group) | 2017-03-27 | － |
+| リソース アクセス ストラテジ | [`MS_ResourceAccessStrategy.md`](MS_ResourceAccessStrategy) | 2020-05-15 | － |
+| 委任 | [`MS_Delegation.md`](MS_Delegation) | 2020-05-15 | － |
+| SPN | [`MS_SPN.md`](MS_SPN) | 2021-03-08 | － |
 
 ※ フェーズ13〜15 は 3 サイト間でのページ名衝突なし（`MS_` プレフィックス不要）。
 
@@ -285,16 +303,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図・添付 |
 | --- | --- | --- | --- |
-| SCM | [`SCM.md`](SCM) | 2018-02-03 | － |
-| CMD | [`CMD.md`](CMD) | 2025-07-08 | － |
-| BAT | [`BAT.md`](BAT) | 2025-07-08 | － |
-| PowerShell | [`PowerShell.md`](PowerShell) | 2025-07-08 | － |
-| Windows Terminal | [`WindowsTerminal.md`](WindowsTerminal) | 2026-05-13 | `WindowsTerminal_1.png` |
-| WMI | [`WMI.md`](WMI) | 2017-12-08 | － |
-| ビルトイン システム アカウント | [`BuiltInSystemAccounts.md`](BuiltInSystemAccounts) | 2021-03-08 | － |
-| WOW64 | [`WOW64.md`](WOW64) | 2025-09-08 | － |
-| UAC | [`UAC.md`](UAC) | 2019-01-23 | － |
-| 資格情報マネージャー | [`CredentialManager.md`](CredentialManager) | 2020-11-06 | － |
+| SCM | [`MS_SCM.md`](MS_SCM) | 2018-02-03 | － |
+| CMD | [`MS_CMD.md`](MS_CMD) | 2025-07-08 | － |
+| BAT | [`MS_BAT.md`](MS_BAT) | 2025-07-08 | － |
+| PowerShell | [`MS_PowerShell.md`](MS_PowerShell) | 2025-07-08 | － |
+| Windows Terminal | [`MS_WindowsTerminal.md`](MS_WindowsTerminal) | 2026-05-13 | `WindowsTerminal_1.png` |
+| WMI | [`MS_WMI.md`](MS_WMI) | 2017-12-08 | － |
+| ビルトイン システム アカウント | [`MS_BuiltInSystemAccounts.md`](MS_BuiltInSystemAccounts) | 2021-03-08 | － |
+| WOW64 | [`MS_WOW64.md`](MS_WOW64) | 2025-09-08 | － |
+| UAC | [`MS_UAC.md`](MS_UAC) | 2019-01-23 | － |
+| 資格情報マネージャー | [`MS_CredentialManager.md`](MS_CredentialManager) | 2020-11-06 | － |
 
 ### フェーズ17（10ページ）
 
@@ -302,16 +320,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図・添付 |
 | --- | --- | --- | --- |
-| ダンプの概要（種類と取得） | [`DumpOverview.md`](DumpOverview) | 2019-10-04 | － |
-| ユーザモード・プロセス・ダンプ | [`UserModeProcessDump.md`](UserModeProcessDump) | 2018-01-16 | － |
-| クラッシュ・ダンプ | [`CrashDump.md`](CrashDump) | 2019-11-08 | `CrashDump_net45_exception.zip` |
-| ハング・ダンプ | [`HangDump.md`](HangDump) | 2019-11-05 | － |
-| カーネル・ダンプ | [`KernelDump.md`](KernelDump) | 2023-01-27 | － |
-| STOPエラー | [`StopError.md`](StopError) | 2020-04-14 | － |
-| OSフリーズ | [`OSFreeze.md`](OSFreeze) | 2024-04-30 | － |
-| メモリ・リーク | [`MemoryLeak.md`](MemoryLeak) | 2022-08-25 | － |
-| .NETのメモリ・リーク | [`DotNetMemoryLeak.md`](DotNetMemoryLeak) | 2019-10-07 | `DotNetMemoryLeak_Book1.xlsx` |
-| デスクトップ・ヒープ | [`DesktopHeap.md`](DesktopHeap) | 2017-08-10 | － |
+| ダンプの概要（種類と取得） | [`MS_DumpOverview.md`](MS_DumpOverview) | 2019-10-04 | － |
+| ユーザモード・プロセス・ダンプ | [`MS_UserModeProcessDump.md`](MS_UserModeProcessDump) | 2018-01-16 | － |
+| クラッシュ・ダンプ | [`MS_CrashDump.md`](MS_CrashDump) | 2019-11-08 | `CrashDump_net45_exception.zip` |
+| ハング・ダンプ | [`MS_HangDump.md`](MS_HangDump) | 2019-11-05 | － |
+| カーネル・ダンプ | [`MS_KernelDump.md`](MS_KernelDump) | 2023-01-27 | － |
+| STOPエラー | [`MS_StopError.md`](MS_StopError) | 2020-04-14 | － |
+| OSフリーズ | [`MS_OSFreeze.md`](MS_OSFreeze) | 2024-04-30 | － |
+| メモリ・リーク | [`MS_MemoryLeak.md`](MS_MemoryLeak) | 2022-08-25 | － |
+| .NETのメモリ・リーク | [`MS_DotNetMemoryLeak.md`](MS_DotNetMemoryLeak) | 2019-10-07 | `DotNetMemoryLeak_Book1.xlsx` |
+| デスクトップ・ヒープ | [`MS_DesktopHeap.md`](MS_DesktopHeap) | 2017-08-10 | － |
 
 ### フェーズ18（10ページ）
 
@@ -319,16 +337,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図・添付 |
 | --- | --- | --- | --- |
-| 物理メモリ管理 | [`PhysicalMemoryManagement.md`](PhysicalMemoryManagement) | 2025-08-04 | － |
-| 仮想メモリ管理 | [`VirtualMemoryManagement.md`](VirtualMemoryManagement) | 2017-03-27 | － |
-| ヒープ | [`Heap.md`](Heap) | 2020-09-22 | － |
-| スレッドのスタック | [`ThreadStack.md`](ThreadStack) | 2019-07-19 | － |
-| 仮想アドレス空間の確保のAPI | [`VirtualAddressSpaceAPI.md`](VirtualAddressSpaceAPI) | 2017-03-27 | － |
-| パフォーマンス カウンタ | [`PerformanceCounters.md`](PerformanceCounters) | 2023-01-30 | － |
-| イベント・ログ | [`EventLog.md`](EventLog) | 2025-07-03 | － |
-| IISのログ | [`IISLog.md`](IISLog) | 2020-01-27 | － |
-| ログ収集いろいろ | [`LogCollection.md`](LogCollection) | 2021-03-03 | － |
-| サーバーの監視 | [`ServerMonitoring.md`](ServerMonitoring) | 2019-11-19 | `ServerMonitoring_1..2.png` |
+| 物理メモリ管理 | [`MS_PhysicalMemoryManagement.md`](MS_PhysicalMemoryManagement) | 2025-08-04 | － |
+| 仮想メモリ管理 | [`MS_VirtualMemoryManagement.md`](MS_VirtualMemoryManagement) | 2017-03-27 | － |
+| ヒープ | [`MS_Heap.md`](MS_Heap) | 2020-09-22 | － |
+| スレッドのスタック | [`MS_ThreadStack.md`](MS_ThreadStack) | 2019-07-19 | － |
+| 仮想アドレス空間の確保のAPI | [`MS_VirtualAddressSpaceAPI.md`](MS_VirtualAddressSpaceAPI) | 2017-03-27 | － |
+| パフォーマンス カウンタ | [`MS_PerformanceCounters.md`](MS_PerformanceCounters) | 2023-01-30 | － |
+| イベント・ログ | [`MS_EventLog.md`](MS_EventLog) | 2025-07-03 | － |
+| IISのログ | [`MS_IISLog.md`](MS_IISLog) | 2020-01-27 | － |
+| ログ収集いろいろ | [`MS_LogCollection.md`](MS_LogCollection) | 2021-03-03 | － |
+| サーバーの監視 | [`MS_ServerMonitoring.md`](MS_ServerMonitoring) | 2019-11-19 | `ServerMonitoring_1..2.png` |
 
 ※ フェーズ16〜18 も 3 サイト間でのページ名衝突なし（`MS_` プレフィックス不要）。\
 ※ 図以外の添付ファイル（`CrashDump_net45_exception.zip`、`DotNetMemoryLeak_Book1.xlsx`）は\
@@ -340,16 +358,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 |
 | --- | --- | --- |
-| UMPD | [`UMPD.md`](UMPD) | 2019-11-06 |
-| ProcDump | [`ProcDump.md`](ProcDump) | 2019-11-07 |
-| ADPlus | [`ADPlus.md`](ADPlus) | 2018-06-01 |
-| Debug Diagnostic Tool | [`DebugDiagnosticTool.md`](DebugDiagnosticTool) | 2018-05-22 |
-| WinDbg | [`WinDbg.md`](WinDbg) | 2020-04-14 |
-| UMDH | [`UMDH.md`](UMDH) | 2018-01-16 |
-| WER(Windows Error Report) | [`WER.md`](WER) | 2020-03-17 |
-| VC++のメモリ・リーク | [`VCPlusPlusMemoryLeak.md`](VCPlusPlusMemoryLeak) | 2020-04-25 |
-| COMのメモリ・リーク | [`COMMemoryLeak.md`](COMMemoryLeak) | 2018-04-18 |
-| WWWブラウザのメモリ・リーク | [`BrowserMemoryLeak.md`](BrowserMemoryLeak) | 2018-09-10 |
+| UMPD | [`MS_UMPD.md`](MS_UMPD) | 2019-11-06 |
+| ProcDump | [`MS_ProcDump.md`](MS_ProcDump) | 2019-11-07 |
+| ADPlus | [`MS_ADPlus.md`](MS_ADPlus) | 2018-06-01 |
+| Debug Diagnostic Tool | [`MS_DebugDiagnosticTool.md`](MS_DebugDiagnosticTool) | 2018-05-22 |
+| WinDbg | [`MS_WinDbg.md`](MS_WinDbg) | 2020-04-14 |
+| UMDH | [`MS_UMDH.md`](MS_UMDH) | 2018-01-16 |
+| WER(Windows Error Report) | [`MS_WER.md`](MS_WER) | 2020-03-17 |
+| VC++のメモリ・リーク | [`MS_VCPlusPlusMemoryLeak.md`](MS_VCPlusPlusMemoryLeak) | 2020-04-25 |
+| COMのメモリ・リーク | [`MS_COMMemoryLeak.md`](MS_COMMemoryLeak) | 2018-04-18 |
+| WWWブラウザのメモリ・リーク | [`MS_BrowserMemoryLeak.md`](MS_BrowserMemoryLeak) | 2018-09-10 |
 
 ### フェーズ20（10ページ）
 
@@ -357,16 +375,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| ミラーアカウント | [`MirrorAccount.md`](MirrorAccount) | 2021-03-08 | － |
-| 仮想アカウント | [`VirtualAccount.md`](VirtualAccount) | 2021-03-08 | － |
-| gMSA | [`gMSA.md`](gMSA) | 2021-03-08 | － |
-| ローカル グループ | [`LocalGroup.md`](LocalGroup) | 2021-03-08 | － |
-| ドメインのグループ | [`DomainGroup.md`](DomainGroup) | 2021-03-08 | － |
-| UPN | [`UPN.md`](UPN) | 2018-02-14 | － |
-| ベース クライアント セキュリティ モデル | [`BaseClientSecurityModel.md`](BaseClientSecurityModel) | 2020-05-15 | － |
-| サーバ信頼セキュリティ モデル | [`ServerTrustSecurityModel.md`](ServerTrustSecurityModel) | 2020-05-15 | － |
-| Active Directory（概要） | [`ActiveDirectoryOverview.md`](ActiveDirectoryOverview) | 2019-10-26 | `ActiveDirectoryOverview_1..5.png` |
-| グループポリシー設定リスト | [`GroupPolicySettingsList.md`](GroupPolicySettingsList) | 2019-08-06 | － |
+| ミラーアカウント | [`MS_MirrorAccount.md`](MS_MirrorAccount) | 2021-03-08 | － |
+| 仮想アカウント | [`MS_VirtualAccount.md`](MS_VirtualAccount) | 2021-03-08 | － |
+| gMSA | [`MS_gMSA.md`](MS_gMSA) | 2021-03-08 | － |
+| ローカル グループ | [`MS_LocalGroup.md`](MS_LocalGroup) | 2021-03-08 | － |
+| ドメインのグループ | [`MS_DomainGroup.md`](MS_DomainGroup) | 2021-03-08 | － |
+| UPN | [`MS_UPN.md`](MS_UPN) | 2018-02-14 | － |
+| ベース クライアント セキュリティ モデル | [`MS_BaseClientSecurityModel.md`](MS_BaseClientSecurityModel) | 2020-05-15 | － |
+| サーバ信頼セキュリティ モデル | [`MS_ServerTrustSecurityModel.md`](MS_ServerTrustSecurityModel) | 2020-05-15 | － |
+| Active Directory（概要） | [`MS_ActiveDirectoryOverview.md`](MS_ActiveDirectoryOverview) | 2019-10-26 | `ActiveDirectoryOverview_1..5.png` |
+| グループポリシー設定リスト | [`MS_GroupPolicySettingsList.md`](MS_GroupPolicySettingsList) | 2019-08-06 | － |
 
 ### フェーズ21（10ページ）
 
@@ -374,16 +392,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| 証明書 | [`Certificate.md`](Certificate) | 2021-08-25 | `Certificate_1..2.png` |
-| 暗号化アルゴリズム | [`EncryptionAlgorithms.md`](EncryptionAlgorithms) | 2025-02-07 | `EncryptionAlgorithms_1..5.png` |
-| SSL/TLS | [`SSLTLS.md`](SSLTLS) | 2021-06-23 | － |
-| PKCS | [`PKCS.md`](PKCS) | 2020-02-25 | － |
-| 証明書失効リスト (CRL) | [`CertificateRevocationList.md`](CertificateRevocationList) | 2020-10-14 | － |
+| 証明書 | [`MS_Certificate.md`](MS_Certificate) | 2021-08-25 | `Certificate_1..2.png` |
+| 暗号化アルゴリズム | [`MS_EncryptionAlgorithms.md`](MS_EncryptionAlgorithms) | 2025-02-07 | `EncryptionAlgorithms_1..5.png` |
+| SSL/TLS | [`MS_SSLTLS.md`](MS_SSLTLS) | 2021-06-23 | － |
+| PKCS | [`MS_PKCS.md`](MS_PKCS) | 2020-02-25 | － |
+| 証明書失効リスト (CRL) | [`MS_CertificateRevocationList.md`](MS_CertificateRevocationList) | 2020-10-14 | － |
 | 認証基盤 | [`MS_AuthenticationInfrastructure.md`](MS_AuthenticationInfrastructure) ※ | 2021-07-08 | － |
-| トンネリング | [`Tunneling.md`](Tunneling) | 2021-06-23 | － |
-| PPTP | [`PPTP.md`](PPTP) | 2021-06-23 | － |
-| L2TP | [`L2TP.md`](L2TP) | 2021-06-23 | － |
-| VPN Gateway | [`VPNGateway.md`](VPNGateway) | 2021-12-22 | － |
+| トンネリング | [`MS_Tunneling.md`](MS_Tunneling) | 2021-06-23 | － |
+| PPTP | [`MS_PPTP.md`](MS_PPTP) | 2021-06-23 | － |
+| L2TP | [`MS_L2TP.md`](MS_L2TP) | 2021-06-23 | － |
+| VPN Gateway | [`MS_VPNGateway.md`](MS_VPNGateway) | 2021-12-22 | － |
 
 ※ dotnetdevelopmentinfrastructure 側に同名ページ「認証基盤」があるため `MS_` プレフィックスを付与。\
 ※ フェーズ19・20 は 3 サイト間でのページ名衝突なし。
@@ -394,16 +412,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
 | --- | --- | --- | --- |
-| Active Directory（機能一覧） | [`ActiveDirectoryFeatures.md`](ActiveDirectoryFeatures) | 2021-01-29 | － |
-| Active Directory（機能レベル） | [`ActiveDirectoryFunctionalLevel.md`](ActiveDirectoryFunctionalLevel) | 2017-09-20 | － |
-| Active Directory（正常性の確認） | [`ActiveDirectoryHealthCheck.md`](ActiveDirectoryHealthCheck) | 2017-02-27 | － |
-| Active Directory（グローバル カタログ） | [`ActiveDirectoryGlobalCatalog.md`](ActiveDirectoryGlobalCatalog) | 2018-02-15 | － |
-| DCの冗長化 | [`DCRedundancy.md`](DCRedundancy) | 2020-10-20 | － |
-| Active Directory（レプリケーション） | [`ActiveDirectoryReplication.md`](ActiveDirectoryReplication) | 2017-04-29 | `ActiveDirectoryReplication_1..8.png` |
-| Active Directory（用語） | [`ActiveDirectoryTerms.md`](ActiveDirectoryTerms) | 2021-01-29 | － |
-| Active Directory（操作マスタ・FSMO） | [`ActiveDirectoryFSMO.md`](ActiveDirectoryFSMO) | 2017-04-29 | － |
-| Active Directory（計画） | [`ActiveDirectoryPlanning.md`](ActiveDirectoryPlanning) | 2021-03-04 | － |
-| Active Directory（参考情報） | [`ActiveDirectoryReferences.md`](ActiveDirectoryReferences) | 2017-04-28 | － |
+| Active Directory（機能一覧） | [`MS_ActiveDirectoryFeatures.md`](MS_ActiveDirectoryFeatures) | 2021-01-29 | － |
+| Active Directory（機能レベル） | [`MS_ActiveDirectoryFunctionalLevel.md`](MS_ActiveDirectoryFunctionalLevel) | 2017-09-20 | － |
+| Active Directory（正常性の確認） | [`MS_ActiveDirectoryHealthCheck.md`](MS_ActiveDirectoryHealthCheck) | 2017-02-27 | － |
+| Active Directory（グローバル カタログ） | [`MS_ActiveDirectoryGlobalCatalog.md`](MS_ActiveDirectoryGlobalCatalog) | 2018-02-15 | － |
+| DCの冗長化 | [`MS_DCRedundancy.md`](MS_DCRedundancy) | 2020-10-20 | － |
+| Active Directory（レプリケーション） | [`MS_ActiveDirectoryReplication.md`](MS_ActiveDirectoryReplication) | 2017-04-29 | `ActiveDirectoryReplication_1..8.png` |
+| Active Directory（用語） | [`MS_ActiveDirectoryTerms.md`](MS_ActiveDirectoryTerms) | 2021-01-29 | － |
+| Active Directory（操作マスタ・FSMO） | [`MS_ActiveDirectoryFSMO.md`](MS_ActiveDirectoryFSMO) | 2017-04-29 | － |
+| Active Directory（計画） | [`MS_ActiveDirectoryPlanning.md`](MS_ActiveDirectoryPlanning) | 2021-03-04 | － |
+| Active Directory（参考情報） | [`MS_ActiveDirectoryReferences.md`](MS_ActiveDirectoryReferences) | 2017-04-28 | － |
 
 ### フェーズ23（10ページ）
 
@@ -411,16 +429,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 | 図・添付 |
 | --- | --- | --- | --- |
-| ライトウェイト ディレクトリ サービス (AD LDS) | [`ADLDS.md`](ADLDS) | 2017-04-05 | － |
-| Rights Management Services (AD RMS) | [`ADRMS.md`](ADRMS) | 2017-03-03 | － |
-| 証明書信頼リスト (CTL) | [`CTL.md`](CTL) | 2019-10-30 | － |
-| 証明書サービス (AD CS) | [`ADCS.md`](ADCS) | 2021-06-03 | － |
-| フェデレーション サービス (AD FS) | [`ADFS.md`](ADFS) | 2019-06-20 | － |
-| クレームベース認証 | [`ClaimsBasedAuthentication.md`](ClaimsBasedAuthentication) | 2020-02-25 | `ClaimsBasedAuthentication_1.png`<br>`ClaimsBasedAuthentication_OAuth_And_OIDC.xlsx` |
-| Microsoft Azure Active Directory | [`AzureActiveDirectory.md`](AzureActiveDirectory) | 2021-12-02 | － |
-| PKI（公開鍵暗号基盤） | [`PKI.md`](PKI) | 2019-10-30 | － |
-| 証明書で発生する問題 | [`CertificateProblems.md`](CertificateProblems) | 2017-03-27 | － |
-| OpenSSL | [`OpenSSL.md`](OpenSSL) | 2021-08-22 | － |
+| ライトウェイト ディレクトリ サービス (AD LDS) | [`MS_ADLDS.md`](MS_ADLDS) | 2017-04-05 | － |
+| Rights Management Services (AD RMS) | [`MS_ADRMS.md`](MS_ADRMS) | 2017-03-03 | － |
+| 証明書信頼リスト (CTL) | [`MS_CTL.md`](MS_CTL) | 2019-10-30 | － |
+| 証明書サービス (AD CS) | [`MS_ADCS.md`](MS_ADCS) | 2021-06-03 | － |
+| フェデレーション サービス (AD FS) | [`MS_ADFS.md`](MS_ADFS) | 2019-06-20 | － |
+| クレームベース認証 | [`MS_ClaimsBasedAuthentication.md`](MS_ClaimsBasedAuthentication) | 2020-02-25 | `ClaimsBasedAuthentication_1.png`<br>`ClaimsBasedAuthentication_OAuth_And_OIDC.xlsx` |
+| Microsoft Azure Active Directory | [`MS_AzureActiveDirectory.md`](MS_AzureActiveDirectory) | 2021-12-02 | － |
+| PKI（公開鍵暗号基盤） | [`MS_PKI.md`](MS_PKI) | 2019-10-30 | － |
+| 証明書で発生する問題 | [`MS_CertificateProblems.md`](MS_CertificateProblems) | 2017-03-27 | － |
+| OpenSSL | [`MS_OpenSSL.md`](MS_OpenSSL) | 2021-08-22 | － |
 
 ※ 元ページ「Rights Management Services (AD RMS)」は本文が「工事中」であったため、\
 　 移行メモを添えたスタブとして作成した。
@@ -432,20 +450,78 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 元の更新日 |
 | --- | --- | --- |
-| Cookie | [`Cookie.md`](Cookie) | 2021-10-03 |
-| キャッシュ・コントロールのHTTPヘッダ | [`HTTPCacheControlHeaders.md`](HTTPCacheControlHeaders) | 2021-04-01 |
-| セキュリティ強化のHTTPヘッダ | [`SecurityHTTPHeaders.md`](SecurityHTTPHeaders) | 2021-04-01 |
-| CORS (Cross-Origin Resource Sharing) | [`CORS.md`](CORS) | 2021-10-03 |
-| SameSite属性の件 | [`SameSiteAttribute.md`](SameSiteAttribute) | 2020-11-27 |
-| クロス ドメイン接続 | [`CrossDomainConnection.md`](CrossDomainConnection) | 2020-09-24 |
-| WebAPIの認証 | [`WebAPIAuthentication.md`](WebAPIAuthentication) | 2018-11-10 |
-| netstatコマンド | [`NetstatCommand.md`](NetstatCommand) | 2020-04-25 |
-| 管理特権が必要になる処理 | [`OperationsRequiringAdminPrivileges.md`](OperationsRequiringAdminPrivileges) | 2018-06-14 |
-| ASP.NETで考慮すべきタイムアウト値 | [`ASPNETTimeoutValues.md`](ASPNETTimeoutValues) | 2020-07-02 |
+| Cookie | [`MS_Cookie.md`](MS_Cookie) | 2021-10-03 |
+| キャッシュ・コントロールのHTTPヘッダ | [`MS_HTTPCacheControlHeaders.md`](MS_HTTPCacheControlHeaders) | 2021-04-01 |
+| セキュリティ強化のHTTPヘッダ | [`MS_SecurityHTTPHeaders.md`](MS_SecurityHTTPHeaders) | 2021-04-01 |
+| CORS (Cross-Origin Resource Sharing) | [`MS_CORS.md`](MS_CORS) | 2021-10-03 |
+| SameSite属性の件 | [`MS_SameSiteAttribute.md`](MS_SameSiteAttribute) | 2020-11-27 |
+| クロス ドメイン接続 | [`MS_CrossDomainConnection.md`](MS_CrossDomainConnection) | 2020-09-24 |
+| WebAPIの認証 | [`MS_WebAPIAuthentication.md`](MS_WebAPIAuthentication) | 2018-11-10 |
+| netstatコマンド | [`MS_NetstatCommand.md`](MS_NetstatCommand) | 2020-04-25 |
+| 管理特権が必要になる処理 | [`MS_OperationsRequiringAdminPrivileges.md`](MS_OperationsRequiringAdminPrivileges) | 2018-06-14 |
+| ASP.NETで考慮すべきタイムアウト値 | [`MS_ASPNETTimeoutValues.md`](MS_ASPNETTimeoutValues) | 2020-07-02 |
 
 ※ フェーズ22〜24 も 3 サイト間でのページ名衝突なし（`MS_` プレフィックス不要）。\
 ※ 元 Wiki の「nslookupコマンド」「DNSLintコマンド」は 3 サイトのダンプいずれにも実体が無い\
-　 リンク切れであったため、[`DNSServer.md`](DNSServer) 内の節に統合した（TODO.md に記録）。
+　 リンク切れであったため、[`MS_DNSServer.md`](MS_DNSServer) 内の節に統合した（TODO.md に記録）。
+
+### フェーズ25（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/webapi/`（WebAPI のインターフェイス系）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| SOAP | [`MS_SOAP.md`](MS_SOAP) | 2020-04-19 |
+| REST | [`MS_REST.md`](MS_REST) | 2020-04-19 |
+| Swagger (OpenAPI) | [`MS_SwaggerOpenAPI.md`](MS_SwaggerOpenAPI) | 2019-09-27 |
+| gRPC | [`MS_gRPC.md`](MS_gRPC) | 2020-04-08 |
+| GraphQL | [`MS_GraphQL.md`](MS_GraphQL) | 2021-09-30 |
+| OData | [`MS_OData.md`](MS_OData) | 2020-04-20 |
+| Graph API | [`MS_GraphAPI.md`](MS_GraphAPI) | 2021-03-08 |
+| API Gateway | [`MS_APIGateway.md`](MS_APIGateway) ※ | 2020-01-07 |
+| ASP.NET Web API | [`MS_ASPNETWebAPI.md`](MS_ASPNETWebAPI) | 2025-05-22 |
+| ASP.NET Web Service | [`MS_ASPNETWebService.md`](MS_ASPNETWebService) | 2020-04-19 |
+
+※ dotnetdevelopmentinfrastructure 側に同名ページ「API Gateway」があるため `MS_` プレフィックスを付与。\
+　 TODO.md での予約名は `MS_APIGateway.md` であったが、移行時に衝突が判明したため変更した。
+
+### フェーズ26（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/webapi/`（ペイロード形式・ツール・HTTP バージョン）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| XML | [`MS_XML.md`](MS_XML) | 2020-04-19 |
+| JSON | [`MS_JSON.md`](MS_JSON) | 2019-11-04 |
+| MessagePack | [`MS_MessagePack.md`](MS_MessagePack) | 2020-01-08 |
+| Protocol Buffers | [`MS_ProtocolBuffers.md`](MS_ProtocolBuffers) | 2020-04-08 |
+| CBOR | [`MS_CBOR.md`](MS_CBOR) | 2020-03-12 |
+| cURLコマンド | [`MS_CurlCommand.md`](MS_CurlCommand) | 2018-06-27 |
+| Postman | [`MS_Postman.md`](MS_Postman) | 2022-01-14 |
+| HTTP/2について調べてみた。 | [`MS_HTTP2.md`](MS_HTTP2) | 2021-03-31 |
+| HTTP/3について調べてみた。 | [`MS_HTTP3.md`](MS_HTTP3) | 2020-11-12 |
+| ASP.NET SignalR | [`MS_ASPNETSignalR.md`](MS_ASPNETSignalR) | 2018-01-29 |
+
+### フェーズ27（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`\
+（`LocalMachineCertificateStore` のみ `troubleshooting/selfsupport/`）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| SCIM | [`MS_SCIM.md`](MS_SCIM) | 2020-04-19 |
+| PMI（権限管理基盤） | [`MS_PMI.md`](MS_PMI) | 2019-10-29 |
+| SAML / WS-FED | [`MS_SAMLWSFED.md`](MS_SAMLWSFED) | 2021-12-14 |
+| WS-Federation | [`MS_WSFederation.md`](MS_WSFederation) | 2019-04-15 |
+| STS系ミドルウェア | [`MS_STSMiddleware.md`](MS_STSMiddleware) | 2020-05-21 |
+| ワンタイム・パスワード | [`MS_OneTimePassword.md`](MS_OneTimePassword) | 2020-08-17 |
+| 生体認証 | [`MS_BiometricAuthentication.md`](MS_BiometricAuthentication) | 2019-09-09 |
+| LoA(Level of Assurance) | [`MS_LoA.md`](MS_LoA) | 2020-09-23 |
+| Role Based Access Control (RBAC) | [`MS_RBAC.md`](MS_RBAC) | 2021-09-08 |
+| ローカルマシンの証明書ストアの更新処理 | [`MS_LocalMachineCertificateStore.md`](MS_LocalMachineCertificateStore) | 2017-04-05 |
+
+※ フェーズ26・27 は 3 サイト間でのページ名衝突なし。\
+※ フェーズ27 は、フェーズ21〜24 で予約済みだった認証基盤系の TODO を消化したもの。
 
 ## opentouryo
 
@@ -453,4 +529,24 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 ## dotnetdevelopmentinfrastructure
 
-（未着手）
+ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）
+
+### フェーズ1（11ページ）
+
+配置先: `dotnetdevinfra/`
+
+| 元ページ名 | 移行先 | 元の更新日 | 図・添付 |
+| --- | --- | --- | --- |
+| FrontPage | [`dotnetdevinfra/DNET_FrontPage.md`](DNET_FrontPage) | 2025-08-12 | － |
+| サービス | [`dotnetdevinfra/DNET_Service.md`](DNET_Service) | 2020-11-13 | － |
+| 企画 | [`dotnetdevinfra/DNET_ServicePlanning.md`](DNET_ServicePlanning) | 2020-11-13 | － |
+| 価値 | [`dotnetdevinfra/DNET_ServiceValue.md`](DNET_ServiceValue) | 2021-03-18 | － |
+| 技術 | [`dotnetdevinfra/DNET_ServiceTechnology.md`](DNET_ServiceTechnology) | 2021-02-22 | － |
+| 見積 | [`dotnetdevinfra/DNET_ServiceEstimation.md`](DNET_ServiceEstimation) | 2021-02-22 | － |
+| 運用・保守 | [`dotnetdevinfra/DNET_ServiceOperationMaintenance.md`](DNET_ServiceOperationMaintenance) | 2020-11-13 | － |
+| 資格 | [`dotnetdevinfra/DNET_Qualification.md`](DNET_Qualification) | （本文なし） | － |
+| SaaS設計のポイント | [`dotnetdevinfra/DNET_SaaSDesignPoints.md`](DNET_SaaSDesignPoints) | 2023-12-05 | － |
+| DXのポイント | [`dotnetdevinfra/DNET_DXPoints.md`](DNET_DXPoints) | 2025-08-16 | － |
+| ユースケース検証（DX系） | [`dotnetdevinfra/DNET_DXUseCases.md`](DNET_DXUseCases) | 2021-03-04 | － |
+
+※ サービス関連の基本ページ群を移行。FrontPage から直接リンクされている主要コンテンツ。

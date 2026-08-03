@@ -10,7 +10,9 @@ description:
 
 対象読者: このリポジトリで移行作業を行う人／エージェント
 関連: AGENTS.md（プロジェクト ポリシー）, _Template.md（ページ体裁）, DONE.md, TODO.md
-最終更新: 2026-08-03（フェーズ24 完了時点の構成で検証済み）
+最終更新: 2026-08-03
+  - フェーズ27 完了＋サイト別プレフィックス一括付与後の構成で検証済み
+  - 開発基盤部会 Wiki（`dotnetdevinfra/`）の稼働開始を反映
 
 
 --------------------------------------------------------------------------------
@@ -42,10 +44,15 @@ description:
 
 (b) リンク記法
     AGENTS.md のとおり、**拡張子なし・パスなしのファイル名（stem）**で書く。
-      OK : [インフラストラクチャ](Infrastructure)
-      NG : [インフラストラクチャ](techinfoofmicrosofttech/infrastructure/platform/Infrastructure.md)
+      OK : [インフラストラクチャ](MS_Infrastructure)
+      NG : [インフラストラクチャ](techinfoofmicrosofttech/infrastructure/platform/MS_Infrastructure.md)
     Wiki の名前空間はフラットなので、ファイルをフォルダ間で移動しても
     サイドバーの張り替えは不要。
+
+    ※ AGENTS.md の改訂により、**重複が無くてもサイト別プレフィックスを必ず付与**する
+      ルールになった（`MS_` / `OTR_` / `DNET_`）。したがって stem は常に
+      プレフィックス込みで書く。ルート直下の `Home` / `DONE` / `TODO` は
+      サイト コンテンツではないので、プレフィックスを付けない。
 
 (c) 使える／使えない記法
     使える : 箇条書き、強調、インライン コード、`<details>`／`<summary>`、`<br>`
@@ -75,6 +82,11 @@ description:
     各サイトの `*_FrontPage.md` の `### ` 節を出現順に取得する。
       - `### [ラベル](Stem)` 形式 → リンク付き項目
       - `### ラベル`（リンク無し）形式 → プレーン テキスト項目（例: 「その他」）
+      - `### [ラベル](Stem)` だが **Stem が未作成**、または既に出力済みの場合
+        → **Markdown 記法を剥がしてラベルだけ**を出す（プレーン テキスト項目）
+          ※ ここで記法を剥がさないと、生成物にリンク切れが混入する。
+            FrontPage が未移行ページを（プレースホルダではなく）実リンクで
+            書いている場合に起きるので、必ず剥がすこと。
 
 [階層 3] 中分類 index
     大分類の子を次の優先順で決める。
@@ -94,10 +106,13 @@ description:
 [除外するもの]
     - 先頭のパンくずリスト行 `- [TOP](...)`（最初の `##` 見出しより前の行はすべて無視）
     - `## 外部リンク` / `## 参考` 節、および `://` を含むリンク
-    - 未移行プレースホルダ `` `Xxx.md` ``（TODO.md 予約分）。リンクにできないので出さない
+    - 未移行プレースホルダ `` `MS_Xxx.md` ``（TODO.md 予約分）。リンクにできないので出さない
     - リンク先 stem が実在しないもの（リンク切れ）
     - 同一 stem の重複（サイト内で初出のみ残す）
     - `MS_CategoryList` 等のカテゴリ一覧（末尾に固定で出すため、本体からは除く）
+    - **他サイトの `*_FrontPage` へのリンク**（サイト間の行き来はサイドバー自身が
+      担うため。FrontPage 側の「姉妹 Wiki」節などが二重に出るのを防ぐ）
+    - 子もリンクも持たないプレーン テキスト項目（見出しだけが残るため）
 
 [末尾に固定で置くもの]
     - [カテゴリ一覧](MS_CategoryList)  ※ サイトごとに存在すれば
@@ -112,10 +127,12 @@ description:
 - サイトごとに `<details>` で折りたたむ。現行の主サイト
   （techinfoofmicrosofttech）だけ `open` にする。
 - インデントは半角スペース 2 個。箇条書きは 2 段目まで。
-- 行数の目安は **90 行以内**。超えたら MAX_CHILDREN を下げる。
+- 行数の目安は **1 サイトあたり 60 行、全体で 120 行以内**。超えたら MAX_CHILDREN を下げる。
+  （当初は 1 サイトのみ稼働で「90 行以内」としていたが、
+  　移行が複数サイトに広がったため、サイト数に比例する形に改めた。）
 
-  ▼ フェーズ24 完了時点の実際の生成結果（＝期待出力。差異が出たら
-    収録ルールか元ページ側の書式を疑うこと）
+  ▼ フェーズ27 完了＋プレフィックス一括付与後の実際の生成結果
+    （＝期待出力。差異が出たら収録ルールか元ページ側の書式を疑うこと）
 
     **[NetDevInfraWiki](Home)**
 
@@ -123,59 +140,59 @@ description:
     <summary><b>マイクロソフト系技術情報 Wiki</b></summary>
 
     - **[TOP](MS_FrontPage)**
-    - [設計のポイント](DesignPoints)
-      - [アーキテクチャ設計](ArchitectureDesign)
-      - [高信頼性設計のポイント](HighReliabilityDesignPoints)
-      - [性能問題のポイント](PerformanceProblemPoints)
-    - [トラブルシュート](Troubleshooting)
-      - [あるある](CommonPitfalls)
-      - [障害発生時の分析](FailureAnalysis)
-      - [初回が遅い！](SlowFirstRequest)
-      - [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
-      - [ネットワークの基礎編](NetworkBasics)
-      - [Windowsネットワーク編](WindowsNetworking)
-      - [監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)
-    - [インフラストラクチャ](Infrastructure)
-      - [Windows](Windows)
+    - [設計のポイント](MS_DesignPoints)
+      - [アーキテクチャ設計](MS_ArchitectureDesign)
+      - [高信頼性設計のポイント](MS_HighReliabilityDesignPoints)
+      - [性能問題のポイント](MS_PerformanceProblemPoints)
+    - [トラブルシュート](MS_Troubleshooting)
+      - [あるある](MS_CommonPitfalls)
+      - [障害発生時の分析](MS_FailureAnalysis)
+      - [初回が遅い！](MS_SlowFirstRequest)
+      - [Windowsネットワークの基礎知識、設定・トラブルシュート](MS_WindowsNetworkTroubleshooting)
+      - [ネットワークの基礎編](MS_NetworkBasics)
+      - [Windowsネットワーク編](MS_WindowsNetworking)
+      - [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis)
+    - [インフラストラクチャ](MS_Infrastructure)
+      - [Windows](MS_Windows)
       - [Linux](MS_Linux)
-      - [通信技術](CommunicationTechnologies)
-      - [プロダクト](Products)
+      - [通信技術](MS_CommunicationTechnologies)
+      - [プロダクト](MS_Products)
       - [クラウド](MS_Cloud)
-      - [仮想化アーキテクチャ](VirtualizationArchitecture)
-      - [ディレクトリ サービス](DirectoryService)
-      - [ドメイン サービス (AD DS)](ADDS)
-      - …ほか（[インフラストラクチャ](Infrastructure)）
-    - [プログラミング](Programming)
-      - [Visual Basic](VisualBasic)
-      - [.NET開発](DotNetDevelopment)
-      - [.NET言語](DotNetLanguages)
-    - [テスト](Testing)
-      - [単体・結合テスト方式](UnitAndIntegrationTestMethods)
-      - [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](ApiListCallGraphAndTestEvidence)
+      - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)
+      - [ディレクトリ サービス](MS_DirectoryService)
+      - [ドメイン サービス (AD DS)](MS_ADDS)
+      - …ほか（[インフラストラクチャ](MS_Infrastructure)）
+    - [プログラミング](MS_Programming)
+      - [Visual Basic](MS_VisualBasic)
+      - [.NET開発](MS_DotNetDevelopment)
+      - [.NET言語](MS_DotNetLanguages)
+    - [テスト](MS_Testing)
+      - [単体・結合テスト方式](MS_UnitAndIntegrationTestMethods)
+      - [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](MS_ApiListCallGraphAndTestEvidence)
       - [負荷テストのポイント](MS_LoadTestingPoints)
       - [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
-      - [Azure上でのテスト](TestingOnAzure)
-      - [異種環境への移行時のテスト・ポリシー](CrossPlatformMigrationTestPolicy)
-      - [クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト](LibraryUpgradeConsumerTesting)
-      - [テスト自動化](TestAutomation)
-      - …ほか（[テスト](Testing)）
-    - [ドキュメンテーション](Documentation)
-      - [設計書作成と作業形骸化](DesignDocumentsAndFormalism)
-      - [リエンジ用途でリバース・ツールを利用](ReverseEngineeringToolsForReengineering)
-    - [移行・マイグレーション](Migration)
-      - [移行・コンバージョン方式](MigrationAndConversionMethods)
-      - [各種、技術毎の移行性](MigratabilityByTechnology)
-      - [移行見積もりの概要](MigrationEstimationOverview)
-    - [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
-      - [事務作業系](ClericalWork)
-      - [Microsoft Office](MicrosoftOffice)
-      - [Copilot](Copilot)
+      - [Azure上でのテスト](MS_TestingOnAzure)
+      - [異種環境への移行時のテスト・ポリシー](MS_CrossPlatformMigrationTestPolicy)
+      - [クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト](MS_LibraryUpgradeConsumerTesting)
+      - [テスト自動化](MS_TestAutomation)
+      - …ほか（[テスト](MS_Testing)）
+    - [ドキュメンテーション](MS_Documentation)
+      - [設計書作成と作業形骸化](MS_DesignDocumentsAndFormalism)
+      - [リエンジ用途でリバース・ツールを利用](MS_ReverseEngineeringToolsForReengineering)
+    - [移行・マイグレーション](MS_Migration)
+      - [移行・コンバージョン方式](MS_MigrationAndConversionMethods)
+      - [各種、技術毎の移行性](MS_MigratabilityByTechnology)
+      - [移行見積もりの概要](MS_MigrationEstimationOverview)
+    - [事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)
+      - [事務作業系](MS_ClericalWork)
+      - [Microsoft Office](MS_MicrosoftOffice)
+      - [Copilot](MS_Copilot)
     - その他
-      - [ツール類（インデックス）](ToolsIndex)
-      - [End User Computing (EUC)](EndUserComputing)
-      - [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
-      - [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
-      - [ビジネス・アプリケーション](BusinessApplications)
+      - [ツール類（インデックス）](MS_ToolsIndex)
+      - [End User Computing (EUC)](MS_EndUserComputing)
+      - [検索サイトで効率的に情報を得る方法](MS_EfficientWebSearch)
+      - [問合せ時、入力頂きたい情報](MS_SupportInquiryChecklist)
+      - [ビジネス・アプリケーション](MS_BusinessApplications)
     - [カテゴリ一覧](MS_CategoryList)
 
     </details>
@@ -192,9 +209,18 @@ description:
     <details>
     <summary><b>開発基盤部会 Wiki</b></summary>
 
-    （未着手）
-
-    - [TOP](DNET_FrontPage)
+    - **[TOP](DNET_FrontPage)**
+    - [サービス](DNET_Service)
+      - [企画](DNET_ServicePlanning)
+      - [価値](DNET_ServiceValue)
+      - [技術](DNET_ServiceTechnology)
+      - [見積](DNET_ServiceEstimation)
+      - [運用・保守](DNET_ServiceOperationMaintenance)
+      - [資格](DNET_Qualification)
+      - [SaaS設計のポイント](DNET_SaaSDesignPoints)
+      - [DXのポイント](DNET_DXPoints)
+    - DX
+      - [ユースケース検証（DX系）](DNET_DXUseCases)
 
     </details>
 
@@ -202,7 +228,7 @@ description:
 
     移行管理: [DONE](DONE) ／ [TODO](TODO)
 
-  （全 84 行）
+  （全 93 行）
 
 
 --------------------------------------------------------------------------------
@@ -240,6 +266,11 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
             index.setdefault(fn[:-3], os.path.join(dirpath, fn))
 
 RE_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+FRONTPAGES = {front for _, front, _, _ in SITES}   # 他サイトの TOP は載せない
+
+def plain(text):
+    """`[ラベル](Stem)` → `ラベル`。未作成・既出のリンクを平文化する。"""
+    return RE_LINK.sub(r"\1", text).strip()
 
 def links_in(line, seen):
     out = []
@@ -247,7 +278,7 @@ def links_in(line, seen):
         if "://" in target or target.startswith("#"):
             continue
         t = target.split("#")[0]
-        if t not in index or t in seen:
+        if t not in index or t in seen or t in FRONTPAGES:
             continue
         seen.add(t)
         out.append((label.strip(), t))
@@ -285,8 +316,8 @@ def front_sections(front):
             ls = links_in(line, seen)
             if ls:                                   # ### [ラベル](Stem)
                 cur = (ls[0][0], ls[0][1], [])
-            else:                                    # ### ラベル（リンク無し）
-                cur = (re.sub(r"^###\s*", "", line).strip(), None, [])
+            else:                                    # リンク無し／未作成／既出
+                cur = (plain(re.sub(r"^###\s*", "", line)), None, [])
             secs.append(cur)
         elif cur is not None and line.lstrip().startswith("- "):
             cur[2].extend(links_in(line, seen))
@@ -300,6 +331,8 @@ def front_sections(front):
 
 def emit(buf, label, stem, kids, catlist):
     if stem == catlist:
+        return
+    if not stem and not kids:        # 見出しだけ残る項目は出さない
         return
     buf.append("- [%s](%s)" % (label, stem) if stem else "- %s" % label)
     for l, s in kids[:MAX_CHILDREN]:
@@ -355,10 +388,10 @@ else:
       落ちるとしたら手で編集した箇所である。
 
 (2) 未移行プレースホルダの混入
-    `_Sidebar.md` に `` `Xxx.md` `` が 1 件も無いこと。
+    `_Sidebar.md` に `` `MS_Xxx.md` `` が 1 件も無いこと。
 
 (3) 分量
-    90 行以内。超えるなら MAX_CHILDREN を下げる。
+    1 サイトあたり 60 行、全体で 120 行以内。超えるなら MAX_CHILDREN を下げる。
 
 (4) 目視
     GitHub 上でサイドバーが横スクロールしないこと。
