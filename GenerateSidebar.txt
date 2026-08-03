@@ -1,0 +1,390 @@
+================================================================================
+GenerateSidebar
+  ─ このリポジトリ（GitHub Wiki）のルートに置く `_Sidebar.md` を生成する手順
+================================================================================
+
+description:
+  NetDevInfraWiki.wiki の全ページ共通サイドバー `_Sidebar.md` を、
+  既存の FrontPage／カテゴリ index ページから機械的に生成する。
+  移行フェーズが進んでページが増えたら、この手順で作り直す。
+
+対象読者: このリポジトリで移行作業を行う人／エージェント
+関連: AGENTS.md（プロジェクト ポリシー）, _Template.md（ページ体裁）, DONE.md, TODO.md
+最終更新: 2026-08-03（フェーズ24 完了時点の構成で検証済み）
+
+
+--------------------------------------------------------------------------------
+1. 目的と守備範囲
+--------------------------------------------------------------------------------
+
+`_Sidebar.md` は「今どこにいるか」ではなく「**どの大分類があるか**」を示す
+グローバル ナビゲーションである。役割分担は次のとおり。
+
+  - 現在位置と兄弟ページ  → 各ページ先頭のパンくずリスト（_Template.md）が担当
+  - 全ページの網羅一覧    → MS_CategoryList / DONE.md が担当
+  - 大分類へのジャンプ    → ★ _Sidebar.md が担当（本書の対象）
+
+したがって **リーフ ページ（個別の技術ページ）はサイドバーに載せない**。
+載せるのは「サイト ルート」「大分類」「中分類 index」の 3 階層まで。
+
+
+--------------------------------------------------------------------------------
+2. GitHub Wiki 側の仕様・制約（生成前に必ず確認）
+--------------------------------------------------------------------------------
+
+(a) 配置場所
+    リポジトリの**ルート**に `_Sidebar.md` を置く（＝ Home.md と同じ階層）。
+    ルートの `_Sidebar.md` は Wiki の全ページに適用される。
+    サブフォルダに置いた `_Sidebar.md` はそのフォルダ配下にだけ適用される
+    （近い方が優先）が、本 Wiki は**ルート 1 枚のみ**とする。
+    ※ フォルダ階層は人手で変更されうるため（AGENTS.md）、
+      フォルダに紐づく `_Sidebar.md` を増やすと保守が破綻する。
+
+(b) リンク記法
+    AGENTS.md のとおり、**拡張子なし・パスなしのファイル名（stem）**で書く。
+      OK : [インフラストラクチャ](Infrastructure)
+      NG : [インフラストラクチャ](techinfoofmicrosofttech/infrastructure/platform/Infrastructure.md)
+    Wiki の名前空間はフラットなので、ファイルをフォルダ間で移動しても
+    サイドバーの張り替えは不要。
+
+(c) 使える／使えない記法
+    使える : 箇条書き、強調、インライン コード、`<details>`／`<summary>`、`<br>`
+    避ける : `#`〜`##` の見出し（サイドバー幅では大きすぎて崩れる）
+             画像、テーブル、長い外部 URL の生書き
+
+(d) `_Footer.md` は既にルートに存在する。役割が重複しないよう、
+    運営者クレジットは `_Footer.md` に置いたままにし、`_Sidebar.md` には書かない。
+
+(e) `_Header.md`（`techinfoofmicrosofttech/_Header.md` 他）は Gollum の機能で、
+    github.com 上ではレンダリングされない。サイドバーの代替にはならない。
+
+
+--------------------------------------------------------------------------------
+3. 収録ルール
+--------------------------------------------------------------------------------
+
+[階層 1] サイト ルート
+    Home.md の「移行元 Wiki 別コンテンツ」節に対応する 3 サイト。
+      - MS_FrontPage   マイクロソフト系技術情報 Wiki
+      - OTR_FrontPage  Open 棟梁 Wiki
+      - DNET_FrontPage 開発基盤部会 Wiki
+    `*_FrontPage.md` が存在しない、または中身が空（`###` 節が 0 件）のサイトは
+    「（未着手）」と表示する。
+
+[階層 2] 大分類
+    各サイトの `*_FrontPage.md` の `### ` 節を出現順に取得する。
+      - `### [ラベル](Stem)` 形式 → リンク付き項目
+      - `### ラベル`（リンク無し）形式 → プレーン テキスト項目（例: 「その他」）
+
+[階層 3] 中分類 index
+    大分類の子を次の優先順で決める。
+      (1) FrontPage 側で当該 `###` 節の直後に箇条書きが書かれていれば、それを使う
+          （＝ FrontPage の手による取捨選択を尊重する）
+      (2) 無ければ、リンク先の大分類ページを開き、
+          `## 詳細` / `## 内部リンク` / `## コンテンツ` / `## トピック` 節の中の
+          リンク、および `### [ラベル](Stem)` 見出しのリンクを取得する
+    ※ 大分類ページごとに書式が揺れている（`###` 見出し型と `-` 箇条書き型が混在）ため、
+      「見出しリンク」と「本文セクション内のリンク」の**両方**を拾う必要がある。
+    子が MAX_CHILDREN（既定 8）を超えたら、超過分は
+    `…ほか（[大分類名](Stem)）` の 1 行に畳む。
+
+[階層 4 以降]
+    出さない。
+
+[除外するもの]
+    - 先頭のパンくずリスト行 `- [TOP](...)`（最初の `##` 見出しより前の行はすべて無視）
+    - `## 外部リンク` / `## 参考` 節、および `://` を含むリンク
+    - 未移行プレースホルダ `` `Xxx.md` ``（TODO.md 予約分）。リンクにできないので出さない
+    - リンク先 stem が実在しないもの（リンク切れ）
+    - 同一 stem の重複（サイト内で初出のみ残す）
+    - `MS_CategoryList` 等のカテゴリ一覧（末尾に固定で出すため、本体からは除く）
+
+[末尾に固定で置くもの]
+    - [カテゴリ一覧](MS_CategoryList)  ※ サイトごとに存在すれば
+    - 移行作業の管理: [DONE](DONE) ／ [TODO](TODO)
+
+
+--------------------------------------------------------------------------------
+4. 出力体裁
+--------------------------------------------------------------------------------
+
+- 先頭行は Wiki 名へのリンク（`**[NetDevInfraWiki](Home)**`）。
+- サイトごとに `<details>` で折りたたむ。現行の主サイト
+  （techinfoofmicrosofttech）だけ `open` にする。
+- インデントは半角スペース 2 個。箇条書きは 2 段目まで。
+- 行数の目安は **90 行以内**。超えたら MAX_CHILDREN を下げる。
+
+  ▼ フェーズ24 完了時点の実際の生成結果（＝期待出力。差異が出たら
+    収録ルールか元ページ側の書式を疑うこと）
+
+    **[NetDevInfraWiki](Home)**
+
+    <details open>
+    <summary><b>マイクロソフト系技術情報 Wiki</b></summary>
+
+    - **[TOP](MS_FrontPage)**
+    - [設計のポイント](DesignPoints)
+      - [アーキテクチャ設計](ArchitectureDesign)
+      - [高信頼性設計のポイント](HighReliabilityDesignPoints)
+      - [性能問題のポイント](PerformanceProblemPoints)
+    - [トラブルシュート](Troubleshooting)
+      - [あるある](CommonPitfalls)
+      - [障害発生時の分析](FailureAnalysis)
+      - [初回が遅い！](SlowFirstRequest)
+      - [Windowsネットワークの基礎知識、設定・トラブルシュート](WindowsNetworkTroubleshooting)
+      - [ネットワークの基礎編](NetworkBasics)
+      - [Windowsネットワーク編](WindowsNetworking)
+      - [監視・パケット解析編](NetworkMonitoringAndPacketAnalysis)
+    - [インフラストラクチャ](Infrastructure)
+      - [Windows](Windows)
+      - [Linux](MS_Linux)
+      - [通信技術](CommunicationTechnologies)
+      - [プロダクト](Products)
+      - [クラウド](MS_Cloud)
+      - [仮想化アーキテクチャ](VirtualizationArchitecture)
+      - [ディレクトリ サービス](DirectoryService)
+      - [ドメイン サービス (AD DS)](ADDS)
+      - …ほか（[インフラストラクチャ](Infrastructure)）
+    - [プログラミング](Programming)
+      - [Visual Basic](VisualBasic)
+      - [.NET開発](DotNetDevelopment)
+      - [.NET言語](DotNetLanguages)
+    - [テスト](Testing)
+      - [単体・結合テスト方式](UnitAndIntegrationTestMethods)
+      - [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](ApiListCallGraphAndTestEvidence)
+      - [負荷テストのポイント](MS_LoadTestingPoints)
+      - [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
+      - [Azure上でのテスト](TestingOnAzure)
+      - [異種環境への移行時のテスト・ポリシー](CrossPlatformMigrationTestPolicy)
+      - [クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト](LibraryUpgradeConsumerTesting)
+      - [テスト自動化](TestAutomation)
+      - …ほか（[テスト](Testing)）
+    - [ドキュメンテーション](Documentation)
+      - [設計書作成と作業形骸化](DesignDocumentsAndFormalism)
+      - [リエンジ用途でリバース・ツールを利用](ReverseEngineeringToolsForReengineering)
+    - [移行・マイグレーション](Migration)
+      - [移行・コンバージョン方式](MigrationAndConversionMethods)
+      - [各種、技術毎の移行性](MigratabilityByTechnology)
+      - [移行見積もりの概要](MigrationEstimationOverview)
+    - [事務とかOfficeとかのトピック](OfficeAndClericalTopics)
+      - [事務作業系](ClericalWork)
+      - [Microsoft Office](MicrosoftOffice)
+      - [Copilot](Copilot)
+    - その他
+      - [ツール類（インデックス）](ToolsIndex)
+      - [End User Computing (EUC)](EndUserComputing)
+      - [検索サイトで効率的に情報を得る方法](EfficientWebSearch)
+      - [問合せ時、入力頂きたい情報](SupportInquiryChecklist)
+      - [ビジネス・アプリケーション](BusinessApplications)
+    - [カテゴリ一覧](MS_CategoryList)
+
+    </details>
+
+    <details>
+    <summary><b>Open 棟梁 Wiki</b></summary>
+
+    （未着手）
+
+    - [TOP](OTR_FrontPage)
+
+    </details>
+
+    <details>
+    <summary><b>開発基盤部会 Wiki</b></summary>
+
+    （未着手）
+
+    - [TOP](DNET_FrontPage)
+
+    </details>
+
+    ---
+
+    移行管理: [DONE](DONE) ／ [TODO](TODO)
+
+  （全 84 行）
+
+
+--------------------------------------------------------------------------------
+5. 生成スクリプト
+--------------------------------------------------------------------------------
+
+scratchpad に `gensidebar.py` として保存し、次で実行する。
+
+    PYTHONIOENCODING=utf-8 python gensidebar.py            ← 標準出力にプレビュー
+    PYTHONIOENCODING=utf-8 python gensidebar.py --write    ← ルートの _Sidebar.md を上書き
+
+`--write` を付けない限りファイルは変更しない。まずプレビューで内容を確認すること。
+
+--- ここから ---------------------------------------------------------------
+# -*- coding: utf-8 -*-
+"""ルートの _Sidebar.md を生成する。既定はプレビュー、--write で書き出し。"""
+import io, os, re, sys
+
+ROOT = r"D:\git\local\DNDIWGOSSC\NetDevInfraWiki.wiki"
+SITES = [
+    ("マイクロソフト系技術情報 Wiki", "MS_FrontPage",   "MS_CategoryList",   True),
+    ("Open 棟梁 Wiki",               "OTR_FrontPage",  "OTR_CategoryList",  False),
+    ("開発基盤部会 Wiki",            "DNET_FrontPage", "DNET_CategoryList", False),
+]
+BODY_SECTIONS = ("詳細", "内部リンク", "コンテンツ", "トピック")
+MAX_CHILDREN = 8          # 階層3 の上限。超過分は「…ほか」に畳む
+
+# stem -> path（Wiki はフラット名前空間なので stem で一意）
+index = {}
+for dirpath, dirnames, filenames in os.walk(ROOT):
+    if ".git" in dirpath or "_dump" in dirpath:
+        continue
+    for fn in filenames:
+        if fn.endswith(".md"):
+            index.setdefault(fn[:-3], os.path.join(dirpath, fn))
+
+RE_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+
+def links_in(line, seen):
+    out = []
+    for label, target in RE_LINK.findall(line):
+        if "://" in target or target.startswith("#"):
+            continue
+        t = target.split("#")[0]
+        if t not in index or t in seen:
+            continue
+        seen.add(t)
+        out.append((label.strip(), t))
+    return out
+
+def body_links(stem, seen):
+    """大分類ページから中分類リンクを抽出（`###` 見出し＋本文セクション内）。"""
+    path = index.get(stem)
+    if not path:
+        return []
+    out, in_body, started = [], False, False
+    for line in io.open(path, encoding="utf-8").read().split("\n"):
+        m = re.match(r"^##\s+(?!#)(.+?)\s*$", line)
+        if m:
+            started = True
+            in_body = m.group(1).strip() in BODY_SECTIONS
+            continue
+        if not started:              # パンくずリスト行を捨てる
+            continue
+        if line.startswith("---"):
+            break
+        if in_body or line.startswith("### "):
+            out += links_in(line, seen)
+    return out
+
+def front_sections(front):
+    """FrontPage を (ラベル, stem or None, 子リンク[]) の並びに変換する。"""
+    path = index.get(front)
+    if not path:
+        return []
+    seen = {front}
+    secs, cur = [], None
+    for line in io.open(path, encoding="utf-8").read().split("\n"):
+        if line.startswith("### "):
+            ls = links_in(line, seen)
+            if ls:                                   # ### [ラベル](Stem)
+                cur = (ls[0][0], ls[0][1], [])
+            else:                                    # ### ラベル（リンク無し）
+                cur = (re.sub(r"^###\s*", "", line).strip(), None, [])
+            secs.append(cur)
+        elif cur is not None and line.lstrip().startswith("- "):
+            cur[2].extend(links_in(line, seen))
+    # ### [ラベル](Stem) 形式で子が書かれていなければ、リンク先ページ側から引く
+    out = []
+    for label, stem, kids in secs:
+        if stem and not kids:
+            kids = body_links(stem, seen)
+        out.append((label, stem, kids))
+    return out
+
+def emit(buf, label, stem, kids, catlist):
+    if stem == catlist:
+        return
+    buf.append("- [%s](%s)" % (label, stem) if stem else "- %s" % label)
+    for l, s in kids[:MAX_CHILDREN]:
+        buf.append("  - [%s](%s)" % (l, s))
+    if len(kids) > MAX_CHILDREN and stem:
+        buf.append("  - …ほか（[%s](%s)）" % (label, stem))
+
+buf = ["**[NetDevInfraWiki](Home)**", ""]
+for title, front, catlist, is_open in SITES:
+    secs = front_sections(front)
+    buf.append("<details%s>" % (" open" if is_open and secs else ""))
+    buf.append("<summary><b>%s</b></summary>" % title)
+    buf.append("")
+    if not secs:
+        buf.append("（未着手）")
+        if front in index:
+            buf.append("")
+            buf.append("- [TOP](%s)" % front)
+    else:
+        buf.append("- **[TOP](%s)**" % front)
+        for label, stem, kids in secs:
+            emit(buf, label, stem, kids, catlist)
+        if catlist in index:
+            buf.append("- [カテゴリ一覧](%s)" % catlist)
+    buf += ["", "</details>", ""]
+buf += ["---", "", "移行管理: [DONE](DONE) ／ [TODO](TODO)", ""]
+
+text = "\n".join(buf)
+if "--write" in sys.argv:
+    io.open(os.path.join(ROOT, "_Sidebar.md"), "w",
+            encoding="utf-8", newline="\n").write(text)
+    print("wrote _Sidebar.md (%d lines)" % text.count("\n"))
+else:
+    print(text)
+    print("\n---- %d lines (preview only; pass --write to save) ----"
+          % text.count("\n"))
+--- ここまで ---------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+6. 生成後の検証
+--------------------------------------------------------------------------------
+
+(1) リンク切れ
+    scratchpad/verify.py で `broken links` に `_Sidebar.md` が出ないこと。
+    このとき、**リンクの解決先 stem は Wiki 全体から集める**こと。
+    techinfoofmicrosofttech 配下だけを見ていると、
+    OTR_FrontPage / DNET_FrontPage / DONE / TODO（いずれも実在する）が
+    リンク切れとして誤検出される。
+    2026-08-03 時点で Wiki 全体の真のリンク切れは次の 1 件のみ:
+      MS_FrontPage → HOME（正しくは `Home`。_Sidebar.md とは無関係の既存不具合）
+    ※ 生成スクリプトは実在 stem のみ出力するので、通常はここで落ちない。
+      落ちるとしたら手で編集した箇所である。
+
+(2) 未移行プレースホルダの混入
+    `_Sidebar.md` に `` `Xxx.md` `` が 1 件も無いこと。
+
+(3) 分量
+    90 行以内。超えるなら MAX_CHILDREN を下げる。
+
+(4) 目視
+    GitHub 上でサイドバーが横スクロールしないこと。
+    ラベルが長すぎる場合はラベルだけ短縮する（元ページのタイトルは変更しない）。
+    現状「使用APIの一覧、関数コールグラフ、単体テストのエビデンス」
+    「クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト」が長い。
+
+
+--------------------------------------------------------------------------------
+7. 運用
+--------------------------------------------------------------------------------
+
+- 再生成のタイミング: 移行フェーズ完了時、または大分類／中分類 index ページの
+  構成を変えたとき。個別ページを 10 件足しただけでは再生成不要（載らないため）。
+
+- 生成結果を手で調整した場合は、**その差分を本書の「収録ルール」側に反映**する。
+  スクリプトを再実行すると手の調整は消えるため、残したいならルールとして
+  明文化するか、FrontPage 側の箇条書きを直すこと
+  （収録ルール [階層 3] の (1) により、FrontPage の記述が優先される）。
+
+- opentouryo / dotnetdevelopmentinfrastructure の移行を開始したら、
+  `OTR_FrontPage.md` / `DNET_FrontPage.md` に `###` 節を書いた時点で、
+  スクリプトが自動的に「（未着手）」からリンク付き展開に切り替わる。
+  SITES のカテゴリ一覧 stem（`OTR_CategoryList` / `DNET_CategoryList`）は
+  実際に作成したファイル名に合わせて修正すること。
+  主サイトを切り替える場合は SITES の第 4 要素（`open` フラグ）を移す。
+
+- Git 操作は行わない（AGENTS.md）。生成結果はワーキング ツリーに残し、
+  検収とコミットは人が行う。
