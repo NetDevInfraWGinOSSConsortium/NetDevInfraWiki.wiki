@@ -523,6 +523,61 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 ※ フェーズ26・27 は 3 サイト間でのページ名衝突なし。\
 ※ フェーズ27 は、フェーズ21〜24 で予約済みだった認証基盤系の TODO を消化したもの。
 
+### フェーズ28（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`（トークン・フェデレーション・暗号の中核）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| トークン | [`MS_Token.md`](MS_Token) | 2026-06-04 |
+| PPID | [`MS_PPID.md`](MS_PPID) | 2020-11-28 |
+| JWT | [`MS_JWT.md`](MS_JWT) | 2020-10-13 |
+| SAML | [`MS_SAML.md`](MS_SAML) | 2020-04-19 |
+| OpenID / OAuth / OpenID Connect | [`MS_OpenIDOAuth.md`](MS_OpenIDOAuth) | 2021-03-17 |
+| WIF | [`MS_WIF.md`](MS_WIF) | 2020-07-02 |
+| FIDO | [`MS_FIDO.md`](MS_FIDO) | 2020-08-17 |
+| FIDO2 | [`MS_FIDO2.md`](MS_FIDO2) | 2021-05-08 |
+| BouncyCastle | [`MS_BouncyCastle.md`](MS_BouncyCastle) | 2019-04-15 |
+| .NETの署名・暗号化アルゴリズム | [`MS_DotNetCryptoAlgorithms.md`](MS_DotNetCryptoAlgorithms) | 2020-11-28 |
+
+### フェーズ29（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| ASP.NET Forms認証 | [`MS_ASPNETFormsAuthentication.md`](MS_ASPNETFormsAuthentication) | 2020-08-21 | `MS_ASPNETFormsAuthentication_1.png` |
+| ASP.NET Identity | [`MS_ASPNETIdentity.md`](MS_ASPNETIdentity) | 2020-09-18 | － |
+| IISのSSL設定 | [`MS_IISSSLSettings.md`](MS_IISSSLSettings) | 2021-06-07 | － |
+| FIM/MIM | [`MS_FIMMIM.md`](MS_FIMMIM) | 2019-06-20 | － |
+| Active Directory（移行） | [`MS_ActiveDirectoryMigration.md`](MS_ActiveDirectoryMigration) | 2019-05-31 | － |
+| AD移行の注意点 | [`MS_ADMigrationNotes.md`](MS_ADMigrationNotes) | 2017-10-06 | － |
+| Active Directory（バックアップ） | [`MS_ActiveDirectoryBackup.md`](MS_ActiveDirectoryBackup) | 2018-01-24 | － |
+| プログラムの配付技術 | [`MS_SoftwareDeploymentTechnology.md`](MS_SoftwareDeploymentTechnology) | 2020-02-27 | － |
+| FIDO1 | [`MS_FIDO1.md`](MS_FIDO1) | 2019-03-01 | － |
+| FIDO認証器 | [`MS_FIDOAuthenticator.md`](MS_FIDOAuthenticator) | 2021-05-08 | － |
+
+### フェーズ30（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/`（Azure AD / Azure 認可系）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| Azure Active Directory B2C | [`MS_AzureADB2C.md`](MS_AzureADB2C) | 2021-07-24 |
+| Azure Active Directory B2B collaboration | [`MS_AzureADB2B.md`](MS_AzureADB2B) | 2021-08-30 |
+| Azure Active Directory Domain Services | [`MS_AzureADDomainServices.md`](MS_AzureADDomainServices) | 2021-08-31 |
+| Azure Active Directory 条件付きアクセス | [`MS_AzureADConditionalAccess.md`](MS_AzureADConditionalAccess) | 2021-08-31 |
+| Azure Active Directory Identity Protection | [`MS_AzureADIdentityProtection.md`](MS_AzureADIdentityProtection) | 2021-03-17 |
+| Web Account Manager API | [`MS_WebAccountManagerAPI.md`](MS_WebAccountManagerAPI) | 2017-10-11 |
+| Azureのアクセス制御と権限 | [`MS_AzureAccessControl.md`](MS_AzureAccessControl) | 2025-06-11 |
+| Azure Resource Manager (ARM) | [`MS_AzureResourceManager.md`](MS_AzureResourceManager) | 2021-03-17 |
+| Azure サービス プリンシパル | [`MS_AzureServicePrincipal.md`](MS_AzureServicePrincipal) | 2021-09-30 |
+| Azure Managed ID | [`MS_AzureManagedIdentity.md`](MS_AzureManagedIdentity) | 2021-03-17 |
+
+※ フェーズ28〜30 は、AGENTS.md 改訂後の**プレフィックス必須ルール**で作成した
+（全ファイルが `MS_` 付き）。※ フェーズ28 の `MS_OpenIDOAuth.md` は OAuth / OIDC のハブ ページであり、
+配下の詳細ページ（JWS / JWE / SAML 各仕様等）は TODO.md に予約した。
+
 ## opentouryo
 
 （未着手）
@@ -531,7 +586,7 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）
 
-### フェーズ1（11ページ）
+### フェーズ1（11ページ） - 完了
 
 配置先: `dotnetdevinfra/`
 
@@ -550,3 +605,37 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | ユースケース検証（DX系） | [`dotnetdevinfra/DNET_DXUseCases.md`](DNET_DXUseCases) | 2021-03-04 | － |
 
 ※ サービス関連の基本ページ群を移行。FrontPage から直接リンクされている主要コンテンツ。
+
+### フェーズ2（10ページ） - 完了
+
+| 元ページ名 | 移行先 | 元の更新日 | 図・添付 |
+| --- | --- | --- | --- |
+| DX設計のポイント | [`dotnetdevinfra/DNET_DXDesignPoints.md`](DNET_DXDesignPoints) | 2023-02-18 | － |
+| IoT | [`dotnetdevinfra/DNET_IoT.md`](DNET_IoT) | 2024-05-13 | － |
+| ビッグデータ | [`dotnetdevinfra/DNET_BigData.md`](DNET_BigData) | 2022-12-21 | － |
+| BI / AI | [`dotnetdevinfra/DNET_BIAI.md`](DNET_BIAI) | 2024-11-20 | － |
+| ビジネス インテリジェンス（BI） | [`dotnetdevinfra/DNET_BusinessIntelligence.md`](DNET_BusinessIntelligence) | 2021-03-18 | － |
+| 人工知能（AI） | [`dotnetdevinfra/DNET_ArtificialIntelligence.md`](DNET_ArtificialIntelligence) | 2025-10-28 | － |
+| 機械学習（machine learning） | [`dotnetdevinfra/DNET_MachineLearning.md`](DNET_MachineLearning) | 2024-11-19 | － |
+| 深層学習（deep learning） | [`dotnetdevinfra/DNET_DeepLearning.md`](DNET_DeepLearning) | 2024-12-09 | － |
+| 強化学習（Reinforcement Learning） | [`dotnetdevinfra/DNET_ReinforcementLearning.md`](DNET_ReinforcementLearning) | 2023-11-27 | － |
+| 生成系AI（Generative AI） | [`dotnetdevinfra/DNET_GenerativeAI.md`](DNET_GenerativeAI) | 2025-12-04 | － |
+
+※ BI / AI 関連のページ群を移行。データ分析とAI技術の体系的なコンテンツ。
+
+### フェーズ3（10ページ） - 完了
+
+| 元ページ名 | 移行先 | 元の更新日 | 図・添付 |
+| --- | --- | --- | --- |
+| Linux | [`dotnetdevinfra/DNET_Linux.md`](DNET_Linux) | 2020-03-21 | － |
+| Linuxのディストリビューション | [`dotnetdevinfra/DNET_LinuxDistributions.md`](DNET_LinuxDistributions) | 2021-04-15 | － |
+| Java | [`dotnetdevinfra/DNET_Java.md`](DNET_Java) | 2022-04-08 | － |
+| OSS | [`dotnetdevinfra/DNET_OSS.md`](DNET_OSS) | 2020-11-28 | － |
+| GitHub | [`dotnetdevinfra/DNET_GitHub.md`](DNET_GitHub) | 2025-03-04 | － |
+| Docker | [`dotnetdevinfra/DNET_Docker.md`](DNET_Docker) | 2026-05-21 | － |
+| 開発環境 | [`dotnetdevinfra/DNET_DevelopmentEnvironment.md`](DNET_DevelopmentEnvironment) | 2021-02-17 | － |
+| クラウド | [`dotnetdevinfra/DNET_Cloud.md`](DNET_Cloud) | 2021-09-29 | － |
+| Linuxを触ってみる。 | [`dotnetdevinfra/DNET_TryLinux.md`](DNET_TryLinux) | 2021-10-11 | － |
+| Javaを書いてみる。 | [`dotnetdevinfra/DNET_TryJava.md`](DNET_TryJava) | 2020-02-25 | － |
+
+※ Linux, Java, OSS, 開発環境, クラウド関連のページ群を移行。

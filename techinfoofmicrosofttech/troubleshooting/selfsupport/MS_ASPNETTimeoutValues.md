@@ -123,8 +123,8 @@ WCFのタイムアウト（`MS_WCFTimeout.md`）
 
 #### 各種認証のタイムアウト
 
-- Forms 認証のタイムアウト（`MS_ASPNETFormsAuthentication.md`）
-- ASP.NET Identity のタイムアウト（`MS_ASPNETIdentity.md`）
+- [Forms 認証のタイムアウト](MS_ASPNETFormsAuthentication)
+- [ASP.NET Identity のタイムアウト](MS_ASPNETIdentity)
 
 ### DBサーバ
 

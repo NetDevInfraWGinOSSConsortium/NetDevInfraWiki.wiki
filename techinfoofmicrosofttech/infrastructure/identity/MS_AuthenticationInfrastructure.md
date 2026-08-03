@@ -63,9 +63,9 @@ Cookie 認証チケットを発行するタイプ
 
 - 認証連携（ID フェデレーション）を使用して認証。
 - クロスドメインの SSO を実現できる。
-  - SAML / WS-FED（`MS_SAML.md`）
-  - OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）
-  - Pairwise Pseudonymous Identifier (PPID)（`MS_PPID.md`）
+  - [SAML / WS-FED](MS_SAML)
+  - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
+  - [Pairwise Pseudonymous Identifier (PPID)](MS_PPID)
 - Web 標準ではあるものの、プロダクト毎に方言が在る。\
   汎用的に実装するにはプロトコル知識とプロダクト仕様を知る必要がある。\
   このため、IdP/STS 毎（や言語毎）にライブラリは別になっているケースが多い。
@@ -104,7 +104,7 @@ Cookie 認証チケットを発行するタイプ
 
 - [ワンタイム・パスワード](MS_OneTimePassword)
 - [生体認証](MS_BiometricAuthentication)
-- FIDO 認証（`MS_FIDO.md`）\
+- [FIDO 認証](MS_FIDO)\
   FIDO は「Fast IDentity Online（素早いオンライン認証）」の略。\
   知識情報・所持情報・生体情報などを組み合わせて利用できる。
   - FIDO1、FIDO2、FIDO 認証器
@@ -144,9 +144,9 @@ Samba で Linux 環境の[ケルベロス認証](MS_KerberosAuthentication)も�
 - ライブラリ型\
   各アプリケーション（や、使用しているフレームワーク）に認証処理を実装する場合、こちらの方式になる。\
   ASP.NET（`MS_ASPNET.md`）では、以下の様なライブラリ型を使用できる。
-  - Forms認証（`MS_ASPNETFormsAuthentication.md`）
+  - [Forms認証](MS_ASPNETFormsAuthentication)
   - ASP.NET MembershipProvider
-  - ASP.NET Identity（`MS_ASPNETIdentity.md`）、ASP.NET Core Identity\
+  - [ASP.NET Identity](MS_ASPNETIdentity)、ASP.NET Core Identity\
     Forms 認証ではなく、OWIN の認証用ミドルウェアを使用している。
 
 ### クレームベース認証
@@ -193,14 +193,14 @@ ID を格納するユーザストアで、ID を提供するため Identity Prov
 
 ID を格納するユーザストア間のマッピングと同期を行う。
 
-- FIM/MIM（`MS_FIMMIM.md`）
+- [FIM/MIM](MS_FIMMIM)
 - Azure AD Connect（現 Microsoft Entra Connect）
 
 ## 参考
 
 - チャレンジ & レスポンス認証（[暗号化アルゴリズム](MS_EncryptionAlgorithms)）
 - [LoA(Level of Assurance)](MS_LoA)
-- トークン（`MS_Token.md`）… JWT、SAML
+- [トークン](MS_Token)… JWT、SAML
 - 様々な認証
   - [WebAPIの認証](MS_WebAPIAuthentication)
   - SQL Server の認証（`MS_SQLServerAuthentication.md`）

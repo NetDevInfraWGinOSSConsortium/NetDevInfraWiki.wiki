@@ -29,7 +29,7 @@
 ### プロトコル
 
 以前は [WS-Federation](MS_WSFederation)のみのサポートだったが、\
-最近は SAML（`MS_SAML.md`）や OpenID Connect（`MS_OpenIDOAuth.md`）などの\
+[最近は SAML](MS_SAML)や [OpenID Connect](MS_OpenIDOAuth)などの\
 プロトコルもサポートしている。
 
 > **補足（最新化）**: AD FS のプロトコル対応は世代でおおよそ以下のとおり。
@@ -148,7 +148,7 @@ AD FS はあらゆる種類のクレームをサポートする。\
 ### クレームのカスタマイズ
 
 要求規則セットのカスタマイズにより、\
-SAML（`MS_SAML.md`）トークンに含まれる情報のカスタマイズが可能。
+[SAML](MS_SAML)トークンに含まれる情報のカスタマイズが可能。
 
 #### デバイス認証
 
@@ -244,7 +244,7 @@ WebServer <---> Azure AD(RP側STS) (<---> AD FS Proxy) <---> ADFS(CP側STS) <---
 
 - [認証基盤](MS_AuthenticationInfrastructure)
   - [クレームベース認証](MS_ClaimsBasedAuthentication)
-    - SAML（`MS_SAML.md`）
+    - [SAML](MS_SAML)
     - [WS-Federation](MS_WSFederation)
 - [Active Directory フェデレーション サービス - Microsoft Learn](https://learn.microsoft.com/ja-jp/windows-server/identity/active-directory-federation-services)
 - [Web アプリケーション プロキシ - Microsoft Learn](https://learn.microsoft.com/ja-jp/windows-server/remote/remote-access/web-application-proxy/web-application-proxy-windows-server)

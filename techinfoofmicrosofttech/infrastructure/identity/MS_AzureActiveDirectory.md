@@ -31,8 +31,8 @@
 
 - そして、更に複雑な機能を提供する。
   - Azure AD 参加（Azure AD Join）… オンプレのデバイス管理など
-  - Azure Active Directory B2C（`MS_AzureADB2C.md`）… ソーシャル ログイン統合
-  - Azure Active Directory B2B collaboration（`MS_AzureADB2B.md`）… 外部ディレクトリとの統合
+  - [Azure Active Directory B2C](MS_AzureADB2C)… ソーシャル ログイン統合
+  - [Azure Active Directory B2B collaboration](MS_AzureADB2B)… 外部ディレクトリとの統合
 
 - オンプレの [Active Directory](MS_ActiveDirectory) とは別物と言える。
   - Azure 用の認証基盤で（クラウド用）
@@ -45,7 +45,7 @@
 > まったく別のサービス**である。
 > オンプレミスと同等のプロトコルが必要な場合は、
 > Microsoft Entra Domain Services（旧 Azure AD Domain Services、
-> `MS_AzureADDomainServices.md`）を使う。
+> [Azure Active Directory Domain Services](MS_AzureADDomainServices)）を使う。
 
 ## Edition
 
@@ -191,11 +191,11 @@ Azure AD 管理者ロールは、Azure AD と Office 365 の管理に使用さ�
 
 #### ユーザの招待
 
-Azure Active Directory B2B collaboration（`MS_AzureADB2B.md`）を使用してユーザを招待する。
+[Azure Active Directory B2B collaboration](MS_AzureADB2B)を使用してユーザを招待する。
 
 #### 条件付きアクセス
 
-Azure Active Directory 条件付きアクセス（`MS_AzureADConditionalAccess.md`）
+[Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
 
 #### マルチテナント
 
@@ -217,9 +217,9 @@ OpenID 系の認証は、B2C でも別の機能としてサポートされてい
 
 #### プロトコル
 
-- SAML（`MS_SAML.md`）
-- OAuth 2.0（`MS_OpenIDOAuth.md`）
-- OpenID Connect（`MS_OpenIDOAuth.md`）
+- [SAML](MS_SAML)
+- [OAuth 2.0](MS_OpenIDOAuth)
+- [OpenID Connect](MS_OpenIDOAuth)
 
 ### Hybrid-IdP構成
 
@@ -242,9 +242,9 @@ OpenID 系の認証は、B2C でも別の機能としてサポートされてい
 
 ### B2X
 
-- B2B（Azure Active Directory B2B collaboration）（`MS_AzureADB2B.md`）
-- B2C（Azure Active Directory B2C）（`MS_AzureADB2C.md`）
-- Azure Active Directory Domain Services（`MS_AzureADDomainServices.md`）
+- B2B（[Azure Active Directory B2B collaboration](MS_AzureADB2B)）
+- B2C（[Azure Active Directory B2C](MS_AzureADB2C)）
+- [Azure Active Directory Domain Services](MS_AzureADDomainServices)
 
 ### Azure Subscriptionとの関係
 
@@ -260,7 +260,7 @@ Azure サブスクリプションは、必ず 1 つの Azure AD テナントに�
   Consent UI（スコープの認可画面）を表示して権限設定を委譲（Delegate）できる。
 
 - [Graph API](MS_GraphAPI)
-- Web Account Manager API（`MS_WebAccountManagerAPI.md`）
+- [Web Account Manager API](MS_WebAccountManagerAPI)
 
 - Password-based Single Sign-On\
   Federation-based single sign-on に対する、UI automation ぽい方法。\

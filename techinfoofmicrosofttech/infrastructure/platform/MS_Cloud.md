@@ -55,7 +55,7 @@
   RDBMSやNoSQLなど、データベースのマネージドサービス
 - IDMaaS
   - [認証基盤](MS_AuthenticationInfrastructure)（IdP＋STS）のマネージドサービス
-  - [ディレクトリ サービス](MS_DirectoryService)と、SAML（`MS_SAML.md`）、OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）。
+  - [ディレクトリ サービス](MS_DirectoryService)と、[SAML](MS_SAML)、[OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)。
 - [mBaaS](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?mBaaS)
   - 上記 IDMaaS ＋ Resource Server 的な。
   - モバイル・アプリケーションのバックエンドのマネージドサービス

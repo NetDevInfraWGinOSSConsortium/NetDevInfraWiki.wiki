@@ -242,7 +242,7 @@ DSA は事実上使われない。
   - `Cert2spc.exe`（X.509 証明書から SPC を作成。テスト専用）
 - ライブラリ（DLL）
   - `X509Certificate` / `X509Certificate2`（.NET の X.509 証明書クラス）
-  - BouncyCastle（`MS_BouncyCastle.md`）
+  - [BouncyCastle](MS_BouncyCastle)
 
 > **補足（最新化）**: `Makecert.exe` は**非推奨**。
 > 現在は PowerShell の **`New-SelfSignedCertificate`** を使う

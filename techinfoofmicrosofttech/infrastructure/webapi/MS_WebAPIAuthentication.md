@@ -8,7 +8,7 @@
 ## 概要
 
 - [WebAPI](MS_WebAPI) の認証方式について纏めてみた。
-- 基本的に OpenID（OAuth）系の技術が使用されている（`MS_OpenIDOAuth.md`）。
+- 基本的に [OpenID（OAuth）系の技術](MS_OpenIDOAuth)が使用されている。
 
 ## 技術
 
@@ -19,8 +19,8 @@
 要するに、Resource Owner（ユーザ）を認証する。\
 [ベース クライアント セキュリティ モデル](MS_BaseClientSecurityModel)を参照。
 
-- OAuth（`MS_OpenIDOAuth.md`）
-- OpenID Connect（`MS_OpenIDOAuth.md`）
+- [OAuth](MS_OpenIDOAuth)
+- [OpenID Connect](MS_OpenIDOAuth)
 
 ### サーバー信頼モデル的な認証
 
@@ -29,11 +29,11 @@
 
 - [証明書](MS_Certificate)（クライアント証明書 / mTLS）
 
-- JWT（`MS_JWT.md`）\
+- [JWT](MS_JWT)\
   OAuth 2.0 JWT Bearer Token Flow
   - [RFC 7523 - JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](https://datatracker.ietf.org/doc/html/rfc7523)
 
-- SAML（`MS_SAML.md`）\
+- [SAML](MS_SAML)\
   OAuth 2.0 SAML Bearer Token Flow
   - [RFC 7522 - SAML 2.0 Profile for OAuth 2.0 Client Authentication and Authorization Grants](https://datatracker.ietf.org/doc/html/rfc7522)
 

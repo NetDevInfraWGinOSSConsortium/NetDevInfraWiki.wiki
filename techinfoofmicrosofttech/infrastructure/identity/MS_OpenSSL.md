@@ -1,6 +1,6 @@
 # OpenSSL
 
-- 戻る（[証明書](MS_Certificate)、[SSL/TLS](MS_SSLTLS)、.NETの署名・暗号化アルゴリズム（`MS_DotNetCryptoAlgorithms.md`））
+- 戻る（[証明書](MS_Certificate)、[SSL/TLS](MS_SSLTLS)、[.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)）
   - OpenSSL
   - [PKI（公開鍵暗号基盤）](MS_PKI)
   - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
@@ -329,7 +329,7 @@ openssl pkcs12 -export -out pfx.pfx -inkey private-key.pem -in cer.cer
 
 ### SSLサーバ証明書 / SSLクライアント証明書
 
-IIS の SSL 設定（`MS_IISSSLSettings.md`）などを参照。
+[IIS の SSL 設定](MS_IISSSLSettings)などを参照。
 
 ## インストール
 

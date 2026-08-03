@@ -250,7 +250,7 @@ ADMX を置くと、管理端末ごとにコピーする必要がなくなる。
 
 ### 応用
 
-- GPOによるプログラムの配付（プログラムの配付技術: `MS_SoftwareDeploymentTechnology.md`）
+- GPOによるプログラムの配付（[プログラムの配付技術](MS_SoftwareDeploymentTechnology)）
 - 更新プログラムの配信の最適化の構成
   - [Windows 更新プログラムの配信の最適化の構成](https://learn.microsoft.com/ja-jp/windows/deployment/do/waas-delivery-optimization)
 

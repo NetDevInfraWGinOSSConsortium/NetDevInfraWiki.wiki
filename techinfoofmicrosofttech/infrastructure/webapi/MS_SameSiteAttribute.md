@@ -48,8 +48,8 @@ SameSite 属性とは、
 
 以下の機能が動作しなくなる可能性がある。
 
-- SAML の HTTP POST Binding（`MS_SAML.md`）
-- OAuth2/OIDC の `response_mode=form_post`（`MS_OpenIDOAuth.md`）
+- [SAML の HTTP POST Binding](MS_SAML)
+- [OAuth2/OIDC の `response_mode=form_post`](MS_OpenIDOAuth)
 
 いずれも「IdP が RP へ **POST でリダイレクト**して結果を返す」方式であり、\
 クロスサイトの POST 遷移そのものであるため、\

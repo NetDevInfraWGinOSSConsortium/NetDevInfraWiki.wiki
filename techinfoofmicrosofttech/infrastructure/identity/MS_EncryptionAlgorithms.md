@@ -361,7 +361,7 @@ Diffie–Hellman key exchange。\
 - [認証付き暗号 - Wikipedia](https://ja.wikipedia.org/wiki/認証付き暗号)
 - [CRYPTREC 暗号リスト](https://www.cryptrec.go.jp/list.html)
 - [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
-- .NETの署名・暗号化アルゴリズム（`MS_DotNetCryptoAlgorithms.md`）
+- [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
 
 ---
 

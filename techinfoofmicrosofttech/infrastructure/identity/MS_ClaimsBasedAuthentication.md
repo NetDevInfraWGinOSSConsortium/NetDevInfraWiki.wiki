@@ -41,7 +41,7 @@ ID 連携とは、
 ### クレームベース認証の仕組み
 
 [SAML / WS-FED](MS_SAMLWSFED) とか、\
-OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）など、\
+[OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)など、\
 大体、認証後に発行するトークン（クレーム）的なものを使用して\
 認可（認証）する仕掛けになっている。
 
@@ -68,7 +68,7 @@ OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）など、\
 - 分散型の認証方式を提供するオープンな認証システムと言える\
   （これを世の中では認証連携（ID フェデレーション）と呼んでいる）。
 
-- OAuth（`MS_OpenIDOAuth.md`）に関しては、トークンとクレームの発行が分離されている。\
+- [OAuth](MS_OpenIDOAuth)に関しては、トークンとクレームの発行が分離されている。\
   トークン発行までが OAuth の仕様なので、\
   認証用のクレーム発行は拡張仕様を実装する必要がある\
   （その拡張仕様が OpenID Connect である）。
@@ -105,7 +105,7 @@ UserID、メアド、ユーザ名等。
 
 フェデレーションは、「連携」の意味。
 
-- SAML（`MS_SAML.md`）、OpenID などの認証・認可に関わるプロトコルや\
+- [SAML](MS_SAML)、OpenID などの認証・認可に関わるプロトコルや\
   その仕組みの総称として使われることがある。
 - ID やパスワードの発行者（IdP：Identity Provider）と、\
   ID の利用者（RP：Relying Party）の 2 つに役割を分担する。
@@ -130,13 +130,13 @@ UserID、メアド、ユーザ名等。
 ### アサーション（Assertions）
 
 クレームベース認証界隈のコンテキストでは、\
-SAML（`MS_SAML.md`）や JWT（`MS_JWT.md`）などのフォーマットが使用される。
+[SAML](MS_SAML)や [JWT](MS_JWT)などのフォーマットが使用される。
 
 #### トークン
 
 IdP/STS が発行する認証・認可の情報\
 （認証情報やユーザーや属性、アクセス権限等の情報）。\
-トークン（`MS_Token.md`）を参照。
+[トークン](MS_Token)を参照。
 
 #### クレームセット
 
@@ -145,7 +145,7 @@ IdP/STS が発行する認証・認可の情報\
 ### プロトコル
 
 - [SAML / WS-FED](MS_SAMLWSFED)
-- OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）
+- [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
 
 以下は、OAuth 2.0 / OpenID Connect における\
 `response_type`・`response_mode`・`scope` の組み合わせと、\
@@ -186,7 +186,7 @@ IdP/STS が発行する認証・認可の情報\
 ### プロトコル
 
 - [SAML / WS-FED](MS_SAMLWSFED)
-- OpenID / OAuth / OpenID Connect（`MS_OpenIDOAuth.md`）
+- [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
 
 ### STS系ミドルウェア
 
@@ -214,7 +214,7 @@ IdP/STS が発行する認証・認可の情報\
 ## その他
 
 - [SCIM](MS_SCIM) … ID プロビジョニングの標準プロトコル
-- PPID（`MS_PPID.md`） … Pairwise Pseudonymous Identifier
+- [PPID](MS_PPID) … Pairwise Pseudonymous Identifier
 
 ## 参考
 

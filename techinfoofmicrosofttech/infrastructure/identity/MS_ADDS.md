@@ -27,10 +27,10 @@ Active Directory ドメイン サービス（AD DS）。\
 ### 運用
 
 - [Active Directory（レプリケーション）](MS_ActiveDirectoryReplication)
-- Active Directory（バックアップ）（`MS_ActiveDirectoryBackup.md`）
+- [Active Directory（バックアップ）](MS_ActiveDirectoryBackup)
 - [Active Directory（正常性の確認）](MS_ActiveDirectoryHealthCheck)
-- Active Directory（移行）（`MS_ActiveDirectoryMigration.md`）
-  - AD移行の注意点（`MS_ADMigrationNotes.md`）
+- [Active Directory（移行）](MS_ActiveDirectoryMigration)
+  - [AD移行の注意点](MS_ADMigrationNotes)
 - [グループ・ポリシー](MS_GroupPolicy)
   - [グループポリシー設定リスト](MS_GroupPolicySettingsList)
 

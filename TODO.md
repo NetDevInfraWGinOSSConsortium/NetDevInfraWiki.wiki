@@ -35,6 +35,7 @@
 | SQL Server 問題の分析方法 | `MS_SQLServerProblemAnalysis.md` |
 | SQL Server のログ | `MS_SQLServerLog.md` |
 | IISのパフォーマンス カウンタ | `MS_IISPerformanceCounters.md` |
+| IIS Express | `MS_IISExpress.md` |
 | Azureの監視と管理 | `MS_AzureMonitoring.md` |
 | SQL Server の認証 | `MS_SQLServerAuthentication.md` |
 | IE、WWWブラウザのいろいろ | `MS_WebBrowsers.md` |
@@ -90,7 +91,6 @@
 | --- | --- |
 | Windows Server のバックアップ | `MS_WindowsServerBackup.md` |
 | Hyper-V バックアップ | `MS_HyperVBackup.md` |
-| Active Directory（バックアップ） | `MS_ActiveDirectoryBackup.md` |
 | SQL Server のバックアップ | `MS_SQLServerBackup.md` |
 | SharePoint のバックアップ | `MS_SharePointBackup.md` |
 | CRMの展開の管理とトラブルシューティング | `MS_CRMDeploymentManagement.md` |
@@ -101,22 +101,16 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Azureのアクセス制御と権限 | `MS_AzureAccessControl.md` |
-| Azure Resource Manager (ARM) | `MS_AzureResourceManager.md` |
-| Azure サービス プリンシパル | `MS_AzureServicePrincipal.md` |
-| Azure Managed ID | `MS_AzureManagedIdentity.md` |
+| Azure AD Privileged Identity Management (PIM) | `MS_AzureADPIM.md` |
+| Azure Policy | `MS_AzurePolicy.md` |
+| Network Security Group (NSG) | `MS_NetworkSecurityGroup.md` |
+| Key Vault | `MS_AzureKeyVault.md` |
+| Azureのストレージ | `MS_AzureStorage.md` |
 | Azure API Management | `MS_AzureAPIManagement.md` |
 | Azure | `MS_Azure.md` |
 | メガクラウドサービス | `MS_MegaCloudServices.md` |
 | Azure Container Instances (ACI) | `MS_AzureContainerInstances.md` |
 | クラウド利用時の注意事項 | `MS_CloudUsageConsiderations.md` |
-| SAML | `MS_SAML.md` |
-| OpenID / OAuth / OpenID Connect | `MS_OpenIDOAuth.md` |
-| Azure AD B2C | `MS_AzureADB2C.md` |
-| Azure AD B2B | `MS_AzureADB2B.md` |
-| Azure AD Domain Services | `MS_AzureADDomainServices.md` |
-| Azure AD 条件付きアクセス | `MS_AzureADConditionalAccess.md` |
-| Web Account Manager (WAM) API | `MS_WebAccountManagerAPI.md` |
 
 ### ミドルウェア（SQL Server）
 
@@ -294,7 +288,6 @@
 | IEバージョンアップ情報 | `MS_IEUpgradeInfo.md` |
 | シェル（スクリプト）の移行 | `MS_ShellScriptMigration.md` |
 | サーバ更改（バージョン・アップ移行） | `MS_ServerReplacement.md` |
-| Active Directory（移行） | `MS_ActiveDirectoryMigration.md` |
 | SQL Server のアップグレードと移行 | `MS_SQLServerUpgradeAndMigration.md` |
 | ASP.NET MVC の Modernization | `MS_ASPNETMVCModernization.md` |
 | ASP.NET Web Forms の Modernization | `MS_ASPNETWebFormsModernization.md` |
@@ -394,21 +387,30 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| WIF (Windows Identity Foundation) | `MS_WIF.md` |
-| FIDO2 | `MS_FIDO2.md` |
+| JOSE | `MS_JOSE.md` |
+| JWS | `MS_JWS.md` |
+| JWE | `MS_JWE.md` |
+| JWK | `MS_JWK.md` |
+| SAMLの仕様を読む。 | `MS_SAMLSpecReading.md` |
+| SAMLを実装する。 | `MS_SAMLImplementation.md` |
+| SAMLの実装を検証する。 | `MS_SAMLImplementationVerification.md` |
+| SAML Core | `MS_SAMLCore.md` |
+| SAML Assertions | `MS_SAMLAssertions.md` |
+| SAML Protocols | `MS_SAMLProtocols.md` |
+| SAML Bindings | `MS_SAMLBindings.md` |
+| SAML Profiles | `MS_SAMLProfiles.md` |
+| SAML Metadata | `MS_SAMLMetadata.md` |
+| SAML Signature or Encryption | `MS_SAMLSignatureEncryption.md` |
+| Authentication Context | `MS_AuthenticationContext.md` |
+| Financial API (FAPI) | `MS_FAPI.md` |
+| CIBA(Client Initiated Backchannel Authentication) | `MS_CIBA.md` |
+| Web Authentication API | `MS_WebAuthenticationAPI.md` |
+| Windows Hello + Microsoft Passport | `MS_WindowsHello.md` |
+| TPM（Trusted Platform Module） | `MS_TPM.md` |
+| XML署名・暗号 | `MS_XMLSignatureEncryption.md` |
+| Entity Framework | `MS_EntityFramework.md` |
+| ローリング・アップグレード | `MS_RollingUpgrade.md` |
 | ASP.NET IdentityのOAuth2によるSTS実装 | `MS_ASPNETIdentitySTSOAuth2.md` |
-| BouncyCastle | `MS_BouncyCastle.md` |
-| .NETの署名・暗号化アルゴリズム | `MS_DotNetCryptoAlgorithms.md` |
-| Pairwise Pseudonymous Identifier (PPID) | `MS_PPID.md` |
-| FIDO | `MS_FIDO.md` |
-| ASP.NET Forms認証 | `MS_ASPNETFormsAuthentication.md` |
-| ASP.NET Identity | `MS_ASPNETIdentity.md` |
-| トークン | `MS_Token.md` |
-| AD移行の注意点 | `MS_ADMigrationNotes.md` |
-| FIM/MIM | `MS_FIMMIM.md` |
-| プログラムの配付技術 | `MS_SoftwareDeploymentTechnology.md` |
-| JWT (JSON Web Token) | `MS_JWT.md` |
-| IISのSSL設定 | `MS_IISSSLSettings.md` |
 
 ### 仮想化・Hyper-V
 

@@ -353,7 +353,7 @@ A-G-L-P（I-G-L-A）や A-G-DL-P（I-G-DL-A）などのポリシーがある。
   - ハードウェア障害等で操作マスタ（FSMO）が存在しなくなった場合。
   - 強制した場合、復旧した操作マスタ（FSMO）は\
     そのままオンラインにはできないので、降格後 → 再昇格する。
-  - 参考：Active Directory（バックアップ）（`MS_ActiveDirectoryBackup.md`）
+  - 参考：[Active Directory（バックアップ）](MS_ActiveDirectoryBackup)
 
 ### 機能レベル
 
@@ -452,7 +452,7 @@ A-G-L-P（I-G-L-A）や A-G-DL-P（I-G-DL-A）などのポリシーがある。
 
 ## 参考
 
-- 移行による導入：Active Directory（移行）（`MS_ActiveDirectoryMigration.md`）
+- 移行による導入：[Active Directory（移行）](MS_ActiveDirectoryMigration)
 - [AD DS の設計と計画 - Microsoft Learn](https://learn.microsoft.com/ja-jp/windows-server/identity/ad-ds/plan/ad-ds-design-and-planning)
 - [セキュリティ グループのスコープ - Microsoft Learn](https://learn.microsoft.com/ja-jp/windows-server/identity/ad-ds/manage/understand-security-groups)
 

@@ -51,7 +51,7 @@
 #### サーバ
 
 - サーバ更改（バージョン・アップ移行）（`MS_ServerReplacement.md`）
-- Active Directory（移行）（`MS_ActiveDirectoryMigration.md`）
+- [Active Directory（移行）](MS_ActiveDirectoryMigration)
 - SQL Server のアップグレードと移行（`MS_SQLServerUpgradeAndMigration.md`）
 
 ### Visual Basic関連
