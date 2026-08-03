@@ -379,7 +379,7 @@ else:
   明文化するか、FrontPage 側の箇条書きを直すこと
   （収録ルール [階層 3] の (1) により、FrontPage の記述が優先される）。
 
-- opentouryo / dotnetdevelopmentinfrastructure の移行を開始したら、
+- opentouryo / dotnetdevinfra の移行を開始したら、
   `OTR_FrontPage.md` / `DNET_FrontPage.md` に `###` 節を書いた時点で、
   スクリプトが自動的に「（未着手）」からリンク付き展開に切り替わる。
   SITES のカテゴリ一覧 stem（`OTR_CategoryList` / `DNET_CategoryList`）は
