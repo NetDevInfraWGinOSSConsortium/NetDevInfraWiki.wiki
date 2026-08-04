@@ -32,6 +32,41 @@ AGENTS.md の改訂により、**名称の重複が無くてもサイト別プ�
 - ルート直下の `Home.md` / `DONE.md` / `TODO.md` はサイト コンテンツではないため、
   プレフィックスを付けない。
 
+## フォルダ階層について
+
+各フェーズの「配置先」は**移行を行った時点**の記録である。\
+その後、人手による階層化（`git mv`）でフォルダが再編されている場合があるため、\
+**現在の所在はフェーズ表からは判断できない**。
+
+GitHub Wiki はファイル名で解決し、リンクにパスを使用しないため、\
+フォルダを移動しても**リンクの張り替えは不要**である（AGENTS.md）。\
+移動時に必要なのは「**添付ファイルを対応する `*.md` と同じフォルダへ一緒に動かす**」ことだけである。
+
+### infrastructure/identity/ の分割（2026-08-04）
+
+肥大化（md 92 + 添付 34）したため、以下の 6 つに分割した。
+
+| フォルダ | md | 内容 |
+| --- | --- | --- |
+| `account/` | 19 | Windows のアカウント・グループ・権限（SAM、ローカル／ドメイン アカウント、gMSA、ACL、委任 等） |
+| `activedirectory/` | 25 | Active Directory 本体と各サーバー ロール（AD DS / LDS / CS / FS / RMS）、グループ ポリシー、Kerberos、LDAP |
+| `authentication/` | 9 | 認証手段そのもの（FIDO 系、生体認証、ワンタイム・パスワード、LoA、Forms 認証、WAM） |
+| `federation/` | 14 | 認証結果の受け渡し（クレームベース認証、SAML、OIDC / OAuth、JWT、トークン、STS、SCIM） |
+| `certificate/` | 10 | 証明書・PKI（証明書、CRL、CTL、PKCS、PKI、PMI、SSL/TLS、OpenSSL、IIS の SSL 設定） |
+| `azuread/` | 11 | Microsoft Entra ID（Azure AD）と Azure の認可（B2B / B2C / 条件付きアクセス / RBAC / マネージド ID 等） |
+
+- 「**どう本人確認するか**」（`authentication/`）と
+  「**認証結果をどう渡すか**」（`federation/`）を分けている点が要点。
+
+- 以下は認証・ID の話ではないため、`identity/` の外へ移した。
+
+| ファイル | 移動先 |
+| --- | --- |
+| `MS_EncryptionAlgorithms.md`（＋図 5 点） | `programming/` |
+| `MS_DotNetCryptoAlgorithms.md` | `programming/` |
+| `MS_BouncyCastle.md` | `programming/` |
+| `MS_SoftwareDeploymentTechnology.md` | `programming/` |
+
 ## techinfoofmicrosofttech
 
 ダンプ: `_dump/techinfoofmicrosofttech_20260729`（全 1296 ページ）
