@@ -491,3 +491,15 @@
 
 数フェーズ移行を実施したが、低性能のLLMで実施した結果、精度が低かったため一度、ロールバックした。
 
+### 他サイトから参照される未移行ページ
+
+techinfoofmicrosofttech 側の移行済みページからリンクされているもの。\
+当該サイトの移行を再開する際は、これらのファイル名で作成すること。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| ECMAScript | `DNET_ECMAScript.md` | [`MS_WebAuthenticationAPI.md`](MS_WebAuthenticationAPI) |
+| QRコード | `DNET_QRCode.md` | [`MS_ASPNETCoreIdentity.md`](MS_ASPNETCoreIdentity) |
+| STPマーケティング | `DNET_STPMarketing.md` | [`MS_ASPNETIdentityCommunitySTS.md`](MS_ASPNETIdentityCommunitySTS) |
+| Sign in with Apple | `DNET_SignInWithApple.md` | [`MS_ASPNETIdentityExternalLogin.md`](MS_ASPNETIdentityExternalLogin) |
+
