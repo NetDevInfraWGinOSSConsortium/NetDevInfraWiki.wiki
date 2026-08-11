@@ -109,7 +109,7 @@ Entity Framework マイグレーションを使うことで、簡単にユーザ
 
 ## STSとしての利用
 
-ASP.NET Identity の OAuth2 による STS 実装（`MS_ASPNETIdentitySTSOAuth2.md`）を参照。
+[ASP.NET Identity の OAuth2 による STS 実装](MS_ASPNETIdentitySTSOAuth2)を参照。
 
 > **補足**: [STS系ミドルウェア](MS_STSMiddleware) に記したとおり、
 > ASP.NET Identity 自体は**ユーザ ストアと認証の仕組み**であって STS ではない。

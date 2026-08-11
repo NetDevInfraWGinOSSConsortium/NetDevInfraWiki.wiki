@@ -127,6 +127,12 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| .NET Framework | `MS_DotNetFramework.md` |
+| ASP.NET Core | `MS_ASPNETCore.md` |
+| ASP.NET Core MVC | `MS_ASPNETCoreMVC.md` |
+| ASP.NET Coreへの移行 | `MS_ASPNETCoreMigration.md` |
+| Entity Framework Core | `MS_EntityFrameworkCore.md` |
+| VSソリューション プロジェクトの構成検討 | `MS_VSSolutionProjectStructure.md` |
 | .NET Core | `MS_DotNetCore.md` |
 | .NET Standard | `MS_DotNetStandard.md` |
 | Mono | `MS_Mono.md` |
@@ -274,6 +280,7 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| 技術文書中での Shall / Should / May | `MS_ShallShouldMay.md` |
 
 ### 移行・マイグレーション
 
@@ -387,30 +394,22 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| JOSE | `MS_JOSE.md` |
-| JWS | `MS_JWS.md` |
-| JWE | `MS_JWE.md` |
-| JWK | `MS_JWK.md` |
-| SAMLの仕様を読む。 | `MS_SAMLSpecReading.md` |
-| SAMLを実装する。 | `MS_SAMLImplementation.md` |
-| SAMLの実装を検証する。 | `MS_SAMLImplementationVerification.md` |
-| SAML Core | `MS_SAMLCore.md` |
-| SAML Assertions | `MS_SAMLAssertions.md` |
-| SAML Protocols | `MS_SAMLProtocols.md` |
-| SAML Bindings | `MS_SAMLBindings.md` |
-| SAML Profiles | `MS_SAMLProfiles.md` |
-| SAML Metadata | `MS_SAMLMetadata.md` |
-| SAML Signature or Encryption | `MS_SAMLSignatureEncryption.md` |
-| Authentication Context | `MS_AuthenticationContext.md` |
+| JWA | `MS_JWA.md` |
+| jose-jwt | `MS_JoseJwt.md` |
+| Microsoft Passport | `MS_MicrosoftPassport.md` |
+| Web Authentication API（旧） | `MS_WebAuthenticationAPIOld.md` |
+| WebAuthnを実装する。 | `MS_WebAuthnImplementation.md` |
+| fido2-net-lib | `MS_Fido2NetLib.md` |
+| OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
+| OAuth 2.0 拡張 | `MS_OAuth20Extensions.md` |
+| OAuth 2.0 Form Post Response Mode | `MS_OAuth20FormPostResponseMode.md` |
+| OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
+| JWTとOAuth2.0 | `MS_JWTAndOAuth2.md` |
+| FAPI Part 1 (Read Only API Security Profile) | `MS_FAPIPart1.md` |
 | Financial API (FAPI) | `MS_FAPI.md` |
 | CIBA(Client Initiated Backchannel Authentication) | `MS_CIBA.md` |
-| Web Authentication API | `MS_WebAuthenticationAPI.md` |
-| Windows Hello + Microsoft Passport | `MS_WindowsHello.md` |
-| TPM（Trusted Platform Module） | `MS_TPM.md` |
-| XML署名・暗号 | `MS_XMLSignatureEncryption.md` |
 | Entity Framework | `MS_EntityFramework.md` |
 | ローリング・アップグレード | `MS_RollingUpgrade.md` |
-| ASP.NET IdentityのOAuth2によるSTS実装 | `MS_ASPNETIdentitySTSOAuth2.md` |
 
 ### 仮想化・Hyper-V
 
@@ -525,3 +524,14 @@
 | OSS | `DNET_OSS.md` | 開発環境 |
 | クラウド | `DNET_Cloud.md` | 開発環境 |
 | GitHub | `DNET_GitHub.md` | 開発環境 |
+
+### 他サイトから参照される未移行ページ
+
+techinfoofmicrosofttech 側の移行済みページからリンクされているもの。
+
+| 元ページ名 | 予約ファイル名 |
+| --- | --- |
+| ECMAScript | `DNET_ECMAScript.md` |
+| QRコード | `DNET_QRCode.md` |
+| STPマーケティング | `DNET_STPMarketing.md` |
+| Sign in with Apple | `DNET_SignInWithApple.md` |

@@ -48,7 +48,7 @@ OAuth 2.0、[OpenID Connect](MS_OpenIDOAuth)を使用する。
 以下が参考になる。
 
 - [WebAPIの認証](MS_WebAPIAuthentication)
-- ASP.NET IdentityのOAuth2によるSTS実装（`MS_ASPNETIdentitySTSOAuth2.md`）
+- [ASP.NET IdentityのOAuth2によるSTS実装](MS_ASPNETIdentitySTSOAuth2)
 
 ### リクエスト送信方法
 

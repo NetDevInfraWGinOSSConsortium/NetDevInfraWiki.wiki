@@ -224,7 +224,7 @@
 ## 追加可能なプロバイダ
 
 - `System.Security.Cryptography` — 昨今（クロスドメイン認証周りの需要でか）日進月歩で追加されている
-- `System.Security.Cryptography.Xml` — XML署名・暗号（`MS_XMLSignatureEncryption.md`）
+- `System.Security.Cryptography.Xml` — [XML署名・暗号](MS_XMLSignatureEncryption)
 
 ## ライブラリ
 

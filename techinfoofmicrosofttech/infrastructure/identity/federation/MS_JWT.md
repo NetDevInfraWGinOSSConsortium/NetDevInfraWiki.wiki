@@ -1,6 +1,6 @@
 # JWT
 
-- 戻る（JOSE（`MS_JOSE.md`）、[トークン](MS_Token)、[クレームベース認証](MS_ClaimsBasedAuthentication)）
+- 戻る（[JOSE](MS_JOSE)、[トークン](MS_Token)、[クレームベース認証](MS_ClaimsBasedAuthentication)）
   - JWT
   - [トークン](MS_Token)
   - [CBOR](MS_CBOR)
@@ -8,7 +8,7 @@
 ## 概要
 
 - JWT : [JSON](MS_JSON) Web Token は、jot（ジョット）と発音する。
-- JOSE（`MS_JOSE.md`） : [JSON](MS_JSON) Object Signing and Encryption のサブセット仕様。
+- [JOSE](MS_JOSE) : [JSON](MS_JSON) Object Signing and Encryption のサブセット仕様。
 
 ### 仕様
 

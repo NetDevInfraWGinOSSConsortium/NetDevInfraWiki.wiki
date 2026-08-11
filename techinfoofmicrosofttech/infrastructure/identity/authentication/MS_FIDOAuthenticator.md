@@ -11,7 +11,7 @@ FIDO 準拠のデバイスやソフトウエアは、＝ **Authenticator** と�
 
 ## 構成
 
-- スマートフォンや PC であれば、セキュア環境（TPM（`MS_TPM.md`））で動作する\
+- スマートフォンや PC であれば、セキュア環境（[TPM](MS_TPM)）で動作する\
   （**プラットフォーム認証器**）。
 
 - 外部接続であれば、以下のような接続インタフェースを使用する（**ローミング認証器**）。
@@ -76,7 +76,7 @@ Metadata サービスと呼ばれる方法で FIDO Alliance から各 FIDO Serve
 
 | 手段 | 内容 |
 | --- | --- |
-| PIN コード | TPM（`MS_TPM.md`）＋ PIN |
+| PIN コード | [TPM](MS_TPM)＋ PIN |
 | タッチ・ジェスチャー | 認証器にタッチするだけ（存在確認） |
 | 生体認証 | 指紋／静脈／虹彩／顔（[生体認証](MS_BiometricAuthentication)） |
 
@@ -102,7 +102,7 @@ Metadata サービスと呼ばれる方法で FIDO Alliance から各 FIDO Serve
 
 ### Microsoft — Windows Hello
 
-Windows Hello（`MS_WindowsHello.md`）
+[Windows Hello](MS_WindowsHello)
 
 - Windows 10 では FIDO に準拠した「Windows Hello」を搭載。
 - 2016 年 7 月の Windows 10 Anniversary Update では、\

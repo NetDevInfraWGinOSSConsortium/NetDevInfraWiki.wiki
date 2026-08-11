@@ -152,7 +152,7 @@ OAuth 2.0 に、認証のための **ID トークン**（[JWT](MS_JWT) 形式）
 - STS 系ミドルウェアの選択は [STS系ミドルウェア](MS_STSMiddleware) を参照。
 - ASP.NET での実装は
   [ASP.NET Identity](MS_ASPNETIdentity)、
-  ASP.NET IdentityのOAuth2によるSTS実装（`MS_ASPNETIdentitySTSOAuth2.md`）を参照。
+  [ASP.NET IdentityのOAuth2によるSTS実装](MS_ASPNETIdentitySTSOAuth2)を参照。
 
 > **補足**: ASP.NET Core で **RP（クライアント）** を実装するなら
 > `Microsoft.AspNetCore.Authentication.OpenIdConnect` を使う。

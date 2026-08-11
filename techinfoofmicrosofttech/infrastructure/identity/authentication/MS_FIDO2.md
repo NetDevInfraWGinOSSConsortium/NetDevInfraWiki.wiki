@@ -53,7 +53,7 @@
 
 ### Webプラットフォーム API仕様（WebAuthn）
 
-Web Authentication API（`MS_WebAuthenticationAPI.md`）
+[Web Authentication API](MS_WebAuthenticationAPI)
 
 - Web API（抽象的な API を通じたメッセージの通信）仕様
   - ブラウザでの普及を想定し、標準化団体 W3C へ本仕様を提案
@@ -100,7 +100,7 @@ U2F セキュリティ・キーを使用している場合、
 
 | 種別 | 内容 |
 | --- | --- |
-| platform Authenticator | OS 組み込み機能（Windows Hello + Microsoft Passport（`MS_WindowsHello.md`）） |
+| platform Authenticator | OS 組み込み機能（[Windows Hello + Microsoft Passport](MS_WindowsHelloAndMicrosoftPassport)） |
 | cross-platform Authenticator | セキュリティ・キー |
 
 ## 登場人物のまとめ

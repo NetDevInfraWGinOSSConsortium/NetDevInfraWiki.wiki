@@ -1,6 +1,6 @@
 # Web Account Manager API
 
-- 戻る（Windows Hello for Business（`MS_WindowsHello.md`）、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
+- 戻る（[Windows Hello for Business](MS_WindowsHello)、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
   - Web Account Manager API
   - [FIDO](MS_FIDO)
 

@@ -613,6 +613,70 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 （全ファイルが `MS_` 付き）。※ フェーズ28 の `MS_OpenIDOAuth.md` は OAuth / OIDC のハブ ページであり、
 配下の詳細ページ（JWS / JWE / SAML 各仕様等）は TODO.md に予約した。
 
+### フェーズ31（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/{federation,authentication}/`、`programming/`\
+（フェーズ28 で予約した **JOSE 系（JWT の周辺仕様）** と、署名・暗号／端末側の認証基盤）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 図 |
+| --- | --- | --- | --- |
+| JOSE | [`MS_JOSE.md`](MS_JOSE) | 2019-03-10 | － |
+| JWS | [`MS_JWS.md`](MS_JWS) | 2019-03-10 | `MS_JWS_1.png` / `MS_JWS_2.png` |
+| JWE | [`MS_JWE.md`](MS_JWE) | 2019-06-24 | － |
+| JWK | [`MS_JWK.md`](MS_JWK) | 2019-05-14 | － |
+| Authentication Context | [`MS_AuthenticationContext.md`](MS_AuthenticationContext) | 2019-05-27 | － |
+| XML署名・暗号 | [`MS_XMLSignatureEncryption.md`](MS_XMLSignatureEncryption) | 2020-08-25 | － |
+| Web Authentication API | [`MS_WebAuthenticationAPI.md`](MS_WebAuthenticationAPI) | 2019-05-18 | － |
+| TPM（Trusted Platform Module） | [`MS_TPM.md`](MS_TPM) | 2021-06-23 | － |
+| Windows Hello + Microsoft Passport | [`MS_WindowsHelloAndMicrosoftPassport.md`](MS_WindowsHelloAndMicrosoftPassport) | 2019-03-07 | － |
+| Windows Hello | [`MS_WindowsHello.md`](MS_WindowsHello) | 2018-02-03 | － |
+
+※ TODO.md では `MS_WindowsHello.md` を「Windows Hello + Microsoft Passport」に予約していたが、\
+　 元 Wiki には「Windows Hello + Microsoft Passport」（関係の概説）と「Windows Hello」（機能本体）が\
+　 **別ページとして存在する**ため、前者を `MS_WindowsHelloAndMicrosoftPassport.md`、\
+　 後者を `MS_WindowsHello.md` に割り当てた（既存のリンク元は「Windows Hello の機能」を指しており、\
+　 この対応の方が自然なため）。「Microsoft Passport」単独ページは TODO.md に予約した。
+
+### フェーズ32（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/`（SAML 2.0 の仕様一式）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| SAMLの仕様を読む。 | [`MS_SAMLSpecReading.md`](MS_SAMLSpecReading) | 2020-08-03 |
+| SAML Core | [`MS_SAMLCore.md`](MS_SAMLCore) | 2019-12-04 |
+| SAML Assertions | [`MS_SAMLAssertions.md`](MS_SAMLAssertions) | 2019-12-04 |
+| SAML Protocols | [`MS_SAMLProtocols.md`](MS_SAMLProtocols) | 2019-04-24 |
+| SAML Bindings | [`MS_SAMLBindings.md`](MS_SAMLBindings) | 2019-05-28 |
+| SAML Profiles | [`MS_SAMLProfiles.md`](MS_SAMLProfiles) | 2019-04-20 |
+| SAML Metadata | [`MS_SAMLMetadata.md`](MS_SAMLMetadata) | 2019-04-25 |
+| SAML Signature or Encryption | [`MS_SAMLSignatureEncryption.md`](MS_SAMLSignatureEncryption) | 2019-04-24 |
+| SAMLを実装する。 | [`MS_SAMLImplementation.md`](MS_SAMLImplementation) | 2021-05-21 |
+| SAMLの実装を検証する。 | [`MS_SAMLImplementationVerification.md`](MS_SAMLImplementationVerification) | 2023-03-27 |
+
+### フェーズ33（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/{federation,authentication}/`\
+（ASP.NET Identity / ASP.NET Core Identity と、その STS 実装）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| ASP.NET Core Identity | [`MS_ASPNETCoreIdentity.md`](MS_ASPNETCoreIdentity) | 2020-09-18 |
+| ASP.NET Core における 認証 | [`MS_ASPNETCoreAuthentication.md`](MS_ASPNETCoreAuthentication) | 2018-04-25 |
+| ASP.NET Forms認証 vs ASP.NET Identity | [`MS_FormsAuthVsASPNETIdentity.md`](MS_FormsAuthVsASPNETIdentity) | 2017-10-05 |
+| ASP.NET Identityの外部ログイン | [`MS_ASPNETIdentityExternalLogin.md`](MS_ASPNETIdentityExternalLogin) | 2019-08-28 |
+| ASP.NET IdentityによるSTS実装 | [`MS_ASPNETIdentitySTS.md`](MS_ASPNETIdentitySTS) | 2018-08-26 |
+| ASP.NET IdentityのOAuth2によるSTS実装 | [`MS_ASPNETIdentitySTSOAuth2.md`](MS_ASPNETIdentitySTSOAuth2) | 2020-07-02 |
+| ASP.NET IdentityのOAuth2拡張によるSTS実装 | [`MS_ASPNETIdentitySTSOAuth2Ext.md`](MS_ASPNETIdentitySTSOAuth2Ext) | 2019-02-06 |
+| ASP.NET IdentityのOIDCによるSTS実装 | [`MS_ASPNETIdentitySTSOIDC.md`](MS_ASPNETIdentitySTSOIDC) | 2019-02-06 |
+| ASP.NET Identity の Community STS | [`MS_ASPNETIdentityCommunitySTS.md`](MS_ASPNETIdentityCommunitySTS) | 2020-09-18 |
+| ASP.NET でSessionCookie、Cookie認証Ticketを共有する方法 | [`MS_ASPNETCookieSharing.md`](MS_ASPNETCookieSharing) | 2020-07-16 |
+
+※ フェーズ31〜33 で、**フェデレーション系の主要仕様（JOSE / SAML）と\
+　 .NET 側の実装（ASP.NET Identity 系）が一通り揃った**。\
+　 未移行で残っている大物は **OAuth 2.0 / OpenID Connect の個別仕様群**（約 60 ページ）で、\
+　 これらは TODO.md の「Windows 認証・AD 系」に予約してある。
+
 ## opentouryo
 
 （未着手）

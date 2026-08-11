@@ -90,18 +90,18 @@ SAML の仕様は次の階層で構成される。
 
 | 層 | 内容 | 移行状況 |
 | --- | --- | --- |
-| SAML Core | アサーションとプロトコルの中核 | SAML Core（`MS_SAMLCore.md`） |
-| ├ Assertions | アサーションの構文 | SAML Assertions（`MS_SAMLAssertions.md`） |
-| ├ Protocols | 要求／応答のプロトコル | SAML Protocols（`MS_SAMLProtocols.md`） |
-| └ Signature or Encryption | 署名・暗号化 | SAML Signature or Encryption（`MS_SAMLSignatureEncryption.md`） |
-| SAML Bindings | プロトコルを transport に載せる方法 | SAML Bindings（`MS_SAMLBindings.md`） |
-| SAML Profiles | 用途別の組み合わせ（Web SSO 等） | SAML Profiles（`MS_SAMLProfiles.md`） |
-| SAML Metadata | エンティティ情報の交換 | SAML Metadata（`MS_SAMLMetadata.md`） |
-| Authentication Context | 認証方式の強度の表明 | Authentication Context（`MS_AuthenticationContext.md`） |
+| SAML Core | アサーションとプロトコルの中核 | [SAML Core](MS_SAMLCore) |
+| ├ Assertions | アサーションの構文 | [SAML Assertions](MS_SAMLAssertions) |
+| ├ Protocols | 要求／応答のプロトコル | [SAML Protocols](MS_SAMLProtocols) |
+| └ Signature or Encryption | 署名・暗号化 | [SAML Signature or Encryption](MS_SAMLSignatureEncryption) |
+| SAML Bindings | プロトコルを transport に載せる方法 | [SAML Bindings](MS_SAMLBindings) |
+| SAML Profiles | 用途別の組み合わせ（Web SSO 等） | [SAML Profiles](MS_SAMLProfiles) |
+| SAML Metadata | エンティティ情報の交換 | [SAML Metadata](MS_SAMLMetadata) |
+| Authentication Context | 認証方式の強度の表明 | [Authentication Context](MS_AuthenticationContext) |
 
-- 仕様の読み解き: SAMLの仕様を読む。（`MS_SAMLSpecReading.md`）
-- 実装: SAMLを実装する。（`MS_SAMLImplementation.md`） /
-  SAMLの実装を検証する。（`MS_SAMLImplementationVerification.md`）
+- 仕様の読み解き: [SAMLの仕様を読む。](MS_SAMLSpecReading)
+- 実装: [SAMLを実装する。](MS_SAMLImplementation) /
+  [SAMLの実装を検証する。](MS_SAMLImplementationVerification)
 
 ### プロトコルとアサーション
 

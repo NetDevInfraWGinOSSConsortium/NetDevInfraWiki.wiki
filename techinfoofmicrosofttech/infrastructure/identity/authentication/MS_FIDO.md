@@ -144,7 +144,7 @@ NTT docomo / Bank of America Corporation など。
 | FIDO 1.0 / 1.1 | UAF（パスワードレス）と U2F（二要素）の 2 系統。[FIDO1](MS_FIDO1) |
 | FIDO 2.0 | WebAuthn ＋ CTAP2。[FIDO2](MS_FIDO2) |
 
-- Web Authentication API（`MS_WebAuthenticationAPI.md`）
+- [Web Authentication API](MS_WebAuthenticationAPI)
 
 ## 用語
 
