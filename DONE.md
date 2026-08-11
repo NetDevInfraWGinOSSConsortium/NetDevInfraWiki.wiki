@@ -685,56 +685,6 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）
 
-### フェーズ1（11ページ） - 完了
+数フェーズ移行を実施したが、低性能のLLMで実施した結果、精度が低かったため一度、ロールバックした。
 
-配置先: `dotnetdevinfra/`
 
-| 元ページ名 | 移行先 | 元の更新日 | 図・添付 |
-| --- | --- | --- | --- |
-| FrontPage | [`dotnetdevinfra/DNET_FrontPage.md`](DNET_FrontPage) | 2025-08-12 | － |
-| サービス | [`dotnetdevinfra/DNET_Service.md`](DNET_Service) | 2020-11-13 | － |
-| 企画 | [`dotnetdevinfra/DNET_ServicePlanning.md`](DNET_ServicePlanning) | 2020-11-13 | － |
-| 価値 | [`dotnetdevinfra/DNET_ServiceValue.md`](DNET_ServiceValue) | 2021-03-18 | － |
-| 技術 | [`dotnetdevinfra/DNET_ServiceTechnology.md`](DNET_ServiceTechnology) | 2021-02-22 | － |
-| 見積 | [`dotnetdevinfra/DNET_ServiceEstimation.md`](DNET_ServiceEstimation) | 2021-02-22 | － |
-| 運用・保守 | [`dotnetdevinfra/DNET_ServiceOperationMaintenance.md`](DNET_ServiceOperationMaintenance) | 2020-11-13 | － |
-| 資格 | [`dotnetdevinfra/DNET_Qualification.md`](DNET_Qualification) | （本文なし） | － |
-| SaaS設計のポイント | [`dotnetdevinfra/DNET_SaaSDesignPoints.md`](DNET_SaaSDesignPoints) | 2023-12-05 | － |
-| DXのポイント | [`dotnetdevinfra/DNET_DXPoints.md`](DNET_DXPoints) | 2025-08-16 | － |
-| ユースケース検証（DX系） | [`dotnetdevinfra/DNET_DXUseCases.md`](DNET_DXUseCases) | 2021-03-04 | － |
-
-※ サービス関連の基本ページ群を移行。FrontPage から直接リンクされている主要コンテンツ。
-
-### フェーズ2（10ページ） - 完了
-
-| 元ページ名 | 移行先 | 元の更新日 | 図・添付 |
-| --- | --- | --- | --- |
-| DX設計のポイント | [`dotnetdevinfra/DNET_DXDesignPoints.md`](DNET_DXDesignPoints) | 2023-02-18 | － |
-| IoT | [`dotnetdevinfra/DNET_IoT.md`](DNET_IoT) | 2024-05-13 | － |
-| ビッグデータ | [`dotnetdevinfra/DNET_BigData.md`](DNET_BigData) | 2022-12-21 | － |
-| BI / AI | [`dotnetdevinfra/DNET_BIAI.md`](DNET_BIAI) | 2024-11-20 | － |
-| ビジネス インテリジェンス（BI） | [`dotnetdevinfra/DNET_BusinessIntelligence.md`](DNET_BusinessIntelligence) | 2021-03-18 | － |
-| 人工知能（AI） | [`dotnetdevinfra/DNET_ArtificialIntelligence.md`](DNET_ArtificialIntelligence) | 2025-10-28 | － |
-| 機械学習（machine learning） | [`dotnetdevinfra/DNET_MachineLearning.md`](DNET_MachineLearning) | 2024-11-19 | － |
-| 深層学習（deep learning） | [`dotnetdevinfra/DNET_DeepLearning.md`](DNET_DeepLearning) | 2024-12-09 | － |
-| 強化学習（Reinforcement Learning） | [`dotnetdevinfra/DNET_ReinforcementLearning.md`](DNET_ReinforcementLearning) | 2023-11-27 | － |
-| 生成系AI（Generative AI） | [`dotnetdevinfra/DNET_GenerativeAI.md`](DNET_GenerativeAI) | 2025-12-04 | － |
-
-※ BI / AI 関連のページ群を移行。データ分析とAI技術の体系的なコンテンツ。
-
-### フェーズ3（10ページ） - 完了
-
-| 元ページ名 | 移行先 | 元の更新日 | 図・添付 |
-| --- | --- | --- | --- |
-| Linux | [`dotnetdevinfra/DNET_Linux.md`](DNET_Linux) | 2020-03-21 | － |
-| Linuxのディストリビューション | [`dotnetdevinfra/DNET_LinuxDistributions.md`](DNET_LinuxDistributions) | 2021-04-15 | － |
-| Java | [`dotnetdevinfra/DNET_Java.md`](DNET_Java) | 2022-04-08 | － |
-| OSS | [`dotnetdevinfra/DNET_OSS.md`](DNET_OSS) | 2020-11-28 | － |
-| GitHub | [`dotnetdevinfra/DNET_GitHub.md`](DNET_GitHub) | 2025-03-04 | － |
-| Docker | [`dotnetdevinfra/DNET_Docker.md`](DNET_Docker) | 2026-05-21 | － |
-| 開発環境 | [`dotnetdevinfra/DNET_DevelopmentEnvironment.md`](DNET_DevelopmentEnvironment) | 2021-02-17 | － |
-| クラウド | [`dotnetdevinfra/DNET_Cloud.md`](DNET_Cloud) | 2021-09-29 | － |
-| Linuxを触ってみる。 | [`dotnetdevinfra/DNET_TryLinux.md`](DNET_TryLinux) | 2021-10-11 | － |
-| Javaを書いてみる。 | [`dotnetdevinfra/DNET_TryJava.md`](DNET_TryJava) | 2020-02-25 | － |
-
-※ Linux, Java, OSS, 開発環境, クラウド関連のページ群を移行。

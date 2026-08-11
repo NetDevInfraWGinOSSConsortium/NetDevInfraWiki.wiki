@@ -489,49 +489,5 @@
 
 ## dotnetdevelopmentinfrastructure
 
-### フェーズ1（✓ 完了）
+数フェーズ移行を実施したが、低性能のLLMで実施した結果、精度が低かったため一度、ロールバックした。
 
-| 元ページ名 | 予約ファイル名 | 状況 |
-| --- | --- | --- |
-| FrontPage | `DNET_FrontPage.md` | ✓ 作成済み |
-| サービス | `DNET_Service.md` | ✓ 作成済み |
-| 企画 | `DNET_ServicePlanning.md` | ✓ 作成済み |
-| 価値 | `DNET_ServiceValue.md` | ✓ 作成済み |
-| 技術 | `DNET_ServiceTechnology.md` | ✓ 作成済み |
-| 見積 | `DNET_ServiceEstimation.md` | ✓ 作成済み |
-| 運用・保守 | `DNET_ServiceOperationMaintenance.md` | ✓ 作成済み |
-| 資格 | `DNET_Qualification.md` | ✓ 作成済み |
-| SaaS設計のポイント | `DNET_SaaSDesignPoints.md` | ✓ 作成済み |
-| DXのポイント | `DNET_DXPoints.md` | ✓ 作成済み |
-| ユースケース検証（DX系） | `DNET_DXUseCases.md` | ✓ 作成済み |
-
-### フェーズ2（準備中）
-
-次のフェーズで移行予定のページ（FrontPage から2階層目・3階層目のリンク先）
-
-| 元ページ名 | 予約ファイル名 | 分類 |
-| --- | --- | --- |
-| マネジメント | `DNET_QualificationManagement.md` | 資格 |
-| セキュリティ | `DNET_QualificationSecurity.md` | 資格 |
-| ストラテジ | `DNET_QualificationStrategy.md` | 資格 |
-| アナリスト | `DNET_QualificationAnalyst.md` | 資格 |
-| DX設計のポイント | `DNET_DXDesignPoints.md` | DX |
-| IoT | `DNET_IoT.md` | DX |
-| ビッグデータ | `DNET_BigData.md` | DX |
-| BI / AI | `DNET_BIAI.md` | DX |
-| Linux | `DNET_Linux.md` | 開発環境 |
-| Java | `DNET_Java.md` | 開発環境 |
-| OSS | `DNET_OSS.md` | 開発環境 |
-| クラウド | `DNET_Cloud.md` | 開発環境 |
-| GitHub | `DNET_GitHub.md` | 開発環境 |
-
-### 他サイトから参照される未移行ページ
-
-techinfoofmicrosofttech 側の移行済みページからリンクされているもの。
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| ECMAScript | `DNET_ECMAScript.md` |
-| QRコード | `DNET_QRCode.md` |
-| STPマーケティング | `DNET_STPMarketing.md` |
-| Sign in with Apple | `DNET_SignInWithApple.md` |
