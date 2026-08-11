@@ -5,7 +5,7 @@
   - [PowerShell](MS_PowerShell)
   - Windows Terminal
   - Azureのシェル（`MS_AzureShell.md`）
-  - スクリプティング（`MS_Scripting.md`）
+  - [スクリプティング](MS_Scripting)
 
 ## 概要
 

@@ -13,16 +13,16 @@
 
 ### C#
 
-（`MS_CSharp.md`）
+（[C Sharp](MS_CSharp)）
 
 ### VB
 
-（VB.NET: `MS_VBNET.md`）
+（[VB.NET](MS_VBNET)）
 
 ### C/C++
 
-- マネージ拡張C++（VC++: `MS_VCPlusPlus.md`）
-- C++/CLI（VC++: `MS_VCPlusPlus.md`）
+- マネージ拡張C++（[VC++](MS_VCPlusPlus)）
+- C++/CLI（[VC++](MS_VCPlusPlus)）
 
 ### その他
 
@@ -30,7 +30,7 @@
 
 #### F#
 
-（`MS_FSharp.md`）
+（[F Sharp](MS_FSharp)）
 
 #### J#(J Sharp)
 
@@ -57,7 +57,7 @@
 
 ### VB ⇔ C# 変換
 
-（`MS_VBToCSharpConversion.md`）
+（[VB ⇔ C Sharp 変換](MS_VBToCSharpConversion)）
 
 ## 参考
 

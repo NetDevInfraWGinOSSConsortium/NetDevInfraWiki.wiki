@@ -33,7 +33,7 @@ Windows OSのオペレーションはGUI中心であり、
 
 - [UNIXライクなパス操作をwindowsのcmd.exeのバッチファイルのみで実現](http://pgkiss.web.fc2.com/windows/batch-file.html)
 
-後年、WSH（VBScript（`MS_VBS.md`）、JScript）や [PowerShell](MS_PowerShell)、WSL（Windows Subsystem for Linux: `MS_WSL.md`）、Windows [Terminal](MS_WindowsTerminal)が実装されました。
+後年、WSH（[VBScript](MS_VBS)、JScript）や [PowerShell](MS_PowerShell)、WSL（Windows Subsystem for Linux: `MS_WSL.md`）、Windows [Terminal](MS_WindowsTerminal)が実装されました。
 
 ### PCサーバの普及
 

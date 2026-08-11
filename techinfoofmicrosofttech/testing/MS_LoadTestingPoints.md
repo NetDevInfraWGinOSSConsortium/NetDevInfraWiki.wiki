@@ -282,7 +282,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 
 #### ASP.NET Web Forms
 
-（`MS_ASPNETWebForms.md`）
+（[ASP.NET Web Forms](MS_ASPNETWebForms)）
 
 以下がポイントのもよう。
 
@@ -304,7 +304,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 
 #### ASP.NET MVC
 
-（`MS_ASPNETMVC.md`）
+（[ASP.NET MVC](MS_ASPNETMVC)）
 
 - CSRF(XSRF)対策用のTokenの引継を設定
   - CSRF(XSRF)対策の実装方針（`MS_CSRFCountermeasures.md`）

@@ -124,7 +124,7 @@
   - [SPN](MS_SPN)をIISのマシン上に登録（IISでは暗黙的に行われるもよう）
 - ドメイン、[Active Directory](MS_ActiveDirectory)を構成
   - 委任の資格情報を持つすべてのコンピュータで委任を有効にする
-- アプリケーションサーバ、ASP.NET（`MS_ASPNET.md`）側を構成
+- アプリケーションサーバ、[ASP.NET](MS_ASPNET)側を構成
   - 統合 Windows 認証の有効化
   - [委任](MS_Delegation)を行う場合は偽装（サービス・タスク系のアカウント問題: `MS_ServiceAndTaskAccountIssues.md`）を設定
 

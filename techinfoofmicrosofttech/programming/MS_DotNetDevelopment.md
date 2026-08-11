@@ -18,9 +18,9 @@
 
 ### その他の.NET
 
-- .NET Standard（`MS_DotNetStandard.md`）
-- .NET Core（`MS_DotNetCore.md`）
-- Mono（`MS_Mono.md`）
+- [.NET Standard](MS_DotNetStandard)
+- [.NET Core](MS_DotNetCore)
+- [Mono](MS_Mono)
 
 > **補足（最新化）**: .NET Core は .NET 5 以降「.NET」に統合され、
 > .NET Framework は 4.8.1 が最終版（新機能追加なし、OS 同梱でサポート継続）。
@@ -30,12 +30,12 @@
 
 ## 開発ツール
 
-（`MS_DevelopmentTools.md`）
+[開発ツール](MS_DevelopmentTools)
 
-- IDE（開発ツール: `MS_DevelopmentTools.md`）
-- ビルド・ツール（開発ツール: `MS_DevelopmentTools.md`）
-- 構成管理ツール（開発ツール: `MS_DevelopmentTools.md`）
-- CIツール（開発ツール: `MS_DevelopmentTools.md`）
+- IDE（[開発ツール](MS_DevelopmentTools)）
+- ビルド・ツール（[開発ツール](MS_DevelopmentTools)）
+- 構成管理ツール（[開発ツール](MS_DevelopmentTools)）
+- CIツール（[開発ツール](MS_DevelopmentTools)）
 
 ## [.NET言語](MS_DotNetLanguages)
 
@@ -90,14 +90,14 @@
 
 #### Webアプリ
 
-- SPAとMPA（`MS_SPAAndMPA.md`）
+- [SPAとMPA](MS_SPAAndMPA)
 - MPA
-  - ASP.NET（`MS_ASPNET.md`）
-    - ASP.NET Web Forms（`MS_ASPNETWebForms.md`）
-    - ASP.NET MVC（`MS_ASPNETMVC.md`）
-- SPA（Single-page application: `MS_SinglePageApplication.md`）
-  - ASP.NET SPA（`MS_ASPNETSPA.md`）
-  - Blazor（`MS_Blazor.md`）
+  - [ASP.NET](MS_ASPNET)
+    - [ASP.NET Web Forms](MS_ASPNETWebForms)
+    - [ASP.NET MVC](MS_ASPNETMVC)
+- [SPA（Single-page application）](MS_SinglePageApplication)
+  - [ASP.NET SPA](MS_ASPNETSPA)
+  - [Blazor](MS_Blazor)
 
 #### デスクトップ・アプリ
 
@@ -113,18 +113,18 @@
 - XAML based UI（WPF/Silverlight: `MS_WPFSilverlight.md`）
   - ~~Silverlight~~（サポート終了）
   - Xamarin（`MS_Xamarin.md`）
-- Blazor（`MS_Blazor.md`）
+- [Blazor](MS_Blazor)
 
 > **補足（最新化）**: Xamarin は 2024年5月にサポート終了し、後継は **.NET MAUI**。
 > UWP も新規開発は非推奨で、後継は **Windows App SDK / WinUI 3**。
 
 #### シンクライアント
 
-所謂一つのWebアプリ、ASP.NET XXX系。（ASP.NET: `MS_ASPNET.md`）
+所謂一つのWebアプリ、ASP.NET XXX系。（[ASP.NET](MS_ASPNET)）
 
 #### UIコンポーネントベースのアプローチ
 
-- ASP.NET Web Forms（`MS_ASPNETWebForms.md`）
+- [ASP.NET Web Forms](MS_ASPNETWebForms)
 - Windows Forms（`MS_WindowsForms.md`）
 - カスタム・コントロール
   - .NETコントロールのカスタマイズ方法（`MS_DotNetControlCustomization.md`）

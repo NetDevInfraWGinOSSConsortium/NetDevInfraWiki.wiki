@@ -15,8 +15,8 @@
 ### サポートするランタイム
 
 - .NET では PCL で使える。
-- 最近では .NET Standard（`MS_DotNetStandard.md`）もサポートしている。
-- 故に、.NET Core（`MS_DotNetCore.md`）での利用も可能。
+- 最近では [.NET Standard](MS_DotNetStandard)もサポートしている。
+- 故に、[.NET Core](MS_DotNetCore)での利用も可能。
 
 ### ユースケース
 

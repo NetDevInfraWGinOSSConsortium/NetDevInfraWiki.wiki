@@ -1,6 +1,6 @@
 # ASP.NET Core Identity
 
-- 戻る（ASP.NET Core（`MS_ASPNETCore.md`）、[ASP.NET Identity](MS_ASPNETIdentity)）
+- 戻る（[ASP.NET Core](MS_ASPNETCore)、[ASP.NET Identity](MS_ASPNETIdentity)）
   - ASP.NET Core Identity
   - [ASP.NET Identity](MS_ASPNETIdentity)
   - [ASP.NET Identity の Community STS](MS_ASPNETIdentityCommunitySTS)
@@ -84,7 +84,7 @@
 
 | 版 | 方式 |
 | --- | --- |
-| **2.0 まで** | 従来通り、MVC のビューが追加される。ただし Razor ではなく Tag ヘルパー（ASP.NET Core MVC（`MS_ASPNETCoreMVC.md`））を使用する。 |
+| **2.0 まで** | 従来通り、MVC のビューが追加される。ただし Razor ではなく Tag ヘルパー（[ASP.NET Core MVC](MS_ASPNETCoreMVC)）を使用する。 |
 | **2.1 から** | 従来の MVC のビューが追加されなくなっている。**Razor Class Library** により提供され、スキャフォールドで追加できる。 |
 
 - **Razor**
@@ -132,13 +132,13 @@ ASP.NET Core Identity（Identity 3.0）（netcore）は、\
 
 - 移行情報もあるが、そもそも、
   - ASP.NET と ASP.NET Core の互換性がそれほど高くない\
-    （ASP.NET Coreへの移行（`MS_ASPNETCoreMigration.md`））のだが、
+    （ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`））のだが、
   - 以下の点も加えて、互換性は、あまり高くない。
 
 - 互換性の問題点
   - ASP.NET Core Identity は、\
-    .NET Standard（`MS_DotNetStandard.md`）レイヤではなく\
-    .NET Core（`MS_DotNetCore.md`）レイヤ
+    [.NET Standard](MS_DotNetStandard)レイヤではなく\
+    [.NET Core](MS_DotNetCore)レイヤ
   - `IUser` インタフェースの廃止などがあり、\
     `ApplicationUser`、`ApplicationRole` が継承するクラスが異なる。
   - メソッド・シグネチャが異なる。

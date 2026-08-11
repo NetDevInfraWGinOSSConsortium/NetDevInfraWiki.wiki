@@ -5,9 +5,9 @@
   - PowerShell
   - [Windows Terminal](MS_WindowsTerminal)
   - Azureのシェル（`MS_AzureShell.md`）
-  - スクリプティング（`MS_Scripting.md`）
+  - [スクリプティング](MS_Scripting)
     - [BAT](MS_BAT)
-    - VBScript（`MS_VBS.md`）
+    - [VBScript](MS_VBS)
     - Python（Python on Windows: `MS_PythonOnWindows.md`）
 
 ## 概要
@@ -367,7 +367,7 @@ Windows Server 2012以降は管理コンソールの裏はPowerShellコマンド
 - コマンドレットの裏は.NET、その裏は[WMI](MS_WMI)（Windows Management Instrumentation）。
 - MS的には、今後PowerShell押し。
   - コマンドレットは `<操作>-<ターゲット>` の名称ルールに準拠。
-  - WSH（`MS_VBS.md`）（VBSとJS）は凍結される。
+  - [WSH](MS_WSH)（VBSとJS）は凍結される。
   - [BAT](MS_BAT)は今後もエンハンス有り。
   - PowerShellから[BAT](MS_BAT)や、WSHを実行可能。
   - また、Get-WmiObject（現在は `Get-CimInstance`）で[WMI](MS_WMI)も実行可能。

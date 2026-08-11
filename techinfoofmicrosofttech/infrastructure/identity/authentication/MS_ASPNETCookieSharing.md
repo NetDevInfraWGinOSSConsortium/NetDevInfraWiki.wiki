@@ -1,13 +1,13 @@
 # ASP.NET でSessionCookie、Cookie認証Ticketを共有する方法
 
-- 戻る（ASP.NET（`MS_ASPNET.md`）、ASP.NET Session（`MS_ASPNETSession.md`）、[ASP.NET Forms認証](MS_ASPNETFormsAuthentication)）
+- 戻る（[ASP.NET](MS_ASPNET)、ASP.NET Session（`MS_ASPNETSession.md`）、[ASP.NET Forms認証](MS_ASPNETFormsAuthentication)）
   - ASP.NET でSessionCookie、Cookie認証Ticketを共有する方法
   - [ASP.NET Core における 認証](MS_ASPNETCoreAuthentication)
   - [Cookie](MS_Cookie)
 
 ## 概要
 
-- VSソリューション プロジェクトの構成検討（`MS_VSSolutionProjectStructure.md`）\
+- VSソリューション プロジェクトの構成検討（`MS_VSSolutionStructure.md`）\
   にも書いたように、プロジェクト分割したいケースがある。
 
 - ASP.NET アプリケーションの P 層部分のプロジェクトを分割すると、\

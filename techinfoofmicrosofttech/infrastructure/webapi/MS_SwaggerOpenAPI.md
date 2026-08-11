@@ -144,10 +144,10 @@ XML コメントの書き方などにルールなどはないのかなぁ？な�
 
 [NuGet - Microsoft.AspNet.WebApi.HelpPage](https://www.nuget.org/packages/Microsoft.AspNet.WebApi.HelpPage)
 
-コチラのツールは、ASP.NET MVC（`MS_ASPNETMVC.md`）への依存が欠点とされる。
+コチラのツールは、[ASP.NET MVC](MS_ASPNETMVC)への依存が欠点とされる。
 
 - IIS 以外の環境でホストできない（ASP.NET Web API はセルフホストが可能）
-- .NET Core（`MS_DotNetCore.md`）に対応していない（.NET Standard（`MS_DotNetStandard.md`）の文字が見えない）
+- [.NET Core](MS_DotNetCore)に対応していない（[.NET Standard](MS_DotNetStandard)の文字が見えない）
 - ASP.NET MVC のレスポンスとしてしかドキュメントを確認できない
 
 以下のドキュメント出力機能を持つ。

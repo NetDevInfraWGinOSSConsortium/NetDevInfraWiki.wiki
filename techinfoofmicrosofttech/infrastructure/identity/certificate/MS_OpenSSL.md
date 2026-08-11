@@ -236,7 +236,7 @@ openssl s_client -connect example.com:443 -servername example.com   # 通信先�
 
 ### 暗号化ライブラリ (.NET)
 
-.NET Standard（`MS_DotNetStandard.md`）では、OpenSSL ベースのプロバイダも提供されている。
+[.NET Standard](MS_DotNetStandard)では、OpenSSL ベースのプロバイダも提供されている。
 
 #### プロバイダ
 

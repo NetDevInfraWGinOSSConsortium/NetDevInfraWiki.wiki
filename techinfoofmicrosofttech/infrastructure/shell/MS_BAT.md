@@ -1,8 +1,8 @@
 # BAT
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [シェル](MS_Shell) > スクリプティング（`MS_Scripting.md`）
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [シェル](MS_Shell) > [スクリプティング](MS_Scripting)
   - BAT
-  - VBScript（`MS_VBS.md`）
+  - [VBScript](MS_VBS)
   - [PowerShell](MS_PowerShell)
   - Python（Python on Windows: `MS_PythonOnWindows.md`）
 

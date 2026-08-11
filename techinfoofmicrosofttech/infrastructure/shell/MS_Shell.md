@@ -6,7 +6,7 @@
   - [PowerShell](MS_PowerShell)
   - [Windows Terminal](MS_WindowsTerminal)
   - Azureのシェル（`MS_AzureShell.md`）
-  - スクリプティング（`MS_Scripting.md`）
+  - [スクリプティング](MS_Scripting)
 
 ## 概要
 
@@ -54,7 +54,7 @@
 シェル言語やスクリプト言語を使用した、シェル向けのスクリプティング。
 
 - CMD や PowerShell は、インタラクティブ・シェルとシェル・スクリプティングの機能も持つ。
-- 一方で、WSH（`MS_WSH.md`）（の標準言語である VBS（`MS_VBS.md`））などは、スクリプティングの機能しか持たない。
+- 一方で、[WSH](MS_WSH)（の標準言語である [VBS](MS_VBS)）などは、スクリプティングの機能しか持たない。
 
 ### インタラクティブ・シェルとシェル・スクリプトの違い
 

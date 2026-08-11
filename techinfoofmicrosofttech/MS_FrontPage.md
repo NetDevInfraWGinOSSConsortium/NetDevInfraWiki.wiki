@@ -48,6 +48,7 @@
   - [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)
   - [Windows OSの機能とロール](MS_WindowsOSFeaturesAndRoles)
   - [シェル](MS_Shell)（[コマンド プロンプト](MS_CMD) / [PowerShell](MS_PowerShell) / [Windows Terminal](MS_WindowsTerminal)）
+    - [スクリプティング](MS_Scripting)（[BAT](MS_BAT) / [VBS](MS_VBS) / [WSH](MS_WSH)）
   - [メモリ管理](MS_MemoryManagement)
 - [Linux](MS_Linux)
   - [Windows上のLinux](MS_LinuxOnWindows)
@@ -66,7 +67,12 @@
 - [アカウント](MS_Account)（[ローカル](MS_LocalAccount) / [ドメイン](MS_DomainAccount) / [グループ](MS_Group) / [ACL・ACE](MS_ACLandACE)）
 - [認証基盤](MS_AuthenticationInfrastructure)
   - [ケルベロス認証](MS_KerberosAuthentication)
-  - [クレームベース認証](MS_ClaimsBasedAuthentication)（[SAML](MS_SAML) / [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth) / [JWT](MS_JWT)）
+  - [クレームベース認証](MS_ClaimsBasedAuthentication)
+    - [SAML](MS_SAML) / [JWT](MS_JWT)
+    - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
+      - [OAuth](MS_OAuth)（[1.0](MS_OAuth10) / [2.0](MS_OAuth20) / [2.1](MS_OAuth21)）
+      - [OAuth PKCE](MS_OAuthPKCE) / [OAuth 2.0 のトークン](MS_OAuth20Tokens) / [OAuth 2.0 拡張](MS_OAuth20Extensions)
+      - [OpenID](MS_OpenID) / [OpenID Connect](MS_OpenIDConnect)
   - [FIDO](MS_FIDO) / [生体認証](MS_BiometricAuthentication) / [ワンタイム・パスワード](MS_OneTimePassword)
 - [証明書](MS_Certificate) / [PKI](MS_PKI) / [SSL/TLS](MS_SSLTLS)
 - [ディレクトリ サービス](MS_DirectoryService)
@@ -86,7 +92,45 @@
 
 - [Visual Basic](MS_VisualBasic)
 - [.NET開発](MS_DotNetDevelopment)
-  - [.NET言語](MS_DotNetLanguages)
+
+#### .NETランタイム
+
+- [.NET Core](MS_DotNetCore)（[.NET 6](MS_DotNet6) / [.NET 8](MS_DotNet8)）
+- [.NET Standard](MS_DotNetStandard)
+  - [.NET Standardへの移行](MS_MigrationToDotNetStandard)
+- [Mono](MS_Mono)
+- [ReadyToRun + Tiered Compilation](MS_ReadyToRunAndTieredCompilation)
+
+#### [.NET言語](MS_DotNetLanguages)
+
+- [C Sharp](MS_CSharp)
+- [VB.NET](MS_VBNET)（[VB 6.0](MS_VB6) / [VB ⇔ C Sharp 変換](MS_VBToCSharpConversion)）
+- [F Sharp](MS_FSharp)
+- [VC++](MS_VCPlusPlus)
+
+#### 開発ツール
+
+- [開発ツール](MS_DevelopmentTools)
+  - [Visual Studio](MS_VisualStudio)
+- [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
+
+#### Webアプリ（UIサブシステム）
+
+- [ASP.NET](MS_ASPNET)
+  - [ASP.NET Web Forms](MS_ASPNETWebForms)
+  - [ASP.NET MVC](MS_ASPNETMVC)
+  - [ASP.NET Web Pages](MS_ASPNETWebPages)
+- [ASP.NET Core](MS_ASPNETCore)
+  - [ASP.NET Core MVC](MS_ASPNETCoreMVC)
+  - [ASP.NET Core Identity](MS_ASPNETCoreIdentity)
+  - [ASP.NET Core における 認証](MS_ASPNETCoreAuthentication)
+- [SPAとMPA](MS_SPAAndMPA)
+  - [Single-page application](MS_SinglePageApplication)
+  - [ASP.NET SPA](MS_ASPNETSPA)
+  - [Blazor](MS_Blazor)
+
+#### 暗号・配付
+
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
   - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
   - [XML署名・暗号](MS_XMLSignatureEncryption)
@@ -131,6 +175,7 @@
 
 - [事務作業系](MS_ClericalWork)
 - [Microsoft Office](MS_MicrosoftOffice)
+  - [Visual Basic for Applications (VBA)](MS_VBA)
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
   - [Access、Access VBA](MS_AccessAndAccessVBA)
 - [Copilot](MS_Copilot)

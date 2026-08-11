@@ -8,7 +8,7 @@
 
 - BASICから派生したマイクロソフトの開発言語。
 - 拡張されたQuickBASICを経て、Visual Basicへ。
-- VB 6.0（`MS_VB6.md`） > VB.NET（`MS_VBNET.md`）の全盛期を経て、
+- [VB 6.0](MS_VB6) > [VB.NET](MS_VBNET)の全盛期を経て、
 - 昨今、COBOL的にレガシー化している。
 
 ## 詳細
@@ -22,14 +22,14 @@
 
 ### VB 6.0
 
-（`MS_VB6.md`）
+（[VB 6.0](MS_VB6)）
 
 - ランタイム・サポート以外は終了している。
 - サポートは無いが、実質的に開発は可能。
 
 ### VB.NET
 
-（`MS_VBNET.md`）
+（[VB.NET](MS_VBNET)）
 
 - 現行の .NET でもサポートされる。
 - しかし、言語仕様の進化は無いと明言され、実質的に、メンテナンス・フェーズに突入。
@@ -41,7 +41,7 @@
 
 ### Visual Basic for Applications (VBA)
 
-（`MS_VBA.md`）
+（[Visual Basic for Applications (VBA)](MS_VBA)）
 
 - [Microsoft Office](MS_MicrosoftOffice)のオートメーションなどで継続的に利用されている。
 - ただし、
@@ -53,12 +53,12 @@ Excel の Python（Python in Excel）。VBA 自体は当面存続している。
 
 ### VBScript (VBS)
 
-（`MS_VBS.md`）
+（[VBS](MS_VBS)）
 
-- WSH（`MS_WSH.md`）上で動作し、Windows上でのバッチ処理の開発で利用されるが、\
+- [WSH](MS_WSH)上で動作し、Windows上でのバッチ処理の開発で利用されるが、\
   Active Scriptingの非推奨化により、後継のPowerShellが登場した。
 - また、ASP (active server pages) のサーバ側スクリプト（IISバージョンアップ(ASP移行): `MS_IISUpgradeASPMigration.md`）としても\
-  利用されるが、ASP.NET（C#（`MS_CSharp.md`）, [VB.NET](#vbnet)）の登場により非主流化した。
+  利用されるが、ASP.NET（[C#](MS_CSharp), [VB.NET](#vbnet)）の登場により非主流化した。
 - クライアント側スクリプトとしての利用は、JavaScriptが一般化した。
 
 > **補足（最新化）**: Microsoft は 2023年10月に VBScript の非推奨化を正式に発表。

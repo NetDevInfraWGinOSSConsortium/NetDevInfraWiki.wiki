@@ -1,6 +1,6 @@
 # ASP.NET Forms認証
 
-- 戻る（ASP.NET（`MS_ASPNET.md`）、[認証基盤](MS_AuthenticationInfrastructure)）
+- 戻る（[ASP.NET](MS_ASPNET)、[認証基盤](MS_AuthenticationInfrastructure)）
   - ASP.NET Forms認証
   - [ASP.NET Identity](MS_ASPNETIdentity)
 

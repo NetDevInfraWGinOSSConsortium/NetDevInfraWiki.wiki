@@ -17,7 +17,7 @@ WIF: Windows Identity Foundation
 - アプリケーションでは、WIF を使用して、STS から発行されたトークンを処理し、\
   RP（Web アプリケーションまたは Web サービス）でクレームベースの決定を下すことができる。
 
-※ .NET Core（`MS_DotNetCore.md`）では
+※ [.NET Core](MS_DotNetCore)では
 「`Microsoft.AspNetCore.Authentication.WsFederation`」を使用するもよう。
 
 > **補足（最新化）**: WIF の位置付けは、その後 3 段階で変わった。

@@ -26,7 +26,7 @@
 
 （[シェル](MS_Shell)）
 
-- WSH（`MS_VBS.md`）
+- [WSH](MS_WSH)
 - [PowerShell](MS_PowerShell)
 
 ```powershell

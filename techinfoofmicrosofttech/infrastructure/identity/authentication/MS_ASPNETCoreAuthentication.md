@@ -1,6 +1,6 @@
 # ASP.NET Core における 認証
 
-- 戻る（ASP.NET Core（`MS_ASPNETCore.md`）、[認証基盤](MS_AuthenticationInfrastructure)）
+- 戻る（[ASP.NET Core](MS_ASPNETCore)、[認証基盤](MS_AuthenticationInfrastructure)）
   - ASP.NET Core における 認証
   - [ASP.NET Forms認証](MS_ASPNETFormsAuthentication)
   - [ASP.NET Identity](MS_ASPNETIdentity)
@@ -36,8 +36,8 @@ ASP.NET Core における 認証についてまとめた。
 
 #### 概要
 
-MVC5（ASP.NET MVC（`MS_ASPNETMVC.md`））,\
-MVC6（ASP.NET Core MVC（`MS_ASPNETCoreMVC.md`））の両方で\
+MVC5（[ASP.NET MVC](MS_ASPNETMVC)）,\
+MVC6（[ASP.NET Core MVC](MS_ASPNETCoreMVC)）の両方で\
 [ASP.NET Forms認証](MS_ASPNETFormsAuthentication)の代替となる、\
 CookieAuthentication ミドルウェアを使用可能。
 

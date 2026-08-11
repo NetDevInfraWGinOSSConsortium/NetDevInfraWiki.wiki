@@ -8,7 +8,7 @@
 ## 概要
 
 [ASP.NET Identity](MS_ASPNETIdentity)の、\
-OAuth 2.0 拡張（`MS_OAuth20Extensions.md`）による\
+[OAuth 2.0 拡張](MS_OAuth20Extensions)による\
 セキュアトークンサービス（STS）の Endpoint 追加実装。
 
 > **移行メモ**: 元ページの概要は\
@@ -27,7 +27,7 @@ OAuth 2.0 拡張（`MS_OAuth20Extensions.md`）による\
   [OAuth](MS_OpenIDOAuth) 2.0 基本 4 フローのみのサポートだった。
 
 - HTTP モジュールによる書換や拡張エンドポイントなどを使用して、\
-  OAuth 2.0 拡張（`MS_OAuth20Extensions.md`）を一部サポートした。
+  [OAuth 2.0 拡張](MS_OAuth20Extensions)を一部サポートした。
 
 - 将来的には、
 

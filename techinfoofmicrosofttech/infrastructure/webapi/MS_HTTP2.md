@@ -200,14 +200,14 @@ HTTP の高速化。
 
 #### ASP.NET
 
-- ASP.NET Web Forms（`MS_ASPNETWebForms.md`）でサーバープッシュを使用する場合、\
+- [ASP.NET Web Forms](MS_ASPNETWebForms)でサーバープッシュを使用する場合、\
   サーバー側で以下のメソッドを実行して予めコンテンツをプッシュしておく。
 
   ```csharp
   Response.PushPromise("~/・・・コンテンツの仮想パス");
   ```
 
-- ASP.NET MVC（`MS_ASPNETMVC.md`）でサーバープッシュを使用する場合、\
+- [ASP.NET MVC](MS_ASPNETMVC)でサーバープッシュを使用する場合、\
   URL ヘルパに拡張メソッドとして実装した例がある。
 
 参考: [IIS 10.0 と ASP.NET 4.6 で HTTP/2 のサーバープッシュが使えるようになっていたので試した - しばやん雑記](https://blog.shibayan.jp/entry/20150506/1430846908)
@@ -231,7 +231,7 @@ IIS というか、`http.sys`（HTTP カーネル モード ドライバ）で�
 ### .NET
 
 - .NET 2015（.NET Framework 4.6 および .NET Core）から、サポートされている。
-- 従って、当該バージョン以降の ASP.NET（`MS_ASPNET.md`）＆
+- 従って、当該バージョン以降の [ASP.NET](MS_ASPNET)＆
   [HTTPClient](MS_HttpClientUsage) で使用可能。
 
 > **補足（最新化）**: `HttpClient` で HTTP/2 を使うには、

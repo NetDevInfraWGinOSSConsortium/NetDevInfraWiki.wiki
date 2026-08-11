@@ -78,10 +78,10 @@
 
 ### .NET Core関連
 
-（.NET Core: `MS_DotNetCore.md`）
+（[.NET Core](MS_DotNetCore)）
 
 - .NETのクロスプラットフォーム対応（`MS_DotNetCrossPlatform.md`）
-  - .NET Standardへの移行（`MS_MigrationToDotNetStandard.md`）
+  - [.NET Standardへの移行](MS_MigrationToDotNetStandard)
   - .NET Coreへの移行（`MS_MigrationToDotNetCore.md`）
   - ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
   - .NET 5への移行（`MS_MigrationToDotNet5.md`）

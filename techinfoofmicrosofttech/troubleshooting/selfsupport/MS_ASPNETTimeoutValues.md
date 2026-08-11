@@ -1,6 +1,6 @@
 # ASP.NETで考慮すべきタイムアウト値
 
-- 戻る（ASP.NET（`MS_ASPNET.md`）、[障害解析](MS_FailureAnalysis)）
+- 戻る（[ASP.NET](MS_ASPNET)、[障害解析](MS_FailureAnalysis)）
   - ASP.NETで考慮すべきタイムアウト値
   - [あるある](MS_CommonPitfalls)
 

@@ -16,7 +16,7 @@ UIの自動化を行う技術。
 
 #### Officeオートメーション
 
-Officeの場合は、Officeオートメーション（Visual Basic for Applications (VBA): `MS_VBA.md`）を使用する。
+Officeの場合は、Officeオートメーション（[Visual Basic for Applications (VBA)](MS_VBA)）を使用する。
 
 #### WWWブラウザのオートメーション
 

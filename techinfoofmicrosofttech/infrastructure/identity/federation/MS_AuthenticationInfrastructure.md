@@ -143,7 +143,7 @@ Samba で Linux 環境の[ケルベロス認証](MS_KerberosAuthentication)も�
   ディレクトリ・サービスと連携している場合、各アプリケーションに追加の承認機能を実装できる。
 - ライブラリ型\
   各アプリケーション（や、使用しているフレームワーク）に認証処理を実装する場合、こちらの方式になる。\
-  ASP.NET（`MS_ASPNET.md`）では、以下の様なライブラリ型を使用できる。
+  [ASP.NET](MS_ASPNET)では、以下の様なライブラリ型を使用できる。
   - [Forms認証](MS_ASPNETFormsAuthentication)
   - ASP.NET MembershipProvider
   - [ASP.NET Identity](MS_ASPNETIdentity)、ASP.NET Core Identity\

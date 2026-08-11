@@ -51,7 +51,7 @@
 
 ## 拡張
 
-以下のように、「OAuth 2.0 拡張（`MS_OAuth20Extensions.md`）」や\
+以下のように、「[OAuth 2.0 拡張](MS_OAuth20Extensions)」や\
 「[OpenID Connect](MS_OpenIDOAuth)」拡張も可能。
 
 - [ASP.NET IdentityのOAuth2拡張によるSTS実装](MS_ASPNETIdentitySTSOAuth2Ext)

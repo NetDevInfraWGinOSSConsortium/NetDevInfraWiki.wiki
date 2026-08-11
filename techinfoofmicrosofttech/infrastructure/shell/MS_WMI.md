@@ -1,6 +1,6 @@
 # WMI
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [シェル](MS_Shell) > スクリプティング（`MS_Scripting.md`）
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [シェル](MS_Shell) > [スクリプティング](MS_Scripting)
   - WMI
 
 ## 概要

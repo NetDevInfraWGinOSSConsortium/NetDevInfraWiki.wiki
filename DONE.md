@@ -677,6 +677,107 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 未移行で残っている大物は **OAuth 2.0 / OpenID Connect の個別仕様群**（約 60 ページ）で、\
 　 これらは TODO.md の「Windows 認証・AD 系」に予約してある。
 
+### フェーズ34（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/programming/`\
+（**ASP.NET / Web アプリ UI サブシステム**。`MS_FrontPage.md` の\
+「プログラミング」枝が最も薄かったため、その中核を埋めた）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| ASP.NET | [`MS_ASPNET.md`](MS_ASPNET) | 2021-11-16 |
+| ASP.NET Web Forms | [`MS_ASPNETWebForms.md`](MS_ASPNETWebForms) | 2018-02-02 |
+| ASP.NET MVC | [`MS_ASPNETMVC.md`](MS_ASPNETMVC) | 2018-04-17 |
+| ASP.NET Web Pages | [`MS_ASPNETWebPages.md`](MS_ASPNETWebPages) | 2018-11-30 |
+| SPAとMPA | [`MS_SPAAndMPA.md`](MS_SPAAndMPA) | 2021-12-31 |
+| Single-page application | [`MS_SinglePageApplication.md`](MS_SinglePageApplication) | 2021-06-15 |
+| ASP.NET SPA | [`MS_ASPNETSPA.md`](MS_ASPNETSPA) | 2026-06-10 |
+| Blazor | [`MS_Blazor.md`](MS_Blazor) | 2026-04-16 |
+| ASP.NET Core | [`MS_ASPNETCore.md`](MS_ASPNETCore) | 2020-07-16 |
+| ASP.NET Core MVC | [`MS_ASPNETCoreMVC.md`](MS_ASPNETCoreMVC) | 2020-02-10 |
+
+※ 本フェーズで、`MS_ASPNET.md`（被参照 8 ページ）・`MS_ASPNETMVC.md`（同 6 ページ）\
+　 という**被参照数の多いプレースホルダ**が解消し、28 箇所をリンクに張り替えた。
+
+※ 予約ファイル名の**二重予約**を 2 件解消した（同一の元ページに 2 つの名前が\
+　 予約されていたもの）。いずれも**先に使われていた側**へ統一している。
+
+| 元ページ名 | 統一後 | 破棄した予約 |
+| --- | --- | --- |
+| VSソリューション プロジェクトの構成検討 | `MS_VSSolutionStructure.md` | `MS_VSSolutionProjectStructure.md` |
+| ASP.NET Coreへの移行 | `MS_MigrationToASPNETCore.md` | `MS_ASPNETCoreMigration.md` |
+| .NET Standardへの移行 | `MS_MigrationToDotNetStandard.md` | `MS_DotNetStandardMigration.md` |
+
+### フェーズ35（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/programming/`（**.NET ランタイムと開発ツール**）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| .NET Core | [`MS_DotNetCore.md`](MS_DotNetCore) | 2025-04-21 |
+| .NET Standard | [`MS_DotNetStandard.md`](MS_DotNetStandard) | 2025-06-18 |
+| Mono | [`MS_Mono.md`](MS_Mono) | 2020-12-11 |
+| .NET 6 | [`MS_DotNet6.md`](MS_DotNet6) | 2025-06-17 |
+| .NET 8 | [`MS_DotNet8.md`](MS_DotNet8) | 2025-06-17 |
+| ReadyToRun + Tiered Compilation | [`MS_ReadyToRunAndTieredCompilation.md`](MS_ReadyToRunAndTieredCompilation) | 2019-09-24 |
+| .NET Standardへの移行 | [`MS_MigrationToDotNetStandard.md`](MS_MigrationToDotNetStandard) | 2026-01-15 |
+| 開発ツール | [`MS_DevelopmentTools.md`](MS_DevelopmentTools) | 2026-05-25 |
+| Visual Studio | [`MS_VisualStudio.md`](MS_VisualStudio) | 2026-07-09 |
+| VS系コンテンツ | [`MS_VisualStudioContents.md`](MS_VisualStudioContents) | 2021-06-15 |
+
+※ `.NET Framework` は本文が `[[コチラ>.NET開発#kc9b3965]]` のみの**リダイレクト ページ**\
+　（34 バイト）だったため移行対象から外した。TODO.md の `MS_DotNetFramework.md` 予約は残す。
+
+### フェーズ36（10ページ・図なし）
+
+配置先: `programming/`（言語）、`infrastructure/shell/`（スクリプト系）、\
+`officeandclericaltopics/`（VBA）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| C Sharp | [`MS_CSharp.md`](MS_CSharp) | programming | 2018-10-23 |
+| VB.NET | [`MS_VBNET.md`](MS_VBNET) | programming | 2020-12-11 |
+| VB 6.0 | [`MS_VB6.md`](MS_VB6) | programming | 2026-01-15 |
+| F Sharp | [`MS_FSharp.md`](MS_FSharp) | programming | 2018-09-12 |
+| VC++ | [`MS_VCPlusPlus.md`](MS_VCPlusPlus) | programming | 2020-04-26 |
+| VB ⇔ C Sharp 変換 | [`MS_VBToCSharpConversion.md`](MS_VBToCSharpConversion) | programming | 2020-08-31 |
+| Visual Basic for Applications (VBA) | [`MS_VBA.md`](MS_VBA) | officeandclericaltopics | 2025-04-18 |
+| スクリプティング | [`MS_Scripting.md`](MS_Scripting) | infrastructure/shell | 2025-07-08 |
+| WSH | [`MS_WSH.md`](MS_WSH) | infrastructure/shell | 2022-02-21 |
+| VBS | [`MS_VBS.md`](MS_VBS) | infrastructure/shell | 2025-07-08 |
+
+※ `F Sharp` は元ページが**見出しのみで本文が空**だったため、\
+　他の [.NET言語](MS_DotNetLanguages) 系ページと揃う程度の基本事項を補って記述した（移行メモに明記）。
+
+### フェーズ37（10ページ・図なし）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/`\
+（**OAuth 2.0 / OpenID Connect の中核**）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| OAuth | [`MS_OAuth.md`](MS_OAuth) | 2021-07-14 |
+| OAuth 1.0 | [`MS_OAuth10.md`](MS_OAuth10) | 2026-05-20 |
+| OAuth 2.0 | [`MS_OAuth20.md`](MS_OAuth20) | 2026-05-20 |
+| OAuth 2.1 | [`MS_OAuth21.md`](MS_OAuth21) | 2026-06-04 |
+| OAuth PKCE | [`MS_OAuthPKCE.md`](MS_OAuthPKCE) | 2021-04-21 |
+| OAuth 2.0 のトークン | [`MS_OAuth20Tokens.md`](MS_OAuth20Tokens) | 2026-06-04 |
+| OAuth 2.0 拡張 | [`MS_OAuth20Extensions.md`](MS_OAuth20Extensions) | 2026-06-04 |
+| OpenID | [`MS_OpenID.md`](MS_OpenID) | 2018-10-09 |
+| OpenID Connect | [`MS_OpenIDConnect.md`](MS_OpenIDConnect) | 2026-05-20 |
+| JWTとOAuth2.0 | [`MS_JWTAndOAuth2.md`](MS_JWTAndOAuth2) | 2020-10-13 |
+
+※ `OAuth 1.0` も元ページの「概要 / 詳細」が空だったため、基本事項を補って記述した。
+
+※ 張り替え時に、**ラベルと予約ファイル名の食い違い**を 1 件修正した。\
+　`MS_PowerShell.md` と `MS_RegistrySettings.md` の「WSH」が `MS_VBS.md` を\
+　指していたので、`MS_WSH.md` に正した。
+
+※ フェーズ35〜37 で、`MS_FrontPage.md` の**プログラミング枝の中核**\
+　（.NET ランタイム・言語・開発ツール）と、**OAuth / OIDC の中核**が揃った。\
+　OAuth / OIDC の個別仕様（JAR / JARM / PAR / DPoP / mTLS / FAPI 等 約 40 ページ）は\
+　TODO.md の「Windows 認証・AD 系」に予約済み。
+
 ## opentouryo
 
 （未着手）

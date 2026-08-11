@@ -1,6 +1,6 @@
 # Excel、Excel VBA
 
-- 戻る（[Microsoft Office](MS_MicrosoftOffice)、Visual Basic for Applications (VBA)（`MS_VBA.md`））
+- 戻る（[Microsoft Office](MS_MicrosoftOffice)、[Visual Basic for Applications (VBA)](MS_VBA)）
   - Office 365（`MS_Office365.md`）
   - Excel、Excel VBA
   - [Access、Access VBA](MS_AccessAndAccessVBA)

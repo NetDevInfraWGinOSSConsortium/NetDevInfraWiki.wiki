@@ -127,21 +127,73 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| .NET 5 | `MS_DotNet5.md` |
+| .NET 10 | `MS_DotNet10.md` |
+| .NET 6への移行 | `MS_MigrationToDotNet6.md` |
+| .NET 8への移行 | `MS_MigrationToDotNet8.md` |
+| .NET Coreの開発 | `MS_DotNetCoreDevelopment.md` |
+| .NET Coreのデプロイ | `MS_DotNetCoreDeployment.md` |
+| .NET CoreのDockerコンテナ化 | `MS_DotNetCoreDockerization.md` |
+| .NET Core config | `MS_DotNetCoreConfig.md` |
+| Windows Desktop Packsへの移行 | `MS_MigrationToWindowsDesktopPacks.md` |
+| .NETコンパイラ | `MS_DotNetCompiler.md` |
+| NuGet | `MS_NuGet.md` |
+| MSBuild | `MS_MSBuild.md` |
+| .NET Aspire | `MS_DotNetAspire.md` |
+| デプロイ・ツール | `MS_DeploymentTools.md` |
+| 開発支援ツールの自動生成方式 | `MS_DevSupportToolCodeGen.md` |
+| フレームワークの機能について。 | `MS_FrameworkFeatures.md` |
+| OmniSharp | `MS_OmniSharp.md` |
+| Sharp Develop | `MS_SharpDevelop.md` |
+| Mono Develop | `MS_MonoDevelop.md` |
+| Xamarin Studio | `MS_XamarinStudio.md` |
+| Express関連 | `MS_VisualStudioExpress.md` |
+| Visual Studio Code | `MS_VisualStudioCode.md` |
+| Visual Studio for Mac | `MS_VisualStudioForMac.md` |
+| Visual Studio Kubernetes Tools | `MS_VSKubernetesTools.md` |
+| Visual Studio＋Apache Cordova | `MS_VSApacheCordova.md` |
+| Visual Studio＋Monaca | `MS_VSMonaca.md` |
+| Windows Form vs WPF | `MS_WindowsFormsVsWPF.md` |
+| ADO.NET vs ORM (Entity Framework, Dapper) | `MS_ADONETVsORM.md` |
+| SVN vs Git vs TFS | `MS_SVNVsGitVsTFS.md` |
+| ASP.NET Web Forms vs ASP.NET MVC | `MS_ASPNETWebFormsVsMVC.md` |
+| ASP.NET Web Formsのイベント発生順 | `MS_ASPNETWebFormsEventOrder.md` |
+| ASP.NET Web Formsの国際化対応 | `MS_ASPNETWebFormsI18N.md` |
+| ASP.NET MVCの用語 | `MS_ASPNETMVCTerms.md` |
+| ASP.NET MVCの利用方法 | `MS_ASPNETMVCUsage.md` |
+| ASP.NET MVCの国際化対応 | `MS_ASPNETMVCI18N.md` |
+| ASP.NET config | `MS_ASPNETConfig.md` |
+| ASP.NETの構成（Webサイト・Webアプリ） | `MS_ASPNETSiteVsApp.md` |
+| IIS、ASP.NETでのHTTPメソッドの制御 | `MS_HTTPMethodControl.md` |
+| ASP.NETの配置（Web Deploy・Web Deployパッケージ） | `MS_ASPNETDeployment.md` |
+| ASP.NET でのアセンブリ DLL 読み込み | `MS_ASPNETAssemblyLoading.md` |
+| ASP.NET の 国際化対応 | `MS_ASPNETI18N.md` |
+| ASP.NETとSSRSの連携と認証 | `MS_ASPNETAndSSRS.md` |
+| HttpApplication（Global.asax）、HttpModule、HttpHandler | `MS_HttpApplicationModuleHandler.md` |
+| 部分描画とJavaScript | `MS_PartialRenderingAndJavaScript.md` |
+| ASP.NET Coreの開発 | `MS_ASPNETCoreDevelopment.md` |
+| ASP.NET Coreのデプロイ | `MS_ASPNETCoreDeployment.md` |
+| ASP.NET CoreのSession利用方法 | `MS_ASPNETCoreSession.md` |
+| ASP.NET CoreのWebサーバ | `MS_ASPNETCoreWebServer.md` |
+| ASP.NET Coreのデータ保護 | `MS_ASPNETCoreDataProtection.md` |
+| ASP.NET Core SPAテンプレート | `MS_ASPNETCoreSPATemplate.md` |
+| JavaScript Services | `MS_JavaScriptServices.md` |
+| dotnetコマンド | `MS_DotNetCommand.md` |
+| .esproj（JavaScript・TypeScriptプロジェクトシステム） | `MS_ESProj.md` |
+| Web Essentials | `MS_WebEssentials.md` |
+| ネイティブ vs SPA（Single-page Application） | `MS_NativeVsSPA.md` |
+| ネイティブ vs クロスプラットフォーム | `MS_NativeVsCrossPlatform.md` |
+| WebAssembly | `MS_WebAssembly.md` |
+| XAML | `MS_XAML.md` |
+| .NET MAUI | `MS_DotNetMAUI.md` |
+| DI | `MS_DI.md` |
+| Dapper | `MS_Dapper.md` |
 | .NET Framework | `MS_DotNetFramework.md` |
-| ASP.NET Core | `MS_ASPNETCore.md` |
-| ASP.NET Core MVC | `MS_ASPNETCoreMVC.md` |
-| ASP.NET Coreへの移行 | `MS_ASPNETCoreMigration.md` |
 | Entity Framework Core | `MS_EntityFrameworkCore.md` |
-| VSソリューション プロジェクトの構成検討 | `MS_VSSolutionProjectStructure.md` |
-| .NET Core | `MS_DotNetCore.md` |
-| .NET Standard | `MS_DotNetStandard.md` |
-| Mono | `MS_Mono.md` |
 | .NETバージョンアップ | `MS_DotNetVersionUpgrade.md` |
-| ReadyToRun + Tiered Compilation | `MS_ReadyToRunAndTieredCompilation.md` |
 | モバイル系開発 | `MS_MobileDevelopment.md` |
 | クラウド系開発 | `MS_CloudDevelopment.md` |
 | その他、開発の色々 | `MS_MiscDevelopmentTopics.md` |
-| 開発ツール | `MS_DevelopmentTools.md` |
 | パッケージ名と名前空間の違い | `MS_PackageNameVsNamespace.md` |
 | VSソリューション プロジェクトの構成検討 | `MS_VSSolutionStructure.md` |
 
@@ -149,15 +201,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| C Sharp | `MS_CSharp.md` |
-| VB.NET | `MS_VBNET.md` |
-| VB 6.0 | `MS_VB6.md` |
-| Visual Basic for Applications (VBA) | `MS_VBA.md` |
-| VBS | `MS_VBS.md` |
-| WSH | `MS_WSH.md` |
-| F Sharp | `MS_FSharp.md` |
-| VC++ | `MS_VCPlusPlus.md` |
-| VB ⇔ C Sharp 変換 | `MS_VBToCSharpConversion.md` |
 | VB6.0からVB（.NET）へのコンバージョン | `MS_VB6ToVBNETConversion.md` |
 | IISバージョンアップ(ASP移行) | `MS_IISUpgradeASPMigration.md` |
 
@@ -200,14 +243,7 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| SPAとMPA | `MS_SPAAndMPA.md` |
-| ASP.NET | `MS_ASPNET.md` |
-| ASP.NET Web Forms | `MS_ASPNETWebForms.md` |
-| ASP.NET MVC | `MS_ASPNETMVC.md` |
-| ASP.NET SPA | `MS_ASPNETSPA.md` |
 | ASP.NET ViewState | `MS_ASPNETViewState.md` |
-| Single-page application | `MS_SinglePageApplication.md` |
-| Blazor | `MS_Blazor.md` |
 | デスクトップ・アプリ | `MS_DesktopApplications.md` |
 | Windows Forms | `MS_WindowsForms.md` |
 | WPF/Silverlight | `MS_WPFSilverlight.md` |
@@ -298,7 +334,6 @@
 | SQL Server のアップグレードと移行 | `MS_SQLServerUpgradeAndMigration.md` |
 | ASP.NET MVC の Modernization | `MS_ASPNETMVCModernization.md` |
 | ASP.NET Web Forms の Modernization | `MS_ASPNETWebFormsModernization.md` |
-| .NET Standardへの移行 | `MS_MigrationToDotNetStandard.md` |
 | .NET Coreへの移行 | `MS_MigrationToDotNetCore.md` |
 | ASP.NET Coreへの移行 | `MS_MigrationToASPNETCore.md` |
 | .NET 5への移行 | `MS_MigrationToDotNet5.md` |
@@ -378,7 +413,6 @@
 | Windowsクライアントのサーバー機能 | `MS_WindowsClientServerFeatures.md` |
 | Windows shell | `MS_WindowsShell.md` |
 | Windows Explorer | `MS_WindowsExplorer.md` |
-| スクリプティング | `MS_Scripting.md` |
 | Bash（Bourne-Again Shell） | `MS_Bash.md` |
 | Azureのシェル | `MS_AzureShell.md` |
 | Azure PowerShell | `MS_AzurePowerShell.md` |
@@ -394,6 +428,33 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| OpenID Connect - IDトークン | `MS_OIDCIDToken.md` |
+| OpenID Connect for Identity Assurance | `MS_OIDCIdentityAssurance.md` |
+| OpenID Connect - 暗号関連 | `MS_OIDCCrypto.md` |
+| OpenID Connect - ユーザー属性クレーム関連 | `MS_OIDCUserInfoClaims.md` |
+| OpenID Connect - Requestオブジェクト | `MS_OIDCRequestObject.md` |
+| OpenID Connect - クライアント認証 | `MS_OIDCClientAuth.md` |
+| OpenID Connect - Self-Issued OP | `MS_OIDCSelfIssuedOP.md` |
+| OAuth 2.0 Multiple Response Type Encoding Practices | `MS_MultipleResponseType.md` |
+| OAuth 2.0 Token Revocation | `MS_TokenRevocation.md` |
+| OAuth 2.0 Token Introspection | `MS_TokenIntrospection.md` |
+| OAuth 2.0 Device Authorization Grant | `MS_DeviceAuthorizationGrant.md` |
+| OAuth 2.0 for Native Apps | `MS_OAuthForNativeApps.md` |
+| OAuth 2.0 セキュリティ関連トピック | `MS_OAuthSecurityTopics.md` |
+| OAuth 2.0 Threat Model and Security Considerations | `MS_OAuthThreatModel.md` |
+| OAuth2.0 Proof of Possession | `MS_OAuthPoP.md` |
+| OAuth2.0 DPoP | `MS_OAuthDPoP.md` |
+| OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens | `MS_OAuthMTLS.md` |
+| Token Binding | `MS_TokenBinding.md` |
+| Resource Indicators for OAuth 2.0 | `MS_ResourceIndicators.md` |
+| UserAgentでOAuth2のTokenを取得するベスト・プラクティス | `MS_UserAgentOAuthBestPractice.md` |
+| JWT bearer token authorizationグラント種別 | `MS_JWTBearerGrant.md` |
+| JWT Secured Authorization Request (JAR) | `MS_JAR.md` |
+| JWT Secured Authorization Response Mode for OAuth 2.0 (JARM) | `MS_JARM.md` |
+| OAuth 2.0 Pushed Authorization Requests (PAR) | `MS_PAR.md` |
+| OAuth 2.0 Rich Authorization Requests (RAR) | `MS_RAR.md` |
+| FAPI Part 2 (Read and Write API Security Profile) | `MS_FAPIPart2.md` |
+| Transactional Authorization(XYZ) | `MS_TransactionalAuthorization.md` |
 | JWA | `MS_JWA.md` |
 | jose-jwt | `MS_JoseJwt.md` |
 | Microsoft Passport | `MS_MicrosoftPassport.md` |
@@ -401,10 +462,8 @@
 | WebAuthnを実装する。 | `MS_WebAuthnImplementation.md` |
 | fido2-net-lib | `MS_Fido2NetLib.md` |
 | OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
-| OAuth 2.0 拡張 | `MS_OAuth20Extensions.md` |
 | OAuth 2.0 Form Post Response Mode | `MS_OAuth20FormPostResponseMode.md` |
 | OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
-| JWTとOAuth2.0 | `MS_JWTAndOAuth2.md` |
 | FAPI Part 1 (Read Only API Security Profile) | `MS_FAPIPart1.md` |
 | Financial API (FAPI) | `MS_FAPI.md` |
 | CIBA(Client Initiated Backchannel Authentication) | `MS_CIBA.md` |
@@ -502,4 +561,6 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | QRコード | `DNET_QRCode.md` | [`MS_ASPNETCoreIdentity.md`](MS_ASPNETCoreIdentity) |
 | STPマーケティング | `DNET_STPMarketing.md` | [`MS_ASPNETIdentityCommunitySTS.md`](MS_ASPNETIdentityCommunitySTS) |
 | Sign in with Apple | `DNET_SignInWithApple.md` | [`MS_ASPNETIdentityExternalLogin.md`](MS_ASPNETIdentityExternalLogin) |
+| ハイブリッドアプリ | `DNET_HybridApp.md` | フェーズ34 |
+| PWA（Progressive Web Apps） | `DNET_PWA.md` | フェーズ34 |
 

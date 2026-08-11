@@ -8,7 +8,7 @@
 ## 概要
 
 - [REST](MS_REST)ful な [HTTP](MS_HTTP) サービスを構築するためのフレームワーク。
-- 軽量のため、ASP.NET MVC（`MS_ASPNETMVC.md`）と違い、専門書などは不要。
+- 軽量のため、[ASP.NET MVC](MS_ASPNETMVC)と違い、専門書などは不要。
 
 > **補足（最新化）**: 本ページは **ASP.NET Web API 2**（.NET Framework、
 > `System.Web.Http` 名前空間）についての内容である。

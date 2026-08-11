@@ -13,7 +13,7 @@
 
 ### 開発ツール
 
-（`MS_DevelopmentTools.md`）
+（[開発ツール](MS_DevelopmentTools)）
 
 - 開発支援ツール（`MS_DevelopmentSupportTools.md`）
 - 構成管理ツール（`MS_ConfigurationManagementTools.md`）
@@ -21,7 +21,7 @@
 
 #### [End User Computing (EUC)](MS_EndUserComputing)
 
-- Visual Basic for Applications (VBA)（`MS_VBA.md`）
+- [Visual Basic for Applications (VBA)](MS_VBA)
   - [Access、Access VBA](MS_AccessAndAccessVBA)
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
   - VBAは何故、最強EUCツールなのか？（`MS_WhyVBAIsTheBestEUCTool.md`）

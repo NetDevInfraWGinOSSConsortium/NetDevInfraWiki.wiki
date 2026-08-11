@@ -1,6 +1,6 @@
 # VC++のメモリ・リーク
 
-- 戻る（[メモリ・リーク](MS_MemoryLeak)、VC++（`MS_VCPlusPlus.md`））
+- 戻る（[メモリ・リーク](MS_MemoryLeak)、[VC++](MS_VCPlusPlus)）
   - VC++のメモリ・リーク
   - [COMのメモリ・リーク](MS_COMMemoryLeak)
   - [WWWブラウザのメモリ・リーク](MS_BrowserMemoryLeak)

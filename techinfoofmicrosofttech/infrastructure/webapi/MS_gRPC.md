@@ -96,7 +96,7 @@ gRPC では**デッドライン**（いつまでに完了すべきか）を指�
 - [WCF 開発者向け ASP.NET Core gRPC - Microsoft Learn](https://learn.microsoft.com/ja-jp/dotnet/architecture/grpc-for-wcf-developers/)
 
 ただ、上記を見ると、MS も gRPC 推しであるもよう\
-（.NET Core（`MS_DotNetCore.md`）の WCF はマイグレ・パスの 1 つと思われる）。
+（[.NET Core](MS_DotNetCore)の WCF はマイグレ・パスの 1 つと思われる）。
 
 > **補足（最新化）**: この見立てはそのとおりになった。
 > WCF は .NET Core 以降に移植されず、

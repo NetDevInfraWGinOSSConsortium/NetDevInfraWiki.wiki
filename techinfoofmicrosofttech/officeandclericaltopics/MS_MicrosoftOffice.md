@@ -89,7 +89,7 @@ Microsoft Office。
 ### 機能
 
 - クイック実行形式（C2R）（`MS_ClickToRun.md`）
-- Visual Basic for Applications (VBA)（`MS_VBA.md`）
+- [Visual Basic for Applications (VBA)](MS_VBA)
 - Office Script（`MS_OfficeScript.md`）
 
 #### COM/ActiveX

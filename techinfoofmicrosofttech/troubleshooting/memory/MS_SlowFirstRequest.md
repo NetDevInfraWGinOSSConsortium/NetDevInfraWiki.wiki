@@ -51,7 +51,7 @@
   > NGENはそのマシンのリソースに合わせてJIT相当の処理を事前に行う\
   > 仕組みなので実行環境以外でNGENすることに意味をもっていません。
 
-※ .NET Core（`MS_DotNetCore.md`）からNGENは、ReadyToRun + Tiered Compilation（`MS_ReadyToRunAndTieredCompilation.md`）になるらしい。
+※ [.NET Core](MS_DotNetCore)からNGENは、[ReadyToRun + Tiered Compilation](MS_ReadyToRunAndTieredCompilation)になるらしい。
 
 > **補足（最新化）**: 現行の .NET（.NET 5 以降）では NGen は使えず、
 > ReadyToRun（AOT プリコンパイル）＋ Tiered Compilation が標準。

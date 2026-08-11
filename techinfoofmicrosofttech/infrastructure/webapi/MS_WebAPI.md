@@ -98,7 +98,7 @@ WebAPIに関する情報リンクを纏めています。
 ## .NET開発
 
 - [HttpClientの類の使い方](MS_HttpClientUsage)
-- ASP.NET（`MS_ASPNET.md`）
+- [ASP.NET](MS_ASPNET)
   - [ASP.NET Web Service](MS_ASPNETWebService)
   - WCF (Windows Communication Foundation)（`MS_WCF.md`）
   - [ASP.NET Web API](MS_ASPNETWebAPI)

@@ -170,7 +170,7 @@ OAuth 2.0 Server、Client 共に以下からダウンロード可能。
 
 ### Bearer TokenをJWTアサーションに変更する方法
 
-JWTとOAuth2.0（`MS_JWTAndOAuth2.md`）を参照。
+[JWTとOAuth2.0](MS_JWTAndOAuth2)を参照。
 
 ## ASP.NET Identity（Identity 2.0）（net45）で通常サポートされないSTS機能
 
