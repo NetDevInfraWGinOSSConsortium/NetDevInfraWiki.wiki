@@ -108,8 +108,8 @@
 - .NET 6 から、デスクトップアプリの開発にも対応する「Blazor desktop」が加わり、
 - 以降、Blazor Hybrid や .NET 8 で Blazor United という俗称で呼ばれる\
   新しい Blazor が登場\
-  （Blazor + Windows Forms（`MS_WindowsForms.md`）or WPF（`MS_WPF.md`）\
-  or .NET MAUI（`MS_DotNetMAUI.md`））
+  （Blazor + [Windows Forms](MS_WindowsForms)or [WPF](MS_WPF)\
+  or [.NET MAUI](MS_DotNetMAUI)）
 
 ### マークアップ言語
 
@@ -120,7 +120,7 @@
 | **Blazor WASM** | HTML/CSS（＋ Razor テンプレート構文） |
 | **Blazor Server** | 同上（実体は動的サーバーサイドレンダリングで SPA ではない） |
 | **Blazor + Windows Forms** | WebView 内の HTML/CSS のみ（C# のコード UI も可能） |
-| **Blazor + WPF** | WebView 内の HTML/CSS ＋ 外側の XAML（`MS_XAML.md`） |
+| **Blazor + WPF** | WebView 内の HTML/CSS ＋ 外側の [XAML](MS_XAML) |
 | **Blazor + .NET MAUI** | MAUI 自体は XAML。Blazor + で WebView 内の HTML/CSS も必要 |
 
 - Blazor 単体を見ると、SPA フレームワークと言いつつ、ほぼ、JS 代替の WASM なので、\
@@ -136,9 +136,9 @@
   - ブラウザ外実行 ≒ ハイブリッド化
 
 - 異なる点
-  - XAML（`MS_XAML.md`）ではない。
+  - [XAML](MS_XAML)ではない。
   - プラグイン・アプローチではない。
-  - 従って、Silverlight（`MS_Silverlight.md`）や Flash のように、\
+  - 従って、[Silverlight](MS_Silverlight)や Flash のように、\
     主要ブラウザにプラグインをクローズされて使えなくなることはない。
 
 > **補足（この比較は重要）**: 「プラグインではない」という違いは決定的である。\

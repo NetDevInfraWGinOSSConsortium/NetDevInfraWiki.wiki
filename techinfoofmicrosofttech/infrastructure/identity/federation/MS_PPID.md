@@ -134,7 +134,7 @@ SAML では明示されていないが、OIDC では明示されている。
   - RedirectURI は
     - ドメイン保持すれば変更されない\
       （が、EndPoint までか？FQDN までか？など悩ましい問題も）
-    - CIBA（`MS_CIBA.md`）は RedirectUri が無いので JwksUri とか言うが、\
+    - [CIBA](MS_CIBA)は RedirectUri が無いので JwksUri とか言うが、\
       FAPI では JwksUri を使わないなど。
 
 - salt が必要になる理由\

@@ -26,7 +26,7 @@
 プログラム / ソース コードの修正作業は発生しないが、\
 サーバなどの構築作業が発生するので、DBMSの移行（データ移行、再構築）などは比較的作業量が多くなる。
 
-- 例： XP → Vista、7（Windows, IE移行: `MS_WindowsAndIEMigration.md`）、IIS5.x、6.0 → IIS7.0（IISバージョンアップ(ASP移行): `MS_IISUpgradeASPMigration.md`）など。
+- 例： XP → Vista、7（Windows, IE移行: `MS_WindowsAndIEMigration.md`）、IIS5.x、6.0 → IIS7.0（IISバージョンアップ(ASP移行): [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)）など。
 
 ### ポーティング移行
 
@@ -57,7 +57,7 @@
 
 とする。
 
-※ 「VB6.0からVB（.NET）へのコンバージョン」（`MS_VB6ToVBNETConversion.md`）などが代表的。
+※ 「VB6.0からVB（.NET）へのコンバージョン」（[VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)）などが代表的。
 
 #### 手修正無しのコンバージョン移行
 
@@ -107,7 +107,7 @@
 
 による代替品の利用により、ライブラリのI/O、I/F変更が発生するため、修正の範囲が非常に大きくなることがあるので注意が必要。
 
-- 例：VB6.0からVB（.NET）へのコンバージョン（`MS_VB6ToVBNETConversion.md`）、ASP.NET 1.1 → ASP.NET 2.0（.NETバージョンアップ: `MS_DotNetVersionUpgrade.md`）など。
+- 例：[VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)、ASP.NET 1.1 → ASP.NET 2.0（.NETバージョンアップ: `MS_DotNetVersionUpgrade.md`）など。
 
 ### その他の移行
 

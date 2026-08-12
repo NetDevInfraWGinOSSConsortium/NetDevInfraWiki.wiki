@@ -4,7 +4,7 @@
   - [CMD](MS_CMD)
   - PowerShell
   - [Windows Terminal](MS_WindowsTerminal)
-  - Azureのシェル（`MS_AzureShell.md`）
+  - [Azureのシェル](MS_AzureShell)
   - [スクリプティング](MS_Scripting)
     - [BAT](MS_BAT)
     - [VBScript](MS_VBS)
@@ -73,7 +73,7 @@ PowerShell の各バージョンは、以下のOSに添付されているか、�
 > インストールは `winget install Microsoft.PowerShell` が手軽。
 
 - 参考
-  - Azure PowerShellのインストール（`MS_AzurePowerShell.md`）
+  - Azure PowerShellのインストール（[Azure PowerShell](MS_AzurePowerShell)）
   - [Windows への PowerShell のインストール - Microsoft Learn](https://learn.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-windows)
   - [GitHub - PowerShell/PowerShell](https://github.com/PowerShell/PowerShell#get-powershell)
 
@@ -445,8 +445,8 @@ PowerShellの御蔭で、昨今、CUIだけで結構イケる説。
 ### その他
 
 - PowerShell ISE（`MS_PowerShellISE.md`）
-- Azure PowerShell（`MS_AzurePowerShell.md`）
-- Azure Cloud Shell（`MS_AzureCloudShell.md`）
+- [Azure PowerShell](MS_AzurePowerShell)
+- [Azure Cloud Shell](MS_AzureCloudShell)
 - PowerShell Core（`MS_PowerShellCore.md`）
 
 ---

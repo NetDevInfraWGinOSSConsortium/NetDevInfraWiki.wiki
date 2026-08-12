@@ -19,6 +19,7 @@
 - [アーキテクチャ設計](MS_ArchitectureDesign)
 - [高信頼性設計のポイント](MS_HighReliabilityDesignPoints)
 - [性能問題のポイント](MS_PerformanceProblemPoints)
+- [クラウド設計パターン](MS_CloudDesignPatterns)
 
 ### [トラブルシュート](MS_Troubleshooting)
 
@@ -52,12 +53,26 @@
   - [メモリ管理](MS_MemoryManagement)
 - [Linux](MS_Linux)
   - [Windows上のLinux](MS_LinuxOnWindows)
+  - [Linuxサブシステム](MS_LinuxSubsystem)（[WSL](MS_WSL) > [WSL → WSL2](MS_WSLToWSL2) > [WSLg](MS_WSLg)）
+  - [SSH](MS_SSH)
+- リモート デスクトップ
+  - [リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)
+  - [RDP](MS_RDP)
+- サービス・タスク
+  - [Windowsサービス](MS_WindowsService) / [SCM](MS_SCM)
+  - [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)
+  - [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)
+- [IIS](MS_IIS)
+  - [IIS Express](MS_IISExpress)
+  - [IISのパフォーマンス カウンタ](MS_IISPerformanceCounters)
+  - [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)
 
 #### [通信技術](MS_CommunicationTechnologies)
 
 - [HTTP](MS_HTTP)
   - [WebAPI](MS_WebAPI)（[REST](MS_REST) / [SOAP](MS_SOAP) / [gRPC](MS_gRPC) / [GraphQL](MS_GraphQL)）
   - [WebAPIの認証](MS_WebAPIAuthentication)
+  - [WCF](MS_WCF)
 - [TCP, UDP](MS_TCPUDP) / [IPv4, v6](MS_IPv4v6) / [ICMP](MS_ICMP)
 - [VPN](MS_VPN) / [メール](MS_Mail) / [FTP](MS_FTP) / [RPC](MS_RPC)
 - [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols)
@@ -68,11 +83,19 @@
 - [認証基盤](MS_AuthenticationInfrastructure)
   - [ケルベロス認証](MS_KerberosAuthentication)
   - [クレームベース認証](MS_ClaimsBasedAuthentication)
-    - [SAML](MS_SAML) / [JWT](MS_JWT)
+    - [SAML](MS_SAML)
+    - [JWT](MS_JWT)（[JWS](MS_JWS) / [JWE](MS_JWE) / [JWK](MS_JWK) / [JWA](MS_JWA)）
+      - [COSE](MS_COSE)（[CBOR](MS_CBOR)版）
     - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
       - [OAuth](MS_OAuth)（[1.0](MS_OAuth10) / [2.0](MS_OAuth20) / [2.1](MS_OAuth21)）
       - [OAuth PKCE](MS_OAuthPKCE) / [OAuth 2.0 のトークン](MS_OAuth20Tokens) / [OAuth 2.0 拡張](MS_OAuth20Extensions)
       - [OpenID](MS_OpenID) / [OpenID Connect](MS_OpenIDConnect)
+      - 個別仕様
+        - [OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)
+        - [OAuth 2.0 Token Introspection](MS_TokenIntrospection) / [Token Revocation](MS_TokenRevocation)
+        - [OAuth 2.0 for Native Apps](MS_OAuthForNativeApps) / [Device Authorization Grant](MS_DeviceAuthorizationGrant)
+        - [CIBA](MS_CIBA)
+      - [Financial API (FAPI)](MS_FAPI)（[Part 2](MS_FAPIPart2)）
   - [FIDO](MS_FIDO) / [生体認証](MS_BiometricAuthentication) / [ワンタイム・パスワード](MS_OneTimePassword)
 - [証明書](MS_Certificate) / [PKI](MS_PKI) / [SSL/TLS](MS_SSLTLS)
 - [ディレクトリ サービス](MS_DirectoryService)
@@ -83,8 +106,25 @@
 #### その他
 
 - [プロダクト](MS_Products)
+  - [SQL Server](MS_SQLServer)
+    - [SQL Server の認証](MS_SQLServerAuthentication)
+    - [SQL Server のバックアップ](MS_SQLServerBackup)
+    - [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)
 - [クラウド](MS_Cloud)
+  - [Azure](MS_Azure)
+    - [Azureのシェル](MS_AzureShell)（[Cloud Shell](MS_AzureCloudShell) / [PowerShell](MS_AzurePowerShell) / [CLI](MS_AzureCLI)）
+    - [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
+    - [Key Vault](MS_AzureKeyVault)
+    - [Azure IoT Hub](MS_AzureIoTHub)
+  - [Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)
 - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)
+  - [Hyper-V](MS_HyperV)（[ネットワークの仮想化](MS_HyperVNetworkVirtualization)）
+  - [コンテナ技術](MS_ContainerTechnology)
+    - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
+- [冗長化アーキテクチャ](MS_RedundancyArchitecture)
+  - [NLB](MS_NLB) / [MSCS/WSFC](MS_MSCSWSFC)
+  - [NLB？MSCS/WSFC？](MS_NLBvsMSCSWSFC)
+  - [Application Request Routing (ARR)](MS_ARR)（L7 負荷分散）
 - [バックアップのいろいろ](MS_BackupVariations)
 - [ウィルススキャン](MS_VirusScanning)
 
@@ -95,9 +135,14 @@
 
 #### .NETランタイム
 
-- [.NET Core](MS_DotNetCore)（[.NET 6](MS_DotNet6) / [.NET 8](MS_DotNet8)）
+- [.NET Core](MS_DotNetCore)（[.NET 5](MS_DotNet5) / [.NET 6](MS_DotNet6) / [.NET 8](MS_DotNet8)）
+- [.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)
+- [.NET 10](MS_DotNet10)
 - [.NET Standard](MS_DotNetStandard)
+- 移行
   - [.NET Standardへの移行](MS_MigrationToDotNetStandard)
+  - [.NET Coreへの移行](MS_MigrationToDotNetCore) / [.NET 5への移行](MS_MigrationToDotNet5)
+  - [64bit対応](MS_Support64bit)
 - [Mono](MS_Mono)
 - [ReadyToRun + Tiered Compilation](MS_ReadyToRunAndTieredCompilation)
 
@@ -105,6 +150,7 @@
 
 - [C Sharp](MS_CSharp)
 - [VB.NET](MS_VBNET)（[VB 6.0](MS_VB6) / [VB ⇔ C Sharp 変換](MS_VBToCSharpConversion)）
+  - [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)
 - [F Sharp](MS_FSharp)
 - [VC++](MS_VCPlusPlus)
 
@@ -112,7 +158,26 @@
 
 - [開発ツール](MS_DevelopmentTools)
   - [Visual Studio](MS_VisualStudio)
+  - [Visual Studio Code](MS_VisualStudioCode)
 - [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
+- [.NET config](MS_DotNetConfig)
+- [クラウド系開発](MS_CloudDevelopment)
+- [IoT](MS_IoT)
+- [その他、開発の色々](MS_MiscDevelopmentTopics)
+  - [非同期処理](MS_AsynchronousProcessing)
+  - [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
+  - [技術文書中での Shall / Should / May](MS_ShallShouldMay)
+
+#### [デスクトップ・アプリ](MS_DesktopApplications)（UIサブシステム）
+
+- [Windows Forms](MS_WindowsForms)
+- [WPF/Silverlight](MS_WPFSilverlight)（XAML based UI）
+  - [WPF](MS_WPF)（[WPFの機能](MS_WPFFeatures)） / [Silverlight](MS_Silverlight) / [XAML](MS_XAML)
+  - [Windows Form vs WPF](MS_WindowsFormsVsWPF)
+- [Windowsストアアプリ](MS_WindowsStoreApp) / [UWP](MS_UWP)
+  - [Windows App SDK](MS_WindowsAppSDK)（WinUI 3） / [Desktop Bridge](MS_DesktopBridge)
+- [Xamarin](MS_Xamarin)（[Xamarin.Forms](MS_XamarinForms)） / [Uno Platform](MS_UnoPlatform) / [.NET MAUI](MS_DotNetMAUI)
+- [COM](MS_COM)
 
 #### Webアプリ（UIサブシステム）
 
@@ -128,6 +193,10 @@
   - [Single-page application](MS_SinglePageApplication)
   - [ASP.NET SPA](MS_ASPNETSPA)
   - [Blazor](MS_Blazor)
+- [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
+- [ASP.NET Session](MS_ASPNETSession)
+- [OWIN](MS_OWIN)
+- [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
 
 #### 暗号・配付
 
@@ -136,6 +205,7 @@
   - [XML署名・暗号](MS_XMLSignatureEncryption)
   - [BouncyCastle](MS_BouncyCastle)
 - [プログラムの配付技術](MS_SoftwareDeploymentTechnology)
+  - [ClickOnce](MS_ClickOnce) / [XBAP](MS_XBAP)
 
 ### （ソフトウェアの）[テスト](MS_Testing)
 
@@ -144,6 +214,7 @@
   - [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](MS_ApiListCallGraphAndTestEvidence)
   - [負荷テストのポイント](MS_LoadTestingPoints)
   - [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
+    - [CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)
   - [Azure上でのテスト](MS_TestingOnAzure)
 - 移行関係
   - [異種環境への移行時のテスト・ポリシー](MS_CrossPlatformMigrationTestPolicy)
@@ -175,7 +246,9 @@
 
 - [事務作業系](MS_ClericalWork)
 - [Microsoft Office](MS_MicrosoftOffice)
+  - [Office 365（Microsoft 365）](MS_Office365)
   - [Visual Basic for Applications (VBA)](MS_VBA)
+  - [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
   - [Access、Access VBA](MS_AccessAndAccessVBA)
 - [Copilot](MS_Copilot)
@@ -183,6 +256,7 @@
 
 ### その他
 
+- [セキュリティ（インデックス）](MS_Security)
 - [ツール類（インデックス）](MS_ToolsIndex)
 - [End User Computing (EUC)](MS_EndUserComputing)
 - セルフ・サポート

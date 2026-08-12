@@ -223,7 +223,7 @@ StringUtil.Repeat("foo", 4);   // 静的メソッドとしての呼び出し
 "foo".Repeat(4);               // 拡張メソッドとしての呼び出し
 ```
 
-#### 非同期処理（`MS_AsynchronousProcessing.md`）
+#### [非同期処理](MS_AsynchronousProcessing)
 
 ### 初期化
 

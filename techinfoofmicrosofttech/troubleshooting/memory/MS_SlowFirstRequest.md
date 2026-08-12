@@ -219,7 +219,7 @@ LDAPアクセスに使用しているAPI（ADSI）は、
   > 以下にアクセスし、アクセス拒否＋リトライを繰り返している事が確認できた。
 - 解決のため、上記のフォルダに、IIS_WPGグループの\
   アクセス許可を付与した所、速く動作するようになった。
-- 参考：サービス・タスク系のアカウント問題（`MS_ServiceAndTaskAccountIssues.md`）
+- 参考：[サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)
 
 ---
 

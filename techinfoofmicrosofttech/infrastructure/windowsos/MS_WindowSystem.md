@@ -535,7 +535,7 @@ Spy++やWinspector Spyを使用すると、ウィンドウのメッセージの�
 
 - スレッドを明示的に起動して、そこからForm等、新規ウィンドウを生成する。
 - 以下は、暗黙的に、別スレッドからウィンドウを起動する例。
-  - async/await（非同期処理: `MS_AsynchronousProcessing.md`）を使用する。
+  - async/await（非同期処理: [非同期処理](MS_AsynchronousProcessing)）を使用する。
   - System.Timers.Timerを使用する。
     - System.Timers.Timer は精度が高い反面、別スレッドで実行される。
     - [参考] [C# の Timer 種類別 特徴 と 使い方](https://garafu.blogspot.jp/2015/01/c-timer.html)
@@ -580,8 +580,8 @@ Spy++やWinspector Spyを使用すると、ウィンドウのメッセージの�
 
 それには以下の技術を使用できる。
 
-- Control.Invoke、.BeginInvoke（非同期処理: `MS_AsynchronousProcessing.md`）
-- async/await（非同期処理: `MS_AsynchronousProcessing.md`）
+- Control.Invoke、.BeginInvoke（非同期処理: [非同期処理](MS_AsynchronousProcessing)）
+- async/await（非同期処理: [非同期処理](MS_AsynchronousProcessing)）
 
 ## 参考
 

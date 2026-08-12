@@ -1,6 +1,6 @@
 # WOW64
 
-- 戻る（[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、64bit対応（`MS_Support64bit.md`））
+- 戻る（[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、[64bit対応](MS_Support64bit)）
   - WOW64
 
 ## 概要
@@ -191,7 +191,7 @@ CScriptコマンドを `C:\Windows\SysWOW64\CScript.exe` と記述します。
 
 #### ASP
 
-64bit対応（`MS_Support64bit.md`）を参照。
+[64bit対応](MS_Support64bit)を参照。
 
 ## データプロバイダ
 

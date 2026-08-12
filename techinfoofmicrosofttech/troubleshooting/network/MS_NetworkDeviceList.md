@@ -192,7 +192,7 @@ OSI参照モデルの第n層 = レイヤn = Ln
 
 Webサーバ側や経路上にあって、サーバを代行する（サーバを振替える）。
 
-- Application Request Routing (ARR)（`MS_ARR.md`）
+- [Application Request Routing (ARR)](MS_ARR)
 - 性能関連機器
   - 負荷分散
   - SSLオフローダ

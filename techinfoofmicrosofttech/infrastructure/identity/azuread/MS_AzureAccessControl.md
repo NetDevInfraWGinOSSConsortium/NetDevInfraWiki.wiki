@@ -1,6 +1,6 @@
 # Azureのアクセス制御と権限
 
-- 戻る（Azure（`MS_Azure.md`）、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
+- 戻る（[Azure](MS_Azure)、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
   - Azureのアクセス制御と権限
   - [Role Based Access Control (RBAC)](MS_RBAC)
   - [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)

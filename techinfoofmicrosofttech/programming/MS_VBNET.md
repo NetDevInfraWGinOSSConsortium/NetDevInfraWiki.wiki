@@ -16,7 +16,7 @@
   VB6 系の EUC ツールとしての側面（VBAは何故、最強EUCツールなのか？: `MS_WhyVBAIsTheBestEUCTool.md`）は\
   薄くなってきている。
 - Visual Basic .NET と呼ばれていたが、昨今、単に [Visual Basic](MS_VisualBasic) と呼ばれる。
-- .NET 5（`MS_DotNet5.md`）以降はメンテナンス・フェーズに。
+- [.NET 5](MS_DotNet5)以降はメンテナンス・フェーズに。
 
 ## 詳細
 
@@ -52,7 +52,7 @@
   - 2017 年に、[C#](MS_CSharp) / [VB](MS_VisualBasic) の\
     共同開発戦略が終了した事と関係があるのかも知れない。
 
-- しかし、.NET 5（`MS_DotNet5.md`）以降はメンテナンス・フェーズに。
+- しかし、[.NET 5](MS_DotNet5)以降はメンテナンス・フェーズに。
   - .NET 5 で VB.NET はサポートされる。
   - しかし、「**言語として進化させる予定は無い。**」と宣言された。
 

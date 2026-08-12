@@ -33,13 +33,13 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 #### マルチ セッション
 
-- リモートデスクトップサービス（旧ターミナルサービス）（`MS_RemoteDesktopServices.md`）
+- [リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)
 - [セッション](MS_LogonSession) ---> [ウィンドウステーション](MS_WindowStation) ---> [デスクトップ](MS_Desktop)
 
 #### サービス
 
 - [SCM](MS_SCM)
-- サービス・タスク系のいろいろ（`MS_ServiceAndTaskTopics.md`）
+- [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)
 
 ### セキュリティ
 
@@ -84,7 +84,7 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 - [実行コンテキスト](MS_ExecutionContext)
 - [カーネルモード・ユーザモード](MS_KernelModeUserMode)
-- 64bit対応（`MS_Support64bit.md`） > [WOW64](MS_WOW64)
+- [64bit対応](MS_Support64bit) > [WOW64](MS_WOW64)
 
 ### コンポーネント技術
 
@@ -146,8 +146,8 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 #### [Windows上で動くLinux](MS_LinuxOnWindows)
 
-- Linuxサブシステム（`MS_LinuxSubsystem.md`）
-- コンテナ技術（`MS_ContainerTechnology.md`）
+- [Linuxサブシステム](MS_LinuxSubsystem)
+- [コンテナ技術](MS_ContainerTechnology)
 
 ## 参考
 

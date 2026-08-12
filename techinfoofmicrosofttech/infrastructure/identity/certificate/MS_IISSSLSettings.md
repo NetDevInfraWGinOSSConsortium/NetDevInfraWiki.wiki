@@ -1,6 +1,6 @@
 # IISのSSL設定
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [Windows](MS_Windows) > IIS（`MS_IIS.md`）
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [Windows](MS_Windows) > [IIS](MS_IIS)
   - IISのSSL設定
   - [証明書](MS_Certificate)
   - [SSL/TLS](MS_SSLTLS)
@@ -19,7 +19,7 @@
   （ただし、CN が localhost か NetBIOS 名になっている）
 - [OpenSSL](MS_OpenSSL) や [PowerShell](MS_PowerShell) などのツールを使って\
   生成するケースもある。
-- 開発環境であれば、IIS Express（`MS_IISExpress.md`）の証明書を使用することもできる。
+- 開発環境であれば、[IIS Express](MS_IISExpress)の証明書を使用することもできる。
 
 > **補足**: PowerShell では 1 行で作成できる
 > （Windows 8.1 / Server 2012 R2 以降）。

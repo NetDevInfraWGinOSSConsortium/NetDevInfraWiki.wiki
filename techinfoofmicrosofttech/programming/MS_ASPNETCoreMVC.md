@@ -3,7 +3,7 @@
 - 戻る（[ASP.NET MVC](MS_ASPNETMVC)、[ASP.NET Web API](MS_ASPNETWebAPI)、[ASP.NET Core](MS_ASPNETCore)）
   - ASP.NET Core MVC
   - [ASP.NET Web Pages](MS_ASPNETWebPages)
-  - ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
+  - [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
 
 ## 概要
 
@@ -27,7 +27,7 @@ MVC5（[ASP.NET MVC](MS_ASPNETMVC)）との差異について。
 
 ### 基盤部分の差異
 
-（ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）を参照）
+（[ASP.NET Coreへの移行](MS_MigrationToASPNETCore)を参照）
 
 - フォルダ構成
 - パッケージ・マネージャ

@@ -134,12 +134,12 @@
 ## IIS
 
 [IIS](MS_IISLog) のパフォーマンス カウンタ\
-（IISのパフォーマンス カウンタ: `MS_IISPerformanceCounters.md`）
+（IISのパフォーマンス カウンタ: [IISのパフォーマンス カウンタ](MS_IISPerformanceCounters)）
 
 ## SQL Server
 
 SQL Server のパフォーマンス カウンタ\
-（SQL Server 問題の分析方法: `MS_SQLServerProblemAnalysis.md`）
+（SQL Server 問題の分析方法: [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)）
 
 ## 採取の方法
 

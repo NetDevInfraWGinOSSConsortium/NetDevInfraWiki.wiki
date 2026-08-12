@@ -10,7 +10,7 @@
 SameSite 属性とは、
 
 - [Cookie 関連の HTTP ヘッダ](MS_Cookie)で、
-  - CSRF 対策（`MS_CSRFCountermeasures.md`）のために実装された。
+  - CSRF 対策（[CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)）のために実装された。
   - 3rd Party Cookie のクロスサイトでの扱いを変更する属性。
   - Chrome では、`SameSite=Lax` に設定される。
 

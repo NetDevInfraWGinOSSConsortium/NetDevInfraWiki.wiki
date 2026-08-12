@@ -1,6 +1,6 @@
 # Polly(Retry, Circuit Breaker, Timeout, Bulkhead, Fallback)
 
-- 戻る（[HttpClientの類の使い方](MS_HttpClientUsage)、クラウド設計パターン（`MS_CloudDesignPatterns.md`））
+- 戻る（[HttpClientの類の使い方](MS_HttpClientUsage)、[クラウド設計パターン](MS_CloudDesignPatterns)）
   - [Exponential Backoff（指数バックオフ）](MS_ExponentialBackoff)
   - Polly
 
@@ -89,7 +89,7 @@ Cacheを、他の Policy と組み合わせて柔軟に処理に組み込める�
   - 所詮、クライアント側実装ではある。
   - サーバ実装で担保すべきところもありそうだ。
 - サーバ実装（クライアント実装だけでは完結しない）
-  - クラウド設計パターンの調整（絞り弁 / Throttling）（`MS_CloudDesignPatterns.md`）
+  - クラウド設計パターンの調整（絞り弁 / Throttling）（[クラウド設計パターン](MS_CloudDesignPatterns)）
   - Device Flow や CIBA の slow_down などは、サーバーが指示する。
   - [API Gateway](MS_APIGateway) に流量制御してくれる機能があるのでコレを使用するのも手。
 

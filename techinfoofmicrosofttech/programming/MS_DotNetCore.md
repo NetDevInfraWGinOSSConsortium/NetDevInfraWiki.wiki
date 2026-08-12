@@ -1,6 +1,6 @@
 # .NET Core
 
-- 戻る（.NETのクロスプラットフォーム対応（`MS_DotNetCrossPlatform.md`））
+- 戻る（[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
   - .NET Core
   - [.NET Standard](MS_DotNetStandard)
   - [Mono](MS_Mono)
@@ -46,9 +46,9 @@ Target Platform Moniker (TPM) : `netcoreapp` 1.0 〜 3.0 の実装になる。
   - [.NET Standard 2.1](MS_DotNetStandard) 以上で、.NET Core 3.0 以降のみの\
     サポートに変更された。
   - .NET Core 3.0 以降で、Windows Desktop Packs\
-    （Windows Forms（`MS_WindowsForms.md`）/ WPF（`MS_WPF.md`））が追加された。
+    （[Windows Forms](MS_WindowsForms)/ [WPF](MS_WPF)）が追加された。
 
-- .NET 5（`MS_DotNet5.md`）の登場により、予想的中となった。
+- [.NET 5](MS_DotNet5)の登場により、予想的中となった。
 
 > **補足**: 「予想的中」の通り、**.NET Framework 4.8.1 が最終版**となり、\
 > 新機能の追加は行われていない（OS 同梱でサポートは継続）。\
@@ -99,10 +99,10 @@ Target Platform Moniker (TPM) : `netcoreapp` 1.0 〜 3.0 の実装になる。
 
 ### .NET 5 へ。
 
-- .NET 5（`MS_DotNet5.md`）
+- [.NET 5](MS_DotNet5)
 - [.NET 6](MS_DotNet6)
 - [.NET 8](MS_DotNet8)
-- .NET 10（`MS_DotNet10.md`）
+- [.NET 10](MS_DotNet10)
 
 ## 開発～移行
 
@@ -118,8 +118,8 @@ Target Platform Moniker (TPM) : `netcoreapp` 1.0 〜 3.0 の実装になる。
 
 ### 移行
 
-- .NET Coreへの移行（`MS_MigrationToDotNetCore.md`）
-- ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
+- [.NET Coreへの移行](MS_MigrationToDotNetCore)
+- [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
 - Windows Desktop Packsへの移行（`MS_MigrationToWindowsDesktopPacks.md`）
 
 ## 他の情報

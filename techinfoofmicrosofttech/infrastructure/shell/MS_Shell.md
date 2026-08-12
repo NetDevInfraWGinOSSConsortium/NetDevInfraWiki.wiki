@@ -5,7 +5,7 @@
   - [CMD](MS_CMD)
   - [PowerShell](MS_PowerShell)
   - [Windows Terminal](MS_WindowsTerminal)
-  - Azureのシェル（`MS_AzureShell.md`）
+  - [Azureのシェル](MS_AzureShell)
   - [スクリプティング](MS_Scripting)
 
 ## 概要
@@ -157,7 +157,7 @@ Perl、Python などの単なるスクリプト言語をシェル用に使うケ
 - Windowsには、UNIX / Linux と異なり、多くのCUI系のターミナルのソフトウェアがある。
   - [CMD](MS_CMD)
   - [PowerShell](MS_PowerShell)
-  - WSL（Windows Subsystem for Linux: `MS_WSL.md`）
+  - WSL（Windows Subsystem for Linux: [Windows Subsystem for Linux](MS_WSL)）
   - [Windows Terminal](MS_WindowsTerminal)
 - 参考
   - [Windowsで使えるターミナルとシェルのまとめ - Qiita](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
@@ -169,7 +169,7 @@ Perl、Python などの単なるスクリプト言語をシェル用に使うケ
 #### エミュレータ・シェルの類
 
 - エミュレータ機能部分がシェルの外枠となるケース。
-- 「Linuxサブシステム」（特にWSLなど）が参考になる。（`MS_LinuxSubsystem.md`）
+- 「Linuxサブシステム」（特にWSLなど）が参考になる。（[Linuxサブシステム](MS_LinuxSubsystem)）
 
 #### リモート・シェルの類
 
@@ -179,14 +179,14 @@ Perl、Python などの単なるスクリプト言語をシェル用に使うケ
 
 #### Windows
 
-RDP（`MS_RDP.md`）、WinRM
+[RDP](MS_RDP)、WinRM
 
 ※ 現在は **OpenSSH サーバー**が Windows の機能として同梱され、
 PowerShell Remoting も SSH をトランスポートに使える。
 
 #### Linux
 
-- SSH（`MS_SSH.md`）のソフトウェアである OpenSSH、Tera Term、KiTTY(PuTTY)
+- [SSH](MS_SSH)のソフトウェアである OpenSSH、Tera Term、KiTTY(PuTTY)
 - かつては、Telnetやrsh（remote shell）、rloginといった\
   プロトコル（ソフトウェア）も使用されていたらしい。
 
@@ -194,11 +194,11 @@ PowerShell Remoting も SSH をトランスポートに使える。
 
 ### Azureのシェル
 
-（`MS_AzureShell.md`）
+（[Azureのシェル](MS_AzureShell)）
 
-- Azure PowerShell（`MS_AzurePowerShell.md`）
-- Azure Cloud Shell（`MS_AzureCloudShell.md`）
-- Azure CLI（`MS_AzureCLI.md`）
+- [Azure PowerShell](MS_AzurePowerShell)
+- [Azure Cloud Shell](MS_AzureCloudShell)
+- [Azure CLI](MS_AzureCLI)
 
 ## 参考
 
@@ -213,7 +213,7 @@ PowerShell Remoting も SSH をトランスポートに使える。
 - [CMD](MS_CMD)
 - [PowerShell](MS_PowerShell)
 - [Windows Terminal](MS_WindowsTerminal)
-- Azureのシェル（`MS_AzureShell.md`）
+- [Azureのシェル](MS_AzureShell)
 
 ### UI (GUI)
 

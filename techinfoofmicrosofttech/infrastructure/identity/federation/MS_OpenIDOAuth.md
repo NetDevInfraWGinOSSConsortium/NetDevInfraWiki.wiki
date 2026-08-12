@@ -77,7 +77,7 @@ OAuth 2.0 から、OAuth Service Provider は更に以下の 2 つに分類さ�
 
 ### Financial API (FAPI)
 
-金融グレードのセキュリティ プロファイル。Financial API (FAPI)（`MS_FAPI.md`）
+金融グレードのセキュリティ プロファイル。[Financial API (FAPI)](MS_FAPI)
 
 ## 詳細
 

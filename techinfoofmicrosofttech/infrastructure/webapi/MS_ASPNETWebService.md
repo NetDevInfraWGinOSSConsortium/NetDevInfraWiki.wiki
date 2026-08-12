@@ -27,7 +27,7 @@ public class Service1 : System.Web.Services.WebService
 
 ## 選択
 
-現在は WCF（`MS_WCF.md`）や [ASP.NET Web API](MS_ASPNETWebAPI) で\
+現在は [WCF](MS_WCF)や [ASP.NET Web API](MS_ASPNETWebAPI) で\
 同等以上のことが可能なため選択しない。
 
 > **補足（最新化）**: 選択しない理由を補足しておく。

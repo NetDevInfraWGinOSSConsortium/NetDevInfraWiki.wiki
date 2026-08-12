@@ -21,7 +21,7 @@
 
 ### 動向
 
-[.NET Core](MS_DotNetCore)も出てきたので、Linux（IoT: `MS_IoT.md`）でも良いのでは？と言う雰囲気もある。
+[.NET Core](MS_DotNetCore)も出てきたので、Linux（IoT: [IoT](MS_IoT)）でも良いのでは？と言う雰囲気もある。
 
 > **補足（最新化）**: 組み込み系 Windows は縮小が続いている。
 > - **Windows CE / Embedded Compact 2013** はサポート終了（2023年10月）。

@@ -1,6 +1,6 @@
 # UIオートメーション
 
-- 戻る（[テスト自動化](MS_TestAutomation)、[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、その他、開発の色々（`MS_MiscDevelopmentTopics.md`））
+- 戻る（[テスト自動化](MS_TestAutomation)、[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - [テスティング・フレームワーク](MS_TestingFrameworks)
   - UIオートメーション
 
@@ -22,7 +22,7 @@ Officeの場合は、Officeオートメーション（[Visual Basic for Applicat
 
 各種WWWブラウザでは、各種UIオートメーションのプロバイダが提供されている。
 
-- IEの場合は、ProgID = InternetExplorer.Application の COM（`MS_COM.md`）を使う。
+- IEの場合は、ProgID = InternetExplorer.Application の [COM](MS_COM)を使う。
 - モダンブラウザの場合は、WebDriver（W3Cの勧告）が提供される。
 - 調べたら、
   - IEにもWebDriverが提供されている（COM は VBA から利用）。
@@ -34,12 +34,12 @@ Edge / Chrome の WebDriver、または Playwright / Puppeteer を使う。
 
 #### System.Windows.Automation
 
-- WPF（`MS_WPF.md`）には、System.Windows.Automationというプロバイダが提供されている。\
+- [WPF](MS_WPF)には、System.Windows.Automationというプロバイダが提供されている。\
   このUIオートメーションを利用することで、以下のアプリケーションのUIを操作できる。
   - Win32
     - Windowsアプリケーション
   - .NET
-    - Windows Forms（`MS_WindowsForms.md`）アプリケーション
+    - [Windows Forms](MS_WindowsForms)アプリケーション
     - WPF アプリケーション
 - 参考
   - [UIオートメーションによる自動UIテストの実践 － ＠IT](http://www.atmarkit.co.jp/fdotnet/special/uiautomation/uiautomation_01.html)
@@ -87,11 +87,11 @@ UIオートメーションのライブラリを自作する場合、UIサブシ�
 #### GDI
 
 - Win32（`MS_Win32.md`）
-- Windows Forms（`MS_WindowsForms.md`）
+- [Windows Forms](MS_WindowsForms)
 
 #### 独自描画
 
-- WPF（`MS_WPF.md`）
+- [WPF](MS_WPF)
 - 各種 WWWブラウザ
 
 ## 応用

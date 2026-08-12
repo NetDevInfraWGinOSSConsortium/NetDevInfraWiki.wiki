@@ -1,7 +1,7 @@
 # Access、Access VBA
 
 - 戻る（[Microsoft Office](MS_MicrosoftOffice)、[Visual Basic for Applications (VBA)](MS_VBA)）
-  - Office 365（`MS_Office365.md`）
+  - [Office 365](MS_Office365)
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
   - Access、Access VBA
 
@@ -39,7 +39,7 @@ Access系のトピック纏め。
   - WebDBとしての利用を想定した設計がされていない。
   - 一応、ODBC経由でのバックエンド・データベースをホストできる。
 - データベースが損傷を受ける可能性がある。
-  - RDBMSの運用系機能がない（バックアップ・リストア: `MS_SQLServerBackup.md`）。
+  - RDBMSの運用系機能がない（バックアップ・リストア: [SQL Server のバックアップ](MS_SQLServerBackup)）。
   - 複数ユーザから使用されると損傷を受ける可能性が高まる。
 
 ### 機能

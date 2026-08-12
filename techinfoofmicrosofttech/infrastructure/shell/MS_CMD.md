@@ -4,7 +4,7 @@
   - CMD
   - [PowerShell](MS_PowerShell)
   - [Windows Terminal](MS_WindowsTerminal)
-  - Azureのシェル（`MS_AzureShell.md`）
+  - [Azureのシェル](MS_AzureShell)
   - [スクリプティング](MS_Scripting)
 
 ## 概要
@@ -80,7 +80,7 @@ PROMPT $N$G
 
 ### CMD ⇔ Bash
 
-例えば `az` コマンド（Azure CLI: `MS_AzureCLI.md`）はどちらでも実行できるので、\
+例えば `az` コマンド（Azure CLI: [Azure CLI](MS_AzureCLI)）はどちらでも実行できるので、\
 CMD ⇔ Bashを知っているとスニペット利用時に役立つ。
 
 #### 改行

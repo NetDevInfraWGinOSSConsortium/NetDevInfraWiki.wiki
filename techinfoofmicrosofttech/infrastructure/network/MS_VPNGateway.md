@@ -1,6 +1,6 @@
 # VPN Gateway
 
-- 戻る（[VPN](MS_VPN)、Azureの仮想ネットワーク（`MS_AzureVirtualNetwork.md`））
+- 戻る（[VPN](MS_VPN)、[Azureの仮想ネットワーク](MS_AzureVirtualNetwork)）
   - VPN Gateway
   - [トンネリング](MS_Tunneling)
 

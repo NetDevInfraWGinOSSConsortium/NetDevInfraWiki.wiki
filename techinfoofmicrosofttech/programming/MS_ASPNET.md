@@ -25,7 +25,7 @@ ASP.NET 関係のトピックを纏めています。
 
 ### Web UI Technology
 
-- ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）
+- [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
 
 #### ASP.NET にしかない
 
@@ -75,14 +75,14 @@ ASP.NET 関係のトピックを纏めています。
 ### 方式
 
 - ASP.NETの状態管理方式（`MS_ASPNETStateManagement.md`）
-  - ASP.NET Session（`MS_ASPNETSession.md`）
+  - [ASP.NET Session](MS_ASPNETSession)
   - ASP.NET ViewState（`MS_ASPNETViewState.md`）
 - ASP.NET の 国際化対応（`MS_ASPNETI18N.md`）
 
 ### [通信技術](MS_CommunicationTechnologies)
 
 - [ASP.NET Web Service](MS_ASPNETWebService)
-- WCF（`MS_WCF.md`）(Windows Communication Foundation)
+- [WCF](MS_WCF)(Windows Communication Foundation)
 - [ASP.NET Web API](MS_ASPNETWebAPI)
 
 > **補足（最新化）**: この 3 つは世代が異なり、**現行は Web API 系だけ**である。
@@ -93,7 +93,7 @@ ASP.NET 関係のトピックを纏めています。
 > | WCF | SOAP / TCP / MSMQ 等の統合フレームワーク。**.NET Core 以降に移植されず**、サーバー側の後継は OSS の **CoreWCF** |
 > | ASP.NET Web API | [REST](MS_REST) 志向。ASP.NET Core MVC に統合され現行 |
 
-### OWIN（`MS_OWIN.md`）
+### [OWIN](MS_OWIN)
 
 - [ASP.NET Identity](MS_ASPNETIdentity)
 - [ASP.NET SignalR](MS_ASPNETSignalR)

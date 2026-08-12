@@ -37,7 +37,7 @@ AD RMS の保護はファイル自体に付随するため、\
 | --- | --- |
 | AD RMS クラスタ（サーバー） | 権利ポリシーの管理、ライセンスの発行 |
 | [AD DS](MS_ADDS) | ユーザ／グループの認証と解決（必須） |
-| 構成データベース | 通常 SQL Server（`MS_SQLServer.md`）を使用 |
+| 構成データベース | 通常 [SQL Server](MS_SQLServer)を使用 |
 | RMS 対応クライアント | Microsoft Office、SharePoint、Exchange、RMS 共有アプリなど |
 
 ### 保護と利用の流れ

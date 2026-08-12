@@ -46,7 +46,7 @@ Struts に慣れた Java 技術者が使いこなすのは困難であるとさ�
 ### イベント・ドリブン＋UIコンポーネントベースのアプローチ
 
 ASP に続く HTML 画面の生成技術だが、ASP と大きく異なり、\
-「Windows Forms（`MS_WindowsForms.md`）」の\
+「[Windows Forms](MS_WindowsForms)」の\
 「イベント・ドリブン＋ UI コンポーネントベース」のアプローチと\
 ほぼ ≒ のプログラミング・モデルを Web アプリケーションでも実現できる\
 フレームワーク、UI サブシステム。
@@ -126,7 +126,7 @@ ASP に続く HTML 画面の生成技術だが、ASP と大きく異なり、\
 
 - ASP.NET Web Formsのイベント発生順（`MS_ASPNETWebFormsEventOrder.md`）
 - ASP.NET Web Formsの国際化対応（`MS_ASPNETWebFormsI18N.md`）
-- ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）
+- [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
 
 ---
 

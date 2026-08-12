@@ -28,7 +28,7 @@
 - Windows Server のバックアップ（`MS_WindowsServerBackup.md`）
 - Hyper-V バックアップ（`MS_HyperVBackup.md`）
 - [Active Directory（バックアップ）](MS_ActiveDirectoryBackup)
-- SQL Server のバックアップ（`MS_SQLServerBackup.md`）
+- [SQL Server のバックアップ](MS_SQLServerBackup)
 - SharePoint のバックアップ（`MS_SharePointBackup.md`）
 - Dynamics CRM のバックアップ（CRMの展開の管理とトラブルシューティング: `MS_CRMDeploymentManagement.md`）
 

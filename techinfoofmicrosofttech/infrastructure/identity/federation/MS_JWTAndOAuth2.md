@@ -115,7 +115,7 @@
 - **JAR**（前述）
 - **OAuth 2.0 Pushed Authorization Requests (PAR)**（`MS_PAR.md`）
   - ファジーな JAR の、一、ユースケース。
-  - FAPI Part 2（`MS_FAPIPart2.md`）で、実質的に PAR が使用されている。
+  - FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)）で、実質的に PAR が使用されている。
 - **OAuth 2.0 Rich Authorization Requests (RAR)**（`MS_RAR.md`）\
   複雑な JSON 構造を持つ `authorization_details` リクエストパラメタを追加。
 - **OpenID Connect for Identity Assurance**（`MS_OIDCIdentityAssurance.md`）\

@@ -40,7 +40,7 @@
 
 #### Notation
 
-- 技術文書中での Shall / Should / May（`MS_ShallShouldMay.md`）
+- [技術文書中での Shall / Should / May](MS_ShallShouldMay)
 - この仕様では従来の [XML](MS_XML) 名前空間プレフィックスが使用される。
 - , etc.
 

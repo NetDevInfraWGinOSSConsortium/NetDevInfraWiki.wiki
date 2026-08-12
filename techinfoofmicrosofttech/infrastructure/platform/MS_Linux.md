@@ -24,7 +24,7 @@ Linux 関連のまとめ。
 
 #### Terminal（SSH）
 
-SSH（`MS_SSH.md`）
+[SSH](MS_SSH)
 
 ## 参考
 

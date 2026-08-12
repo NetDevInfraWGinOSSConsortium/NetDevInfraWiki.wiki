@@ -91,8 +91,8 @@ x86 / x64 アプリがエミュレーション（WOW64 / Prism）で動作する
     - [（ログオン）セッション](MS_LogonSession)
     - ユーザ・プロファイルの有無
 - 参考
-  - サービス・タスク系のいろいろ（`MS_ServiceAndTaskTopics.md`）
-    - Office サーバー サイド オートメーション（`MS_OfficeServerSideAutomation.md`）
+  - [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)
+    - [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)
 
 ### セキュリティ関連
 
@@ -105,9 +105,9 @@ x86 / x64 アプリがエミュレーション（WOW64 / Prism）で動作する
 
 サンドボックスなども、コンテキストといえるかもしれません。
 
-- ClickOnce（`MS_ClickOnce.md`）
-- XBAP（`MS_XBAP.md`）
-- Silverlight（`MS_Silverlight.md`）
+- [ClickOnce](MS_ClickOnce)
+- [XBAP](MS_XBAP)
+- [Silverlight](MS_Silverlight)
 - IE
   - 設定
     - IEセキュリティ強化の構成の有効・無効

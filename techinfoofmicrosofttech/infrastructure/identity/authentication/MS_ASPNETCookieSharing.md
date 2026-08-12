@@ -1,6 +1,6 @@
 # ASP.NET でSessionCookie、Cookie認証Ticketを共有する方法
 
-- 戻る（[ASP.NET](MS_ASPNET)、ASP.NET Session（`MS_ASPNETSession.md`）、[ASP.NET Forms認証](MS_ASPNETFormsAuthentication)）
+- 戻る（[ASP.NET](MS_ASPNET)、[ASP.NET Session](MS_ASPNETSession)、[ASP.NET Forms認証](MS_ASPNETFormsAuthentication)）
   - ASP.NET でSessionCookie、Cookie認証Ticketを共有する方法
   - [ASP.NET Core における 認証](MS_ASPNETCoreAuthentication)
   - [Cookie](MS_Cookie)

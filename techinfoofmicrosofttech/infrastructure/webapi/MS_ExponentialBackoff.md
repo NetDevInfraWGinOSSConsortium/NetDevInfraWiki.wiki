@@ -1,6 +1,6 @@
 # Exponential Backoff（指数バックオフ）
 
-- 戻る（[HttpClientの類の使い方](MS_HttpClientUsage)、クラウド設計パターン（`MS_CloudDesignPatterns.md`））
+- 戻る（[HttpClientの類の使い方](MS_HttpClientUsage)、[クラウド設計パターン](MS_CloudDesignPatterns)）
   - Exponential Backoff（指数バックオフ）
   - [Polly](MS_Polly)
 

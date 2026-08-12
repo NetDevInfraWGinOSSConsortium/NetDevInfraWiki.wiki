@@ -99,7 +99,7 @@ SCCM にソフトウェアの配布機能がある（**プッシュ可能**）�
 
 > **補足**: .NET アプリ固有の選択肢として、次がある。
 >
-> - **ClickOnce**（`MS_ClickOnce.md`）\
+> - **ClickOnce**（[ClickOnce](MS_ClickOnce)）\
 >   自動更新を伴うプル型配布。**.NET 6 以降でも Windows 向けに復活**している。
 >   ただし [管理特権が必要になる処理](MS_OperationsRequiringAdminPrivileges) のとおり、
 >   [UAC](MS_UAC) による管理者昇格はできない。

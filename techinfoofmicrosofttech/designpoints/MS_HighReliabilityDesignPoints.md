@@ -181,11 +181,11 @@ FTサーバは、ハードウェアの冗長化を提供し、アプリケーシ
 
 #### 負荷分散クラスタ（サーバ・ステートレス）
 
-- NLB（`MS_NLB.md`）
+- [NLB](MS_NLB)
 
 #### クラスタ・サービス（サーバ・ステートフル）
 
-- MSCS / WSFC（`MS_MSCSWSFC.md`）
+- MSCS / WSFC（[MSCS/WSFC](MS_MSCSWSFC)）
 
 ### クラスタ纏め表
 

@@ -25,7 +25,7 @@ Windows OSのオペレーションはGUI中心であり、
 これは、Windows OSが元々クライアントOSとして設計されたためと考えます。
 
 - この設計指針によって、WindowsはクライアントOSのトップシェアを獲得した。
-- 故にWindows OSは、ワークステーションには向いてない（そもそもそう作られてない）（リモートデスクトップサービス（旧ターミナルサービス）: `MS_RemoteDesktopServices.md`）
+- 故にWindows OSは、ワークステーションには向いてない（そもそもそう作られてない）（リモートデスクトップサービス（旧ターミナルサービス）: [リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)）
 
 #### サーバーOS -> CUI
 
@@ -33,7 +33,7 @@ Windows OSのオペレーションはGUI中心であり、
 
 - [UNIXライクなパス操作をwindowsのcmd.exeのバッチファイルのみで実現](http://pgkiss.web.fc2.com/windows/batch-file.html)
 
-後年、WSH（[VBScript](MS_VBS)、JScript）や [PowerShell](MS_PowerShell)、WSL（Windows Subsystem for Linux: `MS_WSL.md`）、Windows [Terminal](MS_WindowsTerminal)が実装されました。
+後年、WSH（[VBScript](MS_VBS)、JScript）や [PowerShell](MS_PowerShell)、WSL（Windows Subsystem for Linux: [Windows Subsystem for Linux](MS_WSL)）、Windows [Terminal](MS_WindowsTerminal)が実装されました。
 
 ### PCサーバの普及
 
@@ -181,10 +181,10 @@ CUIのインターフェイス変更は比較的少なく安定しているよ�
 
 #### 例
 
-- IIS（`MS_IIS.md`）で言えば、メタベース
+- [IIS](MS_IIS)で言えば、メタベース
   - MetaBase.xml
   - IIS7からapplicationHost.configに変更
-- SQL Server（`MS_SQLServer.md`）で言えば、システム・データベース
+- [SQL Server](MS_SQLServer)で言えば、システム・データベース
   - master データベース
   - msdb データベース
   - model データベース
@@ -193,7 +193,7 @@ CUIのインターフェイス変更は比較的少なく安定しているよ�
 - [Active Directory](MS_ActiveDirectory)で言えば
   - NTDS
   - SYSVOL
-- .NETで言えば、`*.config` ファイル（.NET config: `MS_DotNetConfig.md`）
+- .NETで言えば、`*.config` ファイル（.NET config: [.NET config](MS_DotNetConfig)）
   - Machine.config
   - Web.config
   - `*.exe.config`（app.config）

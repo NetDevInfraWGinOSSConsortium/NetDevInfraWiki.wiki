@@ -141,7 +141,7 @@ SI界隈へのフィッティング案
 - [CIサービス](#ciサービス)や Open PaaS ではなくローカルやオンプレも考慮。
   - Windows上でJava書いているエンジニアもまだ多い。
   - Windows環境は、SI担当が弄り易い。
-  - 今後のLinuxシフトの中で WSL（Windows Subsystem for Linux: `MS_WSL.md`）が使えそう。
+  - 今後のLinuxシフトの中で WSL（Windows Subsystem for Linux: [Windows Subsystem for Linux](MS_WSL)）が使えそう。
   - WSL から、（オンプレ）コンテナへ繋げるとよさそう。
 
   > ※ 参考：WSL上での.NET Core開発（`MS_DotNetCoreOnWSL.md`）

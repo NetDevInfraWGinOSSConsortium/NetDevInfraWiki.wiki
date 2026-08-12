@@ -1,6 +1,6 @@
 # ASP.NET Identity
 
-- 戻る（OWIN（`MS_OWIN.md`）、[認証基盤](MS_AuthenticationInfrastructure)）
+- 戻る（[OWIN](MS_OWIN)、[認証基盤](MS_AuthenticationInfrastructure)）
   - ASP.NET Identity
   - [ASP.NET Forms認証](MS_ASPNETFormsAuthentication)
   - [STS系ミドルウェア](MS_STSMiddleware)

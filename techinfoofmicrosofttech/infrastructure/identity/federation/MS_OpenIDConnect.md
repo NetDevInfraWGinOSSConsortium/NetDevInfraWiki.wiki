@@ -270,12 +270,12 @@ Client（RP）                                 IdP/STS（OP）
 ## その他の仕様
 
 - 追加の応答タイプ（`response_type`）（`MS_MultipleResponseType.md`）
-- 追加の応答モード（`response_mode`）（`MS_OAuth20FormPostResponseMode.md`）
+- 追加の応答モード（`response_mode`）（[OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)）
 - [認証コンテキスト クラス](MS_AuthenticationContext)
 - Request オブジェクト（`MS_OIDCRequestObject.md`）
 - クライアント認証（`MS_OIDCClientAuth.md`）
 - Self-Issued OP（`MS_OIDCSelfIssuedOP.md`）
-- CIBA Flow（`MS_CIBA.md`）
+- CIBA Flow（[CIBA](MS_CIBA)）
 - Identity Assurance（`MS_OIDCIdentityAssurance.md`）
 - Offline Access / Session Management / ログイン開始エンドポイント
 

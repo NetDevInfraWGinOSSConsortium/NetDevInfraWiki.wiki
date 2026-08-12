@@ -45,7 +45,7 @@ Administrators グループに属するユーザで、[UAC](MS_UAC) にて管理
 管理者ツールの GUI で管理特権が必要になる処理を実行できるものがある。\
 これは、[UAC](MS_UAC) にてアプリケーションを管理権限に昇格させて起動しているため。
 
-なお、ClickOnce（`MS_ClickOnce.md`）や XBAP（`MS_XBAP.md`）で\
+なお、[ClickOnce](MS_ClickOnce)や [XBAP](MS_XBAP)で\
 [UAC](MS_UAC) による管理者昇格は不可。
 
 > **補足**: 実行ファイル側で昇格を要求するには、

@@ -73,10 +73,10 @@ Windows 10 ではBBルータ間でも利用可能なクイックアシストが�
 
 #### WSL、WSL2
 
-Linux系のコマンド（シェル）を活用したいとき。（`MS_WSLAndWSL2.md`）
+Linux系のコマンド（シェル）を活用したいとき。（[WSL](MS_WSL)）
 
-- Windows Subsystem for Linux（`MS_WSL.md`）
-- WSL → WSL2（`MS_WSLToWSL2.md`）
+- [Windows Subsystem for Linux](MS_WSL)
+- [WSL → WSL2](MS_WSLToWSL2)
 
 ### タスク設定
 

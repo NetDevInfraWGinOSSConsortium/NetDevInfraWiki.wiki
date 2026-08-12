@@ -21,13 +21,13 @@
 
 UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれることもある。
 
-#### Windows Form vs WPF（`MS_WindowsFormsVsWPF.md`）
+#### [Windows Form vs WPF](MS_WindowsFormsVsWPF)
 
 デスクトップ・アプリ系
 
 - 画面の定義には、
-  - デザイナを使用するタイプ（Windows Forms（`MS_WindowsForms.md`）など）
-  - マークアップ言語を使用するタイプ（WPF（`MS_WPF.md`）, UWP（`MS_UWP.md`）など）
+  - デザイナを使用するタイプ（[Windows Forms](MS_WindowsForms)など）
+  - マークアップ言語を使用するタイプ（[WPF](MS_WPF), [UWP](MS_UWP)など）
 
   > がある。
 
@@ -36,7 +36,7 @@ UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれる
 
 > **補足（その後の帰結）**: 「XAML 型が衰退」という観測は、\
 > Web / モバイルの文脈では概ねその通りになった。\
-> ただし XAML 自体は **.NET MAUI（`MS_DotNetMAUI.md`）**と\
+> ただし XAML 自体は **[.NET MAUI](MS_DotNetMAUI)**と\
 > **WinUI 3 / Windows App SDK** に引き継がれており、消えてはいない。
 >
 > Windows デスクトップの現在の選択肢は次の通り。
@@ -49,9 +49,9 @@ UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれる
 > | **.NET MAUI** | クロスプラットフォーム（Win / Mac / iOS / Android） |
 > | **[Blazor](MS_Blazor) Hybrid** | HTML5 型。Web の資産を活かせる |
 >
-> UWP（`MS_UWP.md`）は**新規開発非推奨**である。
+> [UWP](MS_UWP)は**新規開発非推奨**である。
 
-#### [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebForms)（`MS_ASPNETWebFormsVsMVC.md`）
+#### [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebForms)（[ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)）
 
 従来型の Web アプリ（JSF 方式と MVC 方式）の比較。
 

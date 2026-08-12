@@ -12,8 +12,8 @@
 - [つながらない！](MS_ConnectionFailure)
 - [初回が遅い！](MS_SlowFirstRequest)
 - タイムアウト系のいろいろ（[ASP.NETで考慮すべきタイムアウト値](MS_ASPNETTimeoutValues)）
-- サービス・タスク系のいろいろ（`MS_ServiceAndTaskTopics.md`）
-  - Office サーバー サイド オートメーション（`MS_OfficeServerSideAutomation.md`）
+- [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)
+  - [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)
 - [管理特権が必要になる処理](MS_OperationsRequiringAdminPrivileges)
 
 ---

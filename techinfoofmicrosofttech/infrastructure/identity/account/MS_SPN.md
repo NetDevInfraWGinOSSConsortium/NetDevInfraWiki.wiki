@@ -69,7 +69,7 @@ SPN が重複していると Kerberos 認証が失敗し、NTLM にフォール�
   - 追加する値：`HTTP/CRMNLBName.FQDN`（`CRMNLBCluster.contoso.com`）→ 追加をクリック
   - 追加する値：`HTTP/CRMNLBName`（`CRMNLBCluster`）→ 追加をクリック
 
-※ CRMNLBName は NLB（`MS_NLB.md`）クラスター名。
+※ CRMNLBName は [NLB](MS_NLB)クラスター名。
 
 > **補足**: SPN が登録されたアカウントは、
 > 認証済みユーザなら誰でもそのサービス チケットを要求できるため、

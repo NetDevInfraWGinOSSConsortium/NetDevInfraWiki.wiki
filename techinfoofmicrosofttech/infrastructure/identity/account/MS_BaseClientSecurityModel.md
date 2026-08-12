@@ -20,7 +20,7 @@ Microsoft の「patterns & practices」のガイドラインの中では
 サーバは、
 
 - ベースクライアントを「偽装」する必要がある\
-  （サービス・タスク系のアカウント問題: `MS_ServiceAndTaskAccountIssues.md`）。
+  （サービス・タスク系のアカウント問題: [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)）。
 - 「[委任](MS_Delegation)」の設定等が必要になる。
 
 ※ 偽装（Impersonation）は**自マシン内**でユーザに成り代わること、\

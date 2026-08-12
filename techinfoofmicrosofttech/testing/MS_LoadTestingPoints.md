@@ -35,7 +35,7 @@ post、url、htmlなどに含まれる値。
 
 - ヘッダ部
   - Cookie
-    - Session Cookie（ASP.NET Session: `MS_ASPNETSession.md`）
+    - Session Cookie（ASP.NET Session: [ASP.NET Session](MS_ASPNETSession)）
     - Cookie認証チケット（[認証基盤](MS_AuthenticationInfrastructure)）
   - QueryStringコレクション
 - ボディ部
@@ -238,7 +238,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 - バイナリ電文を再送するだけのテストであれば、[Apache JMeter](MS_ApacheJMeter)などの負荷テストツールが使える。
 - 「可変値の追跡」が必要であれば、シミュレータやスクリプトを作成してサーバー側の負荷テストを実行する。
   - バイナリ電文はC構造体や.NETオブジェクトのバイナリ表現になっている事が多い。\
-    （e.g. HTTP＋バイナリ、WCF（`MS_WCF.md`）-TCP/IPなど独自プロトコル＋バイナリ）
+    （e.g. HTTP＋バイナリ、[WCF](MS_WCF)-TCP/IPなど独自プロトコル＋バイナリ）
   - このため、バイナリ電文を使用するリッチクライアント・アプリケーションの負荷テストは、負荷テストツールでは実行が困難である。
     - 電文再送で負荷がかけられるような単純なサーバー機能でない限り、バイナリ電文は型情報が無いと上手く処理できない。
     - 殆どのビジネス・アプリケーションでは、その仕組み上、単純なバイナリの電文再送では負荷をシミュレートできない事が多い。
@@ -297,7 +297,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
   > Response・PostBack間で保存 → 復元される値が、\
   > 動的に変更になるような場合は、可変値を追跡する必要がある。
 - CSRF(XSRF)対策用のTokenの引継を設定
-  - CSRF(XSRF)対策の実装方針（`MS_CSRFCountermeasures.md`）
+  - [CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)
 - 参考
   - [ASP.NET アプリケーションの過負荷試験を JMeter で行う。 - dunno logs](https://d.hatena.ne.jp/dany1468/20101209/1291906047)
   - [JMeter で ASP.NET の負荷試験検証した - minato128 blog](https://minato128.hateblo.jp/entry/2013/05/24/212016)
@@ -307,7 +307,7 @@ HTTP電文になっていれば、サーバー側の負荷テストが可能。
 （[ASP.NET MVC](MS_ASPNETMVC)）
 
 - CSRF(XSRF)対策用のTokenの引継を設定
-  - CSRF(XSRF)対策の実装方針（`MS_CSRFCountermeasures.md`）
+  - [CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)
 
 ### リッチクライアント
 
@@ -344,7 +344,7 @@ TcpTimedWaitDelayレジストリ・パラメタを短くする。
 
 ### 負荷分散時の考慮点
 
-NLB（`MS_NLB.md`）
+[NLB](MS_NLB)
 
 #### パーシステンスの考慮
 

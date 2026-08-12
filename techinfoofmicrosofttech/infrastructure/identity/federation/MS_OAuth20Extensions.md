@@ -26,7 +26,7 @@
 ### スマホ向けフロー
 
 - **スマホ向けベストプラクティス**（RFC 8252 … OAuth 2.0 for Native Apps）\
-  （`MS_OAuthForNativeApps.md`）
+  （[OAuth 2.0 for Native Apps](MS_OAuthForNativeApps)）
 - **認可コード横取り攻撃への対抗策**（RFC 7636 … [OAuth PKCE](MS_OAuthPKCE)）
 
 ### その他のデバイス向けフロー
@@ -34,8 +34,8 @@
 「Redirect フロー」ではなく「Decoupled フロー」を使用。
 
 - ~~OAuth 2.0 Device Flow~~ → 下記に変更される。
-- **OAuth 2.0 Device Authorization Grant**（`MS_DeviceAuthorizationGrant.md`）
-- **CIBA**（Client Initiated Backchannel Authentication）（`MS_CIBA.md`）
+- **OAuth 2.0 Device Authorization Grant**（[OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)）
+- **CIBA**（Client Initiated Backchannel Authentication）（[CIBA](MS_CIBA)）
 
 > **補足**: Device Authorization Grant は **RFC 8628（2019）**として標準化された。\
 > TV・IoT 機器など**入力手段が乏しい端末**向けで、\
@@ -51,8 +51,8 @@
 
 ### OAuth 2.0 拡張で追加された仕様
 
-- **トークン取り消し**（RFC 7009 … Token Revocation）（`MS_TokenRevocation.md`）
-- **トークン情報取得**（RFC 7662 … Token Introspection）（`MS_TokenIntrospection.md`）
+- **トークン取り消し**（RFC 7009 … Token Revocation）（[OAuth 2.0 Token Revocation](MS_TokenRevocation)）
+- **トークン情報取得**（RFC 7662 … Token Introspection）（[OAuth 2.0 Token Introspection](MS_TokenIntrospection)）
 - 各種クライアント認証（[JWTとOAuth2.0](MS_JWTAndOAuth2)）
 
 ### [OpenID Connect](MS_OpenIDConnect) で追加された仕様
@@ -60,15 +60,15 @@
 - 応答タイプ（`response_type`）の追加\
   （OAuth 2.0 Multiple Response Type Encoding Practices: `MS_MultipleResponseType.md`）
 - 応答モード（`response_mode`）の新設\
-  （OAuth 2.0 Form Post Response Mode: `MS_OAuth20FormPostResponseMode.md`）
+  （OAuth 2.0 Form Post Response Mode: [OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)）
 - `claims` リクエスト・パラメタ（[OpenID Connect](MS_OpenIDConnect)）
 - 認証コンテキストクラス（[Authentication Context](MS_AuthenticationContext)）
 - リクエスト・オブジェクト（[OpenID Connect](MS_OpenIDConnect)）
 
-### Financial API (FAPI)（`MS_FAPI.md`）で追加された仕様
+### [Financial API (FAPI)](MS_FAPI)で追加された仕様
 
 - FAPI Part 1（`MS_FAPIPart1.md`）
-- FAPI Part 2（`MS_FAPIPart2.md`）
+- FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)）
 
 ### その他の拡張仕様
 

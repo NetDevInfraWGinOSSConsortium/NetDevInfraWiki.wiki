@@ -6,7 +6,7 @@
   - [証明書](MS_Certificate)
 
 ※ 開発基盤部会 Wiki 側にも「認証基盤」ページがあるため、ファイル名は MS_AuthenticationInfrastructure.md とした。\
-※ 元 Wiki の「戻る」は セキュリティ（`MS_Security.md`）。
+※ 元 Wiki の「戻る」は [セキュリティ](MS_Security)。
 
 ## 概要
 
@@ -203,7 +203,7 @@ ID を格納するユーザストア間のマッピングと同期を行う。
 - [トークン](MS_Token)… JWT、SAML
 - 様々な認証
   - [WebAPIの認証](MS_WebAPIAuthentication)
-  - SQL Server の認証（`MS_SQLServerAuthentication.md`）
+  - [SQL Server の認証](MS_SQLServerAuthentication)
 
 ---
 

@@ -1,6 +1,6 @@
 # Microsoft Azure Active Directory
 
-- 戻る（Azure（`MS_Azure.md`）、[Active Directory（機能一覧）](MS_ActiveDirectoryFeatures)）
+- 戻る（[Azure](MS_Azure)、[Active Directory（機能一覧）](MS_ActiveDirectoryFeatures)）
   - Microsoft Azure Active Directory
   - [Active Directory](MS_ActiveDirectory)
   - [フェデレーション サービス (AD FS)](MS_ADFS)

@@ -1,6 +1,6 @@
 # IoT関連の通信プロトコル
 
-- 戻る（[通信技術](MS_CommunicationTechnologies)、IoT（`MS_IoT.md`））
+- 戻る（[通信技術](MS_CommunicationTechnologies)、[IoT](MS_IoT)）
   - IoT関連の通信プロトコル
 
 ## 概要
@@ -35,7 +35,7 @@ IoT関連の通信プロトコル。
   - サービス
     - HiveMQ / Beebotte / CloudMQTT / shiftr.io
     - AWS IoT Core、Google Cloud IoT
-    - Azure IoT Hub（`MS_AzureIoTHub.md`）
+    - [Azure IoT Hub](MS_AzureIoTHub)
 - 認証（ブローカ）
   - anonymous
   - パスワード認証
@@ -69,7 +69,7 @@ IoT関連の通信プロトコル。
   - 自前
     - RabbitMQ（`MS_RabbitMQ.md`）
   - サービス
-    - Azure IoT Hub（`MS_AzureIoTHub.md`）
+    - [Azure IoT Hub](MS_AzureIoTHub)
     - Azure Event Hubs（`MS_AzureEventHubs.md`）
     - Azure Service Bus（Azureのメッセージング・サービス: `MS_AzureMessagingServices.md`）
 - 認証（ブローカ）

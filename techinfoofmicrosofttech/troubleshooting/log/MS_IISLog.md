@@ -1,6 +1,6 @@
 # IISのログ
 
-- 戻る（[ログ収集いろいろ](MS_LogCollection)、IIS（`MS_IIS.md`））
+- 戻る（[ログ収集いろいろ](MS_LogCollection)、[IIS](MS_IIS)）
   - [パフォーマンス カウンタ](MS_PerformanceCounters)
   - [イベント・ログ](MS_EventLog)
   - IISのログ
@@ -109,7 +109,7 @@ IIS のトレース機能を有効にしておく必要がある。
 
 ## パフォーマンス カウンタ
 
-（IISのパフォーマンス カウンタ: `MS_IISPerformanceCounters.md`）\
+（IISのパフォーマンス カウンタ: [IISのパフォーマンス カウンタ](MS_IISPerformanceCounters)）\
 一般的な内容は[パフォーマンス カウンタ](MS_PerformanceCounters)を参照。
 
 ---

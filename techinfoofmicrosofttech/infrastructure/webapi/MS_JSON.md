@@ -1,6 +1,6 @@
 # JSON
 
-- 戻る（[WebAPI](MS_WebAPI)、その他、開発の色々（`MS_MiscDevelopmentTopics.md`））
+- 戻る（[WebAPI](MS_WebAPI)、[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - JSON
   - [XML](MS_XML)
   - [MessagePack](MS_MessagePack)

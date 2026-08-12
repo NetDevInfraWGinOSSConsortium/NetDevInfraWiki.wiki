@@ -277,7 +277,7 @@ MAC や署名によって完全性が保護されているヘッダ・パラメ�
   - WebCrypto API で ECDSA の署名と検証を試してみる\
     https://qiita.com/tomoyukilabs/items/b346a71a920eb7a93501
 
-- JWA（`MS_JWA.md`）を確認
+- [JWA](MS_JWA)を確認
 
 > **補足（最新化）**: 現在の推奨は次の通り。
 >
@@ -454,7 +454,7 @@ JWS Compact Serialization との差異は以下。
 
 ### 暗号の敏捷性
 
-JWA（`MS_JWA.md`）を参照
+[JWA](MS_JWA)を参照
 
 ## 自作ライブラリ
 
@@ -574,7 +574,7 @@ RS256 は署名に使用した秘密鍵に対応する公開鍵を指定する�
 
 - jose-jwt（ライブラリ）（`MS_JoseJwt.md`）
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
-  - JWA - JWS用（`MS_JWA.md`）
+  - JWA - JWS用（[JWA](MS_JWA)）
   - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
 
 ---

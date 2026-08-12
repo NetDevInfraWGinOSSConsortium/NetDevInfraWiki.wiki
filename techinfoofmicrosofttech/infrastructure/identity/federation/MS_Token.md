@@ -131,7 +131,7 @@
 
 - 以下の様なサービスで使用されている。
   - Azureのストレージ（`MS_AzureStorage.md`）
-  - Azure IoT Hub（`MS_AzureIoTHub.md`）
+  - [Azure IoT Hub](MS_AzureIoTHub)
   - Azure Event Hubs（`MS_AzureEventHubs.md`）
 
 > **補足**: SAS トークンは **URL そのものが資格情報**である。
@@ -146,7 +146,7 @@
 - 認証・認可用ではないが、CSRF を防止するための単なる乱数もトークンと呼ぶ。
 - 正規のリクエストなのか、攻撃者のリクエストなのかを判断できる。
 
-CSRF(XSRF)対策の実装方針（`MS_CSRFCountermeasures.md`）を参照。
+[CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)を参照。
 
 ## 用語
 

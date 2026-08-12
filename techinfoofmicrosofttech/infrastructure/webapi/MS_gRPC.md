@@ -90,7 +90,7 @@ gRPC では**デッドライン**（いつまでに完了すべきか）を指�
 
 ### WCFとの関係
 
-バインディングなど、WCF（`MS_WCF.md`）と似ている所がある。
+バインディングなど、[WCF](MS_WCF)と似ている所がある。
 
 - [gRPC vs. WCF - present](https://tnakamura.hatenablog.com/entry/2018/07/10/grpc-versus-wcf)
 - [WCF 開発者向け ASP.NET Core gRPC - Microsoft Learn](https://learn.microsoft.com/ja-jp/dotnet/architecture/grpc-for-wcf-developers/)

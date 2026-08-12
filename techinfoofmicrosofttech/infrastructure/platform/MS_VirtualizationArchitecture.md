@@ -23,7 +23,7 @@ VMware ESXi が無償になってから、主流では無くなっている。
 #### Microsoft：Virtual Server
 
 Virtual Server 2005 R2 が Windows Server 2003 R2 対応で、終了です。\
-Windows NT は Hyper-V（`MS_HyperV.md`）上でサポートしないので、2003 と Virtual Server が必要です。
+Windows NT は [Hyper-V](MS_HyperV)上でサポートしないので、2003 と Virtual Server が必要です。
 
 ### Hypervisor型
 
@@ -35,7 +35,7 @@ Windows NT は Hyper-V（`MS_HyperV.md`）上でサポートしないので、20
 
 #### Microsoft：Hyper-V
 
-Hyper-V（`MS_HyperV.md`）に関しては、
+[Hyper-V](MS_HyperV)に関しては、
 
 - 管理用VMのParent Partitionと
 - ゲストVMのChild Partitionが
@@ -86,7 +86,7 @@ Hyper-V（`MS_HyperV.md`）に関しては、
 サーバ上でデスクトップ画面を実行する方式。
 
 - Citrix：XenApp
-- Microsoft：リモートデスクトップサービス（旧ターミナルサービス）（`MS_RemoteDesktopServices.md`）
+- Microsoft：[リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)
 
 #### クライアントOS式
 
@@ -110,12 +110,12 @@ Hyper-V（`MS_HyperV.md`）に関しては、
 
 ## ネットワークの仮想化
 
-- Hyper-V ネットワークの仮想化（`MS_HyperVNetworkVirtualization.md`）
-- Azureの仮想ネットワーク（`MS_AzureVirtualNetwork.md`）
+- [Hyper-V ネットワークの仮想化](MS_HyperVNetworkVirtualization)
+- [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
 
 ## Hyper-V、SCVMM
 
-Hyper-V（`MS_HyperV.md`）、SCVMM（System Center: `MS_SystemCenter.md`）
+[Hyper-V](MS_HyperV)、SCVMM（System Center: `MS_SystemCenter.md`）
 
 ### 機能一覧
 
@@ -199,8 +199,8 @@ Hyper-Vマネージャまたは SCVMM でサポート。
 
 ## [Windows上で動くLinux](MS_LinuxOnWindows)
 
-- Linuxサブシステム（`MS_LinuxSubsystem.md`）
-- コンテナ技術（`MS_ContainerTechnology.md`）
+- [Linuxサブシステム](MS_LinuxSubsystem)
+- [コンテナ技術](MS_ContainerTechnology)
 
 ## 参考
 

@@ -1,6 +1,6 @@
 # .NET Standard
 
-- 戻る（.NETのクロスプラットフォーム対応（`MS_DotNetCrossPlatform.md`））
+- 戻る（[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
   - .NET Standard
   - [.NET Core](MS_DotNetCore)
   - [.NET Standardへの移行](MS_MigrationToDotNetStandard)

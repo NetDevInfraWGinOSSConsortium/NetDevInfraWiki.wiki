@@ -1,6 +1,6 @@
 # Azure Active Directory B2B collaboration
 
-- 戻る（Azure（`MS_Azure.md`）、[Active Directory](MS_ActiveDirectory)、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
+- 戻る（[Azure](MS_Azure)、[Active Directory](MS_ActiveDirectory)、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
   - Azure Active Directory B2B collaboration
   - [Azure Active Directory B2C](MS_AzureADB2C)
   - [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)

@@ -22,7 +22,7 @@ https://tools.ietf.org/html/rfc7517
     OpenID Connect Discovery をサポートしている IdP は\
     公開鍵を JWK Set 形式で公開していることが多い。
 
-- 暗号アルゴリズムおよびその識別子は、JWA の RFC（`MS_JWA.md`）に記載。
+- 暗号アルゴリズムおよびその識別子は、JWA の RFC（[JWA](MS_JWA)）に記載。
 
 ### JSON Web Key (JWK)
 
@@ -77,7 +77,7 @@ https://tools.ietf.org/html/rfc7517
 
 #### alg
 
-[JWS](MS_JWS)・[JWE](MS_JWE)用の `alg` は JWA の RFC（`MS_JWA.md`）を参照。
+[JWS](MS_JWS)・[JWE](MS_JWE)用の `alg` は JWA の RFC（[JWA](MS_JWA)）を参照。
 
 #### use と key_ops
 
@@ -497,7 +497,7 @@ X.509 証明書 ---> `RSAParameters` <---> JWK 変換を考える。
 > `https://accounts.google.com/.well-known/openid-configuration` の\
 > `jwks_uri` から解決するのが正しい。
 
-- JWA - JWK用（`MS_JWA.md`）
+- JWA - JWK用（[JWA](MS_JWA)）
 
 ---
 

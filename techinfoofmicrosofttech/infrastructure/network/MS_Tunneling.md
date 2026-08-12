@@ -62,7 +62,7 @@
 | NVGRE | L2 フレームを GRE でカプセル化。Microsoft 系 |
 | STT | L2 フレームを TCP 風のヘッダでカプセル化 |
 
-（Hyper-V ネットワークの仮想化: `MS_HyperVNetworkVirtualization.md`）
+（Hyper-V ネットワークの仮想化: [Hyper-V ネットワークの仮想化](MS_HyperVNetworkVirtualization)）
 
 ## 参考
 

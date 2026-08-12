@@ -1,6 +1,6 @@
 # XML
 
-- 戻る（その他、開発の色々（`MS_MiscDevelopmentTopics.md`）、[WebAPI](MS_WebAPI)）
+- 戻る（[その他、開発の色々](MS_MiscDevelopmentTopics)、[WebAPI](MS_WebAPI)）
   - XML
   - [JSON](MS_JSON)
   - [MessagePack](MS_MessagePack)
@@ -228,7 +228,7 @@ XML の読み取り専用で高速なインメモリ表現を提供。
 
 ### VBA
 
-`MSXML2.DOMDocument`、`MSXML2.DOMDocument60` と言う COM（`MS_COM.md`）を使用する。
+`MSXML2.DOMDocument`、`MSXML2.DOMDocument60` と言う [COM](MS_COM)を使用する。
 
 ## 関連情報
 

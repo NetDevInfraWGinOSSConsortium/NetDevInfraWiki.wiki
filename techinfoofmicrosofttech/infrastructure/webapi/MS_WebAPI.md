@@ -100,7 +100,7 @@ WebAPIに関する情報リンクを纏めています。
 - [HttpClientの類の使い方](MS_HttpClientUsage)
 - [ASP.NET](MS_ASPNET)
   - [ASP.NET Web Service](MS_ASPNETWebService)
-  - WCF (Windows Communication Foundation)（`MS_WCF.md`）
+  - WCF (Windows Communication Foundation)（[WCF](MS_WCF)）
   - [ASP.NET Web API](MS_ASPNETWebAPI)
 
 > **補足（最新化）**: .NET 側の現在の標準は、

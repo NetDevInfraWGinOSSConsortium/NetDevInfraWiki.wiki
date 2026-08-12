@@ -4,7 +4,7 @@
   - [CMD](MS_CMD)
   - [PowerShell](MS_PowerShell)
   - Windows Terminal
-  - Azureのシェル（`MS_AzureShell.md`）
+  - [Azureのシェル](MS_AzureShell)
   - [スクリプティング](MS_Scripting)
 
 ## 概要
@@ -13,9 +13,9 @@
 - Windows 10上でのすべてのCUIシェルを統合可能
   - [CMD](MS_CMD)
   - [PowerShell](MS_PowerShell)（PowerShell Core: `MS_PowerShellCore.md`）
-  - Windows Subsystem for Linux (WSL)（`MS_WSL.md`）
-  - SSH（`MS_SSH.md`）（上記のシェルから利用可能）
-  - Azure Cloud Shell（`MS_AzureCloudShell.md`）
+  - Windows Subsystem for Linux (WSL)（[Windows Subsystem for Linux](MS_WSL)）
+  - [SSH](MS_SSH)（上記のシェルから利用可能）
+  - [Azure Cloud Shell](MS_AzureCloudShell)
 
 ![Windows Terminal](MS_WindowsTerminal_1.png)
 

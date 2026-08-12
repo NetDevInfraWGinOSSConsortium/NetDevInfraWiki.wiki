@@ -1,6 +1,6 @@
 # 組み込み系のLinuxを調査
 
-- 戻る（[Linux](MS_Linux)、IoT（`MS_IoT.md`））
+- 戻る（[Linux](MS_Linux)、[IoT](MS_IoT)）
   - [組み込み系のWindows](MS_EmbeddedWindows)
   - 組み込み系のLinux
 

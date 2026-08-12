@@ -1,6 +1,6 @@
 # Azure Resource Manager (ARM)
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [クラウド](MS_Cloud) > Azure（`MS_Azure.md`）
+- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [クラウド](MS_Cloud) > [Azure](MS_Azure)
   - Azure Resource Manager (ARM)
   - [Azureのアクセス制御と権限](MS_AzureAccessControl)
   - [Role Based Access Control (RBAC)](MS_RBAC)
@@ -92,7 +92,7 @@
 
 ## 参考
 
-- Azure（`MS_Azure.md`）
+- [Azure](MS_Azure)
 - [Azureのアクセス制御と権限](MS_AzureAccessControl)
 - [Role Based Access Control (RBAC)](MS_RBAC)
 - [Azure Resource Manager の概要 - Microsoft Learn](https://learn.microsoft.com/ja-jp/azure/azure-resource-manager/management/overview)

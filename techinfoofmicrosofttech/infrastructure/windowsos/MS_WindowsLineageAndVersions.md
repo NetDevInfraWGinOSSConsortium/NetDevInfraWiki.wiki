@@ -272,7 +272,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
 - NT系
 - Windows 10と同様に無償でのアップグレードが可能となる予定
 - 「Microsoft StoreによるWin32、UWP、PWA、およびAndroidアプリの統合」を、\
-  Windows 10 から継続しているWSL2等の技術を使用して実現するものと思われる（WSLg: `MS_WSLg.md`）。
+  Windows 10 から継続しているWSL2等の技術を使用して実現するものと思われる（WSLg: [WSLg](MS_WSLg)）。
 - NTバージョンは11.0ではなく10.1と予想されている\
   （≒ Server OS のサービス チャネルに変更なし？）。
 - 余談だが、IE 11は実装されなくなる（EdgeのIEモードは利用可能）（IEバージョンアップ情報: `MS_IEUpgradeInfo.md`）。

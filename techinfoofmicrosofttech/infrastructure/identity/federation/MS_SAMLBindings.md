@@ -35,7 +35,7 @@ SAML 要求 / 応答メッセージ交換の
 
 #### Notation
 
-- 技術文書中での Shall / Should / May（`MS_ShallShouldMay.md`）
+- [技術文書中での Shall / Should / May](MS_ShallShouldMay)
 - この仕様では従来の [XML](MS_XML) 名前空間プレフィックスが使用される。
 - , etc.
 
@@ -330,7 +330,7 @@ SAML レスポンダが、要求とメッセージ交換を行うことを拒否
 ## HTTP POST Binding
 
 HTML Form Control の Base64 エンコードコンテンツ内で送信するメカニズム。\
-（「OAuth 2.0 Form Post Response Mode（`MS_OAuth20FormPostResponseMode.md`）」\
+（「[OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)」\
 みたいな仕様）
 
 ### Required Information

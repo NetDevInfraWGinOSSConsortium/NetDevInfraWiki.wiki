@@ -115,7 +115,7 @@ Visual Studio 製品群のうち、無償で提供されているエディショ
   https://ja.wikipedia.org/wiki/Microsoft_Visual_Studio
 - https://visualstudio.microsoft.com/
 
-### Visual Studio Code（`MS_VisualStudioCode.md`）
+### [Visual Studio Code](MS_VisualStudioCode)
 
 エディタであって従来の IDE の Visual Studio とは別物。
 

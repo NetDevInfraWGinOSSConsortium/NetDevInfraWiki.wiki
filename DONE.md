@@ -778,6 +778,248 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　OAuth / OIDC の個別仕様（JAR / JARM / PAR / DPoP / mTLS / FAPI 等 約 40 ページ）は\
 　TODO.md の「Windows 認証・AD 系」に予約済み。
 
+### フェーズ38（10ページ・図1＋添付1）
+
+配置先: `techinfoofmicrosofttech/programming/`（**デスクトップ／ネイティブ系 UI**）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| Windows Forms | [`MS_WindowsForms.md`](MS_WindowsForms) | 2019-08-23 |
+| WPF | [`MS_WPF.md`](MS_WPF) | 2019-08-23 |
+| Windows Form vs WPF | [`MS_WindowsFormsVsWPF.md`](MS_WindowsFormsVsWPF) | 2021-06-15 |
+| XAML | [`MS_XAML.md`](MS_XAML) | 2021-05-19 |
+| UWP | [`MS_UWP.md`](MS_UWP) | 2021-10-27 |
+| Xamarin | [`MS_Xamarin.md`](MS_Xamarin) | 2021-05-19 |
+| .NET MAUI | [`MS_DotNetMAUI.md`](MS_DotNetMAUI) | 2021-05-19 |
+| Silverlight | [`MS_Silverlight.md`](MS_Silverlight) | 2020-04-20 |
+| .NETのクロスプラットフォーム対応 | [`MS_DotNetCrossPlatform.md`](MS_DotNetCrossPlatform) | 2026-01-15 |
+| COM | [`MS_COM.md`](MS_COM) | 2019-10-29 |
+
+添付ファイル（`.NETのクロスプラットフォーム対応`）:
+
+| 元の添付 | 出力先 |
+| --- | --- |
+| XNET.png（図） | `MS_DotNetCrossPlatform_1.png` |
+| XNET.xlsx（図以外） | `MS_DotNetCrossPlatform_XNET.xlsx` |
+
+※ `WPF` / `Silverlight` / `UWP` / `Xamarin` は、いずれも本文執筆時から
+　 **決着が付いた技術**なので、現状（サポート終了・後継）を補足として明記した。
+
+### フェーズ39（10ページ・図なし）
+
+配置先: `infrastructure/` 配下（**Web サーバ・可用性・サービス・Linux 互換環境**）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| IIS | [`MS_IIS.md`](MS_IIS) | `windowsos/` | 2021-06-28 |
+| NLB | [`MS_NLB.md`](MS_NLB) | `network/` | 2020-10-12 |
+| WCF | [`MS_WCF.md`](MS_WCF) | `webapi/` | 2020-04-19 |
+| Windowsサービス | [`MS_WindowsService.md`](MS_WindowsService) | `windowsos/` | 2017-03-12 |
+| サービス・タスク系のいろいろ | [`MS_ServiceAndTaskTopics.md`](MS_ServiceAndTaskTopics) | `windowsos/` | 2021-07-05 |
+| サービス・タスク系のアカウント問題 | [`MS_ServiceAndTaskAccountIssues.md`](MS_ServiceAndTaskAccountIssues) | `windowsos/` | 2021-05-31 |
+| コンテナ技術 | [`MS_ContainerTechnology.md`](MS_ContainerTechnology) | `platform/` | 2020-11-30 |
+| Windows Subsystem for Linux | [`MS_WSL.md`](MS_WSL) | `platform/` | 2022-02-24 |
+| Linuxサブシステム | [`MS_LinuxSubsystem.md`](MS_LinuxSubsystem) | `platform/` | 2025-09-30 |
+| SSH | [`MS_SSH.md`](MS_SSH) | `shell/` | 2026-05-13 |
+
+※ `Windows Subsystem for Linux` の記述は **WSL 1 前提**だったため、
+　 WSL 2 で前提が逆転している点（Hyper-V を使う／本物の Linux カーネル）を明記した。
+
+※ TODO.md にあった `MS_WSLAndWSL2.md`（元ページ名「WSL、WSL2」）は
+　 **ダンプに該当ページが存在しない重複予約**だったため削除し、
+　 参照元（`MS_ClericalWork.md`）を `MS_WSL.md` に張り替えた。
+
+### フェーズ40（10ページ・図なし）
+
+配置先: `infrastructure/`（クラウド・ミドルウェア）、`programming/`（.NET）、`officeandclericaltopics/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure | [`MS_Azure.md`](MS_Azure) | `platform/` | 2025-06-11 |
+| Azureのシェル | [`MS_AzureShell.md`](MS_AzureShell) | `shell/` | 2026-05-13 |
+| SQL Server | [`MS_SQLServer.md`](MS_SQLServer) | `platform/` | 2026-05-27 |
+| Office 365 | [`MS_Office365.md`](MS_Office365) | `officeandclericaltopics/` | 2025-04-18 |
+| その他、開発の色々 | [`MS_MiscDevelopmentTopics.md`](MS_MiscDevelopmentTopics) | `programming/` | 2021-04-05 |
+| ASP.NET Coreへの移行 | [`MS_MigrationToASPNETCore.md`](MS_MigrationToASPNETCore) | `programming/` | 2026-01-15 |
+| OWIN | [`MS_OWIN.md`](MS_OWIN) | `programming/` | 2018-04-26 |
+| .NET config | [`MS_DotNetConfig.md`](MS_DotNetConfig) | `programming/` | 2020-09-23 |
+| ASP.NET Web Forms vs ASP.NET MVC | [`MS_ASPNETWebFormsVsMVC.md`](MS_ASPNETWebFormsVsMVC) | `programming/` | 2021-06-15 |
+| .NET 5 | [`MS_DotNet5.md`](MS_DotNet5) | `programming/` | 2025-04-21 |
+
+※ `Azure` / `SQL Server` は**索引ページ**なので、リンク集の構造を保ちつつ
+　 前提となる全体像（提供形態・サービスの分類軸）を補足した。
+
+※ 張り替え時に、**予約済みだが実は移行済み**だったものを 4 件見つけ、
+　 プレースホルダをリンクに直し TODO.md の行を削除した。
+　 `MS_ASPNETTimeoutValues` / `MS_COMMemoryLeak` /
+　 `MS_ASPNETIdentity` / `MS_ASPNETFormsAuthentication`
+
+※ フェーズ38〜40 で、`MS_FrontPage.md` の
+　 **UIサブシステム（デスクトップ）**・**インフラの主要ロール（IIS / NLB / コンテナ / WSL）**・
+　 **クラウド（Azure）** の枝が揃った。
+
+### フェーズ41（10ページ・図1）
+
+配置先: `techinfoofmicrosofttech/programming/`（**デスクトップ／XAML 系 UI の残り**）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| デスクトップ・アプリ | [`MS_DesktopApplications.md`](MS_DesktopApplications) | 2026-06-28 |
+| WPF/Silverlight | [`MS_WPFSilverlight.md`](MS_WPFSilverlight) | 2020-04-20 |
+| WPFの機能 | [`MS_WPFFeatures.md`](MS_WPFFeatures) | 2018-03-01 |
+| Uno Platform | [`MS_UnoPlatform.md`](MS_UnoPlatform) | 2026-06-29 |
+| Xamarin.Forms | [`MS_XamarinForms.md`](MS_XamarinForms) | 2020-09-04 |
+| ClickOnce | [`MS_ClickOnce.md`](MS_ClickOnce) | 2020-07-02 |
+| XBAP | [`MS_XBAP.md`](MS_XBAP) | 2017-08-07 |
+| Windowsストアアプリ | [`MS_WindowsStoreApp.md`](MS_WindowsStoreApp) | 2017-03-12 |
+| Windows App SDK | [`MS_WindowsAppSDK.md`](MS_WindowsAppSDK) | 2026-07-14 |
+| Desktop Bridge | [`MS_DesktopBridge.md`](MS_DesktopBridge) | 2019-10-29 |
+
+添付ファイル: `ClickOnce_1.png`（図）→ `MS_ClickOnce_1.png`
+
+※ `Windowsストアアプリ` は元ページが**見出しのみで本文が空**（455 バイト）だったため、
+　 他ページの記述と整合する形で基本事項を補って記述した。
+
+※ TODO.md にあった `MS_UISubsystem.md`（元ページ名「UIサブシステム」）は、
+　 実体が**カテゴリ名でありページが存在しない**ことが判明したため予約を削除し、
+　 参照元（`MS_WindowsFormsVsWPF.md`）を `MS_DesktopApplications.md` に張り替えた。
+
+### フェーズ42（10ページ・図なし）
+
+配置先: `programming/`（.NET 移行・言語・開発ツール）、`officeandclericaltopics/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| .NET Coreへの移行 | [`MS_MigrationToDotNetCore.md`](MS_MigrationToDotNetCore) | `programming/` | 2026-01-15 |
+| .NET 5への移行 | [`MS_MigrationToDotNet5.md`](MS_MigrationToDotNet5) | `programming/` | 2026-01-15 |
+| .NET 10 | [`MS_DotNet10.md`](MS_DotNet10) | `programming/` | 2025-06-17 |
+| Visual Studio Code | [`MS_VisualStudioCode.md`](MS_VisualStudioCode) | `programming/` | 2026-07-09 |
+| 64bit対応 | [`MS_Support64bit.md`](MS_Support64bit) | `programming/` | 2026-01-15 |
+| VB6.0からVB（.NET）へのコンバージョン | [`MS_VB6ToVBNETConversion.md`](MS_VB6ToVBNETConversion) | `programming/` | 2026-01-15 |
+| マネージドコードとアンマネージドコードのブリッジ | [`MS_ManagedUnmanagedBridge.md`](MS_ManagedUnmanagedBridge) | `programming/` | 2024-11-14 |
+| 非同期処理 | [`MS_AsynchronousProcessing.md`](MS_AsynchronousProcessing) | `programming/` | 2019-07-26 |
+| 技術文書中での Shall / Should / May | [`MS_ShallShouldMay.md`](MS_ShallShouldMay) | `programming/` | 2018-10-27 |
+| Office サーバー サイド オートメーション | [`MS_OfficeServerSideAutomation.md`](MS_OfficeServerSideAutomation) | `officeandclericaltopics/` | 2021-06-15 |
+
+※ `.NET 10` の「GPT概説要点」節は、**生成 AI による要約であることが元ページに
+　 明示されていた**ため、見出しを「主な強化点」に改めた上で
+　 一次情報での確認が必要である旨を移行メモとして残した。
+
+### フェーズ43（10ページ・図2）
+
+配置先: `infrastructure/shell/`（Azure シェル）、`infrastructure/platform/`（仮想化・冗長化）、`infrastructure/network/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Cloud Shell | [`MS_AzureCloudShell.md`](MS_AzureCloudShell) | `shell/` | 2022-12-12 |
+| Azure CLI | [`MS_AzureCLI.md`](MS_AzureCLI) | `shell/` | 2021-08-27 |
+| Azure PowerShell | [`MS_AzurePowerShell.md`](MS_AzurePowerShell) | `shell/` | 2021-09-13 |
+| WSL → WSL2 | [`MS_WSLToWSL2.md`](MS_WSLToWSL2) | `platform/` | 2025-10-29 |
+| Hyper-V | [`MS_HyperV.md`](MS_HyperV) | `platform/` | 2021-06-28 |
+| 冗長化アーキテクチャ | [`MS_RedundancyArchitecture.md`](MS_RedundancyArchitecture) | `platform/` | 2017-04-28 |
+| MSCS/WSFC | [`MS_MSCSWSFC.md`](MS_MSCSWSFC) | `platform/` | 2021-03-15 |
+| NLB？MSCS/WSFC？ | [`MS_NLBvsMSCSWSFC.md`](MS_NLBvsMSCSWSFC) | `platform/` | 2020-10-20 |
+| リモートデスクトップサービス（旧ターミナルサービス） | [`MS_RemoteDesktopServices.md`](MS_RemoteDesktopServices) | `platform/` | 2022-08-29 |
+| RDP | [`MS_RDP.md`](MS_RDP) | `network/` | 2021-05-14 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| MSCS/WSFC | BlockDiagramOfMSCS.png | `MS_MSCSWSFC_1.png` |
+| リモートデスクトップサービス | RDService.png | `MS_RemoteDesktopServices_1.png` |
+
+※ 張り替え時に、**予約済みだが実は移行済み**だったものを 4 件見つけ、
+　 プレースホルダをリンクに直し TODO.md の行を削除した。
+　 `MS_NICTeaming` / `MS_NetworkRedundancy` / `MS_DCRedundancy` / `MS_ProxySettings`
+
+※ フェーズ41〜43 で、`MS_FrontPage.md` の
+　 **デスクトップ・アプリ枝**（Windows Forms / WPF / XAML 系の全体像と ClickOnce / XBAP）、
+　 **.NET 移行系の枝**（.NET Core / .NET 5 / .NET 10 への移行）、
+　 **冗長化・仮想化・リモート デスクトップの枝**が揃った。
+
+### フェーズ44（10ページ・図1）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/`（**OAuth / OIDC の個別仕様**）
+
+| 元ページ名 | 移行先ファイル | 元の更新日 |
+| --- | --- | --- |
+| JWA | [`MS_JWA.md`](MS_JWA) | 2020-02-09 |
+| COSE | [`MS_COSE.md`](MS_COSE) | 2020-01-08 |
+| OAuth 2.0 Form Post Response Mode | [`MS_OAuth20FormPostResponseMode.md`](MS_OAuth20FormPostResponseMode) | 2019-06-25 |
+| OAuth 2.0 Token Introspection | [`MS_TokenIntrospection.md`](MS_TokenIntrospection) | 2021-11-15 |
+| OAuth 2.0 Token Revocation | [`MS_TokenRevocation.md`](MS_TokenRevocation) | 2021-04-21 |
+| OAuth 2.0 for Native Apps | [`MS_OAuthForNativeApps.md`](MS_OAuthForNativeApps) | 2021-04-21 |
+| OAuth 2.0 Device Authorization Grant | [`MS_DeviceAuthorizationGrant.md`](MS_DeviceAuthorizationGrant) | 2020-12-18 |
+| CIBA(Client Initiated Backchannel Authentication) | [`MS_CIBA.md`](MS_CIBA) | 2020-12-18 |
+| Financial API (FAPI) | [`MS_FAPI.md`](MS_FAPI) | 2020-11-28 |
+| FAPI Part 2 (Read and Write API Security Profile) | [`MS_FAPIPart2.md`](MS_FAPIPart2) | 2020-11-10 |
+
+添付ファイル: `ciba.png`（図）→ `MS_CIBA_1.png`
+
+※ `OAuth 2.0 Token Introspection` の Request 節の説明が
+　 `OAuth 2.0 Token Revocation` からの**コピー時の取り違え**（「取り消したいトークン」
+　 「Revocation Endpoint に送信する」）になっていたため訂正した。
+
+### フェーズ45（10ページ・図4）
+
+配置先: `infrastructure/platform/`（仮想化・クラウド）、`programming/`、`designpoints/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| WSLg | [`MS_WSLg.md`](MS_WSLg) | `platform/` | 2022-02-24 |
+| Docker for Windows | [`MS_DockerForWindows.md`](MS_DockerForWindows) | `platform/` | 2026-07-12 |
+| Docker Desktop for Windows | [`MS_DockerDesktopForWindows.md`](MS_DockerDesktopForWindows) | `platform/` | 2026-07-12 |
+| Hyper-V ネットワークの仮想化 | [`MS_HyperVNetworkVirtualization.md`](MS_HyperVNetworkVirtualization) | `platform/` | 2020-05-07 |
+| Azureの仮想ネットワーク | [`MS_AzureVirtualNetwork.md`](MS_AzureVirtualNetwork) | `platform/` | 2021-03-18 |
+| Key Vault | [`MS_AzureKeyVault.md`](MS_AzureKeyVault) | `platform/` | 2021-03-18 |
+| Azure IoT Hub | [`MS_AzureIoTHub.md`](MS_AzureIoTHub) | `platform/` | 2023-02-08 |
+| IoT | [`MS_IoT.md`](MS_IoT) | `programming/` | 2021-05-10 |
+| クラウド系開発 | [`MS_CloudDevelopment.md`](MS_CloudDevelopment) | `programming/` | 2020-03-23 |
+| クラウド設計パターン | [`MS_CloudDesignPatterns.md`](MS_CloudDesignPatterns) | `designpoints/` | 2021-04-16 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| WSLg | WSLg.png | `MS_WSLg_1.png` |
+| Docker Desktop for Windows | enable.png | `MS_DockerDesktopForWindows_1.png` |
+| Docker Desktop for Windows | login.png | `MS_DockerDesktopForWindows_2.png` |
+| Docker Desktop for Windows | dashboard.png | `MS_DockerDesktopForWindows_3.png` |
+
+※ `Azureの仮想ネットワーク` の「VPF（Virtual Packet Filtering）」は、
+　 Azure のホスト側 SDN データプレーンの正式名称
+　 **VFP（Virtual Filtering Platform）** の誤りだったため訂正した。
+
+### フェーズ46（10ページ・図なし）
+
+配置先: `infrastructure/`（IIS・SQL Server）、`programming/`、`testing/`、ルート
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| IIS Express | [`MS_IISExpress.md`](MS_IISExpress) | `windowsos/` | 2021-05-29 |
+| IISのパフォーマンス カウンタ | [`MS_IISPerformanceCounters.md`](MS_IISPerformanceCounters) | `windowsos/` | 2020-01-27 |
+| IISバージョンアップ(ASP移行) | [`MS_IISUpgradeASPMigration.md`](MS_IISUpgradeASPMigration) | `windowsos/` | 2026-01-15 |
+| Application Request Routing (ARR) | [`MS_ARR.md`](MS_ARR) | `platform/` | 2017-02-27 |
+| ASP.NET Session | [`MS_ASPNETSession.md`](MS_ASPNETSession) | `programming/` | 2020-07-02 |
+| CSRF(XSRF)対策の実装方針 | [`MS_CSRFCountermeasures.md`](MS_CSRFCountermeasures) | `testing/` | 2021-10-03 |
+| セキュリティ | [`MS_Security.md`](MS_Security) | ルート | 2017-04-14 |
+| SQL Server のバックアップ | [`MS_SQLServerBackup.md`](MS_SQLServerBackup) | `platform/` | 2026-05-27 |
+| SQL Server の認証 | [`MS_SQLServerAuthentication.md`](MS_SQLServerAuthentication) | `platform/` | 2026-05-27 |
+| SQL Server 問題の分析方法 | [`MS_SQLServerProblemAnalysis.md`](MS_SQLServerProblemAnalysis) | `platform/` | 2026-05-27 |
+
+※ `IISのパフォーマンス カウンタ` は元ページが**見出しのみで本文が空**（606 バイト）
+　 だったため、`IIS` や `性能問題のポイント` と整合する形で基本事項を補って記述した。
+
+※ 張り替え時に、**予約済みだが実は移行済み**だったものを 6 件見つけ、
+　 プレースホルダをリンクに直し TODO.md の行を削除した。
+　 `MS_ASPNETCookieSharing` / `MS_PerformanceCounters` / `MS_ResourceAccessStrategy` /
+　 `MS_EmbeddedWindows` / `MS_EmbeddedLinux` / `MS_LoA`
+
+※ フェーズ44〜46 で、`MS_FrontPage.md` の
+　 **OAuth / OIDC の個別仕様**、**クラウド（Azure ネットワーク・IoT・コンテナ）**、
+　 **IIS と SQL Server の運用**、**セキュリティの索引**が揃った。
+
 ## opentouryo
 
 （未着手）

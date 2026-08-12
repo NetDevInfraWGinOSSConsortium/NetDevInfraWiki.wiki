@@ -1,6 +1,6 @@
 # Visual Basic
 
-- 戻る（[プログラミング](MS_Programming)、その他、開発の色々（`MS_MiscDevelopmentTopics.md`））
+- 戻る（[プログラミング](MS_Programming)、[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - Visual Basic
   - [.NET開発](MS_DotNetDevelopment)
 
@@ -57,7 +57,7 @@ Excel の Python（Python in Excel）。VBA 自体は当面存続している。
 
 - [WSH](MS_WSH)上で動作し、Windows上でのバッチ処理の開発で利用されるが、\
   Active Scriptingの非推奨化により、後継のPowerShellが登場した。
-- また、ASP (active server pages) のサーバ側スクリプト（IISバージョンアップ(ASP移行): `MS_IISUpgradeASPMigration.md`）としても\
+- また、ASP (active server pages) のサーバ側スクリプト（IISバージョンアップ(ASP移行): [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)）としても\
   利用されるが、ASP.NET（[C#](MS_CSharp), [VB.NET](#vbnet)）の登場により非主流化した。
 - クライアント側スクリプトとしての利用は、JavaScriptが一般化した。
 

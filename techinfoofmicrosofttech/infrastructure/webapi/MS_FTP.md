@@ -66,7 +66,7 @@ FTPは、セキュア（安全）なプロトコルとして設計されてい�
 
 ### SFTP
 
-- Secure Shell（SSH: `MS_SSH.md`）上でSFTPコマンドを実行してファイル転送する。
+- Secure Shell（SSH: [SSH](MS_SSH)）上でSFTPコマンドを実行してファイル転送する。
 - ただし、SFTPコマンドはFTPコマンドとはまったく別物。
 
 ## FTPS vs SFTP

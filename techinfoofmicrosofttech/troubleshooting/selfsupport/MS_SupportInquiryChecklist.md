@@ -82,8 +82,8 @@
 - GUI
   - リッチクライアント
     - Win32
-    - Windows Forms（`MS_WindowsForms.md`）
-    - WPF（`MS_WPF.md`）
+    - [Windows Forms](MS_WindowsForms)
+    - [WPF](MS_WPF)
   - Web（IEなど）
     - HTML
     - ActiveX

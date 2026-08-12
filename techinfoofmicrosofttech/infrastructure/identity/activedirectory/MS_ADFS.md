@@ -141,7 +141,7 @@ AD FS はあらゆる種類のクレームをサポートする。\
 
 - カスタム属性ストア
   - [LDAP](MS_LDAPDirectorySearch)
-  - SQL Server（`MS_SQLServer.md`）
+  - [SQL Server](MS_SQLServer)
   - テキスト ファイル
   - [Azure AD](MS_AzureActiveDirectory), etc.
 

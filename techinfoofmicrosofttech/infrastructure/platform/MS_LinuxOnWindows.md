@@ -11,16 +11,16 @@
 
 ### Linuxサブシステム
 
-（`MS_LinuxSubsystem.md`）
+（[Linuxサブシステム](MS_LinuxSubsystem)）
 
 ### コンテナ技術
 
-（`MS_ContainerTechnology.md`）
+（[コンテナ技術](MS_ContainerTechnology)）
 
 ### 裏技？（Linuxサブシステム + コンテナ技術）
 
 - [[2019年1月版]WSL + Ubuntu で Docker が動くっ！動くぞコイツッ！ - Qiita](https://qiita.com/koinori/items/78a946fc74452af9afba)
-- → Docker Desktop WSL2 Backend（Docker Desktop for Windows: `MS_DockerDesktopForWindows.md`）
+- → Docker Desktop WSL2 Backend（Docker Desktop for Windows: [Docker Desktop for Windows](MS_DockerDesktopForWindows)）
 
 > **補足（最新化）**: 現在の整理は以下のとおり。
 > - **WSL 2** は軽量ユーティリティ VM 上で実 Linux カーネルを動かす方式
@@ -41,8 +41,8 @@ Windows上で稼働するLinux、動かしているのはどのテクノロジ�
 
 - [（94）：（その1）](http://www.atmarkit.co.jp/ait/articles/1710/10/news008.html)
 - [（95）：（その2）図解で理解できる（はず）Microsoftの仮想化技術](http://www.atmarkit.co.jp/ait/articles/1710/24/news010.html)
-  - Windows Subsystem for Linux（`MS_WSL.md`）
-  - Linux仮想マシン on Hyper-V（`MS_HyperV.md`）
+  - [Windows Subsystem for Linux](MS_WSL)
+  - Linux仮想マシン on [Hyper-V](MS_HyperV)
   - Linuxコンテナ on Windows (Hyper-Vコンテナ)
   - Linuxコンテナ on Windows (Docker for Windows(クライアント))
 

@@ -1,6 +1,6 @@
 # COMのメモリ・リーク
 
-- 戻る（[メモリ・リーク](MS_MemoryLeak)、COM（`MS_COM.md`））
+- 戻る（[メモリ・リーク](MS_MemoryLeak)、[COM](MS_COM)）
   - [VC++のメモリ・リーク](MS_VCPlusPlusMemoryLeak)
   - COMのメモリ・リーク
   - [WWWブラウザのメモリ・リーク](MS_BrowserMemoryLeak)
@@ -31,7 +31,7 @@
   1つずつ変数に受けて、逆順に `ReleaseComObject` する。
 - `ReleaseComObject` は**参照カウントを1つ減らすだけ**なので、\
   完全に解放したい場合は `FinalReleaseComObject` を使うか、戻り値が 0 になるまでループする。
-- Office のサーバーサイド利用（Office サーバー サイド オートメーション: `MS_OfficeServerSideAutomation.md`）は\
+- Office のサーバーサイド利用（Office サーバー サイド オートメーション: [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)）は\
   そもそも Microsoft が非サポートとしている。プロセスが残留する典型例。
 
 > **補足（最新化）**: .NET Core / .NET 5 以降でも

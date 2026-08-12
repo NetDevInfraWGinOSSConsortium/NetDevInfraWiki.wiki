@@ -1,6 +1,6 @@
 # VC++
 
-- 戻る（その他、開発の色々（`MS_MiscDevelopmentTopics.md`））
+- 戻る（[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - VC++
   - [.NET言語](MS_DotNetLanguages)
   - [C++/C++ のメモリ・リーク](MS_VCPlusPlusMemoryLeak)
@@ -31,7 +31,7 @@ C 言語で実装されている API。
 
 #### WinRT
 
-Modern UI、UWP（`MS_UWP.md`）の開発のための、COM 拡張による高レベル API
+Modern UI、[UWP](MS_UWP)の開発のための、COM 拡張による高レベル API
 
 > **補足（最新化）**: WinRT は現在\
 > **Windows App SDK / WinUI 3** の基盤として引き継がれている。\
@@ -59,7 +59,7 @@ Modern UI、UWP（`MS_UWP.md`）の開発のための、COM 拡張による高�
 | **マネージ拡張 C++** | [.NET開発](MS_DotNetDevelopment) > [.NET言語](MS_DotNetLanguages)。`msclr` 名前空間 |
 | **C++/CLI** | 同上。`msclr` 名前空間、STL / CLR（STL 風ライブラリ） |
 | **C++/CX** | Modern UI の開発 |
-| **C++/WinRT** | UWP（`MS_UWP.md`）の開発 |
+| **C++/WinRT** | [UWP](MS_UWP)の開発 |
 
 ※ ここから、従来の C++ はアンマネージではなく**ネイティブ**と形容されるようになった。
 
@@ -74,7 +74,7 @@ Modern UI、UWP（`MS_UWP.md`）の開発のための、COM 拡張による高�
 >
 > C++/CLI は今も\
 > **既存の C/C++ 資産を .NET から呼ぶラッパー**として実用的である\
-> （マネージドコードとアンマネージドコードのブリッジ（`MS_ManagedUnmanagedBridge.md`）を参照）。
+> （[マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)を参照）。
 >
 > なお、単純な API 呼び出しなら **P/Invoke**、\
 > .NET 7 以降は **`LibraryImport`（ソース生成による P/Invoke）**の方が\
@@ -92,7 +92,7 @@ Modern UI、UWP（`MS_UWP.md`）の開発のための、COM 拡張による高�
 - DLL作成手順（`MS_DLLCreation.md`）
 - VC++バージョンアップ（`MS_VCPlusPlusUpgrade.md`）
 - [VC++のメモリ・リーク](MS_VCPlusPlusMemoryLeak)
-- マネージドコードとアンマネージドコードのブリッジ（`MS_ManagedUnmanagedBridge.md`）
+- [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
 
 ---
 

@@ -98,7 +98,7 @@ Windows OS付属の簡易的な各種リソース監視ツール。
 
 ### DB監視
 
-- SQL Server系（SQL Server 問題の分析方法: `MS_SQLServerProblemAnalysis.md`）
+- SQL Server系（SQL Server 問題の分析方法: [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)）
 
 ### WAS監視
 

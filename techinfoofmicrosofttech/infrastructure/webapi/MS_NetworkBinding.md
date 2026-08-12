@@ -1,6 +1,6 @@
 # Binding (ネットワーク)
 
-- 戻る（[通信技術](MS_CommunicationTechnologies)、WCF（`MS_WCF.md`））
+- 戻る（[通信技術](MS_CommunicationTechnologies)、[WCF](MS_WCF)）
   - Binding (ネットワーク)
 
 ## 概要
@@ -89,7 +89,7 @@ DBとの2フェーズコミットが必要な
 
 ## WCFのBinding
 
-（WCF: `MS_WCF.md`）
+（WCF: [WCF](MS_WCF)）
 
 - [.NET Framework 3.0新技術の使い分け指針 － ＠IT](https://atmarkit.itmedia.co.jp/fdotnet/special/dotnetfx3002/dotnetfx3002_02.html)
 - [システム標準の相互運用性バインディングがサポートしている Web サービス プロトコル](https://learn.microsoft.com/ja-jp/dotnet/framework/wcf/feature-details/web-services-protocols-supported-by-system-provided-interoperability-bindings)

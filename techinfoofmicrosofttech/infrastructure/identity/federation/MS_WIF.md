@@ -115,7 +115,7 @@ RP と STS との間で信頼を簡単に確立できる。
 
 RP で以下の前提ソフトウェアをインストールする。
 
-- IIS（`MS_IIS.md`）
+- [IIS](MS_IIS)
 - ASP.NET 3.5 and ASP.NET 4.5
 - .NET Framework 3.5 Features and Windows Identity Foundation 3.5 options
 
@@ -156,7 +156,7 @@ Web アプリケーション・プロジェクトを右クリックし、\
 
 ### 結果の確認
 
-- `Web.config`（`MS_DotNetConfig.md`）と `FederationMetadata.xml` が作成（or 更新）される。
+- `Web.config`（[.NET config](MS_DotNetConfig)）と `FederationMetadata.xml` が作成（or 更新）される。
   - `Web.config` — `claimTypeRequired` 要素で、要求するクレームの種類を変更できる。
   - `FederationMetadata.xml` — `/u` オプションで `Web.config` の内容から更新する。
 

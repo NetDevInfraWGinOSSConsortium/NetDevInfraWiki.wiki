@@ -1,6 +1,6 @@
 # Role Based Access Control (RBAC)
 
-- 戻る（Azure（`MS_Azure.md`）、[Azureのアクセス制御と権限](MS_AzureAccessControl)、[Azure Resource Manager (ARM)](MS_AzureResourceManager)）
+- 戻る（[Azure](MS_Azure)、[Azureのアクセス制御と権限](MS_AzureAccessControl)、[Azure Resource Manager (ARM)](MS_AzureResourceManager)）
   - Role Based Access Control (RBAC)
   - [リソース アクセス ストラテジ](MS_ResourceAccessStrategy)
   - [PMI（権限管理基盤）](MS_PMI)

@@ -334,7 +334,7 @@ Bearer Token というものを HTTP ヘッダに付与して認証・認可す�
 > **Authorization Code + PKCE** を使うのが正しい。
 >
 > なお、Cookie を使わず Bearer Token にすることで
-> CSRF（`MS_CSRFCountermeasures.md`）の主要な経路は塞がるが、
+> CSRF（[CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)）の主要な経路は塞がるが、
 > トークンを `localStorage` に置くと XSS で盗まれる。
 > どちらの脅威を取るかの判断が必要である。
 

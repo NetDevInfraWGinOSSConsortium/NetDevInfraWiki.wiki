@@ -43,7 +43,7 @@ UIから、\
 - これは、[CI](MS_CI)のCIツール内で使われている、\
   NUnit + FxCop + OpenCover + ReportGenerator（Jenkins: `MS_Jenkins.md`）\
   などを使用してテスト自動化できる。
-- また、CI の項に書いたように、コンテナ技術（`MS_ContainerTechnology.md`）と組み合わせるとイイと考える。
+- また、CI の項に書いたように、[コンテナ技術](MS_ContainerTechnology)と組み合わせるとイイと考える。
 
 ※ FxCop は .NET アナライザー（Roslyn アナライザー）に、
 OpenCover は coverlet に、それぞれ実質的に置き換わっている。

@@ -319,7 +319,7 @@ DBのデータ・ファイルなどは、常時アクセスされているため
 
 ### DBのバックアップ
 
-参考：SQL Server のバックアップ（`MS_SQLServerBackup.md`）
+参考：[SQL Server のバックアップ](MS_SQLServerBackup)
 
 #### オフラインバックアップ
 

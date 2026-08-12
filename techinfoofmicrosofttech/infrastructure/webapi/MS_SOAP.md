@@ -10,13 +10,13 @@
 
 ## 概要
 
-- [ASP.NET Web Service](MS_ASPNETWebService) や WCF（`MS_WCF.md`）などで使用される。
+- [ASP.NET Web Service](MS_ASPNETWebService) や [WCF](MS_WCF)などで使用される。
 
 - [XML-RPC](MS_RPC) から発展した、
   - [XML](MS_XML) Web サービスのための、
   - XML ベースの [RPC](MS_RPC) プロトコル
 
-- オワコンと言う説（WCF: `MS_WCF.md`）もある。
+- オワコンと言う説（WCF: [WCF](MS_WCF)）もある。
 
 > **移行メモ（正誤）**: 「SOAP は Simple Object Access Protocol の略」と
 > 説明されることが多いが、**SOAP 1.2 で頭字語であることは廃止**され、
@@ -61,7 +61,7 @@ SOAP の周囲には、いわゆる **WS-\*** と呼ばれる拡張仕様群が�
 
 - 新規開発で選択されることは、ほぼ無い。
 - 既存資産（金融・公共系の基幹連携、EDI、一部の業務パッケージ）では現役である。
-- .NET では [ASP.NET Web Service](MS_ASPNETWebService) と WCF（`MS_WCF.md`）が
+- .NET では [ASP.NET Web Service](MS_ASPNETWebService) と [WCF](MS_WCF)が
   実装手段だったが、いずれもレガシー扱いである。
 
 > **補足（最新化）**: WCF は .NET Core 以降に移植されず、

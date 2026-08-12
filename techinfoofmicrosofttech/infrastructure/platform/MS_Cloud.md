@@ -25,7 +25,7 @@
 
 - セルフ・サービス・ポータルによる、\
   アプリケーション実行環境となるコンテナ貸し。的な。
-- 初期の Azure（`MS_Azure.md`）は [.NET](MS_DotNetLanguages)の PaaS しかなかったりした。
+- 初期の [Azure](MS_Azure)は [.NET](MS_DotNetLanguages)の PaaS しかなかったりした。
 - OSSのPaaSとして、[Open PaaS](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS)というジャンルがある。
 
 #### CaaS
@@ -80,11 +80,11 @@
 
 ### クラウド系開発
 
-（`MS_CloudDevelopment.md`）
+（[クラウド系開発](MS_CloudDevelopment)）
 
-- コンテナ技術（クラウド系開発: `MS_CloudDevelopment.md`）
-- クラウド設計パターン（クラウド系開発: `MS_CloudDevelopment.md`）
-- クラウド・インフラ自動化ツール（クラウド系開発: `MS_CloudDevelopment.md`）
+- コンテナ技術（クラウド系開発: [クラウド系開発](MS_CloudDevelopment)）
+- クラウド設計パターン（クラウド系開発: [クラウド系開発](MS_CloudDevelopment)）
+- クラウド・インフラ自動化ツール（クラウド系開発: [クラウド系開発](MS_CloudDevelopment)）
 
 ### クラウド利用時の注意事項
 

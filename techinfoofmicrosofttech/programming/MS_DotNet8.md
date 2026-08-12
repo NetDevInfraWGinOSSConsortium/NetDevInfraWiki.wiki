@@ -1,10 +1,10 @@
 # .NET 8
 
 - 戻る（[.NET Core](MS_DotNetCore)）
-  - .NET 5（`MS_DotNet5.md`）
+  - [.NET 5](MS_DotNet5)
   - [.NET 6](MS_DotNet6)
   - .NET 8
-  - .NET 10（`MS_DotNet10.md`）
+  - [.NET 10](MS_DotNet10)
 
 ## 概要
 
@@ -18,7 +18,7 @@
 - パフォーマンスがさらに向上
 - ネイティブ AOT（Ahead-of-Time Compilation）強化
 - [Blazor](MS_Blazor)の強化（Web アプリ開発）
-- マルチプラットフォーム UI（.NET MAUI（`MS_DotNetMAUI.md`））の改善
+- マルチプラットフォーム UI（[.NET MAUI](MS_DotNetMAUI)）の改善
 - AI 開発への対応（Azure OpenAI、ML.NET）
 
 > **補足（実務で効く変更）**: 上記に加えて、移行時に押さえたい点。

@@ -140,7 +140,7 @@ CLRの例外発生時のマネージコードのクラッシュダンプ取得�
 
 #### その他の設定
 
-- Windows Forms（`MS_WindowsForms.md`）
+- [Windows Forms](MS_WindowsForms)
 
 ```xml
 <configuration>

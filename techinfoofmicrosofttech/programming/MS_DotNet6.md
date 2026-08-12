@@ -1,10 +1,10 @@
 # .NET 6
 
 - 戻る（[.NET Core](MS_DotNetCore)）
-  - .NET 5（`MS_DotNet5.md`）
+  - [.NET 5](MS_DotNet5)
   - .NET 6
   - [.NET 8](MS_DotNet8)
-  - .NET 10（`MS_DotNet10.md`）
+  - [.NET 10](MS_DotNet10)
 
 ## 概要
 
@@ -30,7 +30,7 @@ Windows、Mac、Linux、iOS、Android などに対応\
 
 - Xamarin の .NET への統合（iOS と Android に対応したモバイルアプリ開発に対応）。
 - [Blazor](MS_Blazor)にデスクトップアプリの開発にも対応する「Blazor desktop」が加わる。
-- 「.NET Multi-platform App UI」（.NET MAUI（`MS_DotNetMAUI.md`））も含まれる予定
+- 「.NET Multi-platform App UI」（[.NET MAUI](MS_DotNetMAUI)）も含まれる予定
 
 > **補足**: .NET MAUI は .NET 6 の GA には**間に合わず**、\
 > 2022 年 5 月（.NET 6 のサービス リリース）で正式版になった。\

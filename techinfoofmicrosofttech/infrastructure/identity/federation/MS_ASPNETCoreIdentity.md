@@ -132,7 +132,7 @@ ASP.NET Core Identity（Identity 3.0）（netcore）は、\
 
 - 移行情報もあるが、そもそも、
   - ASP.NET と ASP.NET Core の互換性がそれほど高くない\
-    （ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`））のだが、
+    （[ASP.NET Coreへの移行](MS_MigrationToASPNETCore)）のだが、
   - 以下の点も加えて、互換性は、あまり高くない。
 
 - 互換性の問題点

@@ -16,7 +16,7 @@
 ### プロトコル
 
 - 暗号化通信
-  - SSH（`MS_SSH.md`）
+  - [SSH](MS_SSH)
   - [SSL/TLS](MS_SSLTLS)
   - [IPsec](MS_IPsec)
 - [トンネリング](MS_Tunneling)

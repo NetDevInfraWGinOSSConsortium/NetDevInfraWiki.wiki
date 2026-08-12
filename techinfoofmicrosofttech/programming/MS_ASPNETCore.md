@@ -10,8 +10,8 @@
 
 OSS のクロスプラットフォームな開発プラットフォーム
 
-- OWIN（`MS_OWIN.md`）の思想に近いミドルウエアによるリクエストパイプラインの採用
-- `System.Web` からの脱却、IIS（`MS_IIS.md`）以外の Web サーバーでも実行可能
+- [OWIN](MS_OWIN)の思想に近いミドルウエアによるリクエストパイプラインの採用
+- `System.Web` からの脱却、[IIS](MS_IIS)以外の Web サーバーでも実行可能
 - パッケージ管理（依存関係の管理）で、必要なものだけをアプリに取り込める。
 - クロスプラットフォームでアプリの開発／実行が可能
 - [ASP.NET Web API](MS_ASPNETWebAPI)、[ASP.NET Web Pages](MS_ASPNETWebPages)が\
@@ -33,7 +33,7 @@ OSS のクロスプラットフォームな開発プラットフォーム
 
 ## 変遷
 
-OWIN / Katana Project（`MS_OWIN.md`）からの流れを汲む。
+OWIN / Katana Project（[OWIN](MS_OWIN)）からの流れを汲む。
 
 ### 名称
 
@@ -118,7 +118,7 @@ OWIN / Katana Project → ASP.NET vNext（OWIN）→ ASP.NET 5 → ASP.NET Core
 > （[ASP.NET でSessionCookie、Cookie認証Ticketを共有する方法](MS_ASPNETCookieSharing)、\
 > [ASP.NET Core における 認証](MS_ASPNETCoreAuthentication)を参照）。
 
-### ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
+### [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
 
 ## 参考
 

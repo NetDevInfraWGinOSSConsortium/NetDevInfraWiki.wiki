@@ -58,7 +58,7 @@ NICの帯域幅、NICチーミングによる帯域幅増、負荷分散。
 
 #### Webサーバ
 
-NLB（`MS_NLB.md`）負荷分散
+[NLB](MS_NLB)負荷分散
 
 - [ロードバランサ - パーシステンスの種類](http://www.infraexpert.com/study/loadbalancer5.html)
 
@@ -95,7 +95,7 @@ NUMAハードウェアで実行する場合、NUMA対応されているか？
 
 ## DB物理設計（SQL Server）
 
-SQL Server（`MS_SQLServer.md`）
+[SQL Server](MS_SQLServer)
 
 ### インデックス設計
 
@@ -192,7 +192,7 @@ SQL Server（`MS_SQLServer.md`）
 #### RichClient
 
 - 巨大画面のコントロールのロード処理遅延（UIコントロールのキャッシュ）
-- RDP（`MS_RDP.md`）などを使用した場合の画面再描画による画面データ転送遅延
+- [RDP](MS_RDP)などを使用した場合の画面再描画による画面データ転送遅延
 - メモリ リーク
   - 循環参照やフォームやコントロールのリーク（画面のCloseイベントなどを検知してメンバ変数などに保持している画面参照を破棄するなど）
   - オブジェクトを不必要に溜め込み過ぎないようにする（UIコントロールのキャッシュ）。

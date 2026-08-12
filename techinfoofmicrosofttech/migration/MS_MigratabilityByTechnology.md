@@ -59,7 +59,7 @@
 （[Visual Basic](MS_VisualBasic)）
 
 - VB6の保守（`MS_VB6Maintenance.md`）
-- IISバージョンアップ(ASP移行)（`MS_IISUpgradeASPMigration.md`）
+- [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)
 - [VB6.0からVB（.NET）へのコンバージョン](#net-framework関連)
 - Office VBAアプリケーション移行（VBA移行: `MS_VBAMigration.md`）
   - Excelバージョンアップ
@@ -69,7 +69,7 @@
 
 （[.NET開発](MS_DotNetDevelopment)）
 
-- VB6.0からVB（.NET）へのコンバージョン（`MS_VB6ToVBNETConversion.md`）
+- [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)
 - .NETバージョンアップ（`MS_DotNetVersionUpgrade.md`）
 - ASP.NET の Modernization（`MS_ASPNETModernization.md`）
   - ASP.NET MVC の Modernization（`MS_ASPNETMVCModernization.md`）
@@ -80,11 +80,11 @@
 
 （[.NET Core](MS_DotNetCore)）
 
-- .NETのクロスプラットフォーム対応（`MS_DotNetCrossPlatform.md`）
+- [.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)
   - [.NET Standardへの移行](MS_MigrationToDotNetStandard)
-  - .NET Coreへの移行（`MS_MigrationToDotNetCore.md`）
-  - ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
-  - .NET 5への移行（`MS_MigrationToDotNet5.md`）
+  - [.NET Coreへの移行](MS_MigrationToDotNetCore)
+  - [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
+  - [.NET 5への移行](MS_MigrationToDotNet5)
 - .NET Coreバージョンアップ（`MS_DotNetCoreUpgrade.md`）
 
 > **補足（最新化）**: .NET 5 以降は毎年 11 月にメジャー リリースされ、
@@ -103,7 +103,7 @@
 
 #### 64bit対応
 
-（`MS_Support64bit.md`）
+（[64bit対応](MS_Support64bit)）
 
 #### OSバージョンアップ
 

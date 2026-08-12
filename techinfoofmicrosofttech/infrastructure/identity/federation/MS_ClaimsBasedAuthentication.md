@@ -1,6 +1,6 @@
 # クレームベース認証
 
-- 戻る（[認証基盤](MS_AuthenticationInfrastructure)、その他、開発の色々（`MS_MiscDevelopmentTopics.md`））
+- 戻る（[認証基盤](MS_AuthenticationInfrastructure)、[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - クレームベース認証
   - [フェデレーション サービス (AD FS)](MS_ADFS)
   - [Microsoft Azure Active Directory](MS_AzureActiveDirectory)

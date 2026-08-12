@@ -1,6 +1,6 @@
 # DCの冗長化
 
-- 戻る（[ドメイン サービス (AD DS)](MS_ADDS)、冗長化アーキテクチャ（`MS_RedundancyArchitecture.md`））
+- 戻る（[ドメイン サービス (AD DS)](MS_ADDS)、[冗長化アーキテクチャ](MS_RedundancyArchitecture)）
   - DCの冗長化
   - [Active Directory（レプリケーション）](MS_ActiveDirectoryReplication)
   - [Active Directory（グローバル カタログ）](MS_ActiveDirectoryGlobalCatalog)
@@ -15,12 +15,12 @@
 ### クラスタリング不要
 
 [AD DS](MS_ADDS) の DC と [DNSサーバ](MS_DNSServer) は分散システムなので\
-基本的に MSCS/WSFC（`MS_MSCSWSFC.md`）のクラスタリングは不要。
+基本的に [MSCS/WSFC](MS_MSCSWSFC)のクラスタリングは不要。
 
 ### DC
 
 ドメインに複数の DC を追加して、互いに[レプリケーション](MS_ActiveDirectoryReplication)させることで冗長化する。\
-余談 : MSCS/WSFC（`MS_MSCSWSFC.md`）には [AD DS](MS_ADDS) の DC が必要なので、\
+余談 : [MSCS/WSFC](MS_MSCSWSFC)には [AD DS](MS_ADDS) の DC が必要なので、\
 確かに、[AD DS](MS_ADDS) の DC に MSCS/WSFC が必要となると変な話になる。
 
 ### DNS

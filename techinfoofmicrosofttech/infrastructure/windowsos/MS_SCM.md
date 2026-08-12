@@ -8,7 +8,7 @@
 サービスコントロールマネージャ\
 SCM：Service Control Manager
 
-- 起動時にWindowsサービス（`MS_WindowsService.md`）を開始、
+- 起動時に[Windowsサービス](MS_WindowsService)を開始、
 - シャットダウン時にWindowsサービスを停止、
 
 などを行う。

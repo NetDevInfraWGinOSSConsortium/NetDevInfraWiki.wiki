@@ -93,7 +93,7 @@ Web API を呼び出すクライアントを認証する場合。\
 - 参考: 「ID ソリューションで Active Directory フェデレーション サービス 2.0 を使用する」
 
   1. アクティブ (WS-Trust) およびパッシブ (WS-Federation と SAML 2.0) をサポート。
-  2. アーキテクチャ上、.NET → WCF（`MS_WCF.md`）→ WIF の上位に構築されている。
+  2. アーキテクチャ上、.NET → [WCF](MS_WCF)→ WIF の上位に構築されている。
   3. AD FS 2.0 は Configuration Service, Card issuance Service,\
      Security Token Service, Federation Metadata Service の集まりである。
      - AD FS 2.0 の中核となるのが STS である。\

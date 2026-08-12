@@ -233,7 +233,7 @@ JWS や JWE の手順に従って検証（復号）する。
 >
 > また、ブラウザで保持する場合、
 > `localStorage` は XSS で盗まれ、Cookie は
-> CSRF（`MS_CSRFCountermeasures.md`）の考慮が要る。
+> CSRF（[CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)）の考慮が要る。
 > どちらの脅威を取るかの判断が必要である。
 
 ### .NETでの実装

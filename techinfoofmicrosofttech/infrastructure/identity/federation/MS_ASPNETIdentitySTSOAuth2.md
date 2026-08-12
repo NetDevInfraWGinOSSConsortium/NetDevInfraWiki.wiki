@@ -99,7 +99,7 @@ OAuth 2.0 Server、Client 共に以下からダウンロード可能。
 
 ### 参考（サービス / ミドルウェア毎の仕様の違い）
 
-「技術文書中での Shall / Should / May（`MS_ShallShouldMay.md`）」があるため、\
+「[技術文書中での Shall / Should / May](MS_ShallShouldMay)」があるため、\
 サービス / ミドルウェア毎に仕様は異なってくる。以下が参考になる。
 
 - OAuth2.0 対応サービスの state, redirect_uri パラメータの扱い色々 - BangBlog\

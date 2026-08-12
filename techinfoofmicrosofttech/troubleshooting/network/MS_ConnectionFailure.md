@@ -224,7 +224,7 @@ TCPの通信の状態を調べるためにはnetstatコマンドが使用でき�
 - 認証が必要でないか？
   - 匿名アクセス
     - APサーバの匿名アカウントでの実行には、\
-      （匿名アカウントでの）偽装設定（サービス・タスク系のアカウント問題: `MS_ServiceAndTaskAccountIssues.md`）が必要になります。
+      （匿名アカウントでの）偽装設定（サービス・タスク系のアカウント問題: [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)）が必要になります。
   - サービス・アカウントでのアクセス
     - 通常はサービス・アカウントで実行されます。
     - 参考：ビルトイン システム [アカウント](MS_BuiltInSystemAccounts)
@@ -290,7 +290,7 @@ Microsoft Edge の IEモードを使う場合も、ゾーン設定は同じ「�
 
 こちらを参考にして下さい。
 
-- サービス・タスク系のいろいろ（`MS_ServiceAndTaskTopics.md`）
+- [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)
 
 ### ケルベロス認証
 
@@ -313,7 +313,7 @@ IEからケルベロス認証を行う場合、接続先サイトをイントラ
   > そのために時刻同期が必須の機能となったからだ。
 
 ＃ 止まっていたVMを起動した場合等に良くハマるようです。\
-＃ RDP（`MS_RDP.md`）接続もできるし、pingも通るけどなんで！？と言う感じで・・・。
+＃ [RDP](MS_RDP)接続もできるし、pingも通るけどなんで！？と言う感じで・・・。
 
 ## データベース接続
 
@@ -321,7 +321,7 @@ IEからケルベロス認証を行う場合、接続先サイトをイントラ
 
 #### 接続文字列
 
-（SQL Server の認証: `MS_SQLServerAuthentication.md`）
+（SQL Server の認証: [SQL Server の認証](MS_SQLServerAuthentication)）
 
 #### Windows ファイアウォール
 

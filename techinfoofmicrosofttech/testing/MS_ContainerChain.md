@@ -7,7 +7,7 @@
 
 ### 背景
 
-- コンテナ技術（`MS_ContainerTechnology.md`）も進歩してきて、比較的、容易に、\
+- [コンテナ技術](MS_ContainerTechnology)も進歩してきて、比較的、容易に、\
   「コンテナのチェーン」を構築できるようになってきた。
 - これによって、SIでは、なかなかリーチしなかった、
   - [CI/CD パイプライン](MS_CICDPipeline)
@@ -74,7 +74,7 @@
 
 #### 主な理由
 
-結局、この辺（WSL → WSL2: `MS_WSLToWSL2.md`）なのかなと。
+結局、この辺（WSL → WSL2: [WSL → WSL2](MS_WSLToWSL2)）なのかなと。
 
 - OA環境から開発環境まで、クライアントOSに、[Windows](MS_Windows)が必要なケースは、まだ多そう。
 - ビルド以降を、全て[Linux](MS_Linux)化することも可能と思うケド、まだ、ビルド～単体テスト迄は、Windows でやるケースが多そう。
@@ -142,7 +142,7 @@
 #### ⑤ ④をKomposeなどでK8sに食わす。
 
 - 最後に、④ のシステムをK8sにリフトする。
-- この際、Kompose や Compose on Kubernetes（Docker Desktop for Windows: `MS_DockerDesktopForWindows.md`）を使用する。
+- この際、Kompose や Compose on Kubernetes（Docker Desktop for Windows: [Docker Desktop for Windows](MS_DockerDesktopForWindows)）を使用する。
 
 ※ Compose on Kubernetes は Docker Desktop から削除済み。
 現行は Kompose、または Helm / Kustomize でマニフェストを管理するのが一般的。
@@ -164,12 +164,12 @@ XKE/XKSは、CaaS、PaaSに相当。
 
 #### 役割分担
 
-これは、Docker Desktop for Windows（`MS_DockerDesktopForWindows.md`）でもできるんですが、\
+これは、[Docker Desktop for Windows](MS_DockerDesktopForWindows)でもできるんですが、\
 Nested VirtualizationをサポートするハイスペックなVMが必要になるので、
 
 - 一般開発者は、
   - Windows 開発環境で開発・テスト。
-  - 必要なら、WSL(1)（`MS_WSL.md`）を使用して開発・テスト。
+  - 必要なら、WSL(1)（[Windows Subsystem for Linux](MS_WSL)）を使用して開発・テスト。
 - SI担当者が、
   - Docker Desktop for Windows でビルドとテスト。
   - 結果をコンテナ・レジストリに登録する。
@@ -198,8 +198,8 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 
 #### 本 Wiki
 
-- コンテナ技術（`MS_ContainerTechnology.md`）
-- Docker for Windows（`MS_DockerForWindows.md`）
+- [コンテナ技術](MS_ContainerTechnology)
+- [Docker for Windows](MS_DockerForWindows)
 - Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
 - .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
 

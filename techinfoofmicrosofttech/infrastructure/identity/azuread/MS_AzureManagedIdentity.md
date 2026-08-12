@@ -12,7 +12,7 @@
 
 - 簡単になると言うが、何が簡単になるのか？
   - **コードに資格情報を追加しなくても**、[Azure AD](MS_AzureActiveDirectory) の認証を\
-    サポートするさまざまなサービス（Key Vault（`MS_AzureKeyVault.md`）を含む）に対して\
+    サポートするさまざまなサービス（[Key Vault](MS_AzureKeyVault)を含む）に対して\
     認証を行うことができる。
   - 内部的には、クライアントが **IMDS** に対して `access_token` を要求する。
 

@@ -23,7 +23,7 @@
 
 #### [記名式切符](MS_Token)（送信者制約）
 
-FAPI Part 2（`MS_FAPIPart2.md`）や [OAuth 2.1](MS_OAuth21) などで、\
+FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)）や [OAuth 2.1](MS_OAuth21) などで、\
 よりセキュアな実装ではコチラを要求される。
 
 - **MAC Token**
@@ -31,7 +31,7 @@ FAPI Part 2（`MS_FAPIPart2.md`）や [OAuth 2.1](MS_OAuth21) などで、\
   - Access トークンと共に Message Authentication Code (MAC) キーを発行する。
   - MAC キーは HTTP リクエストの一部分を署名するのに利用される。
 
-- Financial API (FAPI)（`MS_FAPI.md`）によって要求された\
+- [Financial API (FAPI)](MS_FAPI)によって要求された\
   OAuth2.0 Proof of Possession（`MS_OAuthPoP.md`）
   - OAuth2.0 DPoP（`MS_OAuthDPoP.md`）
   - OAuth2.0 mTLS（`MS_OAuthMTLS.md`）（最初）
@@ -64,7 +64,7 @@ FAPI Part 2（`MS_FAPIPart2.md`）や [OAuth 2.1](MS_OAuth21) などで、\
 - その際、
   - 一般的には、[JWT（JWS）](MS_JWS)が使用される。
   - [JWT（JWE）](MS_JWE)を使用すると暗号化されるので、機密性が高い場合は\
-    コチラを使用（FAPI Part 2（`MS_FAPIPart2.md`）の ID トークンなどで使用されている）。
+    コチラを使用（FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)）の ID トークンなどで使用されている）。
 
 #### ハイブリッド型
 

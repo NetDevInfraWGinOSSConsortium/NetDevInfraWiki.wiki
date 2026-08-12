@@ -1,6 +1,6 @@
 # UAC
 
-- 戻る（[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、セキュリティ（`MS_Security.md`））
+- 戻る（[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、[セキュリティ](MS_Security)）
   - UAC
   - [実行コンテキスト](MS_ExecutionContext)
   - [ビルトイン システム アカウント](MS_BuiltInSystemAccounts)
@@ -59,7 +59,7 @@
 
 ### 内部リンク
 
-- 権限 - UAC（サービス・タスク系のいろいろ: `MS_ServiceAndTaskTopics.md`）
+- 権限 - UAC（サービス・タスク系のいろいろ: [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)）
 - [管理特権が必要になる処理](MS_OperationsRequiringAdminPrivileges)
 
 ### 管理者として実行

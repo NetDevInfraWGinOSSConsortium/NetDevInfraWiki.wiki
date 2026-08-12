@@ -57,7 +57,7 @@
 </authorization>
 ```
 
-※ `Web.config`（`MS_DotNetConfig.md`）の `authentication` タグの
+※ `Web.config`（[.NET config](MS_DotNetConfig)）の `authentication` タグの
 `timeout` 属性に記述する（[ASP.NETで考慮すべきタイムアウト値](MS_ASPNETTimeoutValues) 参照）。
 
 > **補足（セキュリティ）**: 上記の例のうち、本番で見直すべき箇所がある。

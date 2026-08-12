@@ -1,6 +1,6 @@
 # Azure上でのテスト
 
-- 戻る（[テスト](MS_Testing)、Azure（`MS_Azure.md`））
+- 戻る（[テスト](MS_Testing)、[Azure](MS_Azure)）
   - Azure上でのテスト
 
 ## 概要

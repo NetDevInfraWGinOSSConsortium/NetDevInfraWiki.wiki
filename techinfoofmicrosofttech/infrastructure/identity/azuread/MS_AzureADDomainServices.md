@@ -8,7 +8,7 @@
 ## 概要
 
 - AzADDS : Azure Active Directory Domain Services
-- オンプレの [Active Directory](MS_ActiveDirectory) 環境を Azure（`MS_Azure.md`）上に作るみたいな。
+- オンプレの [Active Directory](MS_ActiveDirectory) 環境を [Azure](MS_Azure)上に作るみたいな。
 - **IaaS 上に作るのではなく、マネージド・サービス（SaaS）**
 
 > **補足**: 位置付けを整理しておく。名前が似ていて混同しやすい。

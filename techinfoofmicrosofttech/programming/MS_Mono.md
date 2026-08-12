@@ -1,6 +1,6 @@
 # Mono
 
-- 戻る（.NETのクロスプラットフォーム対応（`MS_DotNetCrossPlatform.md`））
+- 戻る（[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
   - Mono
   - [.NET Core](MS_DotNetCore)
   - [.NET Standard](MS_DotNetStandard)
@@ -13,7 +13,7 @@
   - オープンソースのソフトウェア群
   - またそのプロジェクト名である。
 
-- 2018 年 3 月現在、Xamarin（`MS_Xamarin.md`）と .NET Foundation が\
+- 2018 年 3 月現在、[Xamarin](MS_Xamarin)と .NET Foundation が\
   開発、販売、サポート業務を行っている。
 
 > **補足（最新化：現在の立ち位置）**: Mono を巡る状況は大きく変わった。
@@ -28,7 +28,7 @@
 >
 > - **「.NET のランタイム実装の 1 つとしての Mono」** — 現役。\
 >   **Blazor WebAssembly**（[Blazor](MS_Blazor)）や\
->   モバイル（.NET MAUI（`MS_DotNetMAUI.md`））で使われている
+>   モバイル（[.NET MAUI](MS_DotNetMAUI)）で使われている
 > - **「独立プロジェクトとしての Mono」** — WineHQ が引き継ぎ、\
 >   .NET Framework 互換の実装として維持
 >
@@ -43,7 +43,7 @@
 
 - Linux 上で .NET の GUI アプリを動作させる際のランタイムにもなっている模様。
 
-- 故に（、そう言う経緯で）、Xamarin（`MS_Xamarin.md`）の基盤にもなっている。
+- 故に（、そう言う経緯で）、[Xamarin](MS_Xamarin)の基盤にもなっている。
 
 - 参考
   - .NETアプリをLinux対応にするMono\

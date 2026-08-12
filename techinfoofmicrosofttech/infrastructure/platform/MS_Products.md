@@ -9,14 +9,14 @@
 
 ## ミドルウェア
 
-- SQL Server（`MS_SQLServer.md`）
+- [SQL Server](MS_SQLServer)
 
 ## Office
 
 - Exchange（`MS_Exchange.md`）
 - SharePoint（`MS_SharePoint.md`）
-- Office 365（`MS_Office365.md`）
-- Office サーバー サイド オートメーション（`MS_OfficeServerSideAutomation.md`）
+- [Office 365](MS_Office365)
+- [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)
 
 ※ 「Office 365」は 2020年4月に法人向けプランが **Microsoft 365** に名称変更されている。
 

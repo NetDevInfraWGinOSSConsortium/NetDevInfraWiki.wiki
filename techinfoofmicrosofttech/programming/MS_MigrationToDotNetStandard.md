@@ -2,8 +2,8 @@
 
 - 戻る（[.NET Standard](MS_DotNetStandard)、[移行・マイグレーション](MS_Migration)、[各種、技術毎の移行性](MS_MigratabilityByTechnology)）
   - .NET Standardへの移行
-  - .NET Coreへの移行（`MS_MigrationToDotNetCore.md`）
-  - ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
+  - [.NET Coreへの移行](MS_MigrationToDotNetCore)
+  - [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
 
 ## 概要
 
@@ -284,9 +284,9 @@
 
 ### 内部リンク
 
-- .NET Coreへの移行（`MS_MigrationToDotNetCore.md`）
-- ASP.NET Coreへの移行（`MS_MigrationToASPNETCore.md`）
-- マネージドコードとアンマネージドコードのブリッジ（`MS_ManagedUnmanagedBridge.md`）
+- [.NET Coreへの移行](MS_MigrationToDotNetCore)
+- [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
+- [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
 
 ### microsoft.com
 

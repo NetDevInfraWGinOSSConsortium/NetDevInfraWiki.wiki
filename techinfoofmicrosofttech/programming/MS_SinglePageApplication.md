@@ -104,7 +104,7 @@ Facebook のようなサービスを
   - これがあったので、Update Panel（部分描画とJavaScript（`MS_PartialRenderingAndJavaScript.md`））も\
     流行らなかった感がある。
 
-- イベントのチェーンなどは VB（Windows Forms（`MS_WindowsForms.md`））でも\
+- イベントのチェーンなどは VB（[Windows Forms](MS_WindowsForms)）でも\
   難しくなるので SPA では破綻する。
 
 > **補足（現在の答え）**: 「大量項目の一括バリデーションが書きにくい」\

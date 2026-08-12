@@ -29,7 +29,7 @@ https://tools.ietf.org/html/rfc7516
 >
 > よく使われるのは **Nested JWT**（署名してから暗号化）で、\
 > [OpenID Connect](MS_OpenIDOAuth) の `id_token_encrypted_response_alg` や、\
-> FAPI（`MS_FAPI.md`）などのプロファイルで登場する。
+> FAPI（[Financial API (FAPI)](MS_FAPI)）などのプロファイルで登場する。
 >
 > なお、**署名の代わりに暗号化を使ってはならない**。\
 > AEAD は「鍵を持つ誰か」が作ったことしか示さず、\
@@ -365,7 +365,7 @@ JWE JSON Serialization の場合に必要な、受信者毎に個別の非保護
 
 #### JWAを確認
 
-JWA（`MS_JWA.md`）を参照。
+[JWA](MS_JWA)を参照。
 
 ## 手順
 
@@ -472,7 +472,7 @@ JWA（`MS_JWA.md`）を参照。
 
 - jose-jwt（ライブラリ）（`MS_JoseJwt.md`）
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
-  - JWA - JWE用（`MS_JWA.md`）
+  - JWA - JWE用（[JWA](MS_JWA)）
   - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
 
 ---

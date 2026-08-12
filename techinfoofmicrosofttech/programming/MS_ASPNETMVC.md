@@ -73,7 +73,7 @@ Java などの MVC アーキテクチャに慣れた開発者にとってはな�
 
 ### MVCの特徴
 
-ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）を参照。
+[ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)を参照。
 
 ## 適合案件
 
@@ -108,7 +108,7 @@ ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）を参照。
 
 ### 大規模開発案件への適応
 
-ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）を参照。
+[ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)を参照。
 
 ## 参考
 
@@ -123,7 +123,7 @@ ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）を参照。
 - ASP.NET MVCの用語（`MS_ASPNETMVCTerms.md`）
 - ASP.NET MVCの利用方法（`MS_ASPNETMVCUsage.md`）
 - ASP.NET MVCの国際化対応（`MS_ASPNETMVCI18N.md`）
-- ASP.NET Web Forms vs ASP.NET MVC（`MS_ASPNETWebFormsVsMVC.md`）
+- [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
 - [ASP.NET Core MVC](MS_ASPNETCoreMVC)
 
 ### 連載：ASP.NET MVC入門

@@ -1,6 +1,6 @@
 # アカウント
 
-- 戻る（[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、セキュリティ（`MS_Security.md`））
+- 戻る（[Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)、[セキュリティ](MS_Security)）
   - [ACL・ACE](MS_ACLandACE)
   - アカウント
   - [ローカル・ポリシー](MS_LocalPolicy)
@@ -32,7 +32,7 @@
 
 ### サービス・タスクのアカウント
 
-（サービス・タスク系のいろいろ: `MS_ServiceAndTaskTopics.md`）
+（サービス・タスク系のいろいろ: [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)）
 
 #### ビルトイン システム アカウント
 

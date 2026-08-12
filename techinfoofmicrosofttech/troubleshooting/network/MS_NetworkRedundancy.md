@@ -1,6 +1,6 @@
 # ネットワークの冗長化
 
-- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](MS_WindowsNetworkTroubleshooting)、[ネットワークの基礎編](MS_NetworkBasics)、冗長化アーキテクチャ（`MS_RedundancyArchitecture.md`））
+- 戻る（[Windowsネットワークの基礎知識、設定・トラブルシュート](MS_WindowsNetworkTroubleshooting)、[ネットワークの基礎編](MS_NetworkBasics)、[冗長化アーキテクチャ](MS_RedundancyArchitecture)）
   - [NICの設定について](MS_NICSettings)
   - ネットワークの冗長化
   - [NICチーミング](MS_NICTeaming)

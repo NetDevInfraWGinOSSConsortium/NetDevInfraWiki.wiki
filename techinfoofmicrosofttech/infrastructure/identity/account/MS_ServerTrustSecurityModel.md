@@ -53,7 +53,7 @@ Microsoft の「patterns & practices」のガイドラインの中では
 
 - [Web アプリケーションのセキュリティデザイン基礎 - ＠IT](https://atmarkit.itmedia.co.jp/fdotnet/entwebapp/entwebapp07/entwebapp07_03.html)
 - [ASP.NET アプリケーションに偽装を実装する方法](https://learn.microsoft.com/ja-jp/troubleshoot/developer/webapps/aspnet/development/implement-impersonation)
-- その他、詳しくは サービス・タスク系のアカウント問題（`MS_ServiceAndTaskAccountIssues.md`）の ASP.NET（偽装）を参照。
+- その他、詳しくは [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)の ASP.NET（偽装）を参照。
 
 ---
 

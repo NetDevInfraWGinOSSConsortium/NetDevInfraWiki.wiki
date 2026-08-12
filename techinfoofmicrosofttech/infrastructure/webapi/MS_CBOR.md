@@ -1,6 +1,6 @@
 # CBOR
 
-- 戻る（[WebAPI](MS_WebAPI)、その他、開発の色々（`MS_MiscDevelopmentTopics.md`））
+- 戻る（[WebAPI](MS_WebAPI)、[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - [XML](MS_XML)
   - [JSON](MS_JSON)
   - [MessagePack](MS_MessagePack)
@@ -20,7 +20,7 @@
 ### 特徴
 
 - IoT, etc. 向け
-- COSE（`MS_COSE.md`）メッセージのベース
+- [COSE](MS_COSE)メッセージのベース
 - [FIDO2](MS_FIDO2)の CTAP でも使用される。
 
 ### 経緯

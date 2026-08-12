@@ -95,7 +95,7 @@
 
 ### 規格
 
-- COM とは（`MS_COM.md`）
+- COM とは（[COM](MS_COM)）
 - [WMI](MS_WMI) とは
 - [WSH](MS_WSH) とは
 

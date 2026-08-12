@@ -1172,7 +1172,7 @@ SAML の構成要素
   - メッセージを既存の通信プロトコルに埋め込む方法を規定
   - IdP-SP 間の通信有無で分類すると…
     - **無**：HTTP Redirect、HTTP POST\
-      OAuth 2.0 Form Post Response Mode（`MS_OAuth20FormPostResponseMode.md`）みたいな\
+      [OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)みたいな\
       （SAML では、Request と Response の両方に適用されるのがポイント）
     - **有**：HTTP Artifact\
       アサーションがクライアントに渡ることがない、\

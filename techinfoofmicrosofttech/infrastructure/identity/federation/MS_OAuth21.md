@@ -126,7 +126,7 @@
 
 ### Device Authorization
 
-OAuth 2.0 Device Authorization Grant（`MS_DeviceAuthorizationGrant.md`）
+[OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)
 
 1. **認可リクエスト** — デバイスが AS に要求し、\
    `device_code` / `user_code` / `verification_uri` を受け取る。
@@ -167,7 +167,7 @@ OAuth 2.0 Device Authorization Grant（`MS_DeviceAuthorizationGrant.md`）
 - [OAuth 2.0 のトークン](MS_OAuth20Tokens)
 - OAuth2.0 DPoP（`MS_OAuthDPoP.md`）
 - OAuth2.0 mTLS（`MS_OAuthMTLS.md`）
-- OAuth 2.0 Device Authorization Grant（`MS_DeviceAuthorizationGrant.md`）
+- [OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)
 
 ---
 

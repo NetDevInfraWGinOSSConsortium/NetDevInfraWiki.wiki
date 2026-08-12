@@ -14,7 +14,6 @@
 | --- | --- |
 | アプリケーション・アーキテクチャ | `MS_ApplicationArchitecture.md` |
 | プラットフォーム・アーキテクチャ | `MS_PlatformArchitecture.md` |
-| クラウド設計パターン | `MS_CloudDesignPatterns.md` |
 | Azure Well-Architected Framework | `MS_AzureWellArchitectedFramework.md` |
 | クラウド アプリケーション アーキテクチャ ガイド | `MS_CloudApplicationArchitectureGuide.md` |
 | 参照アーキテクチャ | `MS_ReferenceArchitecture.md` |
@@ -23,21 +22,14 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| サービス・タスク系のいろいろ | `MS_ServiceAndTaskTopics.md` |
-| サービス・タスク系のアカウント問題 | `MS_ServiceAndTaskAccountIssues.md` |
-| Office サーバー サイド オートメーション | `MS_OfficeServerSideAutomation.md` |
 | 因果関係の分析例 | `MS_CausalAnalysisExamples.md` |
 | WCFのタイムアウト | `MS_WCFTimeout.md` |
 | SQL Server でのロック・タイムアウト | `MS_SQLServerLockTimeout.md` |
 | DBMSのロック・分離戦略と同時実行制御 | `MS_DBMSLockingAndConcurrency.md` |
 | Wiresharkの操作方法 | `MS_WiresharkUsage.md` |
 | SQLプロファイラ（SQLトレース） | `MS_SQLProfiler.md` |
-| SQL Server 問題の分析方法 | `MS_SQLServerProblemAnalysis.md` |
 | SQL Server のログ | `MS_SQLServerLog.md` |
-| IISのパフォーマンス カウンタ | `MS_IISPerformanceCounters.md` |
-| IIS Express | `MS_IISExpress.md` |
 | Azureの監視と管理 | `MS_AzureMonitoring.md` |
-| SQL Server の認証 | `MS_SQLServerAuthentication.md` |
 | IE、WWWブラウザのいろいろ | `MS_WebBrowsers.md` |
 
 #### ダンプ・デバッグ ツール
@@ -57,9 +49,7 @@
 | JSONを送信するRESTサービスを作成する方法 | `MS_JSONRestService.md` |
 | JSONを受信するJSON-RPCサービスを作成する方法 | `MS_JSONRPCService.md` |
 | JSONのparseを色々試してみた。 | `MS_JSONParseExperiments.md` |
-| OWIN | `MS_OWIN.md` |
 | CWT | `MS_CWT.md` |
-| COSE | `MS_COSE.md` |
 | PeterO.Cbor | `MS_PeterOCbor.md` |
 | Dahomey.Cbor | `MS_DahomeyCbor.md` |
 | クラウド環境にFTPサーバを構築する場合 | `MS_FTPServerOnCloud.md` |
@@ -68,7 +58,6 @@
 | Intelligent Tracking Prevention (ITP) | `MS_IntelligentTrackingPrevention.md` |
 | Content Security Policy (CSP) | `MS_ContentSecurityPolicy.md` |
 | RabbitMQ | `MS_RabbitMQ.md` |
-| Azure IoT Hub | `MS_AzureIoTHub.md` |
 | Azure Event Hubs | `MS_AzureEventHubs.md` |
 | Azureのメッセージング・サービス | `MS_AzureMessagingServices.md` |
 
@@ -76,12 +65,23 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| Rancher Desktop for Windows | `MS_RancherDesktop.md` |
+| Podman Desktop for Windows | `MS_PodmanDesktop.md` |
+| リモート デスクトップ ライセンス | `MS_RDLicensing.md` |
+| リモート デスクトップ ゲートウェイ | `MS_RDGateway.md` |
+| リモート デスクトップ Webアクセス | `MS_RDWebAccess.md` |
+| リモート デスクトップ接続ブローカー | `MS_RDConnectionBroker.md` |
+| IISの動作モデル | `MS_IISOperationModel.md` |
+| IIS config | `MS_IISConfig.md` |
+| ホストヘッダー | `MS_HostHeader.md` |
+| ISAPI、HttpPlatformHandler | `MS_ISAPIandHttpPlatformHandler.md` |
+| Web/APの分離 | `MS_WebAPSeparation.md` |
+| OpenSSH | `MS_OpenSSH.md` |
+| Tera Term | `MS_TeraTerm.md` |
+| RLogin | `MS_RLogin.md` |
+| KiTTY(PuTTY) | `MS_KiTTYPuTTY.md` |
 | RAID | `MS_RAID.md` |
-| NLB | `MS_NLB.md` |
-| MSCS/WSFC | `MS_MSCSWSFC.md` |
-| RDP | `MS_RDP.md` |
 | VHD | `MS_VHD.md` |
-| SSH | `MS_SSH.md` |
 | DFS | `MS_DFS.md` |
 | robocopy | `MS_Robocopy.md` |
 
@@ -91,7 +91,6 @@
 | --- | --- |
 | Windows Server のバックアップ | `MS_WindowsServerBackup.md` |
 | Hyper-V バックアップ | `MS_HyperVBackup.md` |
-| SQL Server のバックアップ | `MS_SQLServerBackup.md` |
 | SharePoint のバックアップ | `MS_SharePointBackup.md` |
 | CRMの展開の管理とトラブルシューティング | `MS_CRMDeploymentManagement.md` |
 | Azureの障害復旧 | `MS_AzureDisasterRecovery.md` |
@@ -101,13 +100,64 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| Azure Event Grid | `MS_AzureEventGrid.md` |
+| Azure Service Bus | `MS_AzureServiceBus.md` |
+| Azureのサブネッティング | `MS_AzureSubnetting.md` |
+| クラウド アプリケーション アーキテクチャ ガイド | `MS_CloudAppArchitectureGuide.md` |
+| Azureの管理ポータルとARM API | `MS_AzurePortalAndARMAPI.md` |
+| Azureのクォータ | `MS_AzureQuota.md` |
+| Azure Subscriptionの管理@エンプラ | `MS_AzureSubscriptionMgmt.md` |
+| Azure Subscriptionの管理手順@エンプラ | `MS_AzureSubscriptionMgmtSteps.md` |
+| FgCF (Financial-grade Cloud Fundamentals) | `MS_FgCF.md` |
+| Azure Well-Architected Framework - Security | `MS_AzureWAFSecurity.md` |
+| Azure ExpressRoute | `MS_AzureExpressRoute.md` |
+| Azure Peering Service | `MS_AzurePeeringService.md` |
+| Azureの仮想ネットワーク ピアリング | `MS_AzureVNetPeering.md` |
+| Azure Private Link | `MS_AzurePrivateLink.md` |
+| Azure Private Endpoint | `MS_AzurePrivateEndpoint.md` |
+| OA-LANとAzureのVNETの分離 | `MS_OALANAndAzureVNet.md` |
+| Azure Bastion | `MS_AzureBastion.md` |
+| Azure Virtual Desktop（AVD） | `MS_AzureVirtualDesktop.md` |
+| AzureのDNS | `MS_AzureDNS.md` |
+| Network Security Group (NSG) | `MS_AzureNSG.md` |
+| AzureのGW / LB的なモノ。 | `MS_AzureGatewayAndLB.md` |
+| Azureのプロキシ的なモノ。 | `MS_AzureProxy.md` |
+| Azureのアウトバウンド設計 | `MS_AzureOutboundDesign.md` |
+| Azure DevOps | `MS_AzureDevOps.md` |
+| Microsoft Bot Framework | `MS_BotFramework.md` |
+| Azureの評価環境を入手する | `MS_AzureTrialEnvironment.md` |
+| AzureのPoC環境を契約する | `MS_AzurePoCContract.md` |
+| AzureのPoC環境を構築する | `MS_AzurePoCSetup.md` |
+| Azure上に素早く環境を構築する | `MS_AzureQuickSetup.md` |
+| Azureの高可用性設計 | `MS_AzureHighAvailability.md` |
+| Azureによる基盤開発法 | `MS_AzureInfraDevelopment.md` |
+| Azureの課金 | `MS_AzureBilling.md` |
+| Azureの仮想マシン | `MS_AzureVirtualMachine.md` |
+| Azureの冗長化 | `MS_AzureRedundancy.md` |
+| AzureのPaaS | `MS_AzurePaaS.md` |
+| Azure App Service | `MS_AzureAppService.md` |
+| Azure Web Apps | `MS_AzureWebApps.md` |
+| Azure API Apps | `MS_AzureAPIApps.md` |
+| Azure Red Hat OpenShift | `MS_AzureRedHatOpenShift.md` |
+| Azure Kubernetes Service (AKS) | `MS_AKS.md` |
+| Azure WebJobs | `MS_AzureWebJobs.md` |
+| Azure Functions | `MS_AzureFunctions.md` |
+| Azure SQL Database | `MS_AzureSQLDatabase.md` |
+| Microsoft Azure IoT | `MS_AzureIoT.md` |
+| Azure IoT Edge | `MS_AzureIoTEdge.md` |
+| Azureのデータ・ストア | `MS_AzureDataStore.md` |
+| Azureのストリーム処理テクノロジ | `MS_AzureStreamProcessing.md` |
+| Azureのビッグデータ処理テクノロジ | `MS_AzureBigDataProcessing.md` |
+| AzureのBI系サービス | `MS_AzureBIServices.md` |
+| AzureのCDN | `MS_AzureCDN.md` |
+| Azure Media Services | `MS_AzureMediaServices.md` |
+| Bing Search API | `MS_BingSearchAPI.md` |
+| Azure Stack | `MS_AzureStack.md` |
 | Azure AD Privileged Identity Management (PIM) | `MS_AzureADPIM.md` |
 | Azure Policy | `MS_AzurePolicy.md` |
 | Network Security Group (NSG) | `MS_NetworkSecurityGroup.md` |
-| Key Vault | `MS_AzureKeyVault.md` |
 | Azureのストレージ | `MS_AzureStorage.md` |
 | Azure API Management | `MS_AzureAPIManagement.md` |
-| Azure | `MS_Azure.md` |
 | メガクラウドサービス | `MS_MegaCloudServices.md` |
 | Azure Container Instances (ACI) | `MS_AzureContainerInstances.md` |
 | クラウド利用時の注意事項 | `MS_CloudUsageConsiderations.md` |
@@ -116,7 +166,40 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| SQL Server | `MS_SQLServer.md` |
+| 実行プランのグラフィカル表示 | `MS_SQLExecutionPlan.md` |
+| CRM セキュリティモデルの作成 | `MS_DynamicsSecurityModel.md` |
+| CRM 追加のセキュリティ オプション | `MS_DynamicsSecurityOptions.md` |
+| データアクセスのいろいろ | `MS_DataAccessTopics.md` |
+| SQL Server のファイルの配置 | `MS_SQLServerFileLayout.md` |
+| SQL Server のファイル・グループ | `MS_SQLServerFileGroup.md` |
+| SQL Server の基本的な設定 | `MS_SQLServerBasicSettings.md` |
+| SQL Server の照合順序 | `MS_SQLServerCollation.md` |
+| SQL Server の障害復旧 | `MS_SQLServerDisasterRecovery.md` |
+| SQL Server での設定取得方法 | `MS_SQLServerSettingsRetrieval.md` |
+| SQL Server のインデックス | `MS_SQLServerIndex.md` |
+| SQL Server のオプティマイザ | `MS_SQLServerOptimizer.md` |
+| SQL Server のトリガ | `MS_SQLServerTrigger.md` |
+| SQL Server のコネクションとセッション | `MS_SQLServerConnectionSession.md` |
+| SQL Server のクラスタリング | `MS_SQLServerClustering.md` |
+| SQL Server のレプリケーション | `MS_SQLServerReplication.md` |
+| SQL Server リンクサーバ機能 | `MS_SQLServerLinkedServer.md` |
+| Elastic Scale, Elastic Database Pool | `MS_ElasticScaleAndPool.md` |
+| SQL Server の管理 | `MS_SQLServerManagement.md` |
+| SQL Server データ圧縮 | `MS_SQLServerCompression.md` |
+| SSMS | `MS_SSMS.md` |
+| SSIS | `MS_SSIS.md` |
+| SSRS | `MS_SSRS.md` |
+| SSAS | `MS_SSAS.md` |
+| DBMSのロック・分離戦略と同時実行制御 | `MS_DBMSLockingAndIsolation.md` |
+| SQL Server のロックのエスカレーション | `MS_SQLServerLockEscalation.md` |
+| SQL Server でのデッドロック | `MS_SQLServerDeadlock.md` |
+| SQL Server 大量データ処理時の性能問題 | `MS_SQLServerBulkDataPerformance.md` |
+| SQL Server アドホック クエリ問題の監視 | `MS_SQLServerAdHocQueryMonitoring.md` |
+| SQL Server 結合方式の問題を監視する | `MS_SQLServerJoinMethodMonitoring.md` |
+| SQL Server のバージョン | `MS_SQLServerVersions.md` |
+| SQL Server のエディション | `MS_SQLServerEditions.md` |
+| SQL Server のアップグレードと移行 | `MS_SQLServerUpgradeMigration.md` |
+| 自習書シリーズとステップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
 | SQL Server のインデックス | `MS_SQLServerIndexes.md` |
 | SQL Server のファイル・グループ | `MS_SQLServerFileGroups.md` |
 | SQL Server パーティション分割 | `MS_SQLServerPartitioning.md` |
@@ -127,8 +210,48 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| .NET 5 | `MS_DotNet5.md` |
-| .NET 10 | `MS_DotNet10.md` |
+| ASP.NET＋クライアント証明書 | `MS_ASPNETClientCert.md` |
+| .NET4におけるサンドボックス化API | `MS_DotNet4Sandbox.md` |
+| Windows 10 IoT Core | `MS_Windows10IoTCore.md` |
+| .NET Micro Framework | `MS_DotNetMicroFramework.md` |
+| TinyCLR OS | `MS_TinyCLROS.md` |
+| Windows App Development CLI（winapp CLI） | `MS_WinAppCLI.md` |
+| GitHub Copilot Coding Agent | `MS_GitHubCopilotCodingAgent.md` |
+| ネイティブ vs ハイブリッド | `MS_NativeVsHybrid.md` |
+| XAMLの書き方（１） | `MS_XAMLWriting1.md` |
+| XAMLの書き方（２） | `MS_XAMLWriting2.md` |
+| Visual Studio CodeによるSPA開発 | `MS_VSCodeSPADevelopment.md` |
+| CSharp for Visual Studio Code | `MS_CSharpForVSCode.md` |
+| Python for Visual Studio Code | `MS_PythonForVSCode.md` |
+| DLL作成手順 | `MS_DLLCreationSteps.md` |
+| .NET 10への移行 | `MS_MigrationToDotNet10.md` |
+| VSデザイナの問題 | `MS_VSDesignerProblem.md` |
+| VB6→VB.NET移行 FAQ | `MS_VB6ToVBNETFAQ.md` |
+| async/await | `MS_AsyncAwait.md` |
+| Control.Invoke、.BeginInvoke | `MS_ControlInvoke.md` |
+| Reactive Extensions（Rx） | `MS_ReactiveExtensions.md` |
+| WPFのアーキテクチャ | `MS_WPFArchitecture.md` |
+| WPFのコントロール | `MS_WPFControls.md` |
+| Windows Formsの国際化対応 | `MS_WindowsFormsGlobalization.md` |
+| React Native for Windows | `MS_ReactNativeForWindows.md` |
+| .NETとスマホ | `MS_DotNetAndSmartphone.md` |
+| アンマネージドコードのクロスプラットフォーム化 | `MS_UnmanagedCodeCrossPlatform.md` |
+| *.configの暗号化 | `MS_ConfigEncryption.md` |
+| FaaS config | `MS_FaaSConfig.md` |
+| OWIN化手順 | `MS_OWINMigrationSteps.md` |
+| ASP.NET Core における DI | `MS_ASPNETCoreDI.md` |
+| IME制御 | `MS_IMEControl.md` |
+| アップロード・ダウンロード | `MS_UploadAndDownload.md` |
+| アップロードのいろいろ | `MS_UploadTopics.md` |
+| ダウンロードのいろいろ | `MS_DownloadTopics.md` |
+| JavaScript | `MS_JavaScript.md` |
+| TypeScript | `MS_TypeScript.md` |
+| Grid | `MS_Grid.md` |
+| 正規表現 | `MS_RegularExpression.md` |
+| プロセス間通信 | `MS_InterProcessCommunication.md` |
+| 逆コンパイル・難読化 | `MS_DecompileAndObfuscation.md` |
+| C10k problem (C10K問題) | `MS_C10kProblem.md` |
+| CDN（Content Delivery Network） | `MS_CDN.md` |
 | .NET 6への移行 | `MS_MigrationToDotNet6.md` |
 | .NET 8への移行 | `MS_MigrationToDotNet8.md` |
 | .NET Coreの開発 | `MS_DotNetCoreDevelopment.md` |
@@ -148,15 +271,12 @@
 | Mono Develop | `MS_MonoDevelop.md` |
 | Xamarin Studio | `MS_XamarinStudio.md` |
 | Express関連 | `MS_VisualStudioExpress.md` |
-| Visual Studio Code | `MS_VisualStudioCode.md` |
 | Visual Studio for Mac | `MS_VisualStudioForMac.md` |
 | Visual Studio Kubernetes Tools | `MS_VSKubernetesTools.md` |
 | Visual Studio＋Apache Cordova | `MS_VSApacheCordova.md` |
 | Visual Studio＋Monaca | `MS_VSMonaca.md` |
-| Windows Form vs WPF | `MS_WindowsFormsVsWPF.md` |
 | ADO.NET vs ORM (Entity Framework, Dapper) | `MS_ADONETVsORM.md` |
 | SVN vs Git vs TFS | `MS_SVNVsGitVsTFS.md` |
-| ASP.NET Web Forms vs ASP.NET MVC | `MS_ASPNETWebFormsVsMVC.md` |
 | ASP.NET Web Formsのイベント発生順 | `MS_ASPNETWebFormsEventOrder.md` |
 | ASP.NET Web Formsの国際化対応 | `MS_ASPNETWebFormsI18N.md` |
 | ASP.NET MVCの用語 | `MS_ASPNETMVCTerms.md` |
@@ -184,16 +304,12 @@
 | ネイティブ vs SPA（Single-page Application） | `MS_NativeVsSPA.md` |
 | ネイティブ vs クロスプラットフォーム | `MS_NativeVsCrossPlatform.md` |
 | WebAssembly | `MS_WebAssembly.md` |
-| XAML | `MS_XAML.md` |
-| .NET MAUI | `MS_DotNetMAUI.md` |
 | DI | `MS_DI.md` |
 | Dapper | `MS_Dapper.md` |
 | .NET Framework | `MS_DotNetFramework.md` |
 | Entity Framework Core | `MS_EntityFrameworkCore.md` |
 | .NETバージョンアップ | `MS_DotNetVersionUpgrade.md` |
 | モバイル系開発 | `MS_MobileDevelopment.md` |
-| クラウド系開発 | `MS_CloudDevelopment.md` |
-| その他、開発の色々 | `MS_MiscDevelopmentTopics.md` |
 | パッケージ名と名前空間の違い | `MS_PackageNameVsNamespace.md` |
 | VSソリューション プロジェクトの構成検討 | `MS_VSSolutionStructure.md` |
 
@@ -201,22 +317,17 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| VB6.0からVB（.NET）へのコンバージョン | `MS_VB6ToVBNETConversion.md` |
-| IISバージョンアップ(ASP移行) | `MS_IISUpgradeASPMigration.md` |
 
 #### .NET 基礎・高度トピック
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | .NETのログ | `MS_DotNetLogging.md` |
-| .NET config | `MS_DotNetConfig.md` |
 | 数値の計算方法 | `MS_NumericCalculation.md` |
-| セキュリティ | `MS_Security.md` |
 | .NETアセンブリ | `MS_DotNetAssembly.md` |
 | デプロイ | `MS_Deploy.md` |
 | データアクセスのいろいろ | `MS_DataAccessVariations.md` |
 | リソースファイル | `MS_ResourceFiles.md` |
-| 非同期処理 | `MS_AsynchronousProcessing.md` |
 | .NET の Serialize | `MS_DotNetSerialize.md` |
 | .NET の Reflection | `MS_DotNetReflection.md` |
 | 動的言語ランタイム (DLR) | `MS_DLR.md` |
@@ -227,7 +338,6 @@
 | 各種パスを取得する方法 | `MS_GettingVariousPaths.md` |
 | アプリケーションの様々なパスを取得する方法 | `MS_GettingApplicationPaths.md` |
 | Webサイトのパスを取得する方法 | `MS_GettingWebSitePaths.md` |
-| マネージドコードとアンマネージドコードのブリッジ | `MS_ManagedUnmanagedBridge.md` |
 | 自作CUI（CLI）の話 | `MS_BuildingYourOwnCLI.md` |
 | 拡張メソッド | `MS_ExtensionMethods.md` |
 | クロスDB対応 | `MS_CrossDBSupport.md` |
@@ -237,29 +347,20 @@
 | デザイン・パターン | `MS_DesignPatterns.md` |
 | 帳票出力 | `MS_ReportOutput.md` |
 | ASP.NET の Modernization | `MS_ASPNETModernization.md` |
-| .NETのクロスプラットフォーム対応 | `MS_DotNetCrossPlatform.md` |
 
 #### UI サブシステム
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | ASP.NET ViewState | `MS_ASPNETViewState.md` |
-| デスクトップ・アプリ | `MS_DesktopApplications.md` |
-| Windows Forms | `MS_WindowsForms.md` |
-| WPF/Silverlight | `MS_WPFSilverlight.md` |
 | Win32 | `MS_Win32.md` |
-| COM | `MS_COM.md` |
 | RPA (Robotic Process Automation) | `MS_RPA.md` |
-| WPF | `MS_WPF.md` |
-| UWP | `MS_UWP.md` |
-| Xamarin | `MS_Xamarin.md` |
 | .NETコントロールのカスタマイズ方法 | `MS_DotNetControlCustomization.md` |
 
 #### DX系
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| IoT | `MS_IoT.md` |
 | .NET for Apache Spark | `MS_DotNetForApacheSpark.md` |
 | Azure Databricks | `MS_AzureDatabricks.md` |
 | ML.NET | `MS_MLNET.md` |
@@ -270,7 +371,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| コンテナ技術 | `MS_ContainerTechnology.md` |
 | Jenkins | `MS_Jenkins.md` |
 | GitLab | `MS_GitLab.md` |
 | SVN vs Git vs TFS | `MS_SVNvsGitvsTFS.md` |
@@ -283,13 +383,9 @@
 | クラウド・インフラ自動化 | `MS_CloudInfraAutomation.md` |
 | AKSをセキュアに利用するためのテクニカルリファレンス | `MS_AKSSecureReference.md` |
 | .NETアプリをコンテナにデプロイ | `MS_DeployDotNetAppToContainer.md` |
-| Docker for Windows | `MS_DockerForWindows.md` |
-| Docker Desktop for Windows | `MS_DockerDesktopForWindows.md` |
 | Docker for Windowsのネットワーク設定 | `MS_DockerForWindowsNetwork.md` |
 | Visual Studio Tools for Docker | `MS_VSToolsForDocker.md` |
 | .NET CoreのDockerfile | `MS_DotNetCoreDockerfile.md` |
-| Windows Subsystem for Linux | `MS_WSL.md` |
-| WSL → WSL2 | `MS_WSLToWSL2.md` |
 | WSL上での.NET Core開発 | `MS_DotNetCoreOnWSL.md` |
 
 #### JMeter 関連
@@ -305,18 +401,13 @@
 | Jmeterの結果のレポーティング | `MS_JMeterReporting.md` |
 | ネットワーク脆弱性対策 | `MS_NetworkVulnerabilityCountermeasures.md` |
 | Webアプリケーション脆弱性対策 | `MS_WebAppVulnerabilityCountermeasures.md` |
-| CSRF(XSRF)対策の実装方針 | `MS_CSRFCountermeasures.md` |
-| ASP.NET Session | `MS_ASPNETSession.md` |
-| WCF | `MS_WCF.md` |
 | Windowを前面に出す | `MS_BringWindowToFront.md` |
 | Windows, IE移行 | `MS_WindowsAndIEMigration.md` |
-| 64bit対応 | `MS_Support64bit.md` |
 
 ### ドキュメンテーション
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 技術文書中での Shall / Should / May | `MS_ShallShouldMay.md` |
 
 ### 移行・マイグレーション
 
@@ -334,9 +425,6 @@
 | SQL Server のアップグレードと移行 | `MS_SQLServerUpgradeAndMigration.md` |
 | ASP.NET MVC の Modernization | `MS_ASPNETMVCModernization.md` |
 | ASP.NET Web Forms の Modernization | `MS_ASPNETWebFormsModernization.md` |
-| .NET Coreへの移行 | `MS_MigrationToDotNetCore.md` |
-| ASP.NET Coreへの移行 | `MS_MigrationToASPNETCore.md` |
-| .NET 5への移行 | `MS_MigrationToDotNet5.md` |
 | .NET Coreバージョンアップ | `MS_DotNetCoreUpgrade.md` |
 | P2V | `MS_P2V.md` |
 | ターミナルサービス系への移行 | `MS_MigrationToTerminalServices.md` |
@@ -352,9 +440,13 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| Microsoft Teams | `MS_MicrosoftTeams.md` |
+| Microsoft Forms | `MS_MicrosoftForms.md` |
+| Microsoft Exchange Online | `MS_ExchangeOnline.md` |
+| Microsoft SharePoint Online | `MS_SharePointOnline.md` |
+| Microsoft Power Automate | `MS_PowerAutomate.md` |
 | Exchange | `MS_Exchange.md` |
 | SharePoint | `MS_SharePoint.md` |
-| Office 365 | `MS_Office365.md` |
 
 ### 図以外の添付ファイルを持つ未移行ページ
 
@@ -374,7 +466,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| リモートデスクトップサービス（旧ターミナルサービス） | `MS_RemoteDesktopServices.md` |
 | Windows 10のパッケージ・マネージャ | `MS_WindowsPackageManager.md` |
 | WSUS | `MS_WSUS.md` |
 | System Center | `MS_SystemCenter.md` |
@@ -382,18 +473,12 @@
 | セーフモードで起動 | `MS_SafeMode.md` |
 | Windowsの外字 | `MS_WindowsGaiji.md` |
 | Windows 自動パラメタとチューニング | `MS_WindowsAutoTuning.md` |
-| IIS | `MS_IIS.md` |
 | MS-DTC | `MS_MSDTC.md` |
 | マイクロソフト管理コンソール（MMC） | `MS_MMC.md` |
 | Microsoft Web Platform Installer | `MS_WebPlatformInstaller.md` |
-| 冗長化アーキテクチャ | `MS_RedundancyArchitecture.md` |
 | リモート・デスクトップ接続を許可する。 | `MS_AllowRemoteDesktop.md` |
 | リモート操作におけるキーストローク | `MS_RemoteKeystrokes.md` |
 | タスクスケジューラで「shutdown」する。 | `MS_TaskSchedulerShutdown.md` |
-| WSL、WSL2 | `MS_WSLAndWSL2.md` |
-| WSLg | `MS_WSLg.md` |
-| Linuxサブシステム | `MS_LinuxSubsystem.md` |
-| Windowsサービス | `MS_WindowsService.md` |
 | PowerShell オブジェクトベースのシェル | `MS_PowerShellObjectBasedShell.md` |
 | PowerShell Module vs Snapin | `MS_PowerShellModuleVsSnapin.md` |
 | PowerShellのPS1ファイルの作成と実行 | `MS_PowerShellPS1File.md` |
@@ -414,20 +499,17 @@
 | Windows shell | `MS_WindowsShell.md` |
 | Windows Explorer | `MS_WindowsExplorer.md` |
 | Bash（Bourne-Again Shell） | `MS_Bash.md` |
-| Azureのシェル | `MS_AzureShell.md` |
-| Azure PowerShell | `MS_AzurePowerShell.md` |
-| Azure Cloud Shell | `MS_AzureCloudShell.md` |
-| Azure CLI | `MS_AzureCLI.md` |
 | Azure Databricks の Notebook | `MS_AzureDatabricksNotebook.md` |
-| ClickOnce | `MS_ClickOnce.md` |
-| XBAP | `MS_XBAP.md` |
-| Silverlight | `MS_Silverlight.md` |
 | .NET for Apache Sparkチュートリアル | `MS_DotNetForApacheSparkTutorial.md` |
 
 ### Windows 認証・AD 系
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| 暗号化 | `MS_Encryption.md` |
+| OAuth 2.0 for Browser-Based Apps | `MS_OAuthForBrowserBasedApps.md` |
+| AppAuth | `MS_AppAuth.md` |
+| ビルトイン システム アカウント | `MS_BuiltInSystemAccount.md` |
 | OpenID Connect - IDトークン | `MS_OIDCIDToken.md` |
 | OpenID Connect for Identity Assurance | `MS_OIDCIdentityAssurance.md` |
 | OpenID Connect - 暗号関連 | `MS_OIDCCrypto.md` |
@@ -436,10 +518,6 @@
 | OpenID Connect - クライアント認証 | `MS_OIDCClientAuth.md` |
 | OpenID Connect - Self-Issued OP | `MS_OIDCSelfIssuedOP.md` |
 | OAuth 2.0 Multiple Response Type Encoding Practices | `MS_MultipleResponseType.md` |
-| OAuth 2.0 Token Revocation | `MS_TokenRevocation.md` |
-| OAuth 2.0 Token Introspection | `MS_TokenIntrospection.md` |
-| OAuth 2.0 Device Authorization Grant | `MS_DeviceAuthorizationGrant.md` |
-| OAuth 2.0 for Native Apps | `MS_OAuthForNativeApps.md` |
 | OAuth 2.0 セキュリティ関連トピック | `MS_OAuthSecurityTopics.md` |
 | OAuth 2.0 Threat Model and Security Considerations | `MS_OAuthThreatModel.md` |
 | OAuth2.0 Proof of Possession | `MS_OAuthPoP.md` |
@@ -453,20 +531,15 @@
 | JWT Secured Authorization Response Mode for OAuth 2.0 (JARM) | `MS_JARM.md` |
 | OAuth 2.0 Pushed Authorization Requests (PAR) | `MS_PAR.md` |
 | OAuth 2.0 Rich Authorization Requests (RAR) | `MS_RAR.md` |
-| FAPI Part 2 (Read and Write API Security Profile) | `MS_FAPIPart2.md` |
 | Transactional Authorization(XYZ) | `MS_TransactionalAuthorization.md` |
-| JWA | `MS_JWA.md` |
 | jose-jwt | `MS_JoseJwt.md` |
 | Microsoft Passport | `MS_MicrosoftPassport.md` |
 | Web Authentication API（旧） | `MS_WebAuthenticationAPIOld.md` |
 | WebAuthnを実装する。 | `MS_WebAuthnImplementation.md` |
 | fido2-net-lib | `MS_Fido2NetLib.md` |
 | OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
-| OAuth 2.0 Form Post Response Mode | `MS_OAuth20FormPostResponseMode.md` |
 | OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
 | FAPI Part 1 (Read Only API Security Profile) | `MS_FAPIPart1.md` |
-| Financial API (FAPI) | `MS_FAPI.md` |
-| CIBA(Client Initiated Backchannel Authentication) | `MS_CIBA.md` |
 | Entity Framework | `MS_EntityFramework.md` |
 | ローリング・アップグレード | `MS_RollingUpgrade.md` |
 
@@ -474,13 +547,15 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Hyper-V | `MS_HyperV.md` |
+| Hyper-V NICの推奨構成 | `MS_HyperVNICConfig.md` |
+| Windows Serverコンテナ | `MS_WindowsServerContainer.md` |
+| Hyper-V コンテナ | `MS_HyperVContainer.md` |
+| WSLでのWindowsとLinuxの相互運用 | `MS_WSLInterop.md` |
+| WindowsとWSL間の接続 | `MS_WindowsWSLConnection.md` |
 | Hyper-V 機能一覧 | `MS_HyperVFeatures.md` |
 | SCVMM 機能一覧 | `MS_SCVMMFeatures.md` |
 | Hyper-V ライブ・マイグレーション | `MS_HyperVLiveMigration.md` |
 | Hyper-V 高可用性オプション | `MS_HyperVHighAvailability.md` |
-| Hyper-V ネットワークの仮想化 | `MS_HyperVNetworkVirtualization.md` |
-| Azureの仮想ネットワーク | `MS_AzureVirtualNetwork.md` |
 | Azure Sphere | `MS_AzureSphere.md` |
 | .NET On Raspbian | `MS_DotNetOnRaspbian.md` |
 | .NET Core On Raspbian | `MS_DotNetCoreOnRaspbian.md` |
@@ -506,7 +581,6 @@
 | ウィンドウ メッセージ | `MS_WindowMessage.md` |
 | SendMessage | `MS_SendMessage.md` |
 | PostMessage | `MS_PostMessage.md` |
-| Application Request Routing (ARR) | `MS_ARR.md` |
 
 ### Office・EUC・ビジネス
 
@@ -563,4 +637,32 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | Sign in with Apple | `DNET_SignInWithApple.md` | [`MS_ASPNETIdentityExternalLogin.md`](MS_ASPNETIdentityExternalLogin) |
 | ハイブリッドアプリ | `DNET_HybridApp.md` | フェーズ34 |
 | PWA（Progressive Web Apps） | `DNET_PWA.md` | フェーズ34 |
+| プッシュ通知 | `DNET_PushNotification.md` | フェーズ44 |
+| Dockerコマンド | `DNET_DockerCommand.md` | フェーズ45 |
+| Dockerファイル | `DNET_Dockerfile.md` | フェーズ45 |
+| Dockerコンポーズ | `DNET_DockerCompose.md` | フェーズ45 |
+| Dockerレジストリ | `DNET_DockerRegistry.md` | フェーズ45 |
+| 電子工作 | `DNET_Electronics.md` | フェーズ45 |
+| IoT | `DNET_IoT.md` | フェーズ45 |
+| SC：脅威 | `DNET_SecurityThreats.md` | フェーズ46 |
+| 脆弱性対策のポイント | `OTR_VulnerabilityCountermeasurePoints.md` | フェーズ46 |
+| React | `DNET_React.md` | フェーズ41 |
+| Cordova (PhoneGap) | `DNET_Cordova.md` | フェーズ41 |
+| .NET Core on Linuxのポイント | `DNET_DotNetCoreOnLinux.md` | フェーズ42 |
+| 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | フェーズ43 |
+| スマホ | `DNET_Smartphone.md` | フェーズ38 |
+| スマホネイティブ | `DNET_SmartphoneNative.md` | フェーズ38 |
+| HTML/CSS/JavaScript | `DNET_HTMLCSSJavaScript.md` | フェーズ38 |
+| npm | `DNET_npm.md` | フェーズ38 |
+| JavaScript | `DNET_JavaScript.md` | フェーズ38 |
+| Electron | `DNET_Electron.md` | フェーズ38 |
+| Flutter | `DNET_Flutter.md` | フェーズ38 |
+| ReactNative | `DNET_ReactNative.md` | フェーズ38 |
+| クロスプラットフォーム開発ツール | `DNET_CrossPlatformDevTools.md` | フェーズ38 |
+| Drawbridge | `DNET_Drawbridge.md` | フェーズ39 |
+| Docker | `DNET_Docker.md` | フェーズ39 |
+| Open PaaS | `DNET_OpenPaaS.md` | フェーズ39 |
+| ビッグデータ | `DNET_BigData.md` | フェーズ40 |
+| nginx | `DNET_nginx.md` | フェーズ40 |
+| 区間偽装のサンプル | `OTR_IntervalImpersonationSample.md` | フェーズ39 |
 

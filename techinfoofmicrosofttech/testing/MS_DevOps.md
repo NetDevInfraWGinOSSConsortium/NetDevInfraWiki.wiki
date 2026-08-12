@@ -53,7 +53,7 @@
 | 7 | モニター | アプリの性能監視、エンドユーザーエクスペリエンス |
 
 - 具体的には、
-  - 構成管理ツールである Docker（コンテナ技術: `MS_ContainerTechnology.md`）（コンテナリゼーション）、
+  - 構成管理ツールである Docker（コンテナ技術: [コンテナ技術](MS_ContainerTechnology)）（コンテナリゼーション）、
   - Jenkins（`MS_Jenkins.md`）（継続的インテグレーション）、
   - Puppet（インフラストラクチャとしてのコード）、
   - またはVagrant（仮想化プラットフォーム）
@@ -108,7 +108,7 @@ ChatツールをベースにしたDevOps
 
 #### GitOps
 
-Docker Compose、K8s（コンテナ技術: `MS_ContainerTechnology.md`）などの PaaS、CaaS（[クラウド](MS_Cloud)）の、\
+Docker Compose、K8s（コンテナ技術: [コンテナ技術](MS_ContainerTechnology)）などの PaaS、CaaS（[クラウド](MS_Cloud)）の、\
 IaC的なマニフェストをGitで管理し、DevOps的に運用する。
 
 #### MLOps
