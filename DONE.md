@@ -1020,6 +1020,122 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 **OAuth / OIDC の個別仕様**、**クラウド（Azure ネットワーク・IoT・コンテナ）**、
 　 **IIS と SQL Server の運用**、**セキュリティの索引**が揃った。
 
+### フェーズ47（10ページ・図なし）
+
+配置先: `infrastructure/identity/authentication/`、`infrastructure/identity/federation/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Microsoft Passport | [`MS_MicrosoftPassport.md`](MS_MicrosoftPassport) | `authentication/` | 2021-05-08 |
+| CWT | [`MS_CWT.md`](MS_CWT) | `federation/` | 2020-01-06 |
+| OpenID Connect - IDトークン | [`MS_OIDCIDToken.md`](MS_OIDCIDToken) | `federation/` | 2021-07-14 |
+| OpenID Connect - Requestオブジェクト | [`MS_OIDCRequestObject.md`](MS_OIDCRequestObject) | `federation/` | 2018-10-12 |
+| OAuth 2.0 Multiple Response Type Encoding Practices | [`MS_MultipleResponseType.md`](MS_MultipleResponseType) | `federation/` | 2019-06-24 |
+| JWT Secured Authorization Request (JAR) | [`MS_JAR.md`](MS_JAR) | `federation/` | 2019-06-20 |
+| JWT Secured Authorization Response Mode for OAuth 2.0 (JARM) | [`MS_JARM.md`](MS_JARM) | `federation/` | 2019-06-26 |
+| OAuth2.0 DPoP | [`MS_OAuthDPoP.md`](MS_OAuthDPoP) | `federation/` | 2026-06-05 |
+| Token Binding | [`MS_TokenBinding.md`](MS_TokenBinding) | `federation/` | 2026-06-05 |
+| FAPI Part 1 (Read Only API Security Profile) | [`MS_FAPIPart1.md`](MS_FAPIPart1) | `federation/` | 2020-11-10 |
+
+### フェーズ48（10ページ・図3）
+
+配置先: `infrastructure/platform/`（コンテナ・Hyper-V・Azure）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Windows Serverコンテナ | [`MS_WindowsServerContainer.md`](MS_WindowsServerContainer) | `platform/` | 2025-08-04 |
+| Hyper-V コンテナ | [`MS_HyperVContainer.md`](MS_HyperVContainer) | `platform/` | 2021-07-14 |
+| Hyper-V 機能一覧 | [`MS_HyperVFeatures.md`](MS_HyperVFeatures) | `platform/` | 2020-10-20 |
+| Azureのメッセージング・サービス | [`MS_AzureMessagingServices.md`](MS_AzureMessagingServices) | `platform/` | 2021-10-01 |
+| Azure Event Hubs | [`MS_AzureEventHubs.md`](MS_AzureEventHubs) | `platform/` | 2021-10-14 |
+| Azure Bastion | [`MS_AzureBastion.md`](MS_AzureBastion) | `platform/` | 2025-03-03 |
+| Azureのストレージ | [`MS_AzureStorage.md`](MS_AzureStorage) | `platform/` | 2022-09-14 |
+| Microsoft Azure IoT | [`MS_AzureIoT.md`](MS_AzureIoT) | `platform/` | 2022-12-28 |
+| Azure IoT Edge | [`MS_AzureIoTEdge.md`](MS_AzureIoTEdge) | `platform/` | 2023-02-03 |
+| Azure Kubernetes Service (AKS) | [`MS_AKS.md`](MS_AKS) | `platform/` | 2021-09-30 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| Windows Serverコンテナ | switch.png | `MS_WindowsServerContainer_1.png` |
+| Azure Kubernetes Service (AKS) | 1.png | `MS_AKS_1.png` |
+| Azure Kubernetes Service (AKS) | 2.png | `MS_AKS_2.png` |
+
+※ `Azure Kubernetes Service (AKS)` は、`az aks browse` と Kubernetes ダッシュボード
+　 アドオンが**削除済み**であること、サービス プリンシパルではなく**マネージド ID** が
+　 現在の既定であること、`storage.k8s.io/v1beta1` → `v1` および in-tree ドライバ →
+　 **CSI（`disk.csi.azure.com`）**、`--delete-local-data` → `--delete-emptydir-data`、
+　 `beta.kubernetes.io/os` → `kubernetes.io/os`、`http_application_routing` アドオンの
+　 **2025年3月サポート終了**などを補足した。
+
+※ `Azure IoT Edge` の「Azure Arc」は元 Wiki に該当ページが存在しなかったため、
+　 予約せず本文中の説明に置き換えた。
+
+### フェーズ49（10ページ・図16）
+
+配置先: `infrastructure/platform/`（SQL Server）、`programming/`、`designpoints/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SQL Server の障害復旧 | [`MS_SQLServerDisasterRecovery.md`](MS_SQLServerDisasterRecovery) | `platform/` | 2026-05-27 |
+| SQL Server のログ | [`MS_SQLServerLog.md`](MS_SQLServerLog) | `platform/` | 2026-05-27 |
+| SQLプロファイラ（SQLトレース） | [`MS_SQLProfiler.md`](MS_SQLProfiler) | `platform/` | 2026-05-27 |
+| SQL Server でのロック・タイムアウト | [`MS_SQLServerLockTimeout.md`](MS_SQLServerLockTimeout) | `platform/` | 2026-05-27 |
+| ASP.NETの状態管理方式 | [`MS_ASPNETStateManagement.md`](MS_ASPNETStateManagement) | `programming/` | 2020-10-13 |
+| ASP.NET ViewState | [`MS_ASPNETViewState.md`](MS_ASPNETViewState) | `programming/` | 2018-09-06 |
+| .NET Core config | [`MS_DotNetCoreConfig.md`](MS_DotNetCoreConfig) | `programming/` | 2022-04-05 |
+| ADO.NETデータプロバイダ | [`MS_ADONETDataProvider.md`](MS_ADONETDataProvider) | `programming/` | 2022-06-07 |
+| Microsoft Windows Installer | [`MS_WindowsInstaller.md`](MS_WindowsInstaller) | `programming/` | 2020-02-27 |
+| プラットフォーム・アーキテクチャ | [`MS_PlatformArchitecture.md`](MS_PlatformArchitecture) | `designpoints/` | 2020-03-16 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| SQL Server の障害復旧 | SIMPLE.png | `MS_SQLServerDisasterRecovery_1.png` |
+| SQL Server の障害復旧 | FULL.png | `MS_SQLServerDisasterRecovery_2.png` |
+| SQL Server の障害復旧 | BULK_LOGGED.png | `MS_SQLServerDisasterRecovery_3.png` |
+| SQL Server の障害復旧 | Checkpoint.png | `MS_SQLServerDisasterRecovery_4.png` |
+| SQL Server の障害復旧 | rollforward_rollback.png | `MS_SQLServerDisasterRecovery_5.png` |
+| ASP.NETの状態管理方式 | 1_ServerStatelessStateManagementSystem.png | `MS_ASPNETStateManagement_1.png` |
+| ASP.NETの状態管理方式 | 2_ServerStatefulStateManagementSystem.png | `MS_ASPNETStateManagement_2.png` |
+| ASP.NETの状態管理方式 | 3_PostbackOfASPdotNET.png | `MS_ASPNETStateManagement_3.png` |
+| ASP.NETの状態管理方式 | 4_ApplicationFoundationProcessingUsingTheViewState.png | `MS_ASPNETStateManagement_4.png` |
+| ASP.NETの状態管理方式 | 5_MechanismForHoldingTheInformationInTheWebForm.png | `MS_ASPNETStateManagement_5.png` |
+| ASP.NETの状態管理方式 | 6_UnnecessaryViewStateDataExpandDataAndIncreaseNetworkTraffic.png | `MS_ASPNETStateManagement_6.png` |
+| ASP.NETの状態管理方式 | 7_ToEnsureTheScalabilityAndReliabilityOfWindowsServerExampleLoadBalancingStructure.png | `MS_ASPNETStateManagement_7.png` |
+| ASP.NETの状態管理方式 | 8_SessionOfTheCaseThatUsingNLB.png | `MS_ASPNETStateManagement_8.png` |
+| ASP.NETの状態管理方式 | 9_SessionOfTheCaseThatIntroducingStateServiceAndStateDatabase.png | `MS_ASPNETStateManagement_9.png` |
+| ASP.NETの状態管理方式 | 10_SeparateTheConstituteNodeOfLoadBalancingInTheEventOfFailure.png | `MS_ASPNETStateManagement_10.png` |
+| 添付用１ | 11_UnifiedTheMachineKeyElementInTheOverallConstituteNodeOfLoadBalancing.png | `MS_ASPNETStateManagement_11.png` |
+
+※ `ASP.NETの状態管理方式` の 11 番目の図は、元ページの `#ref` が
+　 **別ページ（`添付用１`）の添付**を参照していたため、そちらから取得した。
+
+※ 正誤・最新化の主なもの。
+　 `SQL Server の障害復旧`: 復旧モデルは `sp_configure` ではなく
+　 `ALTER DATABASE ... SET RECOVERY` で設定する。
+　 `SQL Server のログ`: 「ソース消費量」→「**リソース**消費量」、
+　 `SQL Server：Latche` → **`Latches`**、`Memory Grants Pending` は
+　 Buffer Manager ではなく **Memory Manager**。SQL トレース／プロファイラは
+　 非推奨のため**拡張イベント**を併記した。
+　 `SQL Server でのロック・タイムアウト`: `.dbo.spt_values` は
+　 `master.dbo.spt_values` の誤り、`SELECT * FORM T` → `FROM`、
+　 `WHERE [resource_type]<>'Northwind'` は絞り込めていない
+　 （`resource_database_id = DB_ID(...)` が正）。
+　 `ASP.NETの状態管理方式`: 「Hidden を**仕様**した」→「使用」、
+　 `TextChange` → **`TextChanged`**、`EnableViewStateMac="false"` は
+　 MS14-059／.NET Framework 4.5.2 以降**無効化できない**。
+　 `Microsoft Windows Installer`: 「**MSI** ファイルはマージ・モジュールとも呼ばれる」は
+　 **MSM** ファイルの誤り。
+　 `ADO.NETデータプロバイダ`: 「ラインタイム」→「ランタイム」、
+　 `System.Data.SqlClient` → **`Microsoft.Data.SqlClient`** を補足した。
+
+※ 張り替え時に、**重複予約**を 2 件解消した。
+　 `MS_SQLServerAdministration` → `MS_SQLServerManagement`、
+　 `MS_DBMSLockingAndConcurrency` → `MS_DBMSLockingAndIsolation`。
+
 ## opentouryo
 
 （未着手）

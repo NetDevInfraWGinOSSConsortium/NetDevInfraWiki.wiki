@@ -61,7 +61,7 @@ OneDrive でも使えるアレ。
 
 ### AKSから使う場合
 
-Azure Kubernetes Service (AKS)（`MS_AKS.md`）から使う場合は、\
+[Azure Kubernetes Service (AKS)](MS_AKS)から使う場合は、\
 Pod に対して ID を割り当てる。
 
 > **補足（AKS からの利用方法）**: 現在の推奨は\

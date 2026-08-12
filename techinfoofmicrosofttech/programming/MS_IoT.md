@@ -26,14 +26,14 @@
 - .NET Micro Framework（`MS_DotNetMicroFramework.md`）
 - TinyCLR OS（`MS_TinyCLROS.md`）
 
-### Microsoft Azure IoT（`MS_AzureIoT.md`）
+### [Microsoft Azure IoT](MS_AzureIoT)
 
 - [Azure IoT Hub](MS_AzureIoTHub)
-- Azure IoT Edge（`MS_AzureIoTEdge.md`）
+- [Azure IoT Edge](MS_AzureIoTEdge)
 
 ### その他
 
-- 参照アーキテクチャ（`MS_AzureIoT.md`）
+- [参照アーキテクチャ](MS_AzureIoT)
 - [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols)
 
 > **補足（IoT の全体像を層で捉える）**: 本ページはリンク集なので、\

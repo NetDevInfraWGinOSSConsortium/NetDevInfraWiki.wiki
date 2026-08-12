@@ -3,14 +3,14 @@
 - 戻る（[CBOR](MS_CBOR)、[クレームベース認証](MS_ClaimsBasedAuthentication)）
   - COSE
   - [JOSE](MS_JOSE)
-  - CWT（`MS_CWT.md`）
+  - [CWT](MS_CWT)
 
 ## 概要
 
 [JSON](MS_JSON) > [JOSE](MS_JOSE) の [CBOR](MS_CBOR)版（[CBOR](MS_CBOR) > COSE）
 
 - [CBOR](MS_CBOR)オブジェクト署名と暗号化に関する仕様。
-- COSE のサブセット仕様に CWT（`MS_CWT.md`）がある。
+- COSE のサブセット仕様に [CWT](MS_CWT)がある。
 - 読み方が不明。コース？
 
 | # | フォーマット | メッセージ構造 |
@@ -48,7 +48,7 @@
 | **COSE_Key** | [JWK](MS_JWK) | 鍵の表現 |
 | **CWT** | [JWT](MS_JWT) | クレーム セット（RFC 8392） |
 
-- CWT（`MS_CWT.md`）: [JWT](MS_JWT)の COSE 版
+- [CWT](MS_CWT): [JWT](MS_JWT)の COSE 版
 - CWS, CWE, CWK: [JWS](MS_JWS), [JWE](MS_JWE), [JWK](MS_JWK)の COSE 版
 
 > **補足（`0`／`1` 付きの型）**: `COSE_Sign1` / `COSE_Encrypt0` の\

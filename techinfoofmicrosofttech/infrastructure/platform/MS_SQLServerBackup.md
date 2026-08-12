@@ -2,7 +2,7 @@
 
 - 戻る（[バックアップのいろいろ](MS_BackupVariations)、[SQL Server](MS_SQLServer)）
   - SQL Server のバックアップ
-  - SQL Server の障害復旧（`MS_SQLServerDisasterRecovery.md`）
+  - [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
 
 ## 概要
 
@@ -165,7 +165,7 @@ OS、SQL Server インストール手順や、構築手順上の設定は控え�
 ## 参考
 
 - [バックアップのいろいろ](MS_BackupVariations)
-- SQL Server の障害復旧（`MS_SQLServerDisasterRecovery.md`）
+- [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
 - SQL Server データ圧縮（`MS_SQLServerCompression.md`）
 
 ### Microsoft Learn

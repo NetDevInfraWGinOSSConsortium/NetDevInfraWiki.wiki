@@ -1,6 +1,6 @@
 # 仮想化アーキテクチャ
 
-- 戻る（[インフラストラクチャ](MS_Infrastructure)、プラットフォーム・アーキテクチャ（`MS_PlatformArchitecture.md`））
+- 戻る（[インフラストラクチャ](MS_Infrastructure)、[プラットフォーム・アーキテクチャ](MS_PlatformArchitecture)）
   - 仮想化アーキテクチャ
   - [Windows上で動くLinux](MS_LinuxOnWindows)
 
@@ -119,7 +119,7 @@ Windows NT は [Hyper-V](MS_HyperV)上でサポートしないので、2003 と 
 
 ### 機能一覧
 
-- Hyper-V 機能一覧（`MS_HyperVFeatures.md`）
+- [Hyper-V 機能一覧](MS_HyperVFeatures)
 - SCVMM 機能一覧（`MS_SCVMMFeatures.md`）
 
 ### サーバ管理

@@ -43,7 +43,7 @@
 | AS | Authorization Server |
 | RS | Resource Server |
 | PKCE | Proof Key for Code Exchange |
-| DPoP | Demonstration of Proof of Possession（`MS_OAuthDPoP.md`） |
+| DPoP | [Demonstration of Proof of Possession](MS_OAuthDPoP) |
 | mTLS | mutual TLS（`MS_OAuthMTLS.md`） |
 
 ## 変更点
@@ -165,7 +165,7 @@
 - [OAuth 2.0](MS_OAuth20)
 - [OAuth PKCE](MS_OAuthPKCE)
 - [OAuth 2.0 のトークン](MS_OAuth20Tokens)
-- OAuth2.0 DPoP（`MS_OAuthDPoP.md`）
+- [OAuth2.0 DPoP](MS_OAuthDPoP)
 - OAuth2.0 mTLS（`MS_OAuthMTLS.md`）
 - [OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)
 

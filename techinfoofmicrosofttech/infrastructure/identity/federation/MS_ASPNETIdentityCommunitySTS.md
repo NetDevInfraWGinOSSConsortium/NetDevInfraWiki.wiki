@@ -52,7 +52,7 @@ ASOS = AspNet.Security.OpenIdConnect.Server
 
 - .NET Foundation の一部
 - Apache License 2.0
-- [OpenID Connect](MS_OpenIDOAuth) - FAPI Part 1（`MS_FAPIPart1.md`）までサポート。
+- [OpenID Connect](MS_OpenIDOAuth) - [FAPI Part 1](MS_FAPIPart1)までサポート。
 
 > **補足（最新化：重要な変更）**: **IdentityServer4 は 2022 年 11 月に\
 > サポートを終了**し、後継は **Duende IdentityServer** となった。\

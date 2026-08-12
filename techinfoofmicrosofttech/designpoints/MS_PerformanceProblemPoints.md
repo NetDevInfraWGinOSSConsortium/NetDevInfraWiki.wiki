@@ -187,7 +187,7 @@ NUMAハードウェアで実行する場合、NUMA対応されているか？
 - ASP.NETの例
   - JavaScript多用、JavaScriptを多用するサードパーティ製コントロールによる\
     初回ロード処理の遅延（上記のUI要素の操作との関連がある）
-  - ViewState（`MS_ASPNETViewState.md`）の状態保持データ（実体はHidden）によるネットワーク トラフィック増加
+  - [ViewState](MS_ASPNETViewState)の状態保持データ（実体はHidden）によるネットワーク トラフィック増加
 
 #### RichClient
 
@@ -230,7 +230,7 @@ NUMAハードウェアで実行する場合、NUMA対応されているか？
 
 ### DB運用関係（SQL Server）
 
-SQL Server の管理（`MS_SQLServerAdministration.md`）
+SQL Server の管理（`MS_SQLServerManagement.md`）
 
 #### バッチ処理が時間内に終わるか。
 

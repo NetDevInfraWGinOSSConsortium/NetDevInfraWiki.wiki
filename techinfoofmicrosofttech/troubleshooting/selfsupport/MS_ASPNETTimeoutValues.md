@@ -136,8 +136,8 @@ WCFのタイムアウト（`MS_WCFTimeout.md`）
 ロックによるブロッキングのタイムアウト値。\
 SQL Server の既定は「無期限（`SET LOCK_TIMEOUT -1`）」である。
 
-- SQL Server でのロック・タイムアウト（`MS_SQLServerLockTimeout.md`）
-- DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndConcurrency.md`）
+- [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout)
+- DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndIsolation.md`）
 
 #### トランザクション・タイムアウト（トランザクション実行のタイムアウト）
 

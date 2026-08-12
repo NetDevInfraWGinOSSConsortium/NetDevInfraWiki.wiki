@@ -13,7 +13,7 @@ Windows 上から、Linux コンテナである Docker（`DNET_Docker.md`）を\
 - Docker Toolbox（2015/8/12 リリース）から、ひたすら進化を続けている。
 - 読んで字の如く Windows から Docker を利用するプロダクト
 - 色々あって（、進化の中で十徳ナイフ化し）、入門者には理解が難しい。
-  - 昔は、Windows Server コンテナ（`MS_WindowsServerContainer.md`）に関しては\
+  - 昔は、[Windows Server コンテナ](MS_WindowsServerContainer)に関しては\
     フロント機能しか持っていなかった。
   - 昨今では、Windows Server コンテナの機能も統合されるに至った。
 
@@ -34,7 +34,7 @@ Windows コンテナ や Linux コンテナ（Docker）を使うための**フ�
 
 - Windows のコンテナ
   - Windows Server コンテナのフロントエンド
-  - Hyper-V コンテナ（`MS_HyperVContainer.md`）のフロントエンド
+  - [Hyper-V コンテナ](MS_HyperVContainer)のフロントエンド
 - Linux コンテナ
   - Hyper-V コンテナ上の Docker のフロントエンド
 

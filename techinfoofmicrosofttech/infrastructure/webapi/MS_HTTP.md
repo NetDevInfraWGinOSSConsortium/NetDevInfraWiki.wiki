@@ -76,7 +76,7 @@ HTTP関連の技術情報。
 
 ### 状態管理方式
 
-（ASP.NETの状態管理方式: `MS_ASPNETStateManagement.md`）
+（[ASP.NETの状態管理方式](MS_ASPNETStateManagement)）
 
 #### 状態の送信
 

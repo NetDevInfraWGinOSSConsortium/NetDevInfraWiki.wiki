@@ -130,9 +130,9 @@
   （必要なパラメタセットを署名することで生成できる）。
 
 - 以下の様なサービスで使用されている。
-  - Azureのストレージ（`MS_AzureStorage.md`）
+  - [Azureのストレージ](MS_AzureStorage)
   - [Azure IoT Hub](MS_AzureIoTHub)
-  - Azure Event Hubs（`MS_AzureEventHubs.md`）
+  - [Azure Event Hubs](MS_AzureEventHubs)
 
 > **補足**: SAS トークンは **URL そのものが資格情報**である。
 > アクセス ログ・リファラ・ブラウザ履歴に残ると漏れるため、
@@ -236,7 +236,7 @@
 - [認証基盤](MS_AuthenticationInfrastructure)
 - [クレームベース認証](MS_ClaimsBasedAuthentication)
 - [ワンタイム・パスワード](MS_OneTimePassword)
-- [JWT](MS_JWT) [/ SAML](MS_SAML) / CWT（`MS_CWT.md`）
+- [JWT](MS_JWT) [/ SAML](MS_SAML) / [CWT](MS_CWT)
 - [RFC 6750 - The OAuth 2.0 Authorization Framework: Bearer Token Usage](https://datatracker.ietf.org/doc/html/rfc6750)
 - [RFC 9449 - OAuth 2.0 Demonstrating Proof of Possession (DPoP)](https://datatracker.ietf.org/doc/html/rfc9449)
 - [OAuthで「記名式」トークンを使うもう一つの方法 | @_Nat Zone](https://www.sakimura.org/2017/04/3765/)

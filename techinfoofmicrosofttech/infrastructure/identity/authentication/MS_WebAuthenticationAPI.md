@@ -1,6 +1,6 @@
 # Web Authentication API
 
-- 戻る（[FIDO2](MS_FIDO2)、Microsoft Passport（`MS_MicrosoftPassport.md`））
+- 戻る（[FIDO2](MS_FIDO2)、[Microsoft Passport](MS_MicrosoftPassport)）
   - Web Authentication API
   - [FIDO認証器](MS_FIDOAuthenticator)
   - [Windows Hello](MS_WindowsHello)

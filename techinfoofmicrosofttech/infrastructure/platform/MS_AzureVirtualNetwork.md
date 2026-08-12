@@ -138,7 +138,7 @@ FgCF (Financial-grade Cloud Fundamentals)（`MS_FgCF.md`）
   - Network Security Group (NSG)（`MS_AzureNSG.md`）
   - 仮想ネットワーク ピアリング
 - Hub に配置するモノ
-  - 各種ゲートウェイと踏み台、若しくは Azure Bastion（`MS_AzureBastion.md`）
+  - 各種ゲートウェイと踏み台、若しくは [Azure Bastion](MS_AzureBastion)
   - DNS/DHCP、運用管理サーバ
 - Hub Ex
   - Hub に必要な IP アドレスが増えていく。

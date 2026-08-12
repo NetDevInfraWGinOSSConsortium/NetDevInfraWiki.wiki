@@ -43,7 +43,7 @@
   - `Properties\AssemblyInfo.cs`
 
 - 必要なファイルを追加する。
-  - `appsettings.json`（.NET Core config（`MS_DotNetCoreConfig.md`））\
+  - `appsettings.json`（[.NET Core config](MS_DotNetCoreConfig)）\
     `app.config` の `appSettings` セクションを JSON 化
 
 ※ 参考: [.NET config](MS_DotNetConfig)

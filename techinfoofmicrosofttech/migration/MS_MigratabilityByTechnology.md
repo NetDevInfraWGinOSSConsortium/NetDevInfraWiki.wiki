@@ -30,7 +30,7 @@
 
 #### ADO.NETデータプロバイダ
 
-- ADO.NETデータプロバイダ（`MS_ADONETDataProvider.md`）
+- [ADO.NETデータプロバイダ](MS_ADONETDataProvider)
 - クロスDB対応（`MS_CrossDBSupport.md`）
 
 #### ADO.NET以外のデータプロバイダ

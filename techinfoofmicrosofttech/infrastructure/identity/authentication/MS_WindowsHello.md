@@ -2,7 +2,7 @@
 
 - 戻る（[Windows Hello + Microsoft Passport](MS_WindowsHelloAndMicrosoftPassport)）
   - Windows Hello
-  - Microsoft Passport（`MS_MicrosoftPassport.md`）
+  - [Microsoft Passport](MS_MicrosoftPassport)
   - [生体認証](MS_BiometricAuthentication)
 
 ## 概要
@@ -27,7 +27,7 @@
 
 ## 前提
 
-- Microsoft Passport（`MS_MicrosoftPassport.md`）の暗証番号（PIN）
+- [Microsoft Passport](MS_MicrosoftPassport)の暗証番号（PIN）
 
 - アカウント
   - Microsoft アカウント
@@ -71,7 +71,7 @@ Windows 10 の Windows Hello では、
 
 ## 準備
 
-※ Microsoft Passport（`MS_MicrosoftPassport.md`）の暗証番号（PIN）の登録が必要になる。
+※ [Microsoft Passport](MS_MicrosoftPassport)の暗証番号（PIN）の登録が必要になる。
 
 > **補足（なぜ PIN が先に要るか）**: Windows Hello の生体認証は、\
 > **PIN で保護された鍵を、生体で代わりに解錠する**構造になっている。\

@@ -94,7 +94,7 @@ drivestoredirect:s:         ← ドライブ リダイレクトを無効化
 >
 > | 手段 | 内容 |
 > | --- | --- |
-> | **Azure Bastion**（`MS_AzureBastion.md`） | ポータルから **HTTPS 経由**で接続。3389 を開けない |
+> | **[Azure Bastion](MS_AzureBastion)** | ポータルから **HTTPS 経由**で接続。3389 を開けない |
 > | **Just-In-Time (JIT) VM アクセス** | 必要な時だけ、必要な送信元 IP にだけ、時間限定で開く |
 > | **RD ゲートウェイ** | RDP over HTTPS（443）に集約 |
 > | **VPN / ExpressRoute** | 閉域から接続 |
@@ -105,7 +105,7 @@ drivestoredirect:s:         ← ドライブ リダイレクトを無効化
 
 #### RDP over HTTPS
 
-Azure Bastion（`MS_AzureBastion.md`）などで使用されている。
+[Azure Bastion](MS_AzureBastion)などで使用されている。
 
 - RDP を **HTTPS（443）でトンネリング**する方式。
 - ファイアウォールを越えやすく、3389 を直接開けずに済む。

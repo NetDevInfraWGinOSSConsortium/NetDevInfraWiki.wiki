@@ -1,6 +1,6 @@
 # 冗長化アーキテクチャ
 
-- 戻る（プラットフォーム・アーキテクチャ（`MS_PlatformArchitecture.md`））
+- 戻る（[プラットフォーム・アーキテクチャ](MS_PlatformArchitecture)）
   - 冗長化アーキテクチャ
   - [NLB](MS_NLB) / [MSCS/WSFC](MS_MSCSWSFC)
   - [NLB？MSCS/WSFC？](MS_NLBvsMSCSWSFC)

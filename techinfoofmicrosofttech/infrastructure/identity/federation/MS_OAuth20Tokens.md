@@ -33,9 +33,9 @@ FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)�
 
 - [Financial API (FAPI)](MS_FAPI)によって要求された\
   OAuth2.0 Proof of Possession（`MS_OAuthPoP.md`）
-  - OAuth2.0 DPoP（`MS_OAuthDPoP.md`）
+  - [OAuth2.0 DPoP](MS_OAuthDPoP)
   - OAuth2.0 mTLS（`MS_OAuthMTLS.md`）（最初）
-  - Token Binding（`MS_TokenBinding.md`）（廃止傾向）
+  - [Token Binding](MS_TokenBinding)（廃止傾向）
 
 > **補足（最新化：現在の記名式トークン）**: 標準化の決着は次のとおり。
 >

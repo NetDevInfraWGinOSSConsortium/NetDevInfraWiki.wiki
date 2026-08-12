@@ -37,7 +37,7 @@ SQL Server は Microsoft の RDBMS 製品である。\
 - SQL Server の基本的な設定（`MS_SQLServerBasicSettings.md`）
   - [SQL Server の認証](MS_SQLServerAuthentication)
   - SQL Server の照合順序（`MS_SQLServerCollation.md`）
-  - SQL Server の障害復旧（`MS_SQLServerDisasterRecovery.md`）
+  - [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
   - SQL Server での設定取得方法（`MS_SQLServerSettingsRetrieval.md`）
 
 - SQL Server のインデックス（`MS_SQLServerIndex.md`）
@@ -79,8 +79,8 @@ SQL Server は Microsoft の RDBMS 製品である。\
 #### 運用
 
 - SQL Server の管理（`MS_SQLServerManagement.md`）
-  - SQL Server のログ（`MS_SQLServerLog.md`）
-    - SQLプロファイラ（SQLトレース）（`MS_SQLProfiler.md`）
+  - [SQL Server のログ](MS_SQLServerLog)
+    - [SQLプロファイラ（SQLトレース）](MS_SQLProfiler)
 - SQL Server データ圧縮（`MS_SQLServerCompression.md`）
 - [SQL Server のバックアップ](MS_SQLServerBackup)
 
@@ -104,12 +104,12 @@ SQL Server は Microsoft の RDBMS 製品である。\
 
 #### 障害
 
-- SQL Server の障害復旧（`MS_SQLServerDisasterRecovery.md`）
+- [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
 
 #### 性能
 
 - DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndIsolation.md`）
-  - SQL Server でのロック・タイムアウト（`MS_SQLServerLockTimeout.md`）
+  - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout)
   - SQL Server のロックのエスカレーション（`MS_SQLServerLockEscalation.md`）
   - SQL Server でのデッドロック（`MS_SQLServerDeadlock.md`）
 - SQL Server 大量データ処理時の性能問題（`MS_SQLServerBulkDataPerformance.md`）

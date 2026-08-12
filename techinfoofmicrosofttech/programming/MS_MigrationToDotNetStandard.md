@@ -121,7 +121,7 @@
 
 ### `*.config`
 
-.NET Core config（`MS_DotNetCoreConfig.md`）を参照。
+[.NET Core config](MS_DotNetCoreConfig)を参照。
 
 > **補足**: `app.config` / `web.config` の\
 > `ConfigurationManager.AppSettings` は、\

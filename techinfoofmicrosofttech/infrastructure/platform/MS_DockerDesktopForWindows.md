@@ -3,7 +3,7 @@
 - 戻る（[コンテナ技術](MS_ContainerTechnology)、[Docker for Windows](MS_DockerForWindows)、[Windows Subsystem for Linux](MS_WSL)）
   - Docker Desktop for Windows
   - [WSL → WSL2](MS_WSLToWSL2)
-  - Azure Kubernetes Service (AKS)（`MS_AKS.md`）
+  - [Azure Kubernetes Service (AKS)](MS_AKS)
 
 ## 概要
 
@@ -13,7 +13,7 @@
 - 本バージョンから、以下がサポートされるようになった。
   - K8s
   - [WSL2](MS_WSLToWSL2)
-  - Windows Server コンテナ（`MS_WindowsServerContainer.md`）自体
+  - [Windows Server コンテナ](MS_WindowsServerContainer)自体
 - **有償化**
   - Java 有償化っぽい雰囲気。
   - 2021/8/31 発表、2021/8/31 から開始、2022/1/31 までが猶予期間

@@ -30,7 +30,7 @@
 #### [ASP.NET Web Forms](MS_ASPNETWebForms)
 
 - **POST**\
-  ViewState（`MS_ASPNETViewState.md`）の `ViewStateUserKey` に\
+  [ViewState](MS_ASPNETViewState)の `ViewStateUserKey` に\
   セッション ID を割り当てる方法がメジャー。
 - **GET**
   - 攻撃しやすいので QueryString で予期せぬ CRUD 等の操作がされないように作る。

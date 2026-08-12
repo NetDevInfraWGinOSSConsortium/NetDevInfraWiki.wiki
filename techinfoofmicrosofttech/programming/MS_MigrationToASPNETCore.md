@@ -163,7 +163,7 @@ Web アプリケーションのエントリポイント
 
 #### appsettings.json
 
-- .NET Core config（`MS_DotNetCoreConfig.md`）を参照。
+- [.NET Core config](MS_DotNetCoreConfig)を参照。
 - 詳細は[.NET config](MS_DotNetConfig)も参照。
 
 #### bundleconfig.json

@@ -196,7 +196,7 @@ CScriptコマンドを `C:\Windows\SysWOW64\CScript.exe` と記述します。
 ## データプロバイダ
 
 ここでは、32bit用、64bit用データプロバイダに起因する問題をまとめています。\
-一般的なトピックは ADO.NETデータプロバイダ（`MS_ADONETDataProvider.md`）を参照下さい。
+一般的なトピックは [ADO.NETデータプロバイダ](MS_ADONETDataProvider)を参照下さい。
 
 - ドライバはWOW64上で動作しないため64bitプラットフォームでは64bit対応\
   されたものを使用する必要があるのですが、ODBC、OLEDBドライバなどは所謂ドライバ\

@@ -11,7 +11,7 @@
 - レジストリを使用する方法（[レジストリの設定方法](MS_RegistrySettings)）
 - Win32APIを使用する方法
 - WMIを使用する方法
-- Microsoft Windows Installer（`MS_WindowsInstaller.md`）を使用する方法
+- [Microsoft Windows Installer](MS_WindowsInstaller)を使用する方法
 
 ## 詳細
 

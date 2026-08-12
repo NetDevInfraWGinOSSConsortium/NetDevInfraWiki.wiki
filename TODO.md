@@ -13,7 +13,6 @@
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | アプリケーション・アーキテクチャ | `MS_ApplicationArchitecture.md` |
-| プラットフォーム・アーキテクチャ | `MS_PlatformArchitecture.md` |
 | Azure Well-Architected Framework | `MS_AzureWellArchitectedFramework.md` |
 | クラウド アプリケーション アーキテクチャ ガイド | `MS_CloudApplicationArchitectureGuide.md` |
 | 参照アーキテクチャ | `MS_ReferenceArchitecture.md` |
@@ -24,11 +23,7 @@
 | --- | --- |
 | 因果関係の分析例 | `MS_CausalAnalysisExamples.md` |
 | WCFのタイムアウト | `MS_WCFTimeout.md` |
-| SQL Server でのロック・タイムアウト | `MS_SQLServerLockTimeout.md` |
-| DBMSのロック・分離戦略と同時実行制御 | `MS_DBMSLockingAndConcurrency.md` |
 | Wiresharkの操作方法 | `MS_WiresharkUsage.md` |
-| SQLプロファイラ（SQLトレース） | `MS_SQLProfiler.md` |
-| SQL Server のログ | `MS_SQLServerLog.md` |
 | Azureの監視と管理 | `MS_AzureMonitoring.md` |
 | IE、WWWブラウザのいろいろ | `MS_WebBrowsers.md` |
 
@@ -49,17 +44,13 @@
 | JSONを送信するRESTサービスを作成する方法 | `MS_JSONRestService.md` |
 | JSONを受信するJSON-RPCサービスを作成する方法 | `MS_JSONRPCService.md` |
 | JSONのparseを色々試してみた。 | `MS_JSONParseExperiments.md` |
-| CWT | `MS_CWT.md` |
 | PeterO.Cbor | `MS_PeterOCbor.md` |
 | Dahomey.Cbor | `MS_DahomeyCbor.md` |
 | クラウド環境にFTPサーバを構築する場合 | `MS_FTPServerOnCloud.md` |
-| ASP.NETの状態管理方式 | `MS_ASPNETStateManagement.md` |
 | CRMの電子メールの管理 | `MS_CRMEmailManagement.md` |
 | Intelligent Tracking Prevention (ITP) | `MS_IntelligentTrackingPrevention.md` |
 | Content Security Policy (CSP) | `MS_ContentSecurityPolicy.md` |
 | RabbitMQ | `MS_RabbitMQ.md` |
-| Azure Event Hubs | `MS_AzureEventHubs.md` |
-| Azureのメッセージング・サービス | `MS_AzureMessagingServices.md` |
 
 ### インフラストラクチャ
 
@@ -116,7 +107,6 @@
 | Azure Private Link | `MS_AzurePrivateLink.md` |
 | Azure Private Endpoint | `MS_AzurePrivateEndpoint.md` |
 | OA-LANとAzureのVNETの分離 | `MS_OALANAndAzureVNet.md` |
-| Azure Bastion | `MS_AzureBastion.md` |
 | Azure Virtual Desktop（AVD） | `MS_AzureVirtualDesktop.md` |
 | AzureのDNS | `MS_AzureDNS.md` |
 | Network Security Group (NSG) | `MS_AzureNSG.md` |
@@ -139,12 +129,9 @@
 | Azure Web Apps | `MS_AzureWebApps.md` |
 | Azure API Apps | `MS_AzureAPIApps.md` |
 | Azure Red Hat OpenShift | `MS_AzureRedHatOpenShift.md` |
-| Azure Kubernetes Service (AKS) | `MS_AKS.md` |
 | Azure WebJobs | `MS_AzureWebJobs.md` |
 | Azure Functions | `MS_AzureFunctions.md` |
 | Azure SQL Database | `MS_AzureSQLDatabase.md` |
-| Microsoft Azure IoT | `MS_AzureIoT.md` |
-| Azure IoT Edge | `MS_AzureIoTEdge.md` |
 | Azureのデータ・ストア | `MS_AzureDataStore.md` |
 | Azureのストリーム処理テクノロジ | `MS_AzureStreamProcessing.md` |
 | Azureのビッグデータ処理テクノロジ | `MS_AzureBigDataProcessing.md` |
@@ -156,11 +143,29 @@
 | Azure AD Privileged Identity Management (PIM) | `MS_AzureADPIM.md` |
 | Azure Policy | `MS_AzurePolicy.md` |
 | Network Security Group (NSG) | `MS_NetworkSecurityGroup.md` |
-| Azureのストレージ | `MS_AzureStorage.md` |
 | Azure API Management | `MS_AzureAPIManagement.md` |
 | メガクラウドサービス | `MS_MegaCloudServices.md` |
 | Azure Container Instances (ACI) | `MS_AzureContainerInstances.md` |
 | クラウド利用時の注意事項 | `MS_CloudUsageConsiderations.md` |
+| Azure Container Registry | `MS_AzureContainerRegistry.md` |
+| Microsoft Container Registry | `MS_MicrosoftContainerRegistry.md` |
+| Azure Web App for Containers | `MS_AzureWebAppForContainers.md` |
+| ACR（コンテナ・レジストリ）をプライベート化する。 | `MS_AKSPrivateACR.md` |
+| Azure SQL Databaseをプライベート化する。 | `MS_AzureSQLDatabasePrivate.md` |
+| AKSのアウトバウンドをAzure Firewallで制限する。 | `MS_AKSOutboundFirewall.md` |
+| プライベートAKSクラスタを作成する。 | `MS_PrivateAKSCluster.md` |
+| AKSクラスタ作成・操作に必要な権限 | `MS_AKSClusterPermissions.md` |
+| AzADによる条件付きアクセス機能を構成する。 | `MS_AzADConditionalAccess.md` |
+| AKS Master APIにAzAD認証を統合する。 | `MS_AKSMasterAPIAzAD.md` |
+| AKSユーザ・アプリからのリソース・アクセス | `MS_AKSResourceAccess.md` |
+| AKSのバージョン、サポート、基盤保守について。 | `MS_AKSVersionSupport.md` |
+| Azure Kubernetes Service ワークショップ | `MS_AKSWorkshop.md` |
+| Azureのディスク ストレージ | `MS_AzureDiskStorage.md` |
+| Azure Data Explorer | `MS_AzureDataExplorer.md` |
+| Azure Digital Twins | `MS_AzureDigitalTwins.md` |
+| Azure IoT Central | `MS_AzureIoTCentral.md` |
+| Azure IoT Hub Device Provisioning Service | `MS_AzureIoTHubDPS.md` |
+| Azure Time Series Insights | `MS_AzureTimeSeriesInsights.md` |
 
 ### ミドルウェア（SQL Server）
 
@@ -174,7 +179,6 @@
 | SQL Server のファイル・グループ | `MS_SQLServerFileGroup.md` |
 | SQL Server の基本的な設定 | `MS_SQLServerBasicSettings.md` |
 | SQL Server の照合順序 | `MS_SQLServerCollation.md` |
-| SQL Server の障害復旧 | `MS_SQLServerDisasterRecovery.md` |
 | SQL Server での設定取得方法 | `MS_SQLServerSettingsRetrieval.md` |
 | SQL Server のインデックス | `MS_SQLServerIndex.md` |
 | SQL Server のオプティマイザ | `MS_SQLServerOptimizer.md` |
@@ -203,7 +207,6 @@
 | SQL Server のインデックス | `MS_SQLServerIndexes.md` |
 | SQL Server のファイル・グループ | `MS_SQLServerFileGroups.md` |
 | SQL Server パーティション分割 | `MS_SQLServerPartitioning.md` |
-| SQL Server の管理 | `MS_SQLServerAdministration.md` |
 | Elastic Scale, Elastic Database Pool | `MS_ElasticScaleAndElasticDatabasePool.md` |
 
 ### プログラミング（.NET 系）
@@ -257,7 +260,6 @@
 | .NET Coreの開発 | `MS_DotNetCoreDevelopment.md` |
 | .NET Coreのデプロイ | `MS_DotNetCoreDeployment.md` |
 | .NET CoreのDockerコンテナ化 | `MS_DotNetCoreDockerization.md` |
-| .NET Core config | `MS_DotNetCoreConfig.md` |
 | Windows Desktop Packsへの移行 | `MS_MigrationToWindowsDesktopPacks.md` |
 | .NETコンパイラ | `MS_DotNetCompiler.md` |
 | NuGet | `MS_NuGet.md` |
@@ -352,7 +354,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| ASP.NET ViewState | `MS_ASPNETViewState.md` |
 | Win32 | `MS_Win32.md` |
 | RPA (Robotic Process Automation) | `MS_RPA.md` |
 | .NETコントロールのカスタマイズ方法 | `MS_DotNetControlCustomization.md` |
@@ -431,10 +432,14 @@
 | OSバージョンアップ時のプロダクトの対応 | `MS_OSUpgradeProductSupport.md` |
 | サポート切れOSの延命処置 | `MS_EOLOSWorkaround.md` |
 | データプロバイダ | `MS_DataProvider.md` |
-| ADO.NETデータプロバイダ | `MS_ADONETDataProvider.md` |
 | ADO.NET以外のデータプロバイダ | `MS_NonADONETDataProvider.md` |
 | 逆コンパイル・難読化 | `MS_DecompileAndObfuscate.md` |
 | GitHub Copilot | `MS_GitHubCopilot.md` |
+| ADO.NET | `MS_ADONET.md` |
+| TransactionScope | `MS_TransactionScope.md` |
+| Oracle11gXE + ODP.NET Managed Driver | `MS_Oracle11gXEODPNET.md` |
+| PostgreSQL + NpgSql | `MS_PostgreSQLNpgsql.md` |
+| MySQL + Connector/NET | `MS_MySQLConnectorNET.md` |
 
 ### 事務・Office・その他
 
@@ -489,7 +494,6 @@
 | PowerShell Core | `MS_PowerShellCore.md` |
 | Python on Windows | `MS_PythonOnWindows.md` |
 | コード・アクセス・セキュリティ | `MS_CodeAccessSecurity.md` |
-| Microsoft Windows Installer | `MS_WindowsInstaller.md` |
 | ファイル・サイズとディスク使用領域の不一致 | `MS_FileSizeVsDiskUsage.md` |
 | ファイルやパスの文字列長と文字コードの問題 | `MS_PathLengthAndEncoding.md` |
 | クライアント・アクセス・ライセンス（CAL） | `MS_CAL.md` |
@@ -501,6 +505,8 @@
 | Bash（Bourne-Again Shell） | `MS_Bash.md` |
 | Azure Databricks の Notebook | `MS_AzureDatabricksNotebook.md` |
 | .NET for Apache Sparkチュートリアル | `MS_DotNetForApacheSparkTutorial.md` |
+| Nano Server | `MS_NanoServer.md` |
+| Server Core | `MS_ServerCore.md` |
 
 ### Windows 認証・AD 系
 
@@ -510,49 +516,41 @@
 | OAuth 2.0 for Browser-Based Apps | `MS_OAuthForBrowserBasedApps.md` |
 | AppAuth | `MS_AppAuth.md` |
 | ビルトイン システム アカウント | `MS_BuiltInSystemAccount.md` |
-| OpenID Connect - IDトークン | `MS_OIDCIDToken.md` |
 | OpenID Connect for Identity Assurance | `MS_OIDCIdentityAssurance.md` |
 | OpenID Connect - 暗号関連 | `MS_OIDCCrypto.md` |
 | OpenID Connect - ユーザー属性クレーム関連 | `MS_OIDCUserInfoClaims.md` |
-| OpenID Connect - Requestオブジェクト | `MS_OIDCRequestObject.md` |
 | OpenID Connect - クライアント認証 | `MS_OIDCClientAuth.md` |
 | OpenID Connect - Self-Issued OP | `MS_OIDCSelfIssuedOP.md` |
-| OAuth 2.0 Multiple Response Type Encoding Practices | `MS_MultipleResponseType.md` |
 | OAuth 2.0 セキュリティ関連トピック | `MS_OAuthSecurityTopics.md` |
 | OAuth 2.0 Threat Model and Security Considerations | `MS_OAuthThreatModel.md` |
 | OAuth2.0 Proof of Possession | `MS_OAuthPoP.md` |
-| OAuth2.0 DPoP | `MS_OAuthDPoP.md` |
 | OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens | `MS_OAuthMTLS.md` |
-| Token Binding | `MS_TokenBinding.md` |
 | Resource Indicators for OAuth 2.0 | `MS_ResourceIndicators.md` |
 | UserAgentでOAuth2のTokenを取得するベスト・プラクティス | `MS_UserAgentOAuthBestPractice.md` |
 | JWT bearer token authorizationグラント種別 | `MS_JWTBearerGrant.md` |
-| JWT Secured Authorization Request (JAR) | `MS_JAR.md` |
-| JWT Secured Authorization Response Mode for OAuth 2.0 (JARM) | `MS_JARM.md` |
 | OAuth 2.0 Pushed Authorization Requests (PAR) | `MS_PAR.md` |
 | OAuth 2.0 Rich Authorization Requests (RAR) | `MS_RAR.md` |
 | Transactional Authorization(XYZ) | `MS_TransactionalAuthorization.md` |
 | jose-jwt | `MS_JoseJwt.md` |
-| Microsoft Passport | `MS_MicrosoftPassport.md` |
 | Web Authentication API（旧） | `MS_WebAuthenticationAPIOld.md` |
 | WebAuthnを実装する。 | `MS_WebAuthnImplementation.md` |
 | fido2-net-lib | `MS_Fido2NetLib.md` |
 | OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
 | OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
-| FAPI Part 1 (Read Only API Security Profile) | `MS_FAPIPart1.md` |
 | Entity Framework | `MS_EntityFramework.md` |
 | ローリング・アップグレード | `MS_RollingUpgrade.md` |
+| Windows Hello for Business | `MS_WindowsHelloForBusiness.md` |
+| Windows.Security.Credentials | `MS_WindowsSecurityCredentials.md` |
+| OpenID Connect - Discovery | `MS_OIDCDiscovery.md` |
+| OpenID Connect - Dynamic Client Registration | `MS_OIDCDynamicClientRegistration.md` |
 
 ### 仮想化・Hyper-V
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | Hyper-V NICの推奨構成 | `MS_HyperVNICConfig.md` |
-| Windows Serverコンテナ | `MS_WindowsServerContainer.md` |
-| Hyper-V コンテナ | `MS_HyperVContainer.md` |
 | WSLでのWindowsとLinuxの相互運用 | `MS_WSLInterop.md` |
 | WindowsとWSL間の接続 | `MS_WindowsWSLConnection.md` |
-| Hyper-V 機能一覧 | `MS_HyperVFeatures.md` |
 | SCVMM 機能一覧 | `MS_SCVMMFeatures.md` |
 | Hyper-V ライブ・マイグレーション | `MS_HyperVLiveMigration.md` |
 | Hyper-V 高可用性オプション | `MS_HyperVHighAvailability.md` |
@@ -665,4 +663,11 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | ビッグデータ | `DNET_BigData.md` | フェーズ40 |
 | nginx | `DNET_nginx.md` | フェーズ40 |
 | 区間偽装のサンプル | `OTR_IntervalImpersonationSample.md` | フェーズ39 |
+| Apache | `DNET_Apache.md` | フェーズ49 |
+| Apache Kafka | `DNET_ApacheKafka.md` | フェーズ48 |
+| Kubernetes | `DNET_Kubernetes.md` | フェーズ48 |
+| Helm Charts | `DNET_HelmCharts.md` | フェーズ48 |
+| Kompose | `DNET_Kompose.md` | フェーズ48 |
+| Compose on Kubernetes | `DNET_ComposeOnKubernetes.md` | フェーズ48 |
+| OSSのライセンス | `DNET_OSSLicense.md` | フェーズ49 |
 

@@ -1,6 +1,6 @@
 # ASP.NET Session
 
-- 戻る（ASP.NETの状態管理方式（`MS_ASPNETStateManagement.md`））
+- 戻る（[ASP.NETの状態管理方式](MS_ASPNETStateManagement)）
   - ASP.NET Session
   - [ASP.NET](MS_ASPNET) / [ASP.NET Core](MS_ASPNETCore)
   - [Cookie](MS_Cookie)

@@ -1,7 +1,7 @@
 # FAPI Part 2 (Read and Write API Security Profile)
 
 - 戻る（[Financial API (FAPI)](MS_FAPI)）
-  - FAPI Part 1 (Read Only API Security Profile)（`MS_FAPIPart1.md`）
+  - [FAPI Part 1 (Read Only API Security Profile)](MS_FAPIPart1)
   - FAPI Part 2 (Read and Write API Security Profile)
   - [CIBA](MS_CIBA)
 
@@ -31,7 +31,7 @@
 | クライアント種別 | `response_type` |
 | --- | --- |
 | **Confidential** | `code id_token` |
-| **Public（Native）** | `code id_token`（JARM（`MS_JARM.md`）） |
+| **Public（Native）** | `code id_token`（[JARM](MS_JARM)） |
 | **Public（SPA）** | `code id_token token`（Hybrid Flow） |
 
 ### パラメタ
@@ -48,13 +48,13 @@
 
 #### `response_mode`
 
-JARM（`MS_JARM.md`）であれば Hybrid Flow でなくてもいい。\
+[JARM](MS_JARM)であれば Hybrid Flow でなくてもいい。\
 （[OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)も参照）
 
 #### `request` or `request_uri`
 
 - パラメタを要求。
-- Request オブジェクト（JWT Secured Authorization Request (JAR)：`MS_JAR.md`）
+- Request オブジェクト（[JWT Secured Authorization Request (JAR)](MS_JAR)）
 
 > **補足（なぜ `code id_token` なのか）**: Hybrid Flow の `code id_token` は\
 > 一見冗長だが、**認可レスポンスの改ざんを検知するため**に選ばれている。
@@ -92,7 +92,7 @@ JARM（`MS_JARM.md`）であれば Hybrid Flow でなくてもいい。\
 
 #### 追加クレーム
 
-- `acr` と `amr`（OpenID Connect - ID トークン：`MS_OIDCIDToken.md`）
+- `acr` と `amr`（[OpenID Connect - ID トークン](MS_OIDCIDToken)）
 - `at_hash` と `c_hash`
 - 更に、切り離された署名のための **`s_hash`**
 
@@ -112,7 +112,7 @@ JARM（`MS_JARM.md`）であれば Hybrid Flow でなくてもいい。\
   3. 左端の 256 ビットを切り出し、
   4. base64url エンコードする。
 
-この代替に「JARM（`MS_JARM.md`）」と言う仕様もある。
+この代替に「[JARM](MS_JARM)」と言う仕様もある。
 
 ### 通信
 
@@ -141,7 +141,7 @@ JARM（`MS_JARM.md`）であれば Hybrid Flow でなくてもいい。\
 
 #### クライアント認証
 
-- 認可エンドポイント: Request オブジェクト（`MS_JAR.md`）
+- 認可エンドポイント: [Request オブジェクト](MS_JAR)
 - Token エンドポイント（以下の何れかが必要）
   - **JWT Client Assertion**（`private_key_jwt`）
   - **紐付け（トークン・バインディング）**\
@@ -198,7 +198,7 @@ JARM（`MS_JARM.md`）であれば Hybrid Flow でなくてもいい。\
 
 ## Request オブジェクト
 
-- 登録リクエスト / 認可リクエストで JAR（`MS_JAR.md`）を使用する。
+- 登録リクエスト / 認可リクエストで [JAR](MS_JAR)を使用する。
 - 仕様の流れは **JAR → PAR**（`MS_PAR.md`）。
 
 > **補足（JAR から PAR への流れ）**: JAR は「リクエストを署名した JWT に\
@@ -222,14 +222,14 @@ JARM（`MS_JARM.md`）であれば Hybrid Flow でなくてもいい。\
 
 ### プロファイル
 
-- プロファイルの識別 / 他のプロファイルの抑止（`MS_FAPIPart1.md`）
+- プロファイルの識別 / [他のプロファイルの抑止](MS_FAPIPart1)
 
 ### 関連仕様
 
-- FAPI Part 1 (Read Only API Security Profile)（`MS_FAPIPart1.md`）
-- JWT Secured Authorization Request (JAR)（`MS_JAR.md`）
-- JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)（`MS_JARM.md`）
-- OAuth 2.0 Token Binding（`MS_TokenBinding.md`）
+- [FAPI Part 1 (Read Only API Security Profile)](MS_FAPIPart1)
+- [JWT Secured Authorization Request (JAR)](MS_JAR)
+- [JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)](MS_JARM)
+- [OAuth 2.0 Token Binding](MS_TokenBinding)
 
 ## 参考
 

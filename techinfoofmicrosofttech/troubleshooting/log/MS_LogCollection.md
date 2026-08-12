@@ -17,7 +17,7 @@
 | アプリケーション・ログ | .NETのログ（`MS_DotNetLogging.md`） |
 | イベント・ログ | [イベント・ログ](MS_EventLog) |
 | IISのログ | [IISのログ](MS_IISLog) |
-| SQL Server のログ | SQL Server のログ（`MS_SQLServerLog.md`） |
+| SQL Server のログ | [SQL Server のログ](MS_SQLServerLog) |
 | タスク・スケジュール・ログ | 下記 |
 | ネットワーク上の電文 | [電文を確認する方法（パケット・キャプチャ）](MS_PacketCapture) |
 | パフォーマンス データ | [パフォーマンス カウンタ](MS_PerformanceCounters) |
@@ -109,7 +109,7 @@ schtasks /QUERY /FO CSV /V /S <サーバ名> > TasksLog.log
 
 ### SQL Serverトレース・ログ
 
-SQLプロファイラ（SQLトレース）（`MS_SQLProfiler.md`）
+[SQLプロファイラ（SQLトレース）](MS_SQLProfiler)
 
 ## クラウド系
 

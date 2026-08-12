@@ -70,8 +70,8 @@ IoT関連の通信プロトコル。
     - RabbitMQ（`MS_RabbitMQ.md`）
   - サービス
     - [Azure IoT Hub](MS_AzureIoTHub)
-    - Azure Event Hubs（`MS_AzureEventHubs.md`）
-    - Azure Service Bus（Azureのメッセージング・サービス: `MS_AzureMessagingServices.md`）
+    - [Azure Event Hubs](MS_AzureEventHubs)
+    - Azure Service Bus（[Azureのメッセージング・サービス](MS_AzureMessagingServices)）
 - 認証（ブローカ）
   - パスワード認証
   - クライアント証明書

@@ -45,7 +45,7 @@ New-ItemProperty  'HKCU:\Software\Example' -Name 'Flag' -Value 1 -PropertyType D
 
 #### その他
 
-- Microsoft Windows Installer（`MS_WindowsInstaller.md`）
+- [Microsoft Windows Installer](MS_WindowsInstaller)
 - [グループ・ポリシー](MS_GroupPolicy)（グループ ポリシー基本設定でレジストリ項目を配布できる）
 
 ### ハイブ・キー

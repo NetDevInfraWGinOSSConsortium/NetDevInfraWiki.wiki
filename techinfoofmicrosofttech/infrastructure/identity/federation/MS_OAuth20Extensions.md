@@ -58,7 +58,7 @@
 ### [OpenID Connect](MS_OpenIDConnect) で追加された仕様
 
 - 応答タイプ（`response_type`）の追加\
-  （OAuth 2.0 Multiple Response Type Encoding Practices: `MS_MultipleResponseType.md`）
+  （[OAuth 2.0 Multiple Response Type Encoding Practices](MS_MultipleResponseType)）
 - 応答モード（`response_mode`）の新設\
   （OAuth 2.0 Form Post Response Mode: [OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)）
 - `claims` リクエスト・パラメタ（[OpenID Connect](MS_OpenIDConnect)）
@@ -67,13 +67,13 @@
 
 ### [Financial API (FAPI)](MS_FAPI)で追加された仕様
 
-- FAPI Part 1（`MS_FAPIPart1.md`）
+- [FAPI Part 1](MS_FAPIPart1)
 - FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)）
 
 ### その他の拡張仕様
 
 - [JWTとOAuth2.0](MS_JWTAndOAuth2)
-- Token Binding（`MS_TokenBinding.md`）
+- [Token Binding](MS_TokenBinding)
 - [OAuth 2.1](MS_OAuth21)
 
 > **補足（現在、実装で必須級の拡張）**: 数が多いので、\

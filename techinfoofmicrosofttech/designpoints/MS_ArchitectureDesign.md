@@ -19,7 +19,7 @@
 
 ### プラットフォーム・アーキテクチャ
 
-（`MS_PlatformArchitecture.md`）
+[プラットフォーム・アーキテクチャ](MS_PlatformArchitecture)
 
 ### クラウド (Azure) アーキテクチャ
 

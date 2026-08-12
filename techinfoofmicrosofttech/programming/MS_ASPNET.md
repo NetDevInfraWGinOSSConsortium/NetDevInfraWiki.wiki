@@ -74,9 +74,9 @@ ASP.NET 関係のトピックを纏めています。
 
 ### 方式
 
-- ASP.NETの状態管理方式（`MS_ASPNETStateManagement.md`）
+- [ASP.NETの状態管理方式](MS_ASPNETStateManagement)
   - [ASP.NET Session](MS_ASPNETSession)
-  - ASP.NET ViewState（`MS_ASPNETViewState.md`）
+  - [ASP.NET ViewState](MS_ASPNETViewState)
 - ASP.NET の 国際化対応（`MS_ASPNETI18N.md`）
 
 ### [通信技術](MS_CommunicationTechnologies)

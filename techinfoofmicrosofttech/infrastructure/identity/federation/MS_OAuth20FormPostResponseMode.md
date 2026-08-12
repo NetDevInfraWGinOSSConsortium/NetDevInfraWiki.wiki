@@ -2,8 +2,8 @@
 
 - 戻る（[OAuth 2.0 拡張](MS_OAuth20Extensions)、[OpenID Connect](MS_OpenIDConnect)）
   - OAuth 2.0 Form Post Response Mode
-  - OAuth 2.0 Multiple Response Type Encoding Practices（`MS_MultipleResponseType.md`）
-  - JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)（`MS_JARM.md`）
+  - [OAuth 2.0 Multiple Response Type Encoding Practices](MS_MultipleResponseType)
+  - [JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)](MS_JARM)
 
 ## 概要
 
@@ -28,7 +28,7 @@ Redirect エンドポイントへ渡る応答パラメタ群を入れる場所�
 - 新規追加されたものは、`response_mode=form_post` の仕様。
 - `response_mode=query`, `=fragment` の仕様は、\
   本仕様ではなく、\
-  OAuth 2.0 Multiple Response Type Encoding Practices（`MS_MultipleResponseType.md`）で\
+  [OAuth 2.0 Multiple Response Type Encoding Practices](MS_MultipleResponseType)で\
   定義されている。
 - なお、セキュリティ・レベルが下がるため、デフォルトが\
   `response_mode=fragment` / `=form_post` なものを、\
@@ -141,8 +141,8 @@ id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6IjEifQ...&state=DcP7csa3hMlvybERqcieLHrRzKB
 
 ### 関連仕様
 
-- OAuth 2.0 Multiple Response Type Encoding Practices（`MS_MultipleResponseType.md`）
-- JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)（`MS_JARM.md`）
+- [OAuth 2.0 Multiple Response Type Encoding Practices](MS_MultipleResponseType)
+- [JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)](MS_JARM)
 
 ---
 

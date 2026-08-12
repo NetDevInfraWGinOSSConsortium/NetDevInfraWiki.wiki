@@ -53,7 +53,7 @@
     - 仮想ネットワーク ピアリング（`MS_AzureVNetPeering.md`）
     - Azure Private Link（`MS_AzurePrivateLink.md`） / Endpoint（`MS_AzurePrivateEndpoint.md`）
   - OA-LANとAzureのVNETの分離（`MS_OALANAndAzureVNet.md`）
-    - Azure Bastion（`MS_AzureBastion.md`）
+    - [Azure Bastion](MS_AzureBastion)
     - Azure Virtual Desktop（AVD）（`MS_AzureVirtualDesktop.md`）
 - サブネッティング / ルーティング（仮想ネットワーク 内）
 - AzureのDNS（`MS_AzureDNS.md`）
@@ -108,7 +108,7 @@
 #### IaaS
 
 - Azureの仮想マシン（`MS_AzureVirtualMachine.md`）
-- Azureのストレージ（`MS_AzureStorage.md`）
+- [Azureのストレージ](MS_AzureStorage)
 - Azureの冗長化（`MS_AzureRedundancy.md`）
 
 #### PaaS（`MS_AzurePaaS.md`）
@@ -119,7 +119,7 @@
 
 - Open PaaS
   - Azure Red Hat OpenShift（`MS_AzureRedHatOpenShift.md`）
-  - Azure Kubernetes Service (AKS)（`MS_AKS.md`）
+  - [Azure Kubernetes Service (AKS)](MS_AKS)
   - Azure Container Instances (ACI)（`MS_AzureContainerInstances.md`）
 
 - サーバーレス
@@ -135,15 +135,15 @@
 
 - [Office 365](MS_Office365)
 
-### IoT（`MS_AzureIoT.md`）
+### [IoT](MS_AzureIoT)
 
 - Hub（[Azure IoT Hub](MS_AzureIoTHub)）
-- Edge（`MS_AzureIoTEdge.md`）
+- [Edge](MS_AzureIoTEdge)
 
 ### ビッグデータ（`DNET_BigData.md`）
 
 - Azureのデータ・ストア（`MS_AzureDataStore.md`）
-- Azureのメッセージング・サービス（`MS_AzureMessagingServices.md`）
+- [Azureのメッセージング・サービス](MS_AzureMessagingServices)
 - Azureのストリーム処理テクノロジ（`MS_AzureStreamProcessing.md`）
 - Azureのビッグデータ処理テクノロジ（`MS_AzureBigDataProcessing.md`）
 

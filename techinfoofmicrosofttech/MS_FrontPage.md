@@ -17,6 +17,7 @@
 ### [設計のポイント](MS_DesignPoints)
 
 - [アーキテクチャ設計](MS_ArchitectureDesign)
+  - [プラットフォーム・アーキテクチャ](MS_PlatformArchitecture)
 - [高信頼性設計のポイント](MS_HighReliabilityDesignPoints)
 - [性能問題のポイント](MS_PerformanceProblemPoints)
 - [クラウド設計パターン](MS_CloudDesignPatterns)
@@ -85,18 +86,23 @@
   - [クレームベース認証](MS_ClaimsBasedAuthentication)
     - [SAML](MS_SAML)
     - [JWT](MS_JWT)（[JWS](MS_JWS) / [JWE](MS_JWE) / [JWK](MS_JWK) / [JWA](MS_JWA)）
-      - [COSE](MS_COSE)（[CBOR](MS_CBOR)版）
+      - [COSE](MS_COSE)（[CBOR](MS_CBOR)版） / [CWT](MS_CWT)
     - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
       - [OAuth](MS_OAuth)（[1.0](MS_OAuth10) / [2.0](MS_OAuth20) / [2.1](MS_OAuth21)）
       - [OAuth PKCE](MS_OAuthPKCE) / [OAuth 2.0 のトークン](MS_OAuth20Tokens) / [OAuth 2.0 拡張](MS_OAuth20Extensions)
       - [OpenID](MS_OpenID) / [OpenID Connect](MS_OpenIDConnect)
+        - [IDトークン](MS_OIDCIDToken) / [Requestオブジェクト](MS_OIDCRequestObject)
       - 個別仕様
         - [OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)
+        - [OAuth 2.0 Multiple Response Type Encoding Practices](MS_MultipleResponseType)
         - [OAuth 2.0 Token Introspection](MS_TokenIntrospection) / [Token Revocation](MS_TokenRevocation)
         - [OAuth 2.0 for Native Apps](MS_OAuthForNativeApps) / [Device Authorization Grant](MS_DeviceAuthorizationGrant)
         - [CIBA](MS_CIBA)
-      - [Financial API (FAPI)](MS_FAPI)（[Part 2](MS_FAPIPart2)）
+        - [JAR](MS_JAR)（認可リクエストの署名） / [JARM](MS_JARM)（認可レスポンスの署名）
+        - [OAuth2.0 DPoP](MS_OAuthDPoP) / [Token Binding](MS_TokenBinding)
+      - [Financial API (FAPI)](MS_FAPI)（[Part 1](MS_FAPIPart1) / [Part 2](MS_FAPIPart2)）
   - [FIDO](MS_FIDO) / [生体認証](MS_BiometricAuthentication) / [ワンタイム・パスワード](MS_OneTimePassword)
+    - [Microsoft Passport](MS_MicrosoftPassport)
 - [証明書](MS_Certificate) / [PKI](MS_PKI) / [SSL/TLS](MS_SSLTLS)
 - [ディレクトリ サービス](MS_DirectoryService)
   - [Active Directory](MS_ActiveDirectory) > [ドメイン サービス (AD DS)](MS_ADDS)
@@ -109,18 +115,30 @@
   - [SQL Server](MS_SQLServer)
     - [SQL Server の認証](MS_SQLServerAuthentication)
     - [SQL Server のバックアップ](MS_SQLServerBackup)
+    - [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
     - [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)
+      - [SQL Server のログ](MS_SQLServerLog)
+      - [SQLプロファイラ（SQLトレース）](MS_SQLProfiler)
+      - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout)
 - [クラウド](MS_Cloud)
   - [Azure](MS_Azure)
     - [Azureのシェル](MS_AzureShell)（[Cloud Shell](MS_AzureCloudShell) / [PowerShell](MS_AzurePowerShell) / [CLI](MS_AzureCLI)）
     - [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
+      - [Azure Bastion](MS_AzureBastion)
     - [Key Vault](MS_AzureKeyVault)
-    - [Azure IoT Hub](MS_AzureIoTHub)
+    - [Azureのストレージ](MS_AzureStorage)
+    - [Azureのメッセージング・サービス](MS_AzureMessagingServices)
+      - [Azure Event Hubs](MS_AzureEventHubs)
+    - [Microsoft Azure IoT](MS_AzureIoT)
+      - [Azure IoT Hub](MS_AzureIoTHub) / [Azure IoT Edge](MS_AzureIoTEdge)
+    - [Azure Kubernetes Service (AKS)](MS_AKS)
   - [Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)
 - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)
   - [Hyper-V](MS_HyperV)（[ネットワークの仮想化](MS_HyperVNetworkVirtualization)）
+    - [Hyper-V 機能一覧](MS_HyperVFeatures)
   - [コンテナ技術](MS_ContainerTechnology)
     - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
+    - [Windows Serverコンテナ](MS_WindowsServerContainer) / [Hyper-V コンテナ](MS_HyperVContainer)
 - [冗長化アーキテクチャ](MS_RedundancyArchitecture)
   - [NLB](MS_NLB) / [MSCS/WSFC](MS_MSCSWSFC)
   - [NLB？MSCS/WSFC？](MS_NLBvsMSCSWSFC)
@@ -160,7 +178,9 @@
   - [Visual Studio](MS_VisualStudio)
   - [Visual Studio Code](MS_VisualStudioCode)
 - [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
-- [.NET config](MS_DotNetConfig)
+- [.NET config](MS_DotNetConfig)（[.NET Core config](MS_DotNetCoreConfig)）
+- データアクセス
+  - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)
 - [クラウド系開発](MS_CloudDevelopment)
 - [IoT](MS_IoT)
 - [その他、開発の色々](MS_MiscDevelopmentTopics)
@@ -194,7 +214,8 @@
   - [ASP.NET SPA](MS_ASPNETSPA)
   - [Blazor](MS_Blazor)
 - [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
-- [ASP.NET Session](MS_ASPNETSession)
+- [ASP.NETの状態管理方式](MS_ASPNETStateManagement)
+  - [ASP.NET Session](MS_ASPNETSession) / [ASP.NET ViewState](MS_ASPNETViewState)
 - [OWIN](MS_OWIN)
 - [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
 
@@ -206,6 +227,7 @@
   - [BouncyCastle](MS_BouncyCastle)
 - [プログラムの配付技術](MS_SoftwareDeploymentTechnology)
   - [ClickOnce](MS_ClickOnce) / [XBAP](MS_XBAP)
+  - [Microsoft Windows Installer](MS_WindowsInstaller)
 
 ### （ソフトウェアの）[テスト](MS_Testing)
 

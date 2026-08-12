@@ -3,7 +3,7 @@
 - 戻る（[FIDO](MS_FIDO)）
   - Windows Hello + Microsoft Passport
   - [Windows Hello](MS_WindowsHello)
-  - Microsoft Passport（`MS_MicrosoftPassport.md`）
+  - [Microsoft Passport](MS_MicrosoftPassport)
 
 ## 概要
 

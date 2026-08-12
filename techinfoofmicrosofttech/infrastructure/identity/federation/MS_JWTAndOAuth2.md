@@ -102,11 +102,11 @@
 
 ### 認可・レスポンス署名
 
-- **JWT Secured Authorization Request (JAR)**（`MS_JAR.md`）
+- **[JWT Secured Authorization Request (JAR)](MS_JAR)**
   - 認可リクエストのパラメタを [JWT](MS_JWT) で送信する機能。
   - これにより、許可要求の機密性、完全性が達成される。
 
-- **JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)**（`MS_JARM.md`）
+- **[JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)](MS_JARM)**
   - 認可レスポンスを [JWT](MS_JWT) で送信する機能。
   - これにより、許可応答の機密性、完全性が達成される。
 

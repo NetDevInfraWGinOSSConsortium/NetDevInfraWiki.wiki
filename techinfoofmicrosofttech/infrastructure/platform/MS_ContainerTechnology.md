@@ -37,11 +37,11 @@ Linux ネイティブなコンテナ。
 
 Windows ネイティブ & Linux ネイティブなコンテナ。
 
-#### Windows Serverコンテナ（`MS_WindowsServerContainer.md`）
+#### [Windows Serverコンテナ](MS_WindowsServerContainer)
 
 Docker と同じ仕組みの Windows ネイティブなコンテナ。
 
-#### Hyper-V コンテナ（`MS_HyperVContainer.md`）
+#### [Hyper-V コンテナ](MS_HyperVContainer)
 
 [Hyper-V](MS_HyperV)の Hypervisor で\
 Windows や Linux をコンテナとして動かす。
@@ -112,7 +112,7 @@ Docker を基盤として動く、オープンソースによって構成され�
 
 #### マネージド Kubernetes
 
-- Azure Kubernetes Service (AKS)（`MS_AKS.md`）
+- [Azure Kubernetes Service (AKS)](MS_AKS)
 - Google Kubernetes Engine (GKE)
 - Amazon Elastic Kubernetes Service (EKS)
 - Oracle Container Engine for Kubernetes (OKE)

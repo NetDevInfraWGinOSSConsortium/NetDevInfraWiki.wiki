@@ -2,7 +2,7 @@
 
 - 戻る（[.NET開発](MS_DotNetDevelopment)）
   - .NET config
-  - .NET Core config（`MS_DotNetCoreConfig.md`）
+  - [.NET Core config](MS_DotNetCoreConfig)
 
 ## 概要
 
@@ -94,7 +94,7 @@
 
 [ASP.NET](MS_ASPNET) 関連の config ファイルを纏めた。
 
-#### .NET Core config（`MS_DotNetCoreConfig.md`）
+#### [.NET Core config](MS_DotNetCoreConfig)
 
 [.NET Core](MS_DotNetCore)で変更された、`*.config` ファイル文化について。
 

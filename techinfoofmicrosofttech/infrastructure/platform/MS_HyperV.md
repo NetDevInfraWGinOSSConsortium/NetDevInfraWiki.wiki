@@ -10,7 +10,7 @@
 Hyper-V は Windows 標準の**ハイパーバイザー型仮想化**基盤である。
 
 - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)を参照。
-- Hyper-V 機能一覧（`MS_HyperVFeatures.md`）
+- [Hyper-V 機能一覧](MS_HyperVFeatures)
 
 > **補足（Type 1 ハイパーバイザーである）**: 本ページは索引なので、\
 > 前提だけ補っておく。Hyper-V は「Windows の上で動くアプリ」ではなく、\
@@ -76,7 +76,7 @@ Hyper-V は Windows 標準の**ハイパーバイザー型仮想化**基盤で�
 
 ## コンテナ
 
-- [Hyper-V コンテナ](MS_ContainerTechnology)（`MS_HyperVContainer.md`）
+- [Hyper-V コンテナ](MS_HyperVContainer)
 
 ## ホストとゲストOS
 

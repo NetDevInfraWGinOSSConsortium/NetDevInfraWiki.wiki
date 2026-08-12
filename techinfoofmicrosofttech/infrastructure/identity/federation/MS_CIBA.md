@@ -160,7 +160,7 @@ binding_message=W4SCT&
 login_hint_token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
-署名有りの場合は Request オブジェクト（`MS_OIDCRequestObject.md`）を使用する\
+署名有りの場合は [Request オブジェクト](MS_OIDCRequestObject)を使用する\
 （`iss`, `aud`, `exp`, `iat`, `nbf`, `jti` の追加が必要。\
 [JWS](MS_JWS)のみで [JWE](MS_JWE)はサポートされない）。
 

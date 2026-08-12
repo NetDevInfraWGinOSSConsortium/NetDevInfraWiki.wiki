@@ -1,8 +1,8 @@
 # Azure IoT Hub
 
-- 戻る（[IoT](MS_IoT)、Microsoft Azure IoT（`MS_AzureIoT.md`）、Azureのメッセージング・サービス（`MS_AzureMessagingServices.md`））
+- 戻る（[IoT](MS_IoT)、[Microsoft Azure IoT](MS_AzureIoT)、[Azureのメッセージング・サービス](MS_AzureMessagingServices)）
   - Azure IoT Hub
-  - Azure IoT Edge（`MS_AzureIoTEdge.md`）
+  - [Azure IoT Edge](MS_AzureIoTEdge)
   - [Azure](MS_Azure)
 
 ## 概要
@@ -38,7 +38,7 @@
 - 双方向通信の中央メッセージ ハブとして機能
   - 管理する IoT デバイス（Device Endpoint）
   - IoT アプリケーション（Service Endpoint）
-- Azure Event Hubs（`MS_AzureEventHubs.md`）と異なり、\
+- [Azure Event Hubs](MS_AzureEventHubs)と異なり、\
   Kafka Endpoint などは使えないらしい。
 
 #### メッセージング パターン
@@ -145,8 +145,8 @@ DoS 攻撃から保護するため、サブスクリプションごとの IoT �
 - コードのないルール・ベースのルーティング
 - Hub が IoT デバイスのテレメトリ（稼働データ）を送信する場所を制御
 - 複数のエンドポイントにメッセージをルーティング
-  - ストレージ・コンテナ（`MS_AzureStorage.md`）
-  - Azure Event Hubs（`MS_AzureEventHubs.md`）
+  - [ストレージ・コンテナ](MS_AzureStorage)
+  - [Azure Event Hubs](MS_AzureEventHubs)
   - Azure Service Bus（`MS_AzureServiceBus.md`）
 
 #### イベント・ルーティング

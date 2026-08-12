@@ -125,7 +125,7 @@ DBClient と DBServer が別のマシンにインストールされる場合は�
 
 ## 参考
 
-- ADO.NETデータプロバイダの接続文字列（`MS_ADONETDataProvider.md`）
+- [ADO.NETデータプロバイダの接続文字列](MS_ADONETDataProvider)
 - [SQL Server](MS_SQLServer) / [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)
 
 ### Microsoft Learn

@@ -18,7 +18,7 @@ Financial API ---> **Financial-grade API** と名称が変わった。
 
 | Part | Title | 説明 |
 | --- | --- | --- |
-| 1 | Read Only API Security Profile（`MS_FAPIPart1.md`） | 参照系 API（向けの）セキュリティー要件 |
+| 1 | [Read Only API Security Profile](MS_FAPIPart1) | 参照系 API（向けの）セキュリティー要件 |
 | 2 | [Read & Write API Security Profile](MS_FAPIPart2) | 更新系 API（向けの）セキュリティー要件 |
 | 3 | Open Data API | 公開データ API 仕様 |
 | 4 | Protected Data API and Schema - Read only | 参照系 API（向けの）仕様 |
@@ -66,7 +66,7 @@ Financial API ---> **Financial-grade API** と名称が変わった。
   - ソーシャルアプリにおけるデータ共有
   - 閉回路の産業アプリケーション
 - 金融機関 API のセキュリティ・プロファイル
-  - Read Only API 用（`MS_FAPIPart1.md`）
+  - [Read Only API 用](MS_FAPIPart1)
   - [Read and Write API 用](MS_FAPIPart2)
 
 > **補足（ここが FAPI を理解する起点）**: [OAuth](MS_OAuth) 2.0 は\
@@ -235,8 +235,8 @@ Financial API ---> **Financial-grade API** と名称が変わった。
 >
 > | 埋めるもの | 使う仕様 |
 > | --- | --- |
-> | 認可リクエストの署名 | **JAR**（`MS_JAR.md`）/ **PAR**（`MS_PAR.md`） |
-> | 認可レスポンスの署名 | **JARM**（`MS_JARM.md`）/ `id_token` の `s_hash` |
+> | 認可リクエストの署名 | **[JAR](MS_JAR)**/ **PAR**（`MS_PAR.md`） |
+> | 認可レスポンスの署名 | **[JARM](MS_JARM)**/ `id_token` の `s_hash` |
 > | クライアント認証の強化 | `private_key_jwt` / **mTLS** |
 > | トークンの記名式化 | **mTLS**（RFC 8705）/ **DPoP** |
 
@@ -244,7 +244,7 @@ Financial API ---> **Financial-grade API** と名称が変わった。
 
 | Part | 内容 |
 | --- | --- |
-| **Part 1** | Read Only API Security Profile（`MS_FAPIPart1.md`） |
+| **Part 1** | [Read Only API Security Profile](MS_FAPIPart1) |
 | **Part 2** | [Read and Write API Security Profile](MS_FAPIPart2) |
 | **Part X** | [Client Initiated Backchannel Authentication Profile](MS_CIBA) |
 | Part 3 | Open Data API |

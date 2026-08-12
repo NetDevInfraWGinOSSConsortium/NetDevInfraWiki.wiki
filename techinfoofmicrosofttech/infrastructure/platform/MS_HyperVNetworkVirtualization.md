@@ -178,7 +178,7 @@ VXLAN、STT、NVGRE などもオーバーレイ方式のネットワーク仮想
 
 ## 「ネットワーク仮想化」と違う系統
 
-- 仮想ネットワーク / 仮想スイッチ（Hyper-V 機能一覧：`MS_HyperVFeatures.md`）\
+- 仮想ネットワーク / 仮想スイッチ（[Hyper-V 機能一覧](MS_HyperVFeatures)）\
   詳細は[Hyper-V](MS_HyperV)の「ネットワーク」を参照。
 
 ## 参考

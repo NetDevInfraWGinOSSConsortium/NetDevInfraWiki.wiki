@@ -36,7 +36,7 @@
 > IETF 標準の中で CBOR を採用する仕様が増えている。
 >
 > - **COSE**（RFC 9052 / 9053）— [JWT](MS_JWT)の JOSE に対応する署名・暗号化
-> - **CWT**（RFC 8392）— CBOR 版のトークン（CWT: `MS_CWT.md`）
+> - **CWT**（RFC 8392）— CBOR 版のトークン（[CWT](MS_CWT)）
 > - **CTAP2**（[FIDO2](MS_FIDO2)）— 認証器との通信
 > - **COSE_Sign1** — ワクチン接種証明書などの電子証明にも使われた
 >

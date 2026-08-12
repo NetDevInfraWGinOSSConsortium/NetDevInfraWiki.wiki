@@ -460,7 +460,7 @@ TPM だけが暗号化を解除できるように、\
     （これは、Microsoft Cloud CA サービスによって発行されたものではない）。
   - この証明書は、製造時にデバイスに書き込まれた EK（保証キー）証明書ほどの\
     信頼性はないが、TPM がない場合の\
-    Microsoft Passport（`MS_MicrosoftPassport.md`）などの高度なシナリオとの\
+    [Microsoft Passport](MS_MicrosoftPassport)などの高度なシナリオとの\
     互換性は確保される。
     - デバイスを拒否するか承諾するかを決めることができる。
     - 価値の高い資産へのアクセスを許可しないこともできる。
