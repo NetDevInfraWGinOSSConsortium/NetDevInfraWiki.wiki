@@ -73,14 +73,14 @@ OS / Web・AP / データベース / クラウド / Windows ネットワーク�
 
 #### ローカル トランザクション
 
-- DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndIsolation.md`）
+- [DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation)
 - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout)
 
 #### 分散トランザクション
 
-- MS-DTC（`MS_MSDTC.md`）
+- [MS-DTC](MS_MSDTC)
 
-  - TransactionScope（`MS_TransactionScope.md`）
+  - [TransactionScope](MS_TransactionScope)
 
   - リンク・サーバ
     - SQL Server リンクサーバ機能（`MS_SQLServerLinkedServer.md`）

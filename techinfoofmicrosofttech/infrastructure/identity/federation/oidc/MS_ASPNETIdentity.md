@@ -79,7 +79,7 @@
 
 ### EntityFramework
 
-Entity Framework（`MS_EntityFramework.md`）（`Microsoft.AspNet.Identity.EntityFramework`）が
+[Entity Framework](MS_EntityFramework)（`Microsoft.AspNet.Identity.EntityFramework`）が
 使用されており、\
 Entity Framework マイグレーションを使うことで、簡単にユーザー情報に項目を追加できる。
 

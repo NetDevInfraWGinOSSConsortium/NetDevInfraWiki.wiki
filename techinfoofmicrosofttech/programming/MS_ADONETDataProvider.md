@@ -1,8 +1,8 @@
 # ADO.NETデータプロバイダ
 
-- 戻る（ADO.NET（`MS_ADONET.md`）、データプロバイダ（`MS_DataProvider.md`））
+- 戻る（[ADO.NET](MS_ADONET)、[データプロバイダ](MS_DataProvider)）
   - ADO.NETデータプロバイダ
-  - ADO.NET以外のデータプロバイダ（`MS_NonADONETDataProvider.md`）
+  - [ADO.NET以外のデータプロバイダ](MS_NonADONETDataProvider)
 
 ## 概要
 
@@ -337,7 +337,7 @@ OSS のライセンス（`DNET_OSSLicense.md`）に移動しました。
 
 #### 参考
 
-- SQL Server のコネクションとセッション（`MS_SQLServerConnectionSession.md`）
+- [SQL Server のコネクションとセッション](MS_SQLServerConnectionSession)
 
 - 接続プール\
   https://learn.microsoft.com/ja-jp/dotnet/framework/data/adonet/sql-server-connection-pooling
@@ -360,7 +360,7 @@ OSS のライセンス（`DNET_OSSLicense.md`）に移動しました。
 ### ADO.NET以外のデータプロバイダ
 
 昔の[VB6、VBA、VBScript](MS_VisualBasic)などからデータアクセスする際に使用するデータプロバイダ\
-（ADO.NET以外のデータプロバイダ（`MS_NonADONETDataProvider.md`））
+（[ADO.NET以外のデータプロバイダ](MS_NonADONETDataProvider)）
 
 ### CX's Hello, World!
 

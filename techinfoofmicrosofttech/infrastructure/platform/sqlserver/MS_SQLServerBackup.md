@@ -77,7 +77,7 @@ OS、SQL Server インストール手順や、構築手順上の設定は控え�
 
 デタッチ後のファイル バックアップ。
 
-- ファイルまたはファイル グループ（`MS_SQLServerFileGroup.md`）のバックアップ
+- [ファイルまたはファイル グループ](MS_SQLServerFileGroup)のバックアップ
 - コピーのみのバックアップ
 
 ### オンライン・バックアップ
@@ -166,7 +166,7 @@ OS、SQL Server インストール手順や、構築手順上の設定は控え�
 
 - [バックアップのいろいろ](MS_BackupVariations)
 - [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
-- SQL Server データ圧縮（`MS_SQLServerCompression.md`）
+- [SQL Server データ圧縮](MS_SQLServerCompression)
 
 ### Microsoft Learn
 

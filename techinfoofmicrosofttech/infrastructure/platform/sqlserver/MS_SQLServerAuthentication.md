@@ -1,6 +1,6 @@
 # SQL Server の認証
 
-- 戻る（SQL Server の基本的な設定（`MS_SQLServerBasicSettings.md`）、[SQL Server](MS_SQLServer)）
+- 戻る（[SQL Server の基本的な設定](MS_SQLServerBasicSettings)、[SQL Server](MS_SQLServer)）
   - SQL Server の認証
   - [リソース アクセス ストラテジ](MS_ResourceAccessStrategy)
 

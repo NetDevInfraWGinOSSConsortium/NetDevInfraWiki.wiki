@@ -37,7 +37,7 @@ AzureのSQLデータベースは、共有サービスモデルで提供される
 - インスタンス・サイズを大きくしてスケールアップするか、
 - 以下の方式でスケールアウトする必要があります。
   - Azure SQL Database Federations（2015年9月にサービス終了）
-  - Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndElasticDatabasePool.md`）
+  - Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndPool.md`）
 
 > **補足（最新化）**: 現行の Azure SQL Database では、
 > Hyperscale や Elastic Pool、読み取りスケールアウトなどの選択肢がある。

@@ -171,43 +171,22 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 実行プランのグラフィカル表示 | `MS_SQLExecutionPlan.md` |
 | CRM セキュリティモデルの作成 | `MS_DynamicsSecurityModel.md` |
 | CRM 追加のセキュリティ オプション | `MS_DynamicsSecurityOptions.md` |
-| データアクセスのいろいろ | `MS_DataAccessTopics.md` |
-| SQL Server のファイルの配置 | `MS_SQLServerFileLayout.md` |
-| SQL Server のファイル・グループ | `MS_SQLServerFileGroup.md` |
-| SQL Server の基本的な設定 | `MS_SQLServerBasicSettings.md` |
-| SQL Server の照合順序 | `MS_SQLServerCollation.md` |
-| SQL Server での設定取得方法 | `MS_SQLServerSettingsRetrieval.md` |
-| SQL Server のインデックス | `MS_SQLServerIndex.md` |
-| SQL Server のオプティマイザ | `MS_SQLServerOptimizer.md` |
-| SQL Server のトリガ | `MS_SQLServerTrigger.md` |
-| SQL Server のコネクションとセッション | `MS_SQLServerConnectionSession.md` |
-| SQL Server のクラスタリング | `MS_SQLServerClustering.md` |
-| SQL Server のレプリケーション | `MS_SQLServerReplication.md` |
 | SQL Server リンクサーバ機能 | `MS_SQLServerLinkedServer.md` |
 | Elastic Scale, Elastic Database Pool | `MS_ElasticScaleAndPool.md` |
-| SQL Server の管理 | `MS_SQLServerManagement.md` |
-| SQL Server データ圧縮 | `MS_SQLServerCompression.md` |
 | SSMS | `MS_SSMS.md` |
 | SSIS | `MS_SSIS.md` |
 | SSRS | `MS_SSRS.md` |
 | SSAS | `MS_SSAS.md` |
-| DBMSのロック・分離戦略と同時実行制御 | `MS_DBMSLockingAndIsolation.md` |
-| SQL Server のロックのエスカレーション | `MS_SQLServerLockEscalation.md` |
-| SQL Server でのデッドロック | `MS_SQLServerDeadlock.md` |
-| SQL Server 大量データ処理時の性能問題 | `MS_SQLServerBulkDataPerformance.md` |
-| SQL Server アドホック クエリ問題の監視 | `MS_SQLServerAdHocQueryMonitoring.md` |
-| SQL Server 結合方式の問題を監視する | `MS_SQLServerJoinMethodMonitoring.md` |
 | SQL Server のバージョン | `MS_SQLServerVersions.md` |
 | SQL Server のエディション | `MS_SQLServerEditions.md` |
 | SQL Server のアップグレードと移行 | `MS_SQLServerUpgradeMigration.md` |
 | 自習書シリーズとステップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
-| SQL Server のインデックス | `MS_SQLServerIndexes.md` |
-| SQL Server のファイル・グループ | `MS_SQLServerFileGroups.md` |
-| SQL Server パーティション分割 | `MS_SQLServerPartitioning.md` |
-| Elastic Scale, Elastic Database Pool | `MS_ElasticScaleAndElasticDatabasePool.md` |
+| データ ファイルの圧縮と拡張 | `MS_DataFileShrinkAndGrow.md` |
+| インデックスの再構築・デフラグ | `MS_IndexRebuildAndDefrag.md` |
+| SQL | `MS_SQL.md` |
+| ストアド プロシージャ | `MS_StoredProcedure.md` |
 
 ### プログラミング（.NET 系）
 
@@ -277,7 +256,6 @@
 | Visual Studio Kubernetes Tools | `MS_VSKubernetesTools.md` |
 | Visual Studio＋Apache Cordova | `MS_VSApacheCordova.md` |
 | Visual Studio＋Monaca | `MS_VSMonaca.md` |
-| ADO.NET vs ORM (Entity Framework, Dapper) | `MS_ADONETVsORM.md` |
 | SVN vs Git vs TFS | `MS_SVNVsGitVsTFS.md` |
 | ASP.NET Web Formsのイベント発生順 | `MS_ASPNETWebFormsEventOrder.md` |
 | ASP.NET Web Formsの国際化対応 | `MS_ASPNETWebFormsI18N.md` |
@@ -423,7 +401,6 @@
 | IEバージョンアップ情報 | `MS_IEUpgradeInfo.md` |
 | シェル（スクリプト）の移行 | `MS_ShellScriptMigration.md` |
 | サーバ更改（バージョン・アップ移行） | `MS_ServerReplacement.md` |
-| SQL Server のアップグレードと移行 | `MS_SQLServerUpgradeAndMigration.md` |
 | ASP.NET MVC の Modernization | `MS_ASPNETMVCModernization.md` |
 | ASP.NET Web Forms の Modernization | `MS_ASPNETWebFormsModernization.md` |
 | .NET Coreバージョンアップ | `MS_DotNetCoreUpgrade.md` |
@@ -431,15 +408,19 @@
 | ターミナルサービス系への移行 | `MS_MigrationToTerminalServices.md` |
 | OSバージョンアップ時のプロダクトの対応 | `MS_OSUpgradeProductSupport.md` |
 | サポート切れOSの延命処置 | `MS_EOLOSWorkaround.md` |
-| データプロバイダ | `MS_DataProvider.md` |
-| ADO.NET以外のデータプロバイダ | `MS_NonADONETDataProvider.md` |
 | 逆コンパイル・難読化 | `MS_DecompileAndObfuscate.md` |
 | GitHub Copilot | `MS_GitHubCopilot.md` |
-| ADO.NET | `MS_ADONET.md` |
-| TransactionScope | `MS_TransactionScope.md` |
 | Oracle11gXE + ODP.NET Managed Driver | `MS_Oracle11gXEODPNET.md` |
 | PostgreSQL + NpgSql | `MS_PostgreSQLNpgsql.md` |
 | MySQL + Connector/NET | `MS_MySQLConnectorNET.md` |
+| DataAdapter | `MS_DataAdapter.md` |
+| TableAdapter | `MS_TableAdapter.md` |
+| AutoMapper | `MS_AutoMapper.md` |
+| Entity Framework の懸念 | `MS_EntityFrameworkConcerns.md` |
+| Entity Framework の調査 | `MS_EntityFrameworkResearch.md` |
+| データ連携 | `MS_DataIntegration.md` |
+| 大量データの処理方式2 | `MS_LargeDataProcessing2.md` |
+| 大量データの処理方式3 | `MS_LargeDataProcessing3.md` |
 
 ### 事務・Office・その他
 
@@ -478,7 +459,6 @@
 | セーフモードで起動 | `MS_SafeMode.md` |
 | Windowsの外字 | `MS_WindowsGaiji.md` |
 | Windows 自動パラメタとチューニング | `MS_WindowsAutoTuning.md` |
-| MS-DTC | `MS_MSDTC.md` |
 | マイクロソフト管理コンソール（MMC） | `MS_MMC.md` |
 | Microsoft Web Platform Installer | `MS_WebPlatformInstaller.md` |
 | リモート・デスクトップ接続を許可する。 | `MS_AllowRemoteDesktop.md` |
@@ -537,7 +517,6 @@
 | fido2-net-lib | `MS_Fido2NetLib.md` |
 | OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
 | OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
-| Entity Framework | `MS_EntityFramework.md` |
 | ローリング・アップグレード | `MS_RollingUpgrade.md` |
 | Windows Hello for Business | `MS_WindowsHelloForBusiness.md` |
 | Windows.Security.Credentials | `MS_WindowsSecurityCredentials.md` |
@@ -670,4 +649,5 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | Kompose | `DNET_Kompose.md` | フェーズ48 |
 | Compose on Kubernetes | `DNET_ComposeOnKubernetes.md` | フェーズ48 |
 | OSSのライセンス | `DNET_OSSLicense.md` | フェーズ49 |
+| 動的パラメタライズド・クエリ | `OTR_DynamicParameterizedQuery.md` | フェーズ50 |
 

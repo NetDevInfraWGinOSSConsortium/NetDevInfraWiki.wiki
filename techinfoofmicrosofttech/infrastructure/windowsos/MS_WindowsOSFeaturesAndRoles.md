@@ -19,7 +19,7 @@ Windowsの「機能と役割」系の機能と役割について纏めました�
 
 ### その他
 
-- MS-DTC（`MS_MSDTC.md`）
+- [MS-DTC](MS_MSDTC)
 - マイクロソフト管理コンソール（MMC）（`MS_MMC.md`）
 - Microsoft Web Platform Installer（`MS_WebPlatformInstaller.md`）
 

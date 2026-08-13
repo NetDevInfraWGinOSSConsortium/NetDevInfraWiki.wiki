@@ -1,7 +1,7 @@
 # SQL Server のログ
 
 - 戻る（[SQL Server](MS_SQLServer)、[ログ収集いろいろ](MS_LogCollection)）
-  - SQL Server の管理（`MS_SQLServerManagement.md`）
+  - [SQL Server の管理](MS_SQLServerManagement)
   - SQL Server のログ
   - [プロファイラ、トレース](MS_SQLProfiler)
 
@@ -116,7 +116,7 @@ SQL Server のエラー ログには、
 > 「昨日まで速かったクエリが今日から遅い」という\
 > **プラン リグレッション**の調査・応急処置に直接効くため、\
 > 現在は[SQL Server のオプティマイザ](MS_SQLServer)まわりの調査の\
-> 第一手段になっている（SQL Server のオプティマイザ：`MS_SQLServerOptimizer.md`）。
+> 第一手段になっている（[SQL Server のオプティマイザ](MS_SQLServerOptimizer)）。
 
 ### パフォーマンス ログ
 
@@ -171,17 +171,17 @@ SQL トレース ログに加えて、[パフォーマンス カウンタ](MS_Pe
 | 1-1 | **負荷**<br>（トランザクション） | SQL Server:<br>Databases:<br>**Transactions/sec** | DB で開始されたトランザクションの数/秒 | この数値はシステム規模の参考になる。また、トランザクション負荷の増減をチェックするのにも役立つ |
 | 1-2 | 〃 | SQL Server:<br>Databases:<br>**Active Transactions** | 現在の DB で、アクティブなトランザクションの数 | `Transactions/sec` が `(_Total) Active Transactions` を超える場合、サーバの負荷が超過状態であることを示す |
 | 1-3 | 〃 | SQL Server:<br>General Statistics:<br>**User Connections** | SQL Server に現在接続しているユーザ数 | この値の**大幅な変動**には注意すべき |
-| 2-1 | **インデックス**<br>（`MS_SQLServerIndex.md`） | SQL Server:<br>Access Methods:<br>**Full Scans/Sec** | フル スキャンの数/秒 | この値が大きくなる場合、アプリケーションが**インデックスを効率的に使用していない**ことが考えられる。原因となるクエリを調べ、必要に応じてインデックスを作成する。`tempdb` はほとんどインデックス付けされないため、高くなることがある |
+| 2-1 | **[インデックス](MS_SQLServerIndex)** | SQL Server:<br>Access Methods:<br>**Full Scans/Sec** | フル スキャンの数/秒 | この値が大きくなる場合、アプリケーションが**インデックスを効率的に使用していない**ことが考えられる。原因となるクエリを調べ、必要に応じてインデックスを作成する。`tempdb` はほとんどインデックス付けされないため、高くなることがある |
 | 2-2 | 〃 | SQL Server:<br>Access Methods:<br>**Index Searches/Sec** | インデックス検索数/秒 | データ アクセスのパターンをチェックできる。インデックスは「範囲スキャン」「単一インデックス レコードのフェッチ」「インデックスの中で再度位置付け」に使用される |
 | 2-3 | 〃 | SQL Server:<br>Access Methods:<br>**Page Splits/Sec** | ページ分割回数/秒 | 性能上問題となる**ページ分割**の回数をチェックできる |
-| 3-1 | **ロック**<br>（`MS_DBMSLockingAndIsolation.md`） | SQL Server:Locks:<br>**Average Wait Time (ms)** | 待ち状態の原因となる各ロック要求の平均待ち時間 | 状況の監視に使用する |
+| 3-1 | **[ロック](MS_DBMSLockingAndIsolation)** | SQL Server:Locks:<br>**Average Wait Time (ms)** | 待ち状態の原因となる各ロック要求の平均待ち時間 | 状況の監視に使用する |
 | 3-2 | 〃 | SQL Server:Locks:<br>**Lock Waits/Sec** | ロック取得のために待機しなければならない要求の数/秒 | 〃 |
 | 3-3 | 〃 | SQL Server:Locks:<br>**Lock Timeouts/sec** | [タイムアウト](MS_SQLServerLockTimeout)したロック要求の数/秒 | NOWAIT ロックの要求を除く |
-| 3-4 | 〃 | SQL Server:Locks:<br>**Number of Deadlocks/sec** | デッドロック（`MS_SQLServerDeadlock.md`）に帰着するロック要求の数/秒 | 〃 |
+| 3-4 | 〃 | SQL Server:Locks:<br>**Number of Deadlocks/sec** | [デッドロック](MS_SQLServerDeadlock)に帰着するロック要求の数/秒 | 〃 |
 | 3-5 | 〃 | SQL Server:Latches:<br>**Average Latch Wait Time** | ラッチ要求の平均待ち時間 | ラッチは、負荷の軽い短期の同期化オブジェクトで、トランザクション全体にわたってロックする必要がない動作を保護する。この数値が大きくなると、サーバがリソースを求めて**競合**に巻き込まれる恐れがある |
-| 4-1 | **その他** | SQL Server:<br>SQL Statistics:<br>**SQL Compilations/Sec** | SQL コンパイルの回数/秒（再コンパイル含む） | 利用状況が安定したら通常この値は安定する。再コンパイルは「スキーマの変更」「大量 INSERT / DELETE」などで発生する。**常に高い場合は調査が必要**（アドホック クエリ問題の監視：`MS_SQLServerAdHocQueryMonitoring.md`） |
+| 4-1 | **その他** | SQL Server:<br>SQL Statistics:<br>**SQL Compilations/Sec** | SQL コンパイルの回数/秒（再コンパイル含む） | 利用状況が安定したら通常この値は安定する。再コンパイルは「スキーマの変更」「大量 INSERT / DELETE」などで発生する。**常に高い場合は調査が必要**（[アドホック クエリ問題の監視](MS_SQLServerAdHocQueryMonitoring)） |
 | 4-2 | 〃 | SQL Server:<br>SQL Statistics:<br>**SQL Re-Compilations/Sec** | クエリの再コンパイルの回数/秒 | 〃 |
-| 4-3 | 〃 | SQL Server:<br>Memory Manager:<br>**Memory Grants Pending** | 作業領域メモリの使用許可を待っている処理の数 | アドホック クエリ、結合方法（`MS_SQLServerJoinMethodMonitoring.md`）の問題の監視に使用できる |
+| 4-3 | 〃 | SQL Server:<br>Memory Manager:<br>**Memory Grants Pending** | 作業領域メモリの使用許可を待っている処理の数 | アドホック クエリ、[結合方法](MS_SQLServerJoinMethodMonitoring)の問題の監視に使用できる |
 | 4-4 | 〃 | SQL Server:<br>Buffer Manager:<br>**Stolen Page Count** | 他のサーバ メモリ要求によって奪われたバッファ キャッシュのページの数 | 〃 |
 
 > **移行メモ（カウンタの所属オブジェクト）**: 元ページは\

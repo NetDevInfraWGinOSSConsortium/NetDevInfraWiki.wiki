@@ -2,11 +2,11 @@
 
 - 戻る（[SQL Server](MS_SQLServer)）
   - [SQL Server のバックアップ](MS_SQLServerBackup)
-  - SQL Server の基本的な設定（`MS_SQLServerBasicSettings.md`）
+  - [SQL Server の基本的な設定](MS_SQLServerBasicSettings)
     - [SQL Server の認証](MS_SQLServerAuthentication)
-    - SQL Server の照合順序（`MS_SQLServerCollation.md`）
+    - [SQL Server の照合順序](MS_SQLServerCollation)
     - SQL Server の障害復旧
-    - SQL Server での設定取得方法（`MS_SQLServerSettingsRetrieval.md`）
+    - [SQL Server での設定取得方法](MS_SQLServerSettingsRetrieval)
     - [つながらない！- SQL Server](MS_ConnectionFailure)
 
 ## 概要
@@ -302,7 +302,7 @@ SELECT DATABASEPROPERTYEX('[DB名]','Recovery')
 > - **ログ ファイルを失うと復旧できない**
 >
 > という設計上の要請が出てくる\
-> （SQL Server のファイルの配置：`MS_SQLServerFileLayout.md`）。
+> （[SQL Server のファイルの配置](MS_SQLServerFileLayout)）。
 
 ### チューニングの考え方
 

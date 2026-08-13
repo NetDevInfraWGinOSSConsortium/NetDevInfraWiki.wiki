@@ -41,7 +41,7 @@ OWIN / Katana Project → ASP.NET vNext（OWIN）→ ASP.NET 5 → ASP.NET Core
 
 と、名称が、過去 2・3 回に渡って、変更されている。
 
-| # | ランタイム | [MVC](MS_ASPNETMVC) | Entity Framework（`MS_EntityFramework.md`） |
+| # | ランタイム | [MVC](MS_ASPNETMVC) | [Entity Framework](MS_EntityFramework) |
 | --- | --- | --- | --- |
 | 1 | OWIN / Katana Project | － | － |
 | 2 | ASP.NET vNext | － | － |

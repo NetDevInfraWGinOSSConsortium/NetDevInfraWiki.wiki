@@ -67,7 +67,7 @@ UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれる
 ### 開発ツール
 
 - IDE vs RAD vs EUC vs Template & Package（開発支援ツールの種類: `MS_DevelopmentSupportToolTypes.md`）
-- ADO.NET vs ORM (Entity Framework, Dapper)（`MS_ADONETVsORM.md`）
+- [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
 - SVN vs Git vs TFS（`MS_SVNVsGitVsTFS.md`）
 
 ### その他

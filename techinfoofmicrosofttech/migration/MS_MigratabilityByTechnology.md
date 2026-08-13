@@ -23,7 +23,7 @@
 
 ### データプロバイダ
 
-（`MS_DataProvider.md`）
+[データプロバイダ](MS_DataProvider)
 
 - 移行に関連のある、データプロバイダ。
 - 使用しているデータプロバイダとサポート状況を確認してください。
@@ -35,7 +35,7 @@
 
 #### ADO.NET以外のデータプロバイダ
 
-（`MS_NonADONETDataProvider.md`）
+[ADO.NET以外のデータプロバイダ](MS_NonADONETDataProvider)
 
 ### プラットフォーム・サーバ
 
@@ -52,7 +52,7 @@
 
 - サーバ更改（バージョン・アップ移行）（`MS_ServerReplacement.md`）
 - [Active Directory（移行）](MS_ActiveDirectoryMigration)
-- SQL Server のアップグレードと移行（`MS_SQLServerUpgradeAndMigration.md`）
+- SQL Server のアップグレードと移行（`MS_SQLServerUpgradeMigration.md`）
 
 ### Visual Basic関連
 

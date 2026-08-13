@@ -63,8 +63,8 @@
 
 ### [SQL Server](MS_SQLServer)
 
-- SQL Server のクラスタリング（`MS_SQLServerClustering.md`）
-- SQL Server のレプリケーション（`MS_SQLServerReplication.md`）
+- [SQL Server のクラスタリング](MS_SQLServerClustering)
+- [SQL Server のレプリケーション](MS_SQLServerReplication)
 
 > **補足（現在は AlwaysOn 可用性グループが主流）**: 上記 2 つは\
 > **AlwaysOn 可用性グループ (AG)** として統合されている\

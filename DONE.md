@@ -1136,6 +1136,151 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 `MS_SQLServerAdministration` → `MS_SQLServerManagement`、
 　 `MS_DBMSLockingAndConcurrency` → `MS_DBMSLockingAndIsolation`。
 
+### フェーズ50（10ページ・図なし）
+
+配置先: `programming/`（データアクセス）、`infrastructure/platform/sqlserver/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| データアクセスのいろいろ | [`MS_DataAccessTopics.md`](MS_DataAccessTopics) | `programming/` | 2018-10-30 |
+| ADO.NET | [`MS_ADONET.md`](MS_ADONET) | `programming/` | 2025-06-09 |
+| データプロバイダ | [`MS_DataProvider.md`](MS_DataProvider) | `programming/` | 2020-04-25 |
+| ADO.NETデータプロバイダの接続文字列 | [`MS_ADONETConnectionString.md`](MS_ADONETConnectionString) | `programming/` | 2025-06-09 |
+| ADO.NET以外のデータプロバイダ | [`MS_NonADONETDataProvider.md`](MS_NonADONETDataProvider) | `programming/` | 2021-01-22 |
+| ADO.NET vs ORM (Entity Framework, Dapper) | [`MS_ADONETVsORM.md`](MS_ADONETVsORM) | `programming/` | 2019-10-29 |
+| Entity Framework | [`MS_EntityFramework.md`](MS_EntityFramework) | `programming/` | 2018-12-14 |
+| TransactionScope | [`MS_TransactionScope.md`](MS_TransactionScope) | `programming/` | 2019-12-17 |
+| MS-DTC | [`MS_MSDTC.md`](MS_MSDTC) | `programming/` | 2018-01-30 |
+| SQL Server のコネクションとセッション | [`MS_SQLServerConnectionSession.md`](MS_SQLServerConnectionSession) | `sqlserver/` | 2026-05-27 |
+
+※ `ADO.NETデータプロバイダの接続文字列` は元ページが見出しのみのスタブだったため、
+　 位置付けを保ったまま、接続文字列の共通の性質・主要キー・
+　 接続プールが接続文字列単位である点・資格情報の扱いを補って記述した。
+
+※ 正誤・最新化の主なもの。
+　 `MS-DTC`: MS-DTC 自身は**トランザクション マネージャ（TM）**であり、
+　 リソース マネージャ（RM）は SQL Server / Oracle など各リソース側である。
+　 `ADO.NET vs ORM`: 「複雑なデータクセス」→「データ**ア**クセス」、
+　 「JION」→「JOIN」、「中途半場」→「中途半端」。
+　 `Entity Framework`: `SingleOrDefault()` の例が `Single()` のままだったため修正、
+　 Insert のコメント「Unchanged 状態→Added 状態」は
+　 正しくは「**Detached** 状態→Added 状態」。
+　 `ADO.NET以外のデータプロバイダ`: MSDE は SQL Server 2000 世代の無償エディションで、
+　 **SQL Server 2005 でその後継が Express Edition**（「2005 で MSDE が搭載された」は誤り）。
+　 「設計さた」→「設計された」、「Close すれは」→「Close すれば」。
+　 `TransactionScope`: Oracle 側サンプルの `finally` の括弧の対応を整形した。
+
+### フェーズ51（10ページ・図13）
+
+配置先: `infrastructure/platform/sqlserver/`（構成・物理設計・インデックス）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SQL Server の管理 | [`MS_SQLServerManagement.md`](MS_SQLServerManagement) | `sqlserver/` | 2026-05-27 |
+| SQL Server の基本的な設定 | [`MS_SQLServerBasicSettings.md`](MS_SQLServerBasicSettings) | `sqlserver/` | 2026-02-25 |
+| SQL Server での設定取得方法 | [`MS_SQLServerSettingsRetrieval.md`](MS_SQLServerSettingsRetrieval) | `sqlserver/` | 2026-05-27 |
+| SQL Server のファイルの配置 | [`MS_SQLServerFileLayout.md`](MS_SQLServerFileLayout) | `sqlserver/` | 2026-05-27 |
+| SQL Server のファイル・グループ | [`MS_SQLServerFileGroup.md`](MS_SQLServerFileGroup) | `sqlserver/` | 2026-05-27 |
+| SQL Server の照合順序 | [`MS_SQLServerCollation.md`](MS_SQLServerCollation) | `sqlserver/` | 2026-05-27 |
+| SQL Server のインデックス | [`MS_SQLServerIndex.md`](MS_SQLServerIndex) | `sqlserver/` | 2017-12-05 |
+| SQL Server のオプティマイザ | [`MS_SQLServerOptimizer.md`](MS_SQLServerOptimizer) | `sqlserver/` | 2026-05-27 |
+| 実行プランのグラフィカル表示 | [`MS_SQLExecutionPlan.md`](MS_SQLExecutionPlan) | `sqlserver/` | 2025-06-09 |
+| SQL Server のトリガ | [`MS_SQLServerTrigger.md`](MS_SQLServerTrigger) | `sqlserver/` | 2026-05-27 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| SQL Server の基本的な設定 | PoolMemory.png | `MS_SQLServerBasicSettings_1.png` |
+| SQL Server の基本的な設定 | MaxServerMemory.png | `MS_SQLServerBasicSettings_2.png` |
+| SQL Server の基本的な設定 | MinServerMemory.png | `MS_SQLServerBasicSettings_3.png` |
+| SQL Server のファイルの配置 | Layout.png | `MS_SQLServerFileLayout_1.png` |
+| SQL Server のファイル・グループ | Filegroup.png | `MS_SQLServerFileGroup_1.png` |
+| SQL Server のファイル・グループ | ParallelQuery.png | `MS_SQLServerFileGroup_2.png` |
+| SQL Server のインデックス | IndexPage.png | `MS_SQLServerIndex_1.png` |
+| SQL Server のインデックス | ClusteredIndex.png | `MS_SQLServerIndex_2.png` |
+| SQL Server のインデックス | NonClusteredIndex.png | `MS_SQLServerIndex_3.png` |
+| SQL Server のインデックス | NonClusteredIndexWithClusteredIndex.png | `MS_SQLServerIndex_4.png` |
+| SQL Server のインデックス | SegmentExtentPage.png | `MS_SQLServerIndex_5.png` |
+| SQL Server のインデックス | Fragmentation.png | `MS_SQLServerIndex_6.png` |
+| SQL Server のインデックス | ExtraIO.png | `MS_SQLServerIndex_7.png` |
+
+※ 正誤・最新化の主なもの。
+　 `SQL Server の管理`: `DBCC CHECKDB` のオプションは `ESTIMATE ONLY` ではなく
+　 **`ESTIMATEONLY`**（スペースなし）。「保守・運用時時」→「保守・運用時」。
+　 `SQL Server のファイル・グループ`: スクリプトの `FILE NAME` は
+　 **`FILENAME`**（スペースなし）が正しい。トランザクション ログ ファイルは
+　 ファイル グループに追加できず、複数作っても並列には書かれない。
+　 `SQL Server のオプティマイザ`: 「DBMS はコンポーネントというコンポーネント」→
+　 「**オプティマイザ**というコンポーネント」。自動作成は `AUTO_CREATE_STATISTICS`、
+　 自動更新は **`AUTO_UPDATE_STATISTICS`** の別オプション。`sp_dboption` は削除済み。
+　 `SQL Server のインデックス`: 非クラスタ化インデックスの上限は
+　 SQL Server 2008 以降 **999 個**（249 個は 2005 まで）。「カバリンク列」→「カバリング列」。
+　 `SQL Server の照合順序`: `KS` / `WS` に `KI` / `WI` という記法は無い。
+　 「助文字」→「**補**助文字」、「細い要件」→「細**か**い要件」。
+　 `SQL Server のトリガ`: `SET NOCOUNT ON` は `@@ROWCOUNT` をリセットするため、
+　 `@@ROWCOUNT` で分岐する実装では配置順に注意が必要である旨を補足した。
+
+### フェーズ52（10ページ・図6）
+
+配置先: `infrastructure/platform/sqlserver/`（同時実行制御・性能・可用性）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| DBMSのロック・分離戦略と同時実行制御 | [`MS_DBMSLockingAndIsolation.md`](MS_DBMSLockingAndIsolation) | `sqlserver/` | 2026-05-27 |
+| SQL Server のロックのエスカレーション | [`MS_SQLServerLockEscalation.md`](MS_SQLServerLockEscalation) | `sqlserver/` | 2026-05-27 |
+| SQL Server でのデッドロック | [`MS_SQLServerDeadlock.md`](MS_SQLServerDeadlock) | `sqlserver/` | 2026-05-27 |
+| SQL Server 大量データ処理時の性能問題 | [`MS_SQLServerBulkDataPerformance.md`](MS_SQLServerBulkDataPerformance) | `sqlserver/` | 2026-05-27 |
+| SQL Server アドホック クエリ問題の監視 | [`MS_SQLServerAdHocQueryMonitoring.md`](MS_SQLServerAdHocQueryMonitoring) | `sqlserver/` | 2026-05-27 |
+| SQL Server 結合方式の問題を監視する | [`MS_SQLServerJoinMethodMonitoring.md`](MS_SQLServerJoinMethodMonitoring) | `sqlserver/` | 2026-05-27 |
+| SQL Server データ圧縮 | [`MS_SQLServerCompression.md`](MS_SQLServerCompression) | `sqlserver/` | 2026-05-27 |
+| SQL Server パーティション分割 | [`MS_SQLServerPartitioning.md`](MS_SQLServerPartitioning) | `sqlserver/` | 2026-05-27 |
+| SQL Server のクラスタリング | [`MS_SQLServerClustering.md`](MS_SQLServerClustering) | `sqlserver/` | 2026-05-27 |
+| SQL Server のレプリケーション | [`MS_SQLServerReplication.md`](MS_SQLServerReplication) | `sqlserver/` | 2026-05-27 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| DBMSのロック・分離戦略と同時実行制御 | 1_LockAndMVCC.png | `MS_DBMSLockingAndIsolation_1.png` |
+| DBMSのロック・分離戦略と同時実行制御 | 2_DirtyRead.png | `MS_DBMSLockingAndIsolation_2.png` |
+| DBMSのロック・分離戦略と同時実行制御 | 3_RepeatableRead.png | `MS_DBMSLockingAndIsolation_3.png` |
+| DBMSのロック・分離戦略と同時実行制御 | 4_PhantomRead.png | `MS_DBMSLockingAndIsolation_4.png` |
+| DBMSのロック・分離戦略と同時実行制御 | 5_LossOfDataUpdate.png | `MS_DBMSLockingAndIsolation_5.png` |
+| SQL Server パーティション分割 | SkipScan.png | `MS_SQLServerPartitioning_1.png` |
+
+※ 正誤・最新化の主なもの。
+　 `DBMSのロック・分離戦略と同時実行制御`: SQL Server がサポートする分離レベルの
+　 列挙に「繰り返し可能読み取り｜未サポート」という表の断片が紛れ込んでいたため削除した
+　 （SQL Server は Repeatable Read を**サポートしている**）。
+　 `SQL Server のロックのエスカレーション`: 単一ステートメントのロック数のしきい値は
+　 ドキュメント上 **5000**（元ページの 4845 は実測値と思われる）。
+　 「最も低い分離レベル」は正確には `READ UNCOMMITTED`。
+　 `SQL Server でのデッドロック`: `system_health` からデッドロック グラフを
+　 後追いで取得する SQL を追記した。
+　 `SQL Server データ圧縮`: 「MSI ファイルはマージ・モジュール」型の取り違えとして、
+　 「圧縮対象のパーティション」と「圧縮対象でないパーティション」の
+　 **見出しと内容が逆**になっている旨を補足した。
+　 「非クラスタ化インデックスのヒープ」は「クラスタ化インデックスを持たないテーブル
+　 （＝ヒープ）」の意。
+　 `SQL Server パーティション分割`: パーティション インデックスの構文で
+　 行末のセミコロンが余分だったため削除した。上限は 2012 以降 **15,000 個**、
+　 2016 SP1 以降は **Standard Edition でも利用可能**。
+　 `SQL Server のレプリケーション`: スナップショット レプリケーションは
+　 **VSS とは無関係**（BCP 形式のデータ ファイルを生成して適用する）。
+　 AlwaysOn の説明で AG と FCI が混ざっていた点を補足した
+　 （**FCI は現在も共有ストレージ前提**）。
+
+※ 張り替え時に、**重複予約**を 4 件解消した。
+　 `MS_SQLServerIndexes` → `MS_SQLServerIndex`、
+　 `MS_SQLServerFileGroups` → `MS_SQLServerFileGroup`、
+　 `MS_ElasticScaleAndElasticDatabasePool` → `MS_ElasticScaleAndPool`、
+　 `MS_SQLServerUpgradeAndMigration` → `MS_SQLServerUpgradeMigration`。
+
+※ フェーズ50〜52 で、`MS_FrontPage.md` の
+　 **データアクセス（ADO.NET / ORM / トランザクション）**と
+　 **SQL Server の構成・性能・可用性**の索引が揃った。
+
 ## opentouryo
 
 （未着手）

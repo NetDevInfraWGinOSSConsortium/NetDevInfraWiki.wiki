@@ -3,13 +3,13 @@
 - 戻る（[SQL Server](MS_SQLServer)、[SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)）
   - 障害: [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
   - 性能
-    - DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndIsolation.md`）
+    - [DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation)
     - SQL Server でのロック・タイムアウト
-    - SQL Server のロックのエスカレーション（`MS_SQLServerLockEscalation.md`）
-    - SQL Server でのデッドロック（`MS_SQLServerDeadlock.md`）
-    - SQL Server 大量データ処理時の性能問題（`MS_SQLServerBulkDataPerformance.md`）
-    - SQL Server アドホック クエリ問題の監視（`MS_SQLServerAdHocQueryMonitoring.md`）
-    - SQL Server 結合方式の問題を監視する（`MS_SQLServerJoinMethodMonitoring.md`）
+    - [SQL Server のロックのエスカレーション](MS_SQLServerLockEscalation)
+    - [SQL Server でのデッドロック](MS_SQLServerDeadlock)
+    - [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance)
+    - [SQL Server アドホック クエリ問題の監視](MS_SQLServerAdHocQueryMonitoring)
+    - [SQL Server 結合方式の問題を監視する](MS_SQLServerJoinMethodMonitoring)
 
 ## 前提知識
 
@@ -40,7 +40,7 @@
 
 - 分離レベルについて\
   https://learn.microsoft.com/dotnet/framework/data/adonet/sql/transaction-isolation-levels
-- DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndIsolation.md`）
+- [DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation)
 
 > **補足（SQL Server が「参照でも詰まる」理由）**: Oracle / PostgreSQL は\
 > 既定が **MVCC（多バージョン）** で「**読み取りは書き込みをブロックしない**」。\
@@ -323,7 +323,7 @@ SELECT
 
 により、広範囲にロックがかかることがある。\
 なお、統計情報の更新タイミングについては、\
-SQL Server のオプティマイザ（`MS_SQLServerOptimizer.md`）を参照にできる。
+[SQL Server のオプティマイザ](MS_SQLServerOptimizer)を参照にできる。
 
 > **補足（暗黙の型変換は最頻出の落とし穴）**: 列が `varchar` なのに\
 > パラメータが `nvarchar`（.NET の `string` は既定で `nvarchar`）だと、\
@@ -349,7 +349,7 @@ SQL Server のオプティマイザ（`MS_SQLServerOptimizer.md`）を参照に�
 ### MVCCに変更する
 
 SQL Server 2005 から、動作を **MVCC** に変更することも可能\
-（DBMSのロック・分離戦略と同時実行制御：`MS_DBMSLockingAndIsolation.md`）。
+（[DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation)）。
 
 > **補足（RCSI と SNAPSHOT の違い）**: SQL Server の行バージョン管理には\
 > 2 つある。
@@ -370,7 +370,7 @@ SQL Server 2005 から、動作を **MVCC** に変更することも可能\
 
 ### エスカレーションを抑止する
 
-SQL Server のロックのエスカレーション（`MS_SQLServerLockEscalation.md`）の\
+[SQL Server のロックのエスカレーション](MS_SQLServerLockEscalation)の\
 発生を抑止できる。
 
 ### ロックをカスタマイズする

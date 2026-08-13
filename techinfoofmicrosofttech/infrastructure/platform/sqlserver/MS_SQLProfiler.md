@@ -1,7 +1,7 @@
 # SQLプロファイラ（SQLトレース）
 
 - 戻る（[SQL Server](MS_SQLServer)）
-  - SQL Server の管理（`MS_SQLServerManagement.md`）
+  - [SQL Server の管理](MS_SQLServerManagement)
   - [ログ](MS_SQLServerLog)
   - SQLプロファイラ（SQLトレース）
 
@@ -161,16 +161,16 @@ SQL トレースを作成および管理し、トレースの結果を分析お�
 > | 兆候 | 疑うもの |
 > | --- | --- |
 > | 主キー条件なのにスキャン | **暗黙の型変換**（後述）、関数の適用（`WHERE UPPER(col)=`） |
-> | 直前まで速かった | **統計情報の陳腐化**（SQL Server のオプティマイザ：`MS_SQLServerOptimizer.md`） |
+> | 直前まで速かった | **統計情報の陳腐化**（[SQL Server のオプティマイザ](MS_SQLServerOptimizer)） |
 > | 特定パラメタだけ遅い | **パラメータ スニッフィング** |
 >
-> 現在は実行プランのグラフィカル表示（`MS_SQLExecutionPlan.md`）や\
+> 現在は[実行プランのグラフィカル表示](MS_SQLExecutionPlan)や\
 > **クエリ ストア**で同じ判断ができる。
 
 ## ロックを発生させるクエリ、ロックによりブロッキングされるクエリの検索
 
 SQL Server は、Oracle と比べた場合、\
-**トランザクションの分離戦略**（`MS_DBMSLockingAndIsolation.md`）の違いから、\
+**[トランザクションの分離戦略](MS_DBMSLockingAndIsolation)**の違いから、\
 **ブロッキングによる問題が発生することが多く**、対策の際に
 
 - 「ロックを発生させるクエリ」
@@ -274,7 +274,7 @@ DTC を使用している場合の `SPID` の紐付け
 #### 「ロックのエスカレーション」の検索
 
 - `Lock:Escalation` イベントは、\
-  「ロックのエスカレーション」（`MS_SQLServerLockEscalation.md`）が\
+  「[ロックのエスカレーション](MS_SQLServerLockEscalation)」が\
   発生した場合に記録される。
 - テーブルなどの**大きな粒度のオブジェクトをロック**するため、
   - ロック タイムアウト
@@ -406,9 +406,9 @@ cmd.exe /c bcp
 
 ### 関連
 
-- 実行プランのグラフィカル表示（`MS_SQLExecutionPlan.md`）\
+- [実行プランのグラフィカル表示](MS_SQLExecutionPlan)\
   実行プランのログをグラフィカルに表示する。
-- SQL Server のオプティマイザ（`MS_SQLServerOptimizer.md`）\
+- [SQL Server のオプティマイザ](MS_SQLServerOptimizer)\
   オプティマイザが実行プランを決定する。
 - [SQL Server のログ](MS_SQLServerLog) / [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)
 

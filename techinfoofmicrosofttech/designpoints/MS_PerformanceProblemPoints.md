@@ -64,7 +64,7 @@ NICの帯域幅、NICチーミングによる帯域幅増、負荷分散。
 
 #### DBサーバ
 
-シャーディング（水平的パーティション分割）（Elastic Scale, Elastic Database Pool: `MS_ElasticScaleAndElasticDatabasePool.md`）
+シャーディング（水平的パーティション分割）（Elastic Scale, Elastic Database Pool: `MS_ElasticScaleAndPool.md`）
 
 - [データベースのシャーディングを自動運用してくれる「Azure SQL Database Elastic Scale」が公開 － Publickey](https://www.publickey1.jp/blog/14/azure_sql_database_elastic_scale.html)
 
@@ -99,7 +99,7 @@ NUMAハードウェアで実行する場合、NUMA対応されているか？
 
 ### インデックス設計
 
-インデックス特性を理解し使用すること。（SQL Server のインデックス: `MS_SQLServerIndexes.md`）
+インデックス特性を理解し使用すること。（[SQL Server のインデックス](MS_SQLServerIndex)）
 
 ### データ圧縮
 
@@ -110,11 +110,11 @@ NUMAハードウェアで実行する場合、NUMA対応されているか？
 
 ### ファイル分割
 
-（SQL Server のファイル・グループ: `MS_SQLServerFileGroups.md`）
+（[SQL Server のファイル・グループ](MS_SQLServerFileGroup)）
 
 ### パーティション分割
 
-（SQL Server パーティション分割: `MS_SQLServerPartitioning.md`）
+（[SQL Server パーティション分割](MS_SQLServerPartitioning)）
 
 ### DBサーバの水平分散
 
@@ -230,7 +230,7 @@ NUMAハードウェアで実行する場合、NUMA対応されているか？
 
 ### DB運用関係（SQL Server）
 
-SQL Server の管理（`MS_SQLServerManagement.md`）
+[SQL Server の管理](MS_SQLServerManagement)
 
 #### バッチ処理が時間内に終わるか。
 

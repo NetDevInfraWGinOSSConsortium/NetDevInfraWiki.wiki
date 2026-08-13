@@ -9,14 +9,14 @@
 
 [SQL Server](MS_SQLServer)において、
 
-- SQL Server 大量データ処理時の性能問題（`MS_SQLServerBulkDataPerformance.md`）
+- [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance)
 - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout)
 
 等の問題発生時の一般的な問題分析方法について説明します。
 
 ## ツール
 
-### 実行プランのグラフィカル表示（`MS_SQLExecutionPlan.md`）
+### [実行プランのグラフィカル表示](MS_SQLExecutionPlan)
 
 ### [SQLプロファイラ（SQLトレース）](MS_SQLProfiler)
 
@@ -145,8 +145,8 @@ WHERE  r.blocking_session_id <> 0;
 
 - [SQL Server](MS_SQLServer)（インシデント / 性能）
 - [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
-- DBMSのロック・分離戦略と同時実行制御（`MS_DBMSLockingAndIsolation.md`）
-- SQL Server でのデッドロック（`MS_SQLServerDeadlock.md`）
+- [DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation)
+- [SQL Server でのデッドロック](MS_SQLServerDeadlock)
 
 ### Microsoft Learn
 

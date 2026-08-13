@@ -113,13 +113,23 @@
 
 - [プロダクト](MS_Products)
   - [SQL Server](MS_SQLServer)
-    - [SQL Server の認証](MS_SQLServerAuthentication)
-    - [SQL Server のバックアップ](MS_SQLServerBackup)
-    - [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
+    - 構成・設定
+      - [SQL Server の基本的な設定](MS_SQLServerBasicSettings) / [SQL Server での設定取得方法](MS_SQLServerSettingsRetrieval)
+      - [SQL Server の認証](MS_SQLServerAuthentication) / [SQL Server の照合順序](MS_SQLServerCollation)
+      - [SQL Server のファイルの配置](MS_SQLServerFileLayout) / [SQL Server のファイル・グループ](MS_SQLServerFileGroup) / [SQL Server パーティション分割](MS_SQLServerPartitioning)
+    - 運用
+      - [SQL Server の管理](MS_SQLServerManagement) / [SQL Server データ圧縮](MS_SQLServerCompression)
+      - [SQL Server のバックアップ](MS_SQLServerBackup) / [SQL Server の障害復旧](MS_SQLServerDisasterRecovery)
+      - [SQL Server のクラスタリング](MS_SQLServerClustering) / [SQL Server のレプリケーション](MS_SQLServerReplication)
+    - クエリ
+      - [SQL Server のインデックス](MS_SQLServerIndex) / [SQL Server のオプティマイザ](MS_SQLServerOptimizer) / [実行プランのグラフィカル表示](MS_SQLExecutionPlan)
+      - [SQL Server のトリガ](MS_SQLServerTrigger) / [SQL Server のコネクションとセッション](MS_SQLServerConnectionSession)
     - [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)
       - [SQL Server のログ](MS_SQLServerLog)
       - [SQLプロファイラ（SQLトレース）](MS_SQLProfiler)
-      - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout)
+      - [DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation)
+      - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout) / [SQL Server のロックのエスカレーション](MS_SQLServerLockEscalation) / [SQL Server でのデッドロック](MS_SQLServerDeadlock)
+      - [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance) / [SQL Server アドホック クエリ問題の監視](MS_SQLServerAdHocQueryMonitoring) / [SQL Server 結合方式の問題を監視する](MS_SQLServerJoinMethodMonitoring)
 - [クラウド](MS_Cloud)
   - [Azure](MS_Azure)
     - [Azureのシェル](MS_AzureShell)（[Cloud Shell](MS_AzureCloudShell) / [PowerShell](MS_AzurePowerShell) / [CLI](MS_AzureCLI)）
@@ -179,8 +189,14 @@
   - [Visual Studio Code](MS_VisualStudioCode)
 - [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
 - [.NET config](MS_DotNetConfig)（[.NET Core config](MS_DotNetCoreConfig)）
-- データアクセス
-  - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)
+- [データアクセスのいろいろ](MS_DataAccessTopics)
+  - [ADO.NET](MS_ADONET)
+  - [データプロバイダ](MS_DataProvider)
+    - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)（[接続文字列](MS_ADONETConnectionString)） / [ADO.NET以外のデータプロバイダ](MS_NonADONETDataProvider)
+  - [Entity Framework](MS_EntityFramework)
+  - [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
+  - トランザクション
+    - [MS-DTC](MS_MSDTC) / [TransactionScope](MS_TransactionScope)
 - [クラウド系開発](MS_CloudDevelopment)
 - [IoT](MS_IoT)
 - [その他、開発の色々](MS_MiscDevelopmentTopics)
