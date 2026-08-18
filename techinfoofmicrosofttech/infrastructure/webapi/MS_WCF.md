@@ -116,7 +116,7 @@ Binding には、
 - [RPC](MS_RPC)、[WebAPI](MS_WebAPI)
 - Web/APの分離（`MS_WebAPSeparation.md`）
 - [ASP.NETで考慮すべきタイムアウト値](MS_ASPNETTimeoutValues)
-  - WCFのタイムアウト（`MS_WCFTimeout.md`）
+  - [WCFのタイムアウト](MS_WCFTimeout)
 - JSONを送信するRESTサービスを作成する方法（`MS_JSONRestService.md`）
   - JSONのparseを色々試してみた。（`MS_JSONParseExperiments.md`）
 

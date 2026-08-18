@@ -33,7 +33,7 @@ ASP.NET のタイムアウトについての考慮点を纏めました。
 | --- | --- |
 | `WebRequest` のタイムアウト | `WebRequest.Timeout` プロパティ |
 | [HttpClient のタイムアウト](MS_HttpClientUsage) | `HttpClient.Timeout` プロパティ |
-| WCF クライアントのタイムアウト | WCFのタイムアウト（`MS_WCFTimeout.md`） |
+| WCF クライアントのタイムアウト | [WCFのタイムアウト](MS_WCFTimeout) |
 
 > **補足（最新化）**: `WebRequest` / `HttpWebRequest` は
 > **.NET Core 以降は非推奨**（.NET 6 で `[Obsolete]`）であり、
@@ -115,7 +115,7 @@ ASP.NET のタイムアウトについての考慮点を纏めました。
 
 WS-* だけあって、色々あって難しい\
 （…のが普及しなかった理由でもありそう）。\
-WCFのタイムアウト（`MS_WCFTimeout.md`）
+[WCFのタイムアウト](MS_WCFTimeout)
 
 #### ASP.NETのSessionタイムアウト
 

@@ -197,7 +197,7 @@ ASP.NET Core Identity（Identity 3.0）（netcore）は、\
 
 ### Entity Framework前提の解除
 
-上級者は基本 EF（Entity Framework Core（`MS_EntityFrameworkCore.md`））キャンセル\
+上級者は基本 EF（[Entity Framework Core](MS_EntityFrameworkCore)）キャンセル\
 （RDB ⇔ NoSQL、LDAP 切り替え等が必要な場合の考慮）。
 
 - Writing an ASP.NET Core Identity Storage Provider from Scratch with RavenDB - Elemar JR\

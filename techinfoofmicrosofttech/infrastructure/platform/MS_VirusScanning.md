@@ -217,7 +217,7 @@ WSFC: クラスタ環境でのウィルス スキャンの除外設定につい�
 ### 性能劣化
 
 フィルタ・ドライバ処理のオーバーヘッドで、\
-特に大量データ処理（大量データの処理方式: `MS_LargeDataProcessing.md`）やバックアップ処理（Windows Server のバックアップ: `MS_WindowsServerBackup.md`）に影響を与える。
+特に大量データ処理（[大量データの処理方式](MS_LargeDataProcessing)）やバックアップ処理（[Windows Server のバックアップ](MS_WindowsServerBackup)）に影響を与える。
 
 ### ブルー・スクリーン
 

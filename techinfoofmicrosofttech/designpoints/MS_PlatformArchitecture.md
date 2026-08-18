@@ -66,7 +66,7 @@ OS / Web・AP / データベース / クラウド / Windows ネットワーク�
 
 ### Oracle
 
-- Oracle11gXE + ODP.NET Managed Driver（`MS_Oracle11gXEODPNET.md`）
+- [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET)
 - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)（ODP.NET / ODP.NET Managed Driver）
 
 ### トランザクション
@@ -83,7 +83,7 @@ OS / Web・AP / データベース / クラウド / Windows ネットワーク�
   - [TransactionScope](MS_TransactionScope)
 
   - リンク・サーバ
-    - SQL Server リンクサーバ機能（`MS_SQLServerLinkedServer.md`）
+    - [SQL Server リンクサーバ機能](MS_SQLServerLinkedServer)
     - リンク サーバー (データベース エンジン)\
       https://learn.microsoft.com/ja-jp/sql/relational-databases/linked-servers/linked-servers-database-engine
 

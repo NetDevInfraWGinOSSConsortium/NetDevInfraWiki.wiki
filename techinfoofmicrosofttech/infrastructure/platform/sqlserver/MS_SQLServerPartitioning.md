@@ -2,7 +2,7 @@
 
 - 戻る（[SQL Server](MS_SQLServer)）
   - SQL Server パーティション分割
-  - （分散・冗長化）RAID（`MS_RAID.md`） / [SQL Server のファイルの配置](MS_SQLServerFileLayout) / [SQL Server のファイル・グループ](MS_SQLServerFileGroup)
+  - （分散・冗長化）[RAID](MS_RAID) / [SQL Server のファイルの配置](MS_SQLServerFileLayout) / [SQL Server のファイル・グループ](MS_SQLServerFileGroup)
   - （運用関連）[SQL Server の管理](MS_SQLServerManagement) > [ログ](MS_SQLServerLog) > [プロファイラ、トレース](MS_SQLProfiler) / [SQL Server データ圧縮](MS_SQLServerCompression) / [SQL Server のバックアップ](MS_SQLServerBackup)
 
 ## 概要
@@ -33,7 +33,7 @@
   - 一部データ アクセス性能（[並列クエリ](MS_SQLServerFileGroup)、\
     スキャン局所化、テーブル結合、ロック局所化）も改善する。
   - インスタンスが分割できるような場合は、インスタンス分割でも良い\
-    ---> シャーディング（Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndPool.md`））。
+    ---> シャーディング（[Elastic Scale, Elastic Database Pool](MS_ElasticScaleAndPool)）。
 
 > **補足（最新化：上限とエディション）**:
 >
@@ -377,7 +377,7 @@ GROUP BY
 
   > パーティション テーブルとパーティション インデックスに対するクエリの実行プランは、\
   > Transact-SQL の `SET SHOWPLAN_XML` または `SET STATISTICS XML` を使用するか、\
-  > SSMS（`MS_SSMS.md`）のグラフィカル実行プラン出力を使用して調べることができる。
+  > [SSMS](MS_SSMS)のグラフィカル実行プラン出力を使用して調べることができる。
 
 ### 運用性能の向上
 

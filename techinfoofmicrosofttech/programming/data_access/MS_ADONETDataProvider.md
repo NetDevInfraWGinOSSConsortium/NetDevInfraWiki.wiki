@@ -203,7 +203,7 @@ ODAC 12c は Oracle 12c で追加されたコンポーネントだが、Oracle 1
 
 #### 参考
 
-- Oracle11gXE + ODP.NET Managed Driver（`MS_Oracle11gXEODPNET.md`）
+- [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET)
 
 - Oracle の ODP.NET のフェッチサイズと配列バインド\
   が強力だという話。 - OSS コンソーシアム\
@@ -223,7 +223,7 @@ PostgreSQL で主流の .NET データ・プロバイダ
 
 - Npgsql
 
-  - PostgreSQL + NpgSql（`MS_PostgreSQLNpgsql.md`）
+  - [PostgreSQL + NpgSql](MS_PostgreSQLNpgsql)
 
   - Npgsql\
     https://www.npgsql.org/
@@ -369,8 +369,8 @@ OSS のライセンス（`DNET_OSSLicense.md`）に移動しました。
 
 ### 構築
 
-- Oracle11gXE + ODP.NET Managed Driver（`MS_Oracle11gXEODPNET.md`）
-- PostgreSQL + NpgSql（`MS_PostgreSQLNpgsql.md`）
+- [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET)
+- [PostgreSQL + NpgSql](MS_PostgreSQLNpgsql)
 
 ---
 

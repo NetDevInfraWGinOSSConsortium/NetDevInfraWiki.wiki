@@ -14,11 +14,11 @@
 
 ### インデックスの再構築・デフラグ
 
-インデックスの再構築・デフラグ（`MS_IndexRebuildAndDefrag.md`）
+[インデックスの再構築・デフラグ](MS_IndexRebuildAndDefrag)
 
 ### 空ページを削除し、データ ファイルを圧縮
 
-データ ファイルの圧縮と拡張（`MS_DataFileShrinkAndGrow.md`）
+[データ ファイルの圧縮と拡張](MS_DataFileShrinkAndGrow)
 
 > **補足（縮小は基本的に行わない）**: `DBCC SHRINKFILE` / `SHRINKDATABASE` は\
 > **定常のメンテナンス プランに入れてはならない**というのが現在の定説。
@@ -128,7 +128,7 @@ SQL Server では、`DBCC CHECKDB` ステートメントを使用して、\
 
 ### RAID、ディスク・レイアウトなど。
 
-- RAID（`MS_RAID.md`）
+- [RAID](MS_RAID)
 - [ディスク・レイアウト](MS_SQLServerFileLayout)
 
 ### ファイル・グループに分割・配置

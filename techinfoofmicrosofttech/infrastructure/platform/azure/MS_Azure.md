@@ -40,7 +40,7 @@
 - Azure Subscriptionの管理@エンプラ（`MS_AzureSubscriptionMgmt.md`）
   - Azure Subscriptionの管理手順@エンプラ（`MS_AzureSubscriptionMgmtSteps.md`）
 - FgCF (Financial-grade Cloud Fundamentals)（`MS_FgCF.md`）
-  - Azure Well-Architected Framework（`MS_AzureWellArchitectedFramework.md`）
+  - [Azure Well-Architected Framework](MS_AzureWellArchitectedFramework)
     - Security（`MS_AzureWAFSecurity.md`）
 
 ### ネットワーク
@@ -100,7 +100,7 @@
 ### 運用
 
 - 監視と管理（`MS_AzureMonitoring.md`）
-- 障害復旧（`MS_AzureDisasterRecovery.md`）
+- 障害復旧（[Azureの障害復旧](MS_AzureDisasterRecovery)）
 - 課金（`MS_AzureBilling.md`）
 
 ### XaaS

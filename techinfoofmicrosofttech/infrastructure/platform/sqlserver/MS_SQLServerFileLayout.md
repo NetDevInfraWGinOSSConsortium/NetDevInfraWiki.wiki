@@ -2,7 +2,7 @@
 
 - 戻る（[SQL Server](MS_SQLServer)）
   - SQL Server のファイルの配置
-  - RAID（`MS_RAID.md`） / [SQL Server のファイル・グループ](MS_SQLServerFileGroup) / [SQL Server パーティション分割](MS_SQLServerPartitioning)
+  - [RAID](MS_RAID) / [SQL Server のファイル・グループ](MS_SQLServerFileGroup) / [SQL Server パーティション分割](MS_SQLServerPartitioning)
 
 ## 概要
 
@@ -31,7 +31,7 @@
 
 #### トランザクション ログ ファイル
 
-データ ファイルより信頼性の高いドライブに配置する（RAID（`MS_RAID.md`））。
+データ ファイルより信頼性の高いドライブに配置する（[RAID](MS_RAID)）。
 
 > **補足（なぜログを分けるのか）**: 分離の理由は「割り込みを減らす」以上に、\
 > **アクセス パターンが根本的に違う**ことにある。

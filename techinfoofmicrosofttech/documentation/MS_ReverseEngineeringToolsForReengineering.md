@@ -26,7 +26,7 @@
 
 #### 無い。
 
-逆コンパイル（逆コンパイル・難読化: `MS_DecompileAndObfuscate.md`）を試みソースコード取得を試みる。
+逆コンパイル（逆コンパイル・難読化: `MS_DecompileAndObfuscation.md`）を試みソースコード取得を試みる。
 
 #### 在る。
 

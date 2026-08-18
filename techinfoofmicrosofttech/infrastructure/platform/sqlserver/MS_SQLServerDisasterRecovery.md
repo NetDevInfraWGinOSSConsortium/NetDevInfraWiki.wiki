@@ -130,7 +130,7 @@ SQL Server では、「データ消失に対する保護」、「性能」、お
 - 既定の「復旧モデル」を変更するには、`model` DB の「復旧モデル」を変更する。
 - 作成済みの DB の「復旧モデル」を変更するには、各 DB の「復旧モデル」を変更する。
 
-#### Management Studio（`MS_SSMS.md`）
+#### [Management Studio](MS_SSMS)
 
 - オブジェクト エクスプローラーから、変更したいデータベースを選択
 - データベースを右クリックし、「プロパティ」を選択
@@ -319,7 +319,7 @@ SELECT DATABASEPROPERTYEX('[DB名]','Recovery')
 
 ### 設定方法
 
-#### Management Studio（`MS_SSMS.md`）
+#### [Management Studio](MS_SSMS)
 
 - オブジェクト エクスプローラーでサーバー インスタンスを右クリックし\
   [プロパティ] をクリック

@@ -2,7 +2,7 @@
 
 - 戻る（[冗長化アーキテクチャ](MS_RedundancyArchitecture)、[SQL Server](MS_SQLServer)）（分散・冗長化）
   - SQL Server のレプリケーション
-  - [SQL Server のクラスタリング](MS_SQLServerClustering) / SQL Server リンクサーバ機能（`MS_SQLServerLinkedServer.md`） / Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndPool.md`）
+  - [SQL Server のクラスタリング](MS_SQLServerClustering) / [SQL Server リンクサーバ機能](MS_SQLServerLinkedServer) / [Elastic Scale, Elastic Database Pool](MS_ElasticScaleAndPool)
 
 ## 概要
 
@@ -486,7 +486,7 @@ https://learn.microsoft.com/ja-jp/sql/relational-databases/replication/subscribe
 - SQL Server の将来のバージョンで AlwaysOn に再編され削除される予定。
 
 ※ RAID1 的、ちなみに RAID0 はシャーディング\
-（Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndPool.md`））的。
+（[Elastic Scale, Elastic Database Pool](MS_ElasticScaleAndPool)）的。
 
 ### AlwaysOn
 

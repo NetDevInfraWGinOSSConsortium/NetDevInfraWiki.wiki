@@ -17,7 +17,7 @@ SQL Server は、2008 から、
 なお、「データ圧縮」は、
 
 - SQL Server 2008 の Enterprise Edition および Developer Edition でのみ使用でき、
-- SSMS（`MS_SSMS.md`）の「データ圧縮ウィザード」でもサポートされる。
+- [SSMS](MS_SSMS)の「データ圧縮ウィザード」でもサポートされる。
 
 > **補足（最新化：エディション要件が緩和された）**: **SQL Server 2016 SP1 以降、\
 > データ圧縮は Standard / Web / Express Edition でも使用できる**。\

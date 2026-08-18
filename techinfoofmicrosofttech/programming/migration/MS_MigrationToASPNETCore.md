@@ -296,7 +296,7 @@ Web アプリケーションのエントリポイント
     → [ASP.NET Core Identity](MS_ASPNETCoreIdentity)のマイグレーションを参照。
 - 詳細は[ASP.NET Core における 認証](MS_ASPNETCoreAuthentication)を参照。
 
-### EF Core（`MS_EntityFrameworkCore.md`）
+### [EF Core](MS_EntityFrameworkCore)
 
 非互換がある模様。
 

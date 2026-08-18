@@ -5,7 +5,7 @@
 
 ## 概要
 
-[ADO.NET](MS_ADONET)、[Entity Framework](MS_EntityFramework)、Dapper（`MS_Dapper.md`）、\
+[ADO.NET](MS_ADONET)、[Entity Framework](MS_EntityFramework)、[Dapper](MS_Dapper)、\
 その他の選択肢のどれを選ぶべきか？\
 トレードオフがあるので、新しい技術を使っておけばイイという訳には行かない模様。
 
@@ -47,7 +47,7 @@ DataSet
 
 #### Bean(POCO)変換
 
-実装は、それ程、難しくない（AutoMapper（`MS_AutoMapper.md`））。
+実装は、それ程、難しくない（[AutoMapper](MS_AutoMapper)）。
 
 #### 適合するシステム・アプリケーション
 
@@ -64,7 +64,7 @@ DataSet
 
 ### DataAdapter, TableAdapter
 
-DataAdapter（`MS_DataAdapter.md`） / TableAdapter（`MS_TableAdapter.md`）
+[DataAdapter](MS_DataAdapter) / [TableAdapter](MS_TableAdapter)
 
 ORM 的なソリューションだが、\
 今となっては、中途半端で、あまり利用されていない。
@@ -163,12 +163,12 @@ ORM 自体の問題と、切り分けが難しい別の問題を持っている�
 
 以下が参考になる。
 
-- Entity Framework の懸念（`MS_EntityFrameworkConcerns.md`）
-- Entity Framework の調査（`MS_EntityFrameworkResearch.md`）
+- [Entity Framework の懸念](MS_EntityFrameworkConcerns)
+- [Entity Framework の調査](MS_EntityFrameworkResearch)
 
 ### Dapper
 
-Dapper（`MS_Dapper.md`）は単純な分、ORM の良さや悪さを分析し易い。
+[Dapper](MS_Dapper)は単純な分、ORM の良さや悪さを分析し易い。
 
 #### 特徴
 
@@ -179,7 +179,7 @@ Dapper（`MS_Dapper.md`）は単純な分、ORM の良さや悪さを分析し�
 
 [Dapper を使って認証基盤のユーザストアの永続化を実装してみた](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/blob/develop/root/programs/CommonLibrary/Data/UserStore.cs)感想。
 
-- Dapper（`MS_Dapper.md`）は正確には ORM ではないので、
+- [Dapper](MS_Dapper)は正確には ORM ではないので、
   - 階層構造を持つオブジェクトとストレージ間の同期（セーブ・ロード）処理
   - 複雑なデータアクセス処理\
     （特に検索条件や射影などを動的に処理する参照系クエリ）
@@ -192,7 +192,7 @@ Dapper（`MS_Dapper.md`）は単純な分、ORM の良さや悪さを分析し�
 
 #### 適合するシステム・アプリケーション
 
-以下の様なケースでは、Dapper（`MS_Dapper.md`）がイイのでは無いかと考える。
+以下の様なケースでは、[Dapper](MS_Dapper)がイイのでは無いかと考える。
 
 - データストア、データアクセスが単純なケース。
 - サーバーを JSON 吐く土管化するようなケース。

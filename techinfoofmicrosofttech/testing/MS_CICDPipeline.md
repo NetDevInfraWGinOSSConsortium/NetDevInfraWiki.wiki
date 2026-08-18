@@ -23,8 +23,8 @@
 
 - Travis CI — Build Stages
 - CircleCI — ワークフロー
-- GitLab CI — CI/CD Pipeline（GitLab: `MS_GitLab.md`）
-- Jenkins — Pipeline（`MS_Jenkins.md`）
+- GitLab CI — CI/CD Pipeline（[GitLab](MS_GitLab)）
+- [Jenkins](MS_Jenkins) — Pipeline
 - [GitHub Actions](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?GitHub%20Actions)
 
 ### クラウド機能

@@ -5,7 +5,7 @@
 
 ## 概要
 
-SQL Server Management Studio（`MS_SSMS.md`）を使用して、
+[SQL Server Management Studio](MS_SSMS)を使用して、
 
 - クエリの実行とデバッグが可能
 - また、クエリプラン（実行プラン）のグラフィカル表示も可能。

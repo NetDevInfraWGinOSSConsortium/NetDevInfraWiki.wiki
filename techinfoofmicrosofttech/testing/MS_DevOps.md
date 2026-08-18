@@ -54,7 +54,7 @@
 
 - 具体的には、
   - 構成管理ツールである Docker（コンテナ技術: [コンテナ技術](MS_ContainerTechnology)）（コンテナリゼーション）、
-  - Jenkins（`MS_Jenkins.md`）（継続的インテグレーション）、
+  - [Jenkins](MS_Jenkins)（継続的インテグレーション）、
   - Puppet（インフラストラクチャとしてのコード）、
   - またはVagrant（仮想化プラットフォーム）
 
@@ -125,9 +125,7 @@ IaC的なマニフェストをGitで管理し、DevOps的に運用する。
 
 ### [CI/CD](MS_CICD)
 
-### クラウド・インフラ自動化
-
-（`MS_CloudInfraAutomation.md`）
+### [クラウド・インフラ自動化](MS_CloudInfraAutomation)
 
 ### OSSコンソーシアム
 

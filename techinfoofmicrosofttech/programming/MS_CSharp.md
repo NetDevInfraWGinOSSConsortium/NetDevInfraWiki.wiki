@@ -443,7 +443,7 @@ int j = i ?? -1;
 - C# の新機能 | Microsoft Learn\
   https://learn.microsoft.com/dotnet/csharp/whats-new/
 
-- LINQ（`MS_LINQ.md`）
+- [LINQ](MS_LINQ)
 - ラムダ式って（`MS_LambdaExpressions.md`）
 - 拡張メソッド（`MS_ExtensionMethods.md`）
 

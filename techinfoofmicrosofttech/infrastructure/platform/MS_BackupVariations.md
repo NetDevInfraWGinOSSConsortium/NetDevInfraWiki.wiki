@@ -25,11 +25,11 @@
 
 #### 各プロダクトのバックアップ
 
-- Windows Server のバックアップ（`MS_WindowsServerBackup.md`）
-- Hyper-V バックアップ（`MS_HyperVBackup.md`）
+- [Windows Server のバックアップ](MS_WindowsServerBackup)
+- [Hyper-V バックアップ](MS_HyperVBackup)
 - [Active Directory（バックアップ）](MS_ActiveDirectoryBackup)
 - [SQL Server のバックアップ](MS_SQLServerBackup)
-- SharePoint のバックアップ（`MS_SharePointBackup.md`）
+- [SharePoint のバックアップ](MS_SharePointBackup)
 - Dynamics CRM のバックアップ（CRMの展開の管理とトラブルシューティング: `MS_CRMDeploymentManagement.md`）
 
 ### 高度なトピック
@@ -46,7 +46,7 @@
 
 #### Azureの障害復旧
 
-（`MS_AzureDisasterRecovery.md`）
+（[Azureの障害復旧](MS_AzureDisasterRecovery)）
 
 ### ソリューション
 

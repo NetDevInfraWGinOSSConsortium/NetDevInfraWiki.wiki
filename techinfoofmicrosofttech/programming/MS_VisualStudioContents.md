@@ -1,6 +1,6 @@
 # VS系コンテンツ
 
-- 戻る（アプリケーション・アーキテクチャ（`MS_ApplicationArchitecture.md`））
+- 戻る（[アプリケーション・アーキテクチャ](MS_ApplicationArchitecture)）
   - VS系コンテンツ
   - [Visual Studio](MS_VisualStudio)
   - [SPAとMPA](MS_SPAAndMPA)

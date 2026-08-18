@@ -78,7 +78,7 @@ SQL Server インスタンスのアドレス空間は、SQL Server インスタ�
 
 #### Management Studio
 
-SSMS（`MS_SSMS.md`）
+[SSMS](MS_SSMS)
 
 #### sp_configure システム ストアドプロシージャ
 
@@ -98,7 +98,7 @@ SSMS（`MS_SSMS.md`）
 
 `sp_configure '<option name>'`
 
-- 「SSMS（`MS_SSMS.md`）」などを使用して `sp_configure` を呼び出し、\
+- 「[SSMS](MS_SSMS)」などを使用して `sp_configure` を呼び出し、\
   「環境設定オプション」を参照する。
 - パラメータを指定せずに実行した場合、`sp_configure` は、\
   次に示す「環境設定オプション」の情報を、\
@@ -281,7 +281,7 @@ nnnn の単位は、MB で指定する。
 
 #### 自動拡張・自動圧縮
 
-データ ファイルの圧縮と拡張（`MS_DataFileShrinkAndGrow.md`）
+[データ ファイルの圧縮と拡張](MS_DataFileShrinkAndGrow)
 
 #### 復旧モデル
 

@@ -2,7 +2,7 @@
 
 - 戻る（[データアクセスのいろいろ](MS_DataAccessTopics)、[ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)）
   - Entity Framework
-  - Entity Framework Core（`MS_EntityFrameworkCore.md`）
+  - [Entity Framework Core](MS_EntityFrameworkCore)
 
 ## 概要
 
@@ -213,7 +213,7 @@ RowState + `TableAdapter` 的な仕組みで動作している。
 
 LINQ は遅延評価なので、結果が必要になるまでは SQL 文が発行されない。
 
-`ToArray()` メソッドや `Load()` メソッド（Entity Framework の懸念（`MS_EntityFrameworkConcerns.md`））を使うと、\
+`ToArray()` メソッドや `Load()` メソッド（[Entity Framework の懸念](MS_EntityFrameworkConcerns)）を使うと、\
 即時実行されて結果をメモリに起こす事ができる。
 
 #### オブジェクト参照
@@ -291,7 +291,7 @@ using (var context = new XXXXXContext())
   context.YYYYYs.Local.OrderBy(x => x.Name);
   ```
 
-詳しくは、LINQ（`MS_LINQ.md`）を参照。
+詳しくは、[LINQ](MS_LINQ)を参照。
 
 #### LINQ to Entities
 
@@ -326,7 +326,7 @@ context.YYYYYs.Where(x => x.Name == "hogehoge").ToArray();
 #### 注意
 
 全体的に実行される SQL がブラックボックスで性能を意識し難い\
-（Entity Framework の懸念（`MS_EntityFrameworkConcerns.md`））。
+（[Entity Framework の懸念](MS_EntityFrameworkConcerns)）。
 
 > **補足（発行 SQL を見る）**: ブラックボックス性は、\
 > ログを出せば大幅に緩和できる。
@@ -427,7 +427,7 @@ using (var context = new XXXXXContext())
 
 ### LINQ to Entities
 
-- LINQ（`MS_LINQ.md`）との関連もチェックして下さい。
+- [LINQ](MS_LINQ)との関連もチェックして下さい。
 
 - 書籍転載：ASP.NET MVC 5 実践プログラミング - LINQ とは？［C#］ - Build Insider\
   http://www.buildinsider.net/web/bookaspmvc5/050301
@@ -450,7 +450,7 @@ using (var context = new XXXXXContext())
 
 ### Entity Framework Core
 
-Entity Framework Core（`MS_EntityFrameworkCore.md`）
+[Entity Framework Core](MS_EntityFrameworkCore)
 
 ### ＠IT
 
@@ -507,8 +507,8 @@ Entity Framework Core（`MS_EntityFrameworkCore.md`）
 
 ### 比較関連
 
-- Entity Framework の懸念（`MS_EntityFrameworkConcerns.md`）
-- Entity Framework の調査（`MS_EntityFrameworkResearch.md`）
+- [Entity Framework の懸念](MS_EntityFrameworkConcerns)
+- [Entity Framework の調査](MS_EntityFrameworkResearch)
 - [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
 
 ---

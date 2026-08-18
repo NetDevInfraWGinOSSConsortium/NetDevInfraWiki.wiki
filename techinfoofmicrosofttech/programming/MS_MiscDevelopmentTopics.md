@@ -23,7 +23,7 @@
 
 ## Web
 
-- IE、WWWブラウザのいろいろ（`MS_WebBrowsers.md`）
+- [IE、WWWブラウザのいろいろ](MS_WebBrowsers)
 
 - アップロード・ダウンロード（`MS_UploadAndDownload.md`）
   - アップロードのいろいろ（`MS_UploadTopics.md`）

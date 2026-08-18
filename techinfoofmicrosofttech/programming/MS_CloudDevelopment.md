@@ -28,7 +28,7 @@
 
 ### [コンテナ技術](MS_ContainerTechnology)
 
-### クラウド・インフラ自動化（`MS_CloudInfraAutomation.md`）
+### [クラウド・インフラ自動化](MS_CloudInfraAutomation)
 
 ### クラウド (Azure) アーキテクチャ
 

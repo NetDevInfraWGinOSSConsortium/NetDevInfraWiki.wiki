@@ -45,7 +45,7 @@ ADO の後継となる .NET 用データプロバイダ（標準オブジェク�
 > - `DataSet` / `DataTable` は**新規実装ではほぼ使われない**\
 >   （型付き DataSet も同様。POCO クラスへマッピングするのが標準）
 > - 代わりに、`DbDataReader` から POCO へ詰め替えるか、\
->   ORM（[EF Core](MS_EntityFramework) / Dapper（`MS_Dapper.md`））を使う
+>   ORM（[EF Core](MS_EntityFrameworkCore) / [Dapper](MS_Dapper)）を使う
 > - I/O はすべて**非同期 API**（`OpenAsync` / `ExecuteReaderAsync` /\
 >   `ReadAsync`）を用いる。ASP.NET Core ではスレッド枯渇を避けるため必須級
 > - 接続は `using`（`await using`）で確実に破棄し、\
@@ -83,11 +83,11 @@ OLE DB や ODBC などの汎用的なデータプロバイダを除いて、\
 
 #### DataAdapter
 
-DataAdapter（`MS_DataAdapter.md`）
+[DataAdapter](MS_DataAdapter)
 
 #### TableAdapter
 
-TableAdapter（`MS_TableAdapter.md`）
+[TableAdapter](MS_TableAdapter)
 
 > **補足（主要クラスの関係）**: ADO.NET の基本クラスは\
 > `System.Data.Common` の抽象クラスとして定義され、\

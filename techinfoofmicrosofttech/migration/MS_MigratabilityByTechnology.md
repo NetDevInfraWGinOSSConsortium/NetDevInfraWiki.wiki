@@ -31,7 +31,7 @@
 #### ADO.NETデータプロバイダ
 
 - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)
-- クロスDB対応（`MS_CrossDBSupport.md`）
+- [クロスDB対応](MS_CrossDBSupport)
 
 #### ADO.NET以外のデータプロバイダ
 
@@ -52,7 +52,7 @@
 
 - サーバ更改（バージョン・アップ移行）（`MS_ServerReplacement.md`）
 - [Active Directory（移行）](MS_ActiveDirectoryMigration)
-- SQL Server のアップグレードと移行（`MS_SQLServerUpgradeMigration.md`）
+- [SQL Server のアップグレードと移行](MS_SQLServerUpgradeMigration)
 
 ### Visual Basic関連
 

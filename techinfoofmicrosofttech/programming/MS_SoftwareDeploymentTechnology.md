@@ -1,6 +1,6 @@
 # プログラムの配付技術
 
-- 戻る（[.NET開発](MS_DotNetDevelopment)、アプリケーション・アーキテクチャ（`MS_ApplicationArchitecture.md`））
+- 戻る（[.NET開発](MS_DotNetDevelopment)、[アプリケーション・アーキテクチャ](MS_ApplicationArchitecture)）
   - プログラムの配付技術
   - [グループ・ポリシー](MS_GroupPolicy)
 

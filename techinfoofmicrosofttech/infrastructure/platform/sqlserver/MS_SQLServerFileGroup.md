@@ -2,7 +2,7 @@
 
 - 戻る（[SQL Server](MS_SQLServer)）
   - SQL Server のファイル・グループ
-  - RAID（`MS_RAID.md`） / [SQL Server のファイルの配置](MS_SQLServerFileLayout) / [SQL Server パーティション分割](MS_SQLServerPartitioning)
+  - [RAID](MS_RAID) / [SQL Server のファイルの配置](MS_SQLServerFileLayout) / [SQL Server パーティション分割](MS_SQLServerPartitioning)
 
 ## 概要
 
@@ -25,7 +25,7 @@
       分割して作成することができるようになる。
 
 - 効果
-  - 簡易 RAID（`MS_RAID.md`）（ストライピングに相当）
+  - 簡易 [RAID](MS_RAID)（ストライピングに相当）
   - また、部分的なバックアップ・リストア、段階的なリストアなど、運用系の時間短縮も可能。
 
 ## 「ファイル グループ」による性能の向上

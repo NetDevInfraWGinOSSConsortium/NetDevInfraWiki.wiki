@@ -13,7 +13,7 @@
 
 ### アプリケーション・アーキテクチャ
 
-（`MS_ApplicationArchitecture.md`）
+（[アプリケーション・アーキテクチャ](MS_ApplicationArchitecture)）
 
 - [リソース アクセス ストラテジ](MS_ResourceAccessStrategy)
 
@@ -33,19 +33,19 @@
 
 #### アーキテクチャ フレームワーク
 
-Azure Well-Architected Framework（`MS_AzureWellArchitectedFramework.md`）
+[Azure Well-Architected Framework](MS_AzureWellArchitectedFramework)
 
 #### アーキテクチャ ガイド
 
 [テクノロジ](#テクノロジ) ＋ [設計パターン](#クラウド設計パターン) ＝ アーキテクチャ・ガイド
 
-クラウド アプリケーション アーキテクチャ ガイド（`MS_CloudApplicationArchitectureGuide.md`）
+[クラウド アプリケーション アーキテクチャ ガイド](MS_CloudApplicationArchitectureGuide)
 
 #### アーキテクチャ（参照アーキテクチャ等）
 
 [アーキテクチャ・ガイド](#アーキテクチャ-ガイド)に準拠した
 
-- 参照アーキテクチャ（`MS_ReferenceArchitecture.md`）
+- [参照アーキテクチャ](MS_ReferenceArchitecture)
 - ワークロードの例
 - ソリューションのアイデア
 

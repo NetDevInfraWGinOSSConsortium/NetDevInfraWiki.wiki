@@ -201,7 +201,7 @@ React、Angular がメインストリームに切り替わっている。\
 | 方式 | 段数 |
 | --- | --- |
 | [ASP.NET Web Forms](MS_ASPNETWebForms) | SQL → DataTable → Binding |
-| [ASP.NET MVC](MS_ASPNETMVC) | SQL → DataTable（or Dapper（`MS_Dapper.md`）→ POCO）（→ ViewModel）→ Binding |
+| [ASP.NET MVC](MS_ASPNETMVC) | SQL → DataTable（or [Dapper](MS_Dapper)→ POCO）（→ ViewModel）→ Binding |
 | [ASP.NET SPA](MS_ASPNETSPA) | SQL → DataTable（or Dapper → POCO）→ [JSON](MS_JSON) → ViewModel → Binding |
 
 - [ASP.NET Web Forms](MS_ASPNETWebForms) — 非常にシンプルに書ける。

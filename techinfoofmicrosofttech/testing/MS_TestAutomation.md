@@ -41,7 +41,7 @@ UIから、\
 #### 単体テスト：B層以下のテスト自動化
 
 - これは、[CI](MS_CI)のCIツール内で使われている、\
-  NUnit + FxCop + OpenCover + ReportGenerator（Jenkins: `MS_Jenkins.md`）\
+  NUnit + FxCop + OpenCover + ReportGenerator（[Jenkins](MS_Jenkins)）\
   などを使用してテスト自動化できる。
 - また、CI の項に書いたように、[コンテナ技術](MS_ContainerTechnology)と組み合わせるとイイと考える。
 

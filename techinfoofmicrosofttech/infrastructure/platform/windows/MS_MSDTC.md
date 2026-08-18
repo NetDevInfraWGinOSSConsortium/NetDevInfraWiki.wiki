@@ -97,7 +97,7 @@ AP サーバ コンポーネント。
 
 ### SQL Server リンクサーバ機能
 
-SQL Server リンクサーバ機能（`MS_SQLServerLinkedServer.md`）を参照。
+[SQL Server リンクサーバ機能](MS_SQLServerLinkedServer)を参照。
 
 > **補足（MS-DTC が動かないときの確認点）**: 分散トランザクションの障害は\
 > ネットワーク／構成に起因することが多い。確認順は概ね以下。

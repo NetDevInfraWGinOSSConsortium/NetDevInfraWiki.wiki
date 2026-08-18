@@ -40,7 +40,7 @@ Hyper-V は Windows 標準の**ハイパーバイザー型仮想化**基盤で�
 
 ## 高可用性
 
-- Hyper-V バックアップ（`MS_HyperVBackup.md`）
+- [Hyper-V バックアップ](MS_HyperVBackup)
 - Hyper-V 高可用性オプション（`MS_HyperVHighAvailability.md`）
   - Hyper-V ライブ・マイグレーション（`MS_HyperVLiveMigration.md`）
 

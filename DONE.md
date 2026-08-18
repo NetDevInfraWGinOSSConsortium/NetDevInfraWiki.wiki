@@ -1281,6 +1281,267 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 **データアクセス（ADO.NET / ORM / トランザクション）**と
 　 **SQL Server の構成・性能・可用性**の索引が揃った。
 
+### フェーズ53（10ページ・図なし・添付1）
+
+配置先: `programming/data_access/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SQL | [`MS_SQL.md`](MS_SQL) | `data_access/` | 2019-06-10 |
+| ストアド プロシージャ | [`MS_StoredProcedure.md`](MS_StoredProcedure) | `data_access/` | 2018-08-07 |
+| LINQ | [`MS_LINQ.md`](MS_LINQ) | `data_access/` | 2022-02-10 |
+| Dapper | [`MS_Dapper.md`](MS_Dapper) | `data_access/` | 2019-01-15 |
+| Entity Framework Core | [`MS_EntityFrameworkCore.md`](MS_EntityFrameworkCore) | `data_access/` | 2018-04-06 |
+| Entity Framework の懸念 | [`MS_EntityFrameworkConcerns.md`](MS_EntityFrameworkConcerns) | `data_access/` | 2020-02-05 |
+| Entity Framework の調査 | [`MS_EntityFrameworkResearch.md`](MS_EntityFrameworkResearch) | `data_access/` | 2019-05-07 |
+| DataAdapter | [`MS_DataAdapter.md`](MS_DataAdapter) | `data_access/` | 2024-08-07 |
+| TableAdapter | [`MS_TableAdapter.md`](MS_TableAdapter) | `data_access/` | 2024-08-07 |
+| AutoMapper | [`MS_AutoMapper.md`](MS_AutoMapper) | `data_access/` | 2018-07-20 |
+
+添付ファイル（図以外）:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| LINQ | LINQtoObject.zip | `MS_LINQ_LINQtoObject.zip` |
+
+※ `SQL` / `Entity Framework Core` は元ページが見出しのみのスタブだったため、
+　 位置付けを保ったまま補記した（SQL の分類・方言差、EF Core と EF6 の違い）。
+
+※ 正誤・最新化の主なもの。
+　 `Dapper`: `IEnumrable<Dynamic>` → **`IEnumerable<dynamic>`**。
+　 `Entity Framework の懸念`: `OrberBy` → **`OrderBy`**、
+　 `NoMapped` → **`NotMapped`**。一括更新の懸念は
+　 **EF Core 7 の `ExecuteUpdate` / `ExecuteDelete` で解消済み**である旨を補足。
+　 `ストアド プロシージャ`: 「ODE.NET」は **ODP.NET** の誤記。
+　 PostgreSQL / MySQL の「N/A」は **CLR ストアド プロシージャ**の話であり、
+　 ストアド プロシージャ自体は存在する旨を補足。
+　 `AutoMapper`: 静的 API の廃止と **2025 年の商用ライセンス移行**を補足。
+　 `LINQ`: 「`Where` と `GroupBy` の両方を記述できない」は
+　 技術的には 1 チェーンで書ける旨を補足した。
+
+### フェーズ54（10ページ・図19・添付1）
+
+配置先: `programming/data_access/`、`infrastructure/platform/sqlserver/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 大量データの処理方式 | [`MS_LargeDataProcessing.md`](MS_LargeDataProcessing) | `data_access/` | 2020-07-03 |
+| 大量データの処理方式1 | [`MS_LargeDataProcessing1.md`](MS_LargeDataProcessing1) | `data_access/` | 2021-07-14 |
+| 大量データの処理方式2 | [`MS_LargeDataProcessing2.md`](MS_LargeDataProcessing2) | `data_access/` | 2021-07-14 |
+| 大量データの処理方式3 | [`MS_LargeDataProcessing3.md`](MS_LargeDataProcessing3) | `data_access/` | 2021-07-14 |
+| データ連携 | [`MS_DataIntegration.md`](MS_DataIntegration) | `data_access/` | 2021-07-12 |
+| クロスDB対応 | [`MS_CrossDBSupport.md`](MS_CrossDBSupport) | `data_access/` | 2021-04-20 |
+| Oracle11gXE + ODP.NET Managed Driver | [`MS_Oracle11gXEODPNET.md`](MS_Oracle11gXEODPNET) | `data_access/` | 2020-12-16 |
+| PostgreSQL + NpgSql | [`MS_PostgreSQLNpgsql.md`](MS_PostgreSQLNpgsql) | `data_access/` | 2020-12-16 |
+| SQL Server リンクサーバ機能 | [`MS_SQLServerLinkedServer.md`](MS_SQLServerLinkedServer) | `sqlserver/` | 2026-05-27 |
+| Elastic Scale, Elastic Database Pool | [`MS_ElasticScaleAndPool.md`](MS_ElasticScaleAndPool) | `sqlserver/` | 2026-05-27 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| Oracle11gXE + ODP.NET Managed Driver | 1.png | `MS_Oracle11gXEODPNET_1.png` |
+| PostgreSQL + NpgSql | 1.png | `MS_PostgreSQLNpgsql_1.png` |
+| PostgreSQL + NpgSql | 2.png | `MS_PostgreSQLNpgsql_2.png` |
+| Elastic Scale, Elastic Database Pool | SamplesInstructions.png ほか計16点 | `MS_ElasticScaleAndPool_1..16.png` |
+| 大量データの処理方式2 | ConsoleApplication.zip | `MS_LargeDataProcessing2_ConsoleApplication.zip` |
+
+※ `大量データの処理方式1` は TODO 未登録だったため、
+　 `MS_LargeDataProcessing1.md` として新規に予約・移行した。
+
+※ 正誤・最新化の主なもの。
+　 `大量データの処理方式1`: 「n 番目のレコードのファイル・ポインタができない」の
+　 脱字を補い、`FileStream.Position` と `StreamReader.ReadLine` の併用が
+　 **バッファリングのため正しく動作しない**旨を補足した。
+　 `大量データの処理方式2`: 計測プログラム約 250 行は反復のため骨格に絞り、
+　 全文は添付 ZIP を参照とした。測定環境が **2014 年・32bit・メモリ 4GB** である
+　 前提を明示した。
+　 `クロスDB対応`: 「データプロバイダ（バイナリ）事態」→「**自体**」。
+　 `Oracle11gXE`: 「出指定した名称」→「**で**指定した名称」。
+　 `SQL Server リンクサーバ機能`: 「Management Stidio」→「**Studio**」、
+　 「システム DNS」→「システム **DSN**」、「Windwos 認証」→「**Windows** 認証」、
+　 `%ORCALE_HOME%` → `%ORACLE_HOME%`。
+　 `SET XACT_ABORT ON` は「グローバル トランザクションを有効にするスイッチ」ではなく
+　 **エラー時にトランザクション全体をアボートする設定**である旨を補足。
+　 `Elastic Scale`: 「naned」→「**named**」。
+　 **Elastic Pool（コスト最適化）と Elastic Scale（スケールアウト）は別物**である
+　 旨を補足した。
+
+### フェーズ55（10ページ・図1）
+
+配置先: `infrastructure/platform/sqlserver/`（バージョン管理・運用・BI ツール）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SQL Server のバージョン | [`MS_SQLServerVersions.md`](MS_SQLServerVersions) | `sqlserver/` | 2019-03-21 |
+| SQL Server のエディション | [`MS_SQLServerEditions.md`](MS_SQLServerEditions) | `sqlserver/` | 2019-08-02 |
+| SQL Server のアップグレードと移行 | [`MS_SQLServerUpgradeMigration.md`](MS_SQLServerUpgradeMigration) | `sqlserver/` | 2026-01-15 |
+| データ ファイルの圧縮と拡張 | [`MS_DataFileShrinkAndGrow.md`](MS_DataFileShrinkAndGrow) | `sqlserver/` | 2025-06-09 |
+| インデックスの再構築・デフラグ | [`MS_IndexRebuildAndDefrag.md`](MS_IndexRebuildAndDefrag) | `sqlserver/` | 2022-08-02 |
+| RAID | [`MS_RAID.md`](MS_RAID) | `sqlserver/` | 2026-05-27 |
+| SSMS | [`MS_SSMS.md`](MS_SSMS) | `sqlserver/` | 2026-05-27 |
+| SSIS | [`MS_SSIS.md`](MS_SSIS) | `sqlserver/` | 2026-05-27 |
+| SSRS | [`MS_SSRS.md`](MS_SSRS) | `sqlserver/` | 2026-05-27 |
+| SSAS | [`MS_SSAS.md`](MS_SSAS) | `sqlserver/` | 2026-05-27 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| RAID | RAID1_5.png | `MS_RAID_1.png` |
+
+※ 正誤・最新化の主なもの。
+　 `SQL Server のエディション`: **Web Edition は廃止されていない**
+　 （SPLA 経由で提供継続）。2008 R2 で廃止されたのは Workgroup と
+　 Small Business Edition である。
+　 **SQL Server 2016 SP1 で多くの機能が Standard / Web / Express に開放された**
+　 ため、判断軸が「機能」から「規模と可用性」に移った旨を補足。
+　 `SSAS`: MOLAP / ROLAP / HOLAP は**ストレージ モード**であり
+　 インストール時に固定されない（固定されるのは多次元／表形式のサーバー モード）。
+　 元ページは 2 つの節の説明が取り違えられている。
+　 `RAID`: 図の代替テキスト「RAID 0, 1 のボリューム レイアウト」は
+　 本文から **RAID 1, 5** の誤記と判断し修正した。
+　 `インデックスの再構築・デフラグ`: 「度合に響され（ず）」→「**影響**され（ず）」。
+　 `DBCC SHOWCONTIG` は **2012 で削除済み**のため、
+　 `sys.dm_db_index_physical_stats` との対応表を補った。
+　 `データ ファイルの圧縮と拡張`: 本文の「圧縮」は **shrink（縮小）**であり、
+　 [SQL Server データ圧縮](MS_SQLServerCompression)の compression とは
+　 別機能である旨を明示。`AUTO_SHRINK` は現在**有効にしてはならない**。
+　 `SQL Server のバージョン`: 参照リンクが technet / msdn 中心で
+　 既に稼働していないため、**バージョン・内部番号・互換性レベルの対応表**に
+　 置き換えた。
+　 `SQL Server のアップグレードと移行`: **Upgrade Advisor は 2016 で廃止**され、
+　 後継は **Data Migration Assistant (DMA)**。性能回帰の検証には
+　 **Database Experimentation Assistant (DEA)** を使う。
+　 移行時の**孤立ユーザー（orphaned users）**への対処も補足した。
+
+※ 張り替え時に、**ラベル誤り**を 1 件修正した。
+　 `MS_ADONET.md` の `[EF Core](MS_EntityFramework)` →
+　 `[EF Core](MS_EntityFrameworkCore)`。
+
+※ フェーズ53〜55 で、`MS_FrontPage.md` の
+　 **データアクセス（SQL / ORM / 大量データ処理）**と
+　 **SQL Server の運用・BI ツール**の索引が揃った。
+
+### フェーズ56（10ページ）
+
+配置先: `testing/`（ビルド／CI・CD／静的解析・テスト ツール）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ビルド | [`MS_Build.md`](MS_Build) | `testing/` | 2020-02-27 |
+| Jenkins | [`MS_Jenkins.md`](MS_Jenkins) | `testing/` | 2021-05-24 |
+| GitLab | [`MS_GitLab.md`](MS_GitLab) | `testing/` | 2021-05-24 |
+| SVN vs Git vs TFS | [`MS_SVNvsGitvsTFS.md`](MS_SVNvsGitvsTFS) | `testing/` | 2019-05-30 |
+| Visual Studio App Center | [`MS_VisualStudioAppCenter.md`](MS_VisualStudioAppCenter) | `testing/` | 2019-12-19 |
+| NUnit | [`MS_NUnit.md`](MS_NUnit) | `testing/` | 2018-01-16 |
+| OpenCover | [`MS_OpenCover.md`](MS_OpenCover) | `testing/` | 2018-01-16 |
+| StyelCop | [`MS_StyleCop.md`](MS_StyleCop) | `testing/` | 2018-01-16 |
+| FxCop | [`MS_FxCop.md`](MS_FxCop) | `testing/` | 2018-01-16 |
+| クラウド・インフラ自動化 | [`MS_CloudInfraAutomation.md`](MS_CloudInfraAutomation) | `testing/` | 2021-05-24 |
+
+※ 正誤・最新化の主なもの。
+　 `StyelCop`: 元ページ名は **StyleCop の誤字**であるため、
+　 ファイル名・タイトルとも `StyleCop` に修正した。
+　 併せて、StyleCop → **StyleCop.Analyzers**（Roslyn アナライザー）への
+　 移行を補足。
+　 `FxCop`: FxCop → FxCop アナライザー → **.NET アナライザー（SDK 同梱）**
+　 という系譜を表で整理した。
+
+### フェーズ57（10ページ・図10）
+
+配置先: `testing/`（JMeter・脆弱性対策）、`troubleshooting/`（因果関係の分析例）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Jmeterのインストール | [`MS_JMeterInstallation.md`](MS_JMeterInstallation) | `testing/` | 2020-05-15 |
+| Jmeter用語 | [`MS_JMeterTerminology.md`](MS_JMeterTerminology) | `testing/` | 2020-04-19 |
+| JmeterによるWebアプリの負荷テスト | [`MS_JMeterWebAppLoadTest.md`](MS_JMeterWebAppLoadTest) | `testing/` | 2020-05-15 |
+| Jmeterによる3層C/Sの負荷テスト | [`MS_JMeter3TierLoadTest.md`](MS_JMeter3TierLoadTest) | `testing/` | 2020-05-15 |
+| Jmeterによる可変値の追跡 | [`MS_JMeterVariableTracking.md`](MS_JMeterVariableTracking) | `testing/` | 2020-04-19 |
+| Jmeterの正規表現 | [`MS_JMeterRegex.md`](MS_JMeterRegex) | `testing/` | 2020-04-19 |
+| Jmeterの結果のレポーティング | [`MS_JMeterReporting.md`](MS_JMeterReporting) | `testing/` | 2018-01-16 |
+| ネットワーク脆弱性対策 | [`MS_NetworkVulnerabilityCountermeasures.md`](MS_NetworkVulnerabilityCountermeasures) | `testing/` | 2020-06-10 |
+| Webアプリケーション脆弱性対策 | [`MS_WebAppVulnerabilityCountermeasures.md`](MS_WebAppVulnerabilityCountermeasures) | `testing/` | 2021-01-19 |
+| 因果関係の分析例 | [`MS_CausalAnalysisExamples.md`](MS_CausalAnalysisExamples) | `troubleshooting/` | 2020-04-13 |
+
+添付ファイル:
+
+| 元ページ | 元の添付 | 出力先 |
+| --- | --- | --- |
+| Jmeter用語 | hierarchy.png | `MS_JMeterTerminology_1.png` |
+| JmeterによるWebアプリの負荷テスト | script.png | `MS_JMeterWebAppLoadTest_1.png` |
+| JmeterによるWebアプリの負荷テスト | debug1.png | `MS_JMeterWebAppLoadTest_2.png` |
+| JmeterによるWebアプリの負荷テスト | debug2.png | `MS_JMeterWebAppLoadTest_3.png` |
+| JmeterによるWebアプリの負荷テスト | debug3.png | `MS_JMeterWebAppLoadTest_4.png` |
+| JmeterによるWebアプリの負荷テスト | CsvFile.png | `MS_JMeterWebAppLoadTest_5.png` |
+| JmeterによるWebアプリの負荷テスト | result.png | `MS_JMeterWebAppLoadTest_6.png` |
+| Jmeterによる3層C/Sの負荷テスト | binaries.png | `MS_JMeter3TierLoadTest_1.png` |
+| Jmeterによる3層C/Sの負荷テスト | cmd.png | `MS_JMeter3TierLoadTest_2.png` |
+| Jmeterによる3層C/Sの負荷テスト | wire.png | `MS_JMeter3TierLoadTest_3.png` |
+
+※ 正誤・最新化の主なもの。
+　 `Jmeterのインストール`: **`httpclient4.time_to_live` は TCP の TTL ではなく
+　 HttpClient のコネクション保持時間**である旨を訂正。
+　 「Oracke Java」→「Oracle Java」、AdoptOpenJDK → **Eclipse Temurin** 改称、
+　 `-Xloggc` / `PrintGC*` は Java 11 で削除され `-Xlog:gc*` に統合された旨を補足。
+　 `Jmeter用語`: **WorkBench は JMeter 4.0 で削除**、BSF は 5.0 で削除、
+　 BeanShell は非推奨（**JSR223 + Groovy** が現在の選択）である旨を補足。
+　 コンポーネント階層の**スコープの原則**（サンプラーのみスコープを持たない）を追記。
+　 `JmeterによるWebアプリの負荷テスト`: 「HTTS」→「HTTPS」を修正。
+　 **リダイレクト 2 方式の違い**（自動リダイレクトでは Cookie が送られない）を表で整理。
+　 `Jmeterの結果のレポーティング`: 関数記法 `&{...}` → **`${...}`**、
+　 拡張子 `.jlt` → **`.jtl`** を修正。`elapsed` / `latency` / `connect` の
+　 関係を図示し、ボトルネック切り分けの観点を追記。
+　 `因果関係の分析例`: 「SQL の完了が遅い」の原因欄が直前の項目と同一で
+　 あったため**コピー時の取り違え**と判断し、その旨を明記。
+　 現在の起点である `sys.dm_os_wait_stats` の**待ち事象**による切り分けを補足。
+
+### フェーズ58（10ページ）
+
+配置先: `designpoints/`（アーキテクチャ）、`infrastructure/`（バックアップ・WCF）、
+`troubleshooting/`（ブラウザ）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| アプリケーション・アーキテクチャ | [`MS_ApplicationArchitecture.md`](MS_ApplicationArchitecture) | `designpoints/` | 2018-02-08 |
+| Azure Well-Architected Framework | [`MS_AzureWellArchitectedFramework.md`](MS_AzureWellArchitectedFramework) | `designpoints/` | 2021-02-26 |
+| クラウド アプリケーション アーキテクチャ ガイド | [`MS_CloudApplicationArchitectureGuide.md`](MS_CloudApplicationArchitectureGuide) | `designpoints/` | 2021-05-07 |
+| 参照アーキテクチャ | [`MS_ReferenceArchitecture.md`](MS_ReferenceArchitecture) | `designpoints/` | 2021-02-24 |
+| Windows Server のバックアップ | [`MS_WindowsServerBackup.md`](MS_WindowsServerBackup) | `infrastructure/platform/` | 2021-03-17 |
+| Hyper-V バックアップ | [`MS_HyperVBackup.md`](MS_HyperVBackup) | `infrastructure/platform/virtualization/` | 2018-02-08 |
+| SharePoint のバックアップ | [`MS_SharePointBackup.md`](MS_SharePointBackup) | `infrastructure/platform/` | 2018-02-21 |
+| Azureの障害復旧 | [`MS_AzureDisasterRecovery.md`](MS_AzureDisasterRecovery) | `infrastructure/platform/azure/` | 2025-06-12 |
+| WCFのタイムアウト | [`MS_WCFTimeout.md`](MS_WCFTimeout) | `infrastructure/webapi/` | 2018-10-06 |
+| IE、WWWブラウザのいろいろ | [`MS_WebBrowsers.md`](MS_WebBrowsers) | `troubleshooting/` | 2021-07-07 |
+
+※ 正誤・最新化の主なもの。
+　 `アプリケーション・アーキテクチャ`: 「タイムスタンプを**持ちいた**」→「用いた」を修正。
+　 弱みの重複記述を統合。
+　 3 層以降で悲観排他が使えなくなる**構造上の理由**（接続を跨いで
+　 ロックを保持できない）を補足し、`rowversion` に言及。
+　 Silverlight / Flash / Java Applet が**実際に廃止された**旨を追記。
+　 `Windows Server のバックアップ`: **`wbaadmin` → `wbadmin`**（原典は全箇所で
+　 `a` が 1 つ多い）、「シュケジュール」→「スケジュール」、
+　 「Windwos」→「Windows」を修正。
+　 KB2807849 の原因が **ASP.NET の一時コンパイル フォルダ肥大**である旨を補足。
+　 `Hyper-V バックアップ`: 「パス・スルー・ディ**クス**」→「ディスク」を修正。
+　 ゲスト・ベースが必要な 4 ケースが**「ホストからは意味が分からない」**という
+　 一点に集約されることを整理。本文が空だった「ゲスト・ベースの考慮点」節に
+　 要点を補った。
+　 `Azureの障害復旧`: **Azure Backup と Azure Site Recovery の役割の違い**
+　 （データ復元 ⇔ サービス継続）を表で整理。
+　 レプリケーションはバックアップの代わりにならない旨を明記。
+　 `WCFのタイムアウト`: `executionTimeout` が効かないのは
+　 **`debug="true"` 時は無効**、かつ ASP.NET 互換モードでなければ
+　 WCF のディスパッチャが処理するためであり、**仕様どおり**である旨を補足。
+　 サーバ側では `ReceiveTimeout` が**セッションのアイドル タイムアウト**として
+　 効くことを追記。
+　 `IE、WWWブラウザのいろいろ`: 「使用をを理解して」「読みずらい」を修正。
+　 **IE 11 は 2022-06-15 にサポート終了**、`showModalDialog` は各ブラウザで削除、
+　 ActiveX は Edge 非対応である旨を冒頭と各節で補足。
+　 `overflow-x` / `overflow-y` は現在 **CSS 標準**である旨を訂正。
+
 ## opentouryo
 
 （未着手）

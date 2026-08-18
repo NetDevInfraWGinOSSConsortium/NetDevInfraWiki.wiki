@@ -29,7 +29,7 @@ SQL Server は Microsoft の RDBMS 製品である。\
 #### 基本
 
 - ボリューム レイアウト
-  - RAID（`MS_RAID.md`）
+  - [RAID](MS_RAID)
   - [SQL Server のファイルの配置](MS_SQLServerFileLayout)
   - [SQL Server のファイル・グループ](MS_SQLServerFileGroup)
   - [SQL Server パーティション分割](MS_SQLServerPartitioning)
@@ -55,8 +55,8 @@ SQL Server は Microsoft の RDBMS 製品である。\
 - 分散・冗長化
   - [SQL Server のレプリケーション](MS_SQLServerReplication)
 - 分散
-  - SQL Server リンクサーバ機能（`MS_SQLServerLinkedServer.md`）
-  - Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndPool.md`）
+  - [SQL Server リンクサーバ機能](MS_SQLServerLinkedServer)
+  - [Elastic Scale, Elastic Database Pool](MS_ElasticScaleAndPool)
 
 - 余談\
   AlwaysOn は、以下を組み合わせた HA ソリューション。
@@ -93,10 +93,10 @@ SQL Server は Microsoft の RDBMS 製品である。\
 
 #### SSXX
 
-- SSMS（`MS_SSMS.md`）: SQL Server Management Studio（管理ツール）
-- SSIS（`MS_SSIS.md`）: Integration Services（ETL）
-- SSRS（`MS_SSRS.md`）: Reporting Services（帳票）
-- SSAS（`MS_SSAS.md`）: Analysis Services（OLAP / 多次元分析）
+- [SSMS](MS_SSMS): SQL Server Management Studio（管理ツール）
+- [SSIS](MS_SSIS): Integration Services（ETL）
+- [SSRS](MS_SSRS): Reporting Services（帳票）
+- [SSAS](MS_SSAS): Analysis Services（OLAP / 多次元分析）
 
 ### インシデント
 
@@ -118,12 +118,12 @@ SQL Server は Microsoft の RDBMS 製品である。\
 
 ## バージョン・エディション
 
-- SQL Server のバージョン（`MS_SQLServerVersions.md`）
-- SQL Server のエディション（`MS_SQLServerEditions.md`）
+- [SQL Server のバージョン](MS_SQLServerVersions)
+- [SQL Server のエディション](MS_SQLServerEditions)
 
 ### アップグレードと移行
 
-- SQL Server のアップグレードと移行（`MS_SQLServerUpgradeMigration.md`）
+- [SQL Server のアップグレードと移行](MS_SQLServerUpgradeMigration)
 
 ## 外部リンク
 

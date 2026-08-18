@@ -93,7 +93,7 @@ Visual Studio 製品群のうち、無償で提供されているエディショ
 | 分類 | ツール |
 | --- | --- |
 | CaaS | Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）/ Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`） |
-| モバイル | Visual Studio for Mac（`MS_VisualStudioForMac.md`）/ Visual Studio App Center（`MS_VisualStudioAppCenter.md`） |
+| モバイル | Visual Studio for Mac（`MS_VisualStudioForMac.md`）/ [Visual Studio App Center](MS_VisualStudioAppCenter) |
 | ハイブリッド・モバイル | Visual Studio＋Apache Cordova（`MS_VSApacheCordova.md`）/ Visual Studio＋Monaca（`MS_VSMonaca.md`） |
 | SPA | ASP.NET Core SPAテンプレート（`MS_ASPNETCoreSPATemplate.md`）（[ASP.NET SPA](MS_ASPNETSPA)） |
 | AI コーディング | GitHub Copilot（`MS_GitHubCopilot.md`）/ [Claude Code 拡張](https://github.com/dliedke/ClaudeCodeExtension) |

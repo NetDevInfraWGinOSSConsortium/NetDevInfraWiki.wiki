@@ -2,7 +2,7 @@
 
 - 戻る（[冗長化アーキテクチャ](MS_RedundancyArchitecture)、[SQL Server](MS_SQLServer)）（分散・冗長化）
   - SQL Server のクラスタリング
-  - [SQL Server のレプリケーション](MS_SQLServerReplication) / SQL Server リンクサーバ機能（`MS_SQLServerLinkedServer.md`） / Elastic Scale, Elastic Database Pool（`MS_ElasticScaleAndPool.md`）
+  - [SQL Server のレプリケーション](MS_SQLServerReplication) / [SQL Server リンクサーバ機能](MS_SQLServerLinkedServer) / [Elastic Scale, Elastic Database Pool](MS_ElasticScaleAndPool)
 
 ## 概要
 

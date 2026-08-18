@@ -22,7 +22,7 @@ Apache JMeter は
 
 ## 用語
 
-Jmeter用語（`MS_JMeterTerminology.md`）
+[Jmeter用語](MS_JMeterTerminology)
 
 ## 前提
 
@@ -60,8 +60,8 @@ Jmeter用語（`MS_JMeterTerminology.md`）
 - 通常は、[電文をキャプチャして実行](#電文キャプチャと実行)することが多いと思うが、\
   電文キャプチャせず指定の電文を作成して実行することもできる。
 - その場合、
-  - HTTPリクエストのサンプラーを直接追加して送信する電文を指定する（`MS_JMeterWebAppLoadTest.md`）。
-  - 必要に応じて、HTTP ヘッダマネージャでHTTP ヘッダを変更する（`MS_JMeterTerminology.md`）。
+  - HTTPリクエストのサンプラーを直接追加して送信する電文を指定する（[JmeterによるWebアプリの負荷テスト](MS_JMeterWebAppLoadTest)）。
+  - 必要に応じて、HTTP ヘッダマネージャでHTTP ヘッダを変更する（[Jmeter用語](MS_JMeterTerminology)）。
 
   > という単純な方法で負荷テストを作成・実行できる。
 - なお、送信電文が不明な場合は、\
@@ -102,9 +102,9 @@ Jmeter用語（`MS_JMeterTerminology.md`）
 
 ## 実施
 
-- インストール（`MS_JMeterInstallation.md`）
-- Webアプリの場合（`MS_JMeterWebAppLoadTest.md`）
-- 3層C/Sの場合（`MS_JMeter3TierLoadTest.md`）
+- [インストール](MS_JMeterInstallation)
+- [Webアプリの場合](MS_JMeterWebAppLoadTest)
+- [3層C/Sの場合](MS_JMeter3TierLoadTest)
 
 ### 2層C/Sの場合
 
@@ -117,13 +117,13 @@ Jmeter用語（`MS_JMeterTerminology.md`）
 
 ### 内部リンク
 
-- Jmeter用語（`MS_JMeterTerminology.md`）
-- Jmeterのインストール（`MS_JMeterInstallation.md`）
-- JmeterによるWebアプリの負荷テスト（`MS_JMeterWebAppLoadTest.md`）
-  - Jmeterによる可変値の追跡（`MS_JMeterVariableTracking.md`）
-    - Jmeterの正規表現（`MS_JMeterRegex.md`）
-  - Jmeterの結果のレポーティング（`MS_JMeterReporting.md`）
-- Jmeterによる3層C/Sの負荷テスト（`MS_JMeter3TierLoadTest.md`）
+- [Jmeter用語](MS_JMeterTerminology)
+- [Jmeterのインストール](MS_JMeterInstallation)
+- [JmeterによるWebアプリの負荷テスト](MS_JMeterWebAppLoadTest)
+  - [Jmeterによる可変値の追跡](MS_JMeterVariableTracking)
+    - [Jmeterの正規表現](MS_JMeterRegex)
+  - [Jmeterの結果のレポーティング](MS_JMeterReporting)
+- [Jmeterによる3層C/Sの負荷テスト](MS_JMeter3TierLoadTest)
 
 ### その他
 

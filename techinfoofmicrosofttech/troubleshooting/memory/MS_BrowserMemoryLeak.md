@@ -1,6 +1,6 @@
 # WWWブラウザのメモリ・リーク
 
-- 戻る（[メモリ・リーク](MS_MemoryLeak)、IE、WWWブラウザのいろいろ（`MS_WebBrowsers.md`））
+- 戻る（[メモリ・リーク](MS_MemoryLeak)、[IE、WWWブラウザのいろいろ](MS_WebBrowsers)）
   - [VC++のメモリ・リーク](MS_VCPlusPlusMemoryLeak)
   - [COMのメモリ・リーク](MS_COMMemoryLeak)
   - WWWブラウザのメモリ・リーク

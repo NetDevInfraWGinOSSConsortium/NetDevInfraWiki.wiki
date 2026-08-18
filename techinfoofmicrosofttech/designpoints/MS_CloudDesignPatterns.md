@@ -8,8 +8,8 @@
 ## 概要
 
 - まだ、ごく一部しか書けていない（オンデマンドで追記予定）。
-- ガイドライン（`MS_CloudAppArchitectureGuide.md`）や\
-  参照アーキテクチャ（`MS_ReferenceArchitecture.md`）から\
+- [クラウド アプリケーション アーキテクチャ ガイド](MS_CloudApplicationArchitectureGuide)や\
+  [参照アーキテクチャ](MS_ReferenceArchitecture)から\
   参照されているので知っておくと良い。
 
 > **補足（なぜ「クラウド用の」パターンが要るのか）**: オンプレの設計と\
@@ -187,7 +187,7 @@
 ## 参考
 
 - [Polly](MS_Polly)（Retry, Circuit Breaker, Timeout, Bulkhead, Fallback）
-- 参照アーキテクチャ（`MS_ReferenceArchitecture.md`）
+- [参照アーキテクチャ](MS_ReferenceArchitecture)
 
 ### Microsoft Learn
 

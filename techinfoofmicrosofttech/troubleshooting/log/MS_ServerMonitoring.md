@@ -159,7 +159,7 @@ Web / AP 層は、実際に業務処理を1つ通す**ヘルスチェック用�
 
 ## 参考
 
-- 因果関係の分析例（`MS_CausalAnalysisExamples.md`）
+- [因果関係の分析例](MS_CausalAnalysisExamples)
 - [障害対応に使用するツールの一覧](MS_TroubleshootingToolsList)
 
 ---

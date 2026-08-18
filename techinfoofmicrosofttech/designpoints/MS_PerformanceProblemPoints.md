@@ -46,7 +46,7 @@ DBMSをインストールしたサーバーを分離して外出しにする。
 
 #### ディスク性能
 
-ディスク、ディスク コントローラ性能と、RAID（`MS_RAID.md`）構成など。
+ディスク、ディスク コントローラ性能と、[RAID](MS_RAID)構成など。
 
 #### NIC性能
 
@@ -64,7 +64,7 @@ NICの帯域幅、NICチーミングによる帯域幅増、負荷分散。
 
 #### DBサーバ
 
-シャーディング（水平的パーティション分割）（Elastic Scale, Elastic Database Pool: `MS_ElasticScaleAndPool.md`）
+シャーディング（水平的パーティション分割）（[Elastic Scale, Elastic Database Pool](MS_ElasticScaleAndPool)）
 
 - [データベースのシャーディングを自動運用してくれる「Azure SQL Database Elastic Scale」が公開 － Publickey](https://www.publickey1.jp/blog/14/azure_sql_database_elastic_scale.html)
 

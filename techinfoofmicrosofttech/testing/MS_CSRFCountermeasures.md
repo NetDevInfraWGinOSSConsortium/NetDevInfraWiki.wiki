@@ -1,6 +1,6 @@
 # CSRF(XSRF)対策の実装方針
 
-- 戻る（Webアプリケーション脆弱性対策（`MS_WebAppVulnerabilityCountermeasures.md`）、[脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)）
+- 戻る（[Webアプリケーション脆弱性対策](MS_WebAppVulnerabilityCountermeasures)、[脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)）
   - CSRF(XSRF)対策の実装方針
   - [SameSite属性](MS_SameSiteAttribute)
 

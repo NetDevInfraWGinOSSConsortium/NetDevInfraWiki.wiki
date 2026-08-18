@@ -17,14 +17,14 @@
 
 ### OSS
 
-- Jenkins（`MS_Jenkins.md`）
-- GitLab（`MS_GitLab.md`）
+- [Jenkins](MS_Jenkins)
+- [GitLab](MS_GitLab)
 
 ### プロダクト
 
 #### TFS(Team Foundation Server)
 
-（SVN vs Git vs TFS: `MS_SVNvsGitvsTFS.md`）
+（[SVN vs Git vs TFS](MS_SVNvsGitvsTFS)）
 
 - [Team Foundation Server - Wikipedia](https://ja.wikipedia.org/wiki/Team_Foundation_Server)
 
@@ -62,7 +62,7 @@ Travis CI に次いで有名な CI サービス。
 
 ### Visual Studio App Center
 
-スマホ用らしい。（`MS_VisualStudioAppCenter.md`）
+スマホ用らしい。（[Visual Studio App Center](MS_VisualStudioAppCenter)）
 
 > **補足（最新化）**: 本ページ執筆後、CI サービスの勢力図は大きく変わっている。
 > - **GitHub Actions**（2019年GA）が事実上のデファクトになり、パブリック リポジトリでは無償で利用できる。
@@ -118,7 +118,7 @@ SI界隈へのフィッティング案
 
 以下からスモールスタート
 
-- ビルド（`MS_Build.md`）・システムのエンハンス
+- [ビルド](MS_Build)・システムのエンハンス
   - [事例を見ると案外、複雑](https://opentouryo.osscons.jp/index.php?%E3%83%93%E3%83%AB%E3%83%89%E3%83%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E3%82%A8%E3%83%B3%E3%83%8F%E3%83%B3%E3%82%B9)、且つ、手付かず。
   - テスト・フェーズでの効率低下の原因となっている。
 - テストは

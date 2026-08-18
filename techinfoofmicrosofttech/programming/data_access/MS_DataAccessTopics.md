@@ -12,23 +12,23 @@
 
 ### 基本的なデータアクセス技術
 
-- SQL（`MS_SQL.md`）
+- [SQL](MS_SQL)
 - [ADO.NET](MS_ADONET)
-- ストアド プロシージャ（`MS_StoredProcedure.md`）
+- [ストアド プロシージャ](MS_StoredProcedure)
 
 ### 新しいデータアクセス技術
 
-- LINQ（`MS_LINQ.md`）
+- [LINQ](MS_LINQ)
 
 - [Entity Framework](MS_EntityFramework)
-  - Entity Framework の調査（`MS_EntityFrameworkResearch.md`）
+  - [Entity Framework の調査](MS_EntityFrameworkResearch)
 
-- Dapper（`MS_Dapper.md`）
+- [Dapper](MS_Dapper)
 
 #### 比較
 
 - [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
-- DapperでO/Rマップした感想（Dapper（`MS_Dapper.md`）内）
+- DapperでO/Rマップした感想（[Dapper](MS_Dapper)内）
 
 > **補足（最新化：「新しい」の現在地）**: 元ページが「新しいデータアクセス技術」と\
 > 呼んでいるものは、現在では以下の位置付けになっている。
@@ -36,7 +36,7 @@
 > | 技術 | 現在 |
 > |---|---|
 > | LINQ | 言語機能として定着。`IEnumerable`（LINQ to Objects）と `IQueryable`（LINQ to Entities）の違いの理解が要点 |
-> | Entity Framework | **EF6 は保守のみ**。新規は **EF Core**（`MS_EntityFrameworkCore.md`） |
+> | Entity Framework | **EF6 は保守のみ**。新規は **[EF Core](MS_EntityFrameworkCore)** |
 > | Dapper | マイクロ ORM として現役。SQL を自分で書く前提の薄いマッパ |
 > | （新規） | `System.Data.Common` の非同期 API（`ExecuteReaderAsync` 等）の利用が標準 |
 >
@@ -66,19 +66,19 @@
 
 ### バッチ
 
-- 大量データの処理方式（`MS_LargeDataProcessing.md`）
-- 大量データの処理方式2（`MS_LargeDataProcessing2.md`）
-- 大量データの処理方式3（`MS_LargeDataProcessing3.md`）
+- [大量データの処理方式](MS_LargeDataProcessing)
+- [大量データの処理方式2](MS_LargeDataProcessing2)
+- [大量データの処理方式3](MS_LargeDataProcessing3)
 
 ## その他
 
-- データ連携（`MS_DataIntegration.md`）
-- クロスDB対応（`MS_CrossDBSupport.md`）
+- [データ連携](MS_DataIntegration)
+- [クロスDB対応](MS_CrossDBSupport)
 
 ## 環境構築
 
-- Oracle11gXE + ODP.NET Managed Driver（`MS_Oracle11gXEODPNET.md`）
-- PostgreSQL + NpgSql（`MS_PostgreSQLNpgsql.md`）
+- [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET)
+- [PostgreSQL + NpgSql](MS_PostgreSQLNpgsql)
 
 ---
 

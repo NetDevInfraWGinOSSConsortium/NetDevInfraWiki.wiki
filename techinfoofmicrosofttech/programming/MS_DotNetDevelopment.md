@@ -72,7 +72,7 @@
 
 ### LINQ
 
-（`MS_LINQ.md`）
+[LINQ](MS_LINQ)
 
 - ラムダ式って（`MS_LambdaExpressions.md`）
 - 式木（Expression Tree）（`MS_ExpressionTree.md`）
@@ -149,7 +149,7 @@
 フレームワーク、ミドルウェア、アプリケーションなどのプロダクト
 
 - 拡張メソッド（`MS_ExtensionMethods.md`）
-- クロスDB対応（`MS_CrossDBSupport.md`）
+- [クロスDB対応](MS_CrossDBSupport)
 - 国際化対応項目（`MS_InternationalizationItems.md`）
   - カルチャ（`MS_Culture.md`）
   - リソースファイル（`MS_ResourceFiles.md`）
