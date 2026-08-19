@@ -15,12 +15,12 @@ Azure のアクセス制御（の機構）と権限（ロールと管理者）�
 
 | 機構 | 内容 |
 | --- | --- |
-| Network Security Group (NSG)（`MS_NetworkSecurityGroup.md`） | ネットワーク レベルの制御 |
+| [Network Security Group (NSG)](MS_AzureNSG) | ネットワーク レベルの制御 |
 | [Role Based Access Control (RBAC)](MS_RBAC) | リソースへの操作権限 |
-| Azure Policy（`MS_AzurePolicy.md`） | [RBAC](MS_RBAC) と異なる Azure の [GPO](MS_GroupPolicy) 的な仕組み |
+| [Azure Policy](MS_AzurePolicy) | [RBAC](MS_RBAC) と異なる Azure の [GPO](MS_GroupPolicy) 的な仕組み |
 | [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess) | サインイン時の条件評価 |
 | [Azure Active Directory Identity Protection](MS_AzureADIdentityProtection) | リスク検出と自動対処 |
-| Azure AD Privileged Identity Management (PIM)（`MS_AzureADPIM.md`） | 特権の期限付き付与 |
+| [Azure AD Privileged Identity Management (PIM)](MS_AzureADPIM) | 特権の期限付き付与 |
 
 > **補足**: [RBAC](MS_RBAC) と Azure Policy は目的が異なるので、混同しないこと。
 >

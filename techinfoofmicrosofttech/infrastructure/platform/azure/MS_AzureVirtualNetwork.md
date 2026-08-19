@@ -92,7 +92,7 @@
 
 ### サブネッティング
 
-VNET 内をサブネッティングできる（Azureのサブネッティング：`MS_AzureSubnetting.md`）。
+VNET 内をサブネッティングできる（[Azureのサブネッティング](MS_AzureSubnetting)）。
 
 ### ルーティング
 
@@ -111,21 +111,21 @@ VNET のデフォゲ（ルータ）のルーティング・テーブルの設定
 | 方式 | 用途 |
 | --- | --- |
 | **VPN Gateway**（[VPN Gateway](MS_VPNGateway)） | インターネット経由の暗号化トンネル |
-| **Azure ExpressRoute**（`MS_AzureExpressRoute.md`） | **専用線**。帯域と SLA が保証される |
-| Azure Peering Service（`MS_AzurePeeringService.md`） | ISP 経由の経路最適化 |
-| **仮想ネットワーク ピアリング**（`MS_AzureVNetPeering.md`） | **VNET 同士**を接続 |
-| Azure Private Link / Endpoint（`MS_AzurePrivateLink.md`） | **PaaS を VNET 内の私設 IP で**利用 |
-| OA-LANとAzureのVNETの分離（`MS_OALANAndAzureVNet.md`） | 業務 LAN との分離設計 |
+| **[Azure ExpressRoute](MS_AzureExpressRoute)** | **専用線**。帯域と SLA が保証される |
+| [Azure Peering Service](MS_AzurePeeringService) | ISP 経由の経路最適化 |
+| **[仮想ネットワーク ピアリング](MS_AzureVNetPeering)** | **VNET 同士**を接続 |
+| [Azure Private Link / Endpoint](MS_AzurePrivateLink) | **PaaS を VNET 内の私設 IP で**利用 |
+| [OA-LANとAzureのVNETの分離](MS_OALANAndAzureVNet) | 業務 LAN との分離設計 |
 
 ### インバウンドとアウトバウンド
 
-- AzureのGW / LB的なモノ。（`MS_AzureGatewayAndLB.md`）
-- Azureのプロキシ的なモノ。（`MS_AzureProxy.md`）
-- Azureのアウトバウンド設計（`MS_AzureOutboundDesign.md`）
+- [AzureのGW / LB的なモノ。](MS_AzureGatewayAndLB)
+- [Azureのプロキシ的なモノ。](MS_AzureProxy)
+- [Azureのアウトバウンド設計](MS_AzureOutboundDesign)
 
 ## FgCF 関連
 
-FgCF (Financial-grade Cloud Fundamentals)（`MS_FgCF.md`）
+[FgCF (Financial-grade Cloud Fundamentals)](MS_FgCF)
 
 ### オンプレ延伸の構築
 
@@ -135,7 +135,7 @@ FgCF (Financial-grade Cloud Fundamentals)（`MS_FgCF.md`）
 ### 境界型（Hub & Spoke）構成
 
 - 技術
-  - Network Security Group (NSG)（`MS_AzureNSG.md`）
+  - [Network Security Group (NSG)](MS_AzureNSG)
   - 仮想ネットワーク ピアリング
 - Hub に配置するモノ
   - 各種ゲートウェイと踏み台、若しくは [Azure Bastion](MS_AzureBastion)

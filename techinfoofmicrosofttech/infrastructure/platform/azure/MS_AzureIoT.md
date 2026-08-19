@@ -15,7 +15,7 @@ Microsoft の IoT サービス群。
 | サービス | 位置づけ |
 | --- | --- |
 | **[Azure IoT Hub](MS_AzureIoTHub)** | IoT デバイスの登録・認証・管理。**双方向通信を仲介**する（PaaS の基盤） |
-| **Azure IoT Central**（`MS_AzureIoTCentral.md`） | **SaaS 型**の IoT アプリケーション プラットフォーム。可視化が同梱 |
+| **[Azure IoT Central](MS_AzureIoTCentral)** | **SaaS 型**の IoT アプリケーション プラットフォーム。可視化が同梱 |
 | Azure IoT solution accelerators | IoT Central より大規模なソリューションのテンプレート |
 
 - **Azure IoT Central**
@@ -46,15 +46,15 @@ Microsoft の IoT サービス群。
 
 ### Digital Twin
 
-- Azure Digital Twins（`MS_AzureDigitalTwins.md`）
-- Azure IoT Hub DPS（`MS_AzureIoTHubDPS.md`）
+- [Azure Digital Twins](MS_AzureDigitalTwins)
+- [Azure IoT Hub DPS](MS_AzureIoTHubDPS)
 
 ### フロントエンド
 
 | サービス | 内容 |
 | --- | --- |
 | **[Azure IoT Edge](MS_AzureIoTEdge)** | クラウド側の処理を Edge 側で処理する。ランタイムをコンテナ化＆デプロイ |
-| **Azure IoT Hub DPS**（`MS_AzureIoTHubDPS.md`） | 大規模なデバイス プロビジョニング |
+| **[Azure IoT Hub DPS](MS_AzureIoTHubDPS)** | 大規模なデバイス プロビジョニング |
 | Device Update for IoT Hub | IoT デバイスを **OTA 更新**するサービス |
 
 デバイス・エッジ（物理）
@@ -65,21 +65,21 @@ Microsoft の IoT サービス群。
 
 ### 基本的な可視化のバックエンド
 
-- Power BI（`MS_PowerBI.md`）
-- Azure Time Series Insights（`MS_AzureTimeSeriesInsights.md`）
-- Azure Data Explorer（`MS_AzureDataExplorer.md`）
-- Azure Digital Twins（`MS_AzureDigitalTwins.md`）
+- [Power BI](MS_PowerBI)
+- [Azure Time Series Insights](MS_AzureTimeSeriesInsights)
+- [Azure Data Explorer](MS_AzureDataExplorer)
+- [Azure Digital Twins](MS_AzureDigitalTwins)
 - **Azure Maps**: 地理空間データを提供する API
 
 ### その他のバックエンド
 
 | サービス | 用途 |
 | --- | --- |
-| Azure Functions（`MS_AzureFunctions.md`） | PoC 等 |
-| Azure Stream Analytics（`MS_AzureStreamProcessing.md`） | **ストリーミング処理の定番** |
+| [Azure Functions](MS_AzureFunctions) | PoC 等 |
+| [Azure Stream Analytics](MS_AzureStreamProcessing) | **ストリーミング処理の定番** |
 | [Azure Event Hubs](MS_AzureEventHubs) | プッシュして他サービスでプル |
-| Azure Event Grid（`MS_AzureEventGrid.md`） | イベント駆動。**発生順は保証されない** |
-| Azure Service Bus（`MS_AzureServiceBus.md`） | 従来のエンタープライズ向けメッセージング |
+| [Azure Event Grid](MS_AzureEventGrid) | イベント駆動。**発生順は保証されない** |
+| [Azure Service Bus](MS_AzureServiceBus) | 従来のエンタープライズ向けメッセージング |
 
 ## アーキテクチャ
 

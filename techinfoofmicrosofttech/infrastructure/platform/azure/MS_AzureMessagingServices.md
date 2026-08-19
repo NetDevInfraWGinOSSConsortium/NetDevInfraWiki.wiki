@@ -17,15 +17,15 @@
 | **[Azure Event Hubs](MS_AzureEventHubs)** | ビッグデータ（データ・パイプライン）寄り |
 | Azure HDInsight 上の Kafka | 同上。HDInsight が discon 入っているのでコチラは追わない |
 | **[Azure IoT Hub](MS_AzureIoTHub)** | IoT（Device / Edge）同士をクラウド経由で接続する Hub |
-| **Azure Event Grid**（`MS_AzureEventGrid.md`） | イベント駆動のリアクティブ・プログラミングを可能にするメッセージのイベントハンドラ |
+| **[Azure Event Grid](MS_AzureEventGrid)** | イベント駆動のリアクティブ・プログラミングを可能にするメッセージのイベントハンドラ |
 
 ### メッセージ系
 
 | サービス | 位置づけ |
 | --- | --- |
 | Queue Storage（[Azureのストレージ](MS_AzureStorage)） | メッセージング・サービスとして利用することも可能 |
-| Azure Functions（`MS_AzureFunctions.md`） | 同上 |
-| **Azure Service Bus**（`MS_AzureServiceBus.md`） | 従来のエンタープライズ・アプリケーションを対象とした、**ブローカー・メッセージング システム** |
+| [Azure Functions](MS_AzureFunctions) | 同上 |
+| **[Azure Service Bus](MS_AzureServiceBus)** | 従来のエンタープライズ・アプリケーションを対象とした、**ブローカー・メッセージング システム** |
 
 > **補足（「イベント」と「メッセージ」の違い）**: この 2 分類は\
 > Azure の公式ドキュメントでも使われる重要な軸である。

@@ -23,8 +23,8 @@
 
 ### 管理
 
-- 管理ポータル（`MS_AzurePortalAndARMAPI.md`）
-- ARM API（`MS_AzurePortalAndARMAPI.md`）
+- [管理ポータル](MS_AzurePortalAndARMAPI)
+- [ARM API](MS_AzurePortalAndARMAPI)
 - [シェル](MS_AzureShell)
   - [Azure Cloud Shell](MS_AzureCloudShell)
   - [Azure PowerShell](MS_AzurePowerShell)
@@ -33,36 +33,36 @@
 - AzAD (IdMaaS)：[Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)
   - [Azure Active Directory B2B collaboration](MS_AzureADB2B)
   - [Azure Active Directory B2C](MS_AzureADB2C)
-- クォータ（`MS_AzureQuota.md`）
+- [クォータ](MS_AzureQuota)
 
 #### プラクティス
 
-- Azure Subscriptionの管理@エンプラ（`MS_AzureSubscriptionMgmt.md`）
-  - Azure Subscriptionの管理手順@エンプラ（`MS_AzureSubscriptionMgmtSteps.md`）
-- FgCF (Financial-grade Cloud Fundamentals)（`MS_FgCF.md`）
+- [Azure Subscriptionの管理@エンプラ](MS_AzureSubscriptionMgmt)
+  - [Azure Subscriptionの管理手順@エンプラ](MS_AzureSubscriptionMgmtSteps)
+- [FgCF (Financial-grade Cloud Fundamentals)](MS_FgCF)
   - [Azure Well-Architected Framework](MS_AzureWellArchitectedFramework)
-    - Security（`MS_AzureWAFSecurity.md`）
+    - [Security](MS_AzureWAFSecurity)
 
 ### ネットワーク
 
 - 仮想ネットワーク（[Azureの仮想ネットワーク](MS_AzureVirtualNetwork)）
   - VNET に接続する。
-    - Azure ExpressRoute（`MS_AzureExpressRoute.md`）
-    - Azure Peering Service（`MS_AzurePeeringService.md`）
+    - [Azure ExpressRoute](MS_AzureExpressRoute)
+    - [Azure Peering Service](MS_AzurePeeringService)
     - [VPN Gateway](MS_VPNGateway)
-    - 仮想ネットワーク ピアリング（`MS_AzureVNetPeering.md`）
-    - Azure Private Link（`MS_AzurePrivateLink.md`） / Endpoint（`MS_AzurePrivateEndpoint.md`）
-  - OA-LANとAzureのVNETの分離（`MS_OALANAndAzureVNet.md`）
+    - [仮想ネットワーク ピアリング](MS_AzureVNetPeering)
+    - [Azure Private Link](MS_AzurePrivateLink) / [Endpoint](MS_AzurePrivateEndpoint)
+  - [OA-LANとAzureのVNETの分離](MS_OALANAndAzureVNet)
     - [Azure Bastion](MS_AzureBastion)
-    - Azure Virtual Desktop（AVD）（`MS_AzureVirtualDesktop.md`）
+    - [Azure Virtual Desktop（AVD）](MS_AzureVirtualDesktop)
 - サブネッティング / ルーティング（仮想ネットワーク 内）
-- AzureのDNS（`MS_AzureDNS.md`）
-- Network Security Group (NSG)（`MS_AzureNSG.md`）\
+- [AzureのDNS](MS_AzureDNS)
+- [Network Security Group (NSG)](MS_AzureNSG)\
   久々に Azure で VM を NSG に入れて作成し、\
   RDP 繋がらない（インバウンド空かない）。...などとなるケースが多い気がする。
-- AzureのGW / LB的なモノ。（`MS_AzureGatewayAndLB.md`）
-- Azureのプロキシ的なモノ。（`MS_AzureProxy.md`）
-- Azureのアウトバウンド設計（`MS_AzureOutboundDesign.md`）
+- [AzureのGW / LB的なモノ。](MS_AzureGatewayAndLB)
+- [Azureのプロキシ的なモノ。](MS_AzureProxy)
+- [Azureのアウトバウンド設計](MS_AzureOutboundDesign)
 
 > **補足（NSG のハマりどころ）**: 「RDP が繋がらない」の原因はほぼ次のいずれかである。\
 > 切り分けの順に並べておく。
@@ -83,52 +83,52 @@
 
 ### 開発
 
-- Azure DevOps（`MS_AzureDevOps.md`）
+- [Azure DevOps](MS_AzureDevOps)
 - [Azure上でのテスト](MS_TestingOnAzure)
-- Microsoft Bot Framework（`MS_BotFramework.md`）
+- [Microsoft Bot Framework](MS_BotFramework)
 
 ### 構築
 
-- Azureの評価環境を入手する（`MS_AzureTrialEnvironment.md`）
-- AzureのPoC環境を契約する（`MS_AzurePoCContract.md`）
-- AzureのPoC環境を構築する（`MS_AzurePoCSetup.md`）
-- Azure上に素早く環境を構築する（`MS_AzureQuickSetup.md`）
-- セキュリティ対策（管理@エンプラ）（`MS_AzureSubscriptionMgmt.md`）
-- Azureの高可用性設計（`MS_AzureHighAvailability.md`）
-- Azureによる基盤開発法（`MS_AzureInfraDevelopment.md`）
+- [Azureの評価環境を入手する](MS_AzureTrialEnvironment)
+- [AzureのPoC環境を契約する](MS_AzurePoCContract)
+- [AzureのPoC環境を構築する](MS_AzurePoCSetup)
+- [Azure上に素早く環境を構築する](MS_AzureQuickSetup)
+- [セキュリティ対策（管理@エンプラ）](MS_AzureSubscriptionMgmt)
+- [Azureの高可用性設計](MS_AzureHighAvailability)
+- [Azureによる基盤開発法](MS_AzureInfraDevelopment)
 
 ### 運用
 
-- 監視と管理（`MS_AzureMonitoring.md`）
+- [監視と管理](MS_AzureMonitoring)
 - 障害復旧（[Azureの障害復旧](MS_AzureDisasterRecovery)）
-- 課金（`MS_AzureBilling.md`）
+- [課金](MS_AzureBilling)
 
 ### XaaS
 
 #### IaaS
 
-- Azureの仮想マシン（`MS_AzureVirtualMachine.md`）
+- [Azureの仮想マシン](MS_AzureVirtualMachine)
 - [Azureのストレージ](MS_AzureStorage)
-- Azureの冗長化（`MS_AzureRedundancy.md`）
+- [Azureの冗長化](MS_AzureRedundancy)
 
-#### PaaS（`MS_AzurePaaS.md`）
+#### [PaaS](MS_AzurePaaS)
 
-- Azure App Service（`MS_AzureAppService.md`）
-  - Azure Web Apps（`MS_AzureWebApps.md`）
-  - Azure API Apps（`MS_AzureAPIApps.md`）
+- [Azure App Service](MS_AzureAppService)
+  - [Azure Web Apps](MS_AzureWebApps)
+  - [Azure API Apps](MS_AzureAPIApps)
 
 - Open PaaS
-  - Azure Red Hat OpenShift（`MS_AzureRedHatOpenShift.md`）
+  - [Azure Red Hat OpenShift](MS_AzureRedHatOpenShift)
   - [Azure Kubernetes Service (AKS)](MS_AKS)
-  - Azure Container Instances (ACI)（`MS_AzureContainerInstances.md`）
+  - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
 
 - サーバーレス
-  - Azure WebJobs（`MS_AzureWebJobs.md`）
-  - Azure Functions（`MS_AzureFunctions.md`）
-  - Azure API Management（`MS_AzureAPIManagement.md`）
+  - [Azure WebJobs](MS_AzureWebJobs)
+  - [Azure Functions](MS_AzureFunctions)
+  - [Azure API Management](MS_AzureAPIManagement)
 
 - データストア
-  - RDBMS: Azure SQL Database（`MS_AzureSQLDatabase.md`）
+  - RDBMS: [Azure SQL Database](MS_AzureSQLDatabase)
   - NoSQL: ・・・
 
 #### SaaS
@@ -142,17 +142,17 @@
 
 ### ビッグデータ（`DNET_BigData.md`）
 
-- Azureのデータ・ストア（`MS_AzureDataStore.md`）
+- [Azureのデータ・ストア](MS_AzureDataStore)
 - [Azureのメッセージング・サービス](MS_AzureMessagingServices)
-- Azureのストリーム処理テクノロジ（`MS_AzureStreamProcessing.md`）
-- Azureのビッグデータ処理テクノロジ（`MS_AzureBigDataProcessing.md`）
+- [Azureのストリーム処理テクノロジ](MS_AzureStreamProcessing)
+- [Azureのビッグデータ処理テクノロジ](MS_AzureBigDataProcessing)
 
 複雑になり過ぎているので「Data Hack」などの特別支援サービスも提供されている。
 
 ### BI/AI系サービス
 
-- AzureのBI系サービス（`MS_AzureBIServices.md`）
-- AzureのAI系サービス（`MS_AzureAIServices.md`）
+- [AzureのBI系サービス](MS_AzureBIServices)
+- [AzureのAI系サービス](MS_AzureAIServices)
 
 > **補足（最新化：AI 系の変化が大きい）**: 本ページ執筆後、\
 > Azure の AI 系サービスは大きく再編された。
@@ -168,10 +168,10 @@
 
 ### その他
 
-- AzureのCDN（`MS_AzureCDN.md`）
-- Azure Media Services（`MS_AzureMediaServices.md`）
-- Bing Search API（`MS_BingSearchAPI.md`）
-- Azure Stack（`MS_AzureStack.md`）
+- [AzureのCDN](MS_AzureCDN)
+- [Azure Media Services](MS_AzureMediaServices)
+- [Bing Search API](MS_BingSearchAPI)
+- [Azure Stack](MS_AzureStack)
 
 > **移行メモ（名称変更）**: 本ページ内の「Azure Active Directory (AzAD)」は、\
 > **2023年7月に「Microsoft Entra ID」へ改称**された。\

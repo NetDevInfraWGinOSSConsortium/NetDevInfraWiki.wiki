@@ -38,7 +38,7 @@ OS / Web・AP / データベース / クラウド / Windows ネットワーク�
 
 ## Web / AP
 
-- Web/APの分離（`MS_WebAPSeparation.md`）
+- [Web/APの分離](MS_WebAPSeparation)
 - [IIS](MS_IIS)
 - Apache（`DNET_Apache.md`）
 - nginx（`DNET_nginx.md`）
@@ -118,7 +118,7 @@ OS / Web・AP / データベース / クラウド / Windows ネットワーク�
 
 ### クラウド利用時の注意事項
 
-クラウド利用時の注意事項（`MS_CloudUsageConsiderations.md`）
+クラウド利用時の注意事項（[クラウド利用時の注意事項](MS_CloudUsageConsiderations)）
 
 - セキュリティ上の留意点
 - ネットワーク構成

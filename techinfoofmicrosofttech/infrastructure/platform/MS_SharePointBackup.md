@@ -58,7 +58,7 @@
 
 ### [SQL Server のバックアップ](MS_SQLServerBackup)
 
-### Azure Backup（`MS_AzureBackup.md`）
+### [Azure Backup](MS_AzureBackup)
 
 ### Online
 

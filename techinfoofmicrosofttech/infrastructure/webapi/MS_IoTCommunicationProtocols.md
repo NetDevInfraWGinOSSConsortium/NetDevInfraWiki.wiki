@@ -67,7 +67,7 @@ IoT関連の通信プロトコル。
   - 信頼性、セキュリティ
 - ブローカ
   - 自前
-    - RabbitMQ（`MS_RabbitMQ.md`）
+    - [RabbitMQ](MS_RabbitMQ)
   - サービス
     - [Azure IoT Hub](MS_AzureIoTHub)
     - [Azure Event Hubs](MS_AzureEventHubs)

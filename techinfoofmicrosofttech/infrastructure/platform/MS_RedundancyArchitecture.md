@@ -42,7 +42,7 @@
 ## クラスタの選択
 
 - 高信頼性設計のポイント（`OTR_HighReliabilityDesignPoints.md`）
-- Web/APの分離（`MS_WebAPSeparation.md`）
+- [Web/APの分離](MS_WebAPSeparation)
 - [NLB？MSCS/WSFC？](MS_NLBvsMSCSWSFC)
 - [Application Request Routing (ARR)](MS_ARR)
 

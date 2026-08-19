@@ -115,10 +115,10 @@ telnet に暗号化機能を追加したような感じのモノ。
 
 ### クライアント
 
-- OpenSSH（`MS_OpenSSH.md`）
-- Tera Term（`MS_TeraTerm.md`）
-- RLogin（`MS_RLogin.md`）
-- KiTTY(PuTTY)（`MS_KiTTYPuTTY.md`）
+- [OpenSSH](MS_OpenSSH)
+- [Tera Term](MS_TeraTerm)
+- [RLogin](MS_RLogin)
+- [KiTTY(PuTTY)](MS_KiTTYPuTTY)
 - [Windows Terminal](MS_WindowsTerminal)（[WSL → WSL2](MS_WSLToWSL2)）
 
 #### Git Bash

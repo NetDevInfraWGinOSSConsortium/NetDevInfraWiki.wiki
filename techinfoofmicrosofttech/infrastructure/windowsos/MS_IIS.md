@@ -14,8 +14,8 @@ IIS（**Internet Information Services**）は、Windows 標準の Web サーバ�
 
 ### 主要トピック
 
-- IISの動作モデル（`MS_IISOperationModel.md`）
-- IIS config（`MS_IISConfig.md`）
+- [IISの動作モデル](MS_IISOperationModel)
+- [IIS config](MS_IISConfig)
 - [IISのログ](MS_IISLog)
 
 > **補足（最低限おさえたい構造）**: 元ページはリンク集の形なので、\
@@ -37,8 +37,8 @@ IIS（**Internet Information Services**）は、Windows 標準の Web サーバ�
 ## 詳細
 
 - [IISのSSL設定](MS_IISSSLSettings)
-- ホストヘッダー（`MS_HostHeader.md`）
-- ISAPI、HttpPlatformHandler（`MS_ISAPIandHttpPlatformHandler.md`）
+- [ホストヘッダー](MS_HostHeader)
+- [ISAPI、HttpPlatformHandler](MS_ISAPIandHttpPlatformHandler)
 - IISバージョンアップ（ASP移行）（[IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)）
 
 > **補足（ASP.NET Core のホスティング モデル）**: [ASP.NET Core](MS_ASPNETCore)は\

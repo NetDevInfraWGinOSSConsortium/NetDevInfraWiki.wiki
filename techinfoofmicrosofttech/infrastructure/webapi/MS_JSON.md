@@ -73,7 +73,7 @@ JSON とは、
 
 | 方法 | 内容 |
 | --- | --- |
-| `JSON.parse()` | 文字列を解析してオブジェクトにする（JSONのparseを色々試してみた。: `MS_JSONParseExperiments.md`） |
+| `JSON.parse()` | 文字列を解析してオブジェクトにする（[JSONのparseを色々試してみた。](MS_JSONParseExperiments)） |
 | `JSON.stringify()` | オブジェクトを JSON 文字列にする |
 | `eval()` | JSON を解析した結果をオブジェクト型にできるが、**少々危険**なので `JSON.parse()` を使用する |
 
@@ -114,8 +114,8 @@ JSON とは、
 
 #### 作成方法
 
-- JSONを送信するRESTサービスを作成する方法（`MS_JSONRestService.md`）
-- JSONを受信するJSON-RPCサービスを作成する方法（`MS_JSONRPCService.md`）
+- [JSONを送信するRESTサービスを作成する方法](MS_JSONRestService)
+- [JSONを受信するJSON-RPCサービスを作成する方法](MS_JSONRPCService)
 
 ### JWT（JSON Web Token）
 

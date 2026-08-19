@@ -55,7 +55,7 @@
 #### 動向
 
 - [WSL2](MS_WSLToWSL2)での直利用で問題ない
-- Podman Desktop for Windows（`MS_PodmanDesktop.md`）の利用
+- [Podman Desktop for Windows](MS_PodmanDesktop)の利用
 
 > **補足（代替の選択肢を整理）**: 組織で導入を検討する際の比較。
 >

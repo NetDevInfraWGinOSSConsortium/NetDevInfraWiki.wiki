@@ -134,7 +134,7 @@ Azure Batch (HPC) 推しらしい。
 - [システム・データのパーティション分割](#パーティション分割による制限の回避)
 - 複数のリージョンにデプロイ
   - geo レプリケーション
-  - Traffic Manager（`MS_AzureHighAvailability.md`）
+  - Traffic Manager（[Azureの高可用性設計](MS_AzureHighAvailability)）
 
 #### 調整を最小限に抑える
 
@@ -277,7 +277,7 @@ SOA っぽい（疎結合）。
 
 適切なモンを使えと。
 
-- ホスティング環境（`MS_AzureHighAvailability.md`）
+- [ホスティング環境](MS_AzureHighAvailability)
 - 参照アーキテクチャ
   - [IaaS](MS_ReferenceArchitecture)
   - [PaaS / FaaS](MS_ReferenceArchitecture)
@@ -368,15 +368,15 @@ SOA っぽい（疎結合）。
       ・HTTP Keep-Alive の管理
   - Web API
     - テスト
-    - 公開と管理（Azure API Management（`MS_AzureAPIManagement.md`））
+    - 公開と管理（[Azure API Management](MS_AzureAPIManagement)）
 - クライアント実装
   - [Polly](MS_Polly)
   - クライアント SDK の開発
 - [API Gateway](MS_APIGateway)の利用
   - [一般的機能（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?API%20Gateway#y4ee7f24)
   - 監視
-    - Azure API Management（`MS_AzureAPIManagement.md`）
-    - ASP.NET Application Insights（`MS_AzureMonitoring.md`）
+    - [Azure API Management](MS_AzureAPIManagement)
+    - ASP.NET Application Insights（[Azureの監視と管理](MS_AzureMonitoring)）
 - その他
   - ドキュメント
 

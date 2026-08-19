@@ -161,7 +161,7 @@ System.Net.FtpClient の後継
 
 ### クラウド環境にFTPサーバを構築する場合
 
-（`MS_FTPServerOnCloud.md`）
+（[クラウド環境にFTPサーバを構築する場合](MS_FTPServerOnCloud)）
 
 ---
 

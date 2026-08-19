@@ -1,8 +1,8 @@
 # Azure Bastion
 
-- 戻る（OA-LANとAzureのVNETの分離（`MS_OALANAndAzureVNet.md`）、[Azureの仮想ネットワーク](MS_AzureVirtualNetwork)）
+- 戻る（[OA-LANとAzureのVNETの分離](MS_OALANAndAzureVNet)、[Azureの仮想ネットワーク](MS_AzureVirtualNetwork)）
   - Azure Bastion
-  - Azure Virtual Desktop（AVD）（`MS_AzureVirtualDesktop.md`）
+  - [Azure Virtual Desktop（AVD）](MS_AzureVirtualDesktop)
   - [RDP](MS_RDP) / [SSH](MS_SSH)
 
 ## 概要
@@ -11,7 +11,7 @@
 
 - **マネージドな踏み台サーバー VM（PaaS サービス）**
 - ゼロトラスト・ゾーンからハイ・セキュアゾーンへ入る\
-  （FgCF (Financial-grade Cloud Fundamentals)：`MS_FgCF.md`）。
+  （[FgCF (Financial-grade Cloud Fundamentals)](MS_FgCF)）。
 
 > **補足（何を解決するのか）**: [RDP](MS_RDP)で述べたとおり、\
 > **インターネットに 3389 / 22 を開けてはならない**。\
@@ -111,7 +111,7 @@ Windows (RDP) / Linux (SSH) の双方で利用可能。
 
 #### アクセス制御
 
-- NSG（`MS_AzureNSG.md`）を使用して、制限できる。
+- [NSG](MS_AzureNSG)を使用して、制限できる。
 - 加えて、IP アドレス制限を行う場合、Entra ID による条件付きアクセス機能を構成する。
 
 ## IaC化
@@ -122,7 +122,7 @@ Windows (RDP) / Linux (SSH) の双方で利用可能。
 
 - **VNET と Azure Bastion ホストのリソース・グループは分割不可能。**
 - VNET は、VM と Azure Bastion ホストで、分けても良いが大掛かりになる。
-- サブネッティングについては、Azureのサブネッティング（`MS_AzureSubnetting.md`）を参照。
+- サブネッティングについては、[Azureのサブネッティング](MS_AzureSubnetting)を参照。
 
 #### [Azure CLI](MS_AzureCLI)
 

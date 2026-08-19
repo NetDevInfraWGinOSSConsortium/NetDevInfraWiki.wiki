@@ -60,18 +60,25 @@
   - [シェル](MS_Shell)（[コマンド プロンプト](MS_CMD) / [PowerShell](MS_PowerShell) / [Windows Terminal](MS_WindowsTerminal)）
     - [スクリプティング](MS_Scripting)（[BAT](MS_BAT) / [VBS](MS_VBS) / [WSH](MS_WSH)）
   - [メモリ管理](MS_MemoryManagement)
+  - [DFS](MS_DFS) / [robocopy](MS_Robocopy)
 - [Linux](MS_Linux)
   - [Windows上のLinux](MS_LinuxOnWindows)
   - [Linuxサブシステム](MS_LinuxSubsystem)（[WSL](MS_WSL) > [WSL → WSL2](MS_WSLToWSL2) > [WSLg](MS_WSLg)）
   - [SSH](MS_SSH)
+    - [OpenSSH](MS_OpenSSH) / [Tera Term](MS_TeraTerm) / [RLogin](MS_RLogin) / [KiTTY(PuTTY)](MS_KiTTYPuTTY)
 - リモート デスクトップ
   - [リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)
+    - [リモート デスクトップ ライセンス](MS_RDLicensing) / [リモート デスクトップ ゲートウェイ](MS_RDGateway)
+    - [リモート デスクトップ Webアクセス](MS_RDWebAccess) / [リモート デスクトップ接続ブローカー](MS_RDConnectionBroker)
   - [RDP](MS_RDP)
 - サービス・タスク
   - [Windowsサービス](MS_WindowsService) / [SCM](MS_SCM)
   - [サービス・タスク系のいろいろ](MS_ServiceAndTaskTopics)
   - [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)
 - [IIS](MS_IIS)
+  - [IISの動作モデル](MS_IISOperationModel) / [IIS config](MS_IISConfig)
+  - [ホストヘッダー](MS_HostHeader) / [ISAPI、HttpPlatformHandler](MS_ISAPIandHttpPlatformHandler)
+  - [Web/APの分離](MS_WebAPSeparation)
   - [IIS Express](MS_IISExpress)
   - [IISのパフォーマンス カウンタ](MS_IISPerformanceCounters)
   - [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)
@@ -83,8 +90,14 @@
   - [WebAPIの認証](MS_WebAPIAuthentication)
   - [WCF](MS_WCF)（[WCFのタイムアウト](MS_WCFTimeout)）
 - [TCP, UDP](MS_TCPUDP) / [IPv4, v6](MS_IPv4v6) / [ICMP](MS_ICMP)
-- [VPN](MS_VPN) / [メール](MS_Mail) / [FTP](MS_FTP) / [RPC](MS_RPC)
+- [VPN](MS_VPN) / [メール](MS_Mail) / [RPC](MS_RPC)
+- [FTP](MS_FTP)（[クラウド環境にFTPサーバを構築する場合](MS_FTPServerOnCloud)）
+- データ形式
+  - [JSON](MS_JSON)（[RESTサービス](MS_JSONRestService) / [JSON-RPCサービス](MS_JSONRPCService) / [parseの比較](MS_JSONParseExperiments)）
+  - [CBOR](MS_CBOR)（[PeterO.Cbor](MS_PeterOCbor) / [Dahomey.Cbor](MS_DahomeyCbor)）
+- [Cookie](MS_Cookie)（[Intelligent Tracking Prevention (ITP)](MS_IntelligentTrackingPrevention)）
 - [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols)
+- [RabbitMQ](MS_RabbitMQ)（AMQP） / [Mosquitto](MS_Mosquitto)（MQTT）
 
 #### アカウントと認証
 
@@ -126,6 +139,7 @@
       - [SQL Server の基本的な設定](MS_SQLServerBasicSettings) / [SQL Server での設定取得方法](MS_SQLServerSettingsRetrieval)
       - [SQL Server の認証](MS_SQLServerAuthentication) / [SQL Server の照合順序](MS_SQLServerCollation)
       - [RAID](MS_RAID) / [SQL Server のファイルの配置](MS_SQLServerFileLayout) / [SQL Server のファイル・グループ](MS_SQLServerFileGroup) / [SQL Server パーティション分割](MS_SQLServerPartitioning)
+      - [メモリ最適化データベースエンジン](MS_InMemoryOLTP) / [バッファー プール拡張](MS_BufferPoolExtension)
     - 運用
       - [SQL Server の管理](MS_SQLServerManagement) / [SQL Server データ圧縮](MS_SQLServerCompression)
       - [データ ファイルの圧縮と拡張](MS_DataFileShrinkAndGrow) / [インデックスの再構築・デフラグ](MS_IndexRebuildAndDefrag)
@@ -143,25 +157,117 @@
       - [SQL Server でのロック・タイムアウト](MS_SQLServerLockTimeout) / [SQL Server のロックのエスカレーション](MS_SQLServerLockEscalation) / [SQL Server でのデッドロック](MS_SQLServerDeadlock)
       - [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance) / [SQL Server アドホック クエリ問題の監視](MS_SQLServerAdHocQueryMonitoring) / [SQL Server 結合方式の問題を監視する](MS_SQLServerJoinMethodMonitoring)
 - [クラウド](MS_Cloud)
+  - [メガクラウドサービス](MS_MegaCloudServices) / [クラウド利用時の注意事項](MS_CloudUsageConsiderations)
   - [Azure](MS_Azure)
-    - [Azureのシェル](MS_AzureShell)（[Cloud Shell](MS_AzureCloudShell) / [PowerShell](MS_AzurePowerShell) / [CLI](MS_AzureCLI)）
-    - [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
-      - [Azure Bastion](MS_AzureBastion)
-    - [Key Vault](MS_AzureKeyVault)
-    - [Azureのストレージ](MS_AzureStorage)
+    - 導入・環境構築
+      - [Azureの評価環境を入手する](MS_AzureTrialEnvironment)
+      - [AzureのPoC環境を契約する](MS_AzurePoCContract) / [AzureのPoC環境を構築する](MS_AzurePoCSetup)
+      - [Azure上に素早く環境を構築する](MS_AzureQuickSetup)
+      - [Azureによる基盤開発法](MS_AzureInfraDevelopment)
+      - [Azureの課金](MS_AzureBilling)
+      - [AzADのテナント作成方法](MS_AzureADTenantCreation)
+      - [Azure Subscriptionの管理@エンプラ](MS_AzureSubscriptionMgmt)（[手順](MS_AzureSubscriptionMgmtSteps)）
+    - 管理・運用
+      - [Azure Virtual Data Center](MS_AzureVDC)（リファレンス・アーキテクチャ）
+        - [FgCF (Financial-grade Cloud Fundamentals)](MS_FgCF)
+        - [Azure Well-Architected Framework - Security](MS_AzureWAFSecurity)
+      - [Azureの管理ポータルとARM API](MS_AzurePortalAndARMAPI)
+      - [Azureのシェル](MS_AzureShell)（[Cloud Shell](MS_AzureCloudShell) / [PowerShell](MS_AzurePowerShell) / [CLI](MS_AzureCLI)）
+      - [IaC (Infrastructure as Code)](MS_IaC)（[Azure Resource Manager テンプレート](MS_ARMTemplate)）
+      - [Azureの監視と管理](MS_AzureMonitoring)
+      - [Azureのクォータ](MS_AzureQuota)
+      - ガバナンス・セキュリティ
+        - [Azure Policy](MS_AzurePolicy) / [Azure Security Center](MS_AzureSecurityCenter)
+        - [Azure Sentinel](MS_AzureSentinel)（SIEM）
+        - [Azure Blueprints](MS_AzureBlueprints)（非推奨）
+        - [Azure AD Privileged Identity Management (PIM)](MS_AzureADPIM)
+        - [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)（[構成方法](MS_AzADConditionalAccess)）
+      - 監視
+        - [Azure Monitor](MS_AzureMonitor)
+          - [Log Analytics](MS_LogAnalytics)（[KQL](MS_KQL)） / [Application Insights](MS_ApplicationInsights)
+          - [Azure Alerts](MS_AzureAlerts) / [Azure Portal Dashboard](MS_AzurePortalDashboard)
+    - 可用性・障害対策
+      - [Azureの高可用性設計](MS_AzureHighAvailability)
+      - [Azureの冗長化](MS_AzureRedundancy) / [Azureの障害復旧](MS_AzureDisasterRecovery)
+        - [VM復元ポイント](MS_VMRestorePoint) / [Azure Backup](MS_AzureBackup) / [Azure Site Recovery](MS_AzureSiteRecovery)
+      - [AzureのDDoS対策](MS_AzureDDoSProtection)
+        - [Azure Front Door（AFD）](MS_AzureFrontDoor)（エッジ） / [Azure DDoS Protection](MS_AzureDDoSProtectionService)（DC）
+      - [Azure上でのリトライ設計・実装](MS_AzureRetryDesign)
+    - ネットワーク
+      - [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
+        - [Azureのサブネッティング](MS_AzureSubnetting) / [AzureのDNS](MS_AzureDNS)
+        - [Azure Bastion](MS_AzureBastion)
+      - VNET への接続
+        - [Azure ExpressRoute](MS_AzureExpressRoute) / [Azure Peering Service](MS_AzurePeeringService)
+        - [仮想ネットワーク ピアリング](MS_AzureVNetPeering)
+        - [Azure Private Link](MS_AzurePrivateLink) / [Azure Private Endpoint](MS_AzurePrivateEndpoint)
+        - [OA-LANとAzureのVNETの分離](MS_OALANAndAzureVNet)
+          - [Azure Virtual Desktop（AVD）](MS_AzureVirtualDesktop)
+      - 経路の制御
+        - [AzureのGW / LB的なモノ。](MS_AzureGatewayAndLB)（インバウンド）
+          - [Azure Load Balancer](MS_AzureLoadBalancer)（L4） / [Azure Application Gateway](MS_AzureApplicationGateway)（L7・WAF）
+          - [Azure Traffic Manager](MS_AzureTrafficManager)（DNS） / [AzureのCDN](MS_AzureCDN)
+        - [Azureのプロキシ的なモノ。](MS_AzureProxy)（アウトバウンド）
+          - [Azure Firewall](MS_AzureFirewall) / [Azure Service Endpoint](MS_AzureServiceEndpoint)
+        - [Network Security Group (NSG)](MS_AzureNSG)
+        - [Azureのアウトバウンド設計](MS_AzureOutboundDesign)
+    - IaaS
+      - [Azureの仮想マシン](MS_AzureVirtualMachine)
+      - [Azureのストレージ](MS_AzureStorage)（[ディスク ストレージ](MS_AzureDiskStorage)） / [Key Vault](MS_AzureKeyVault)
+    - [AzureのPaaS](MS_AzurePaaS)
+      - [Azure App Service](MS_AzureAppService)
+        - [Azure Web Apps](MS_AzureWebApps) / [Azure API Apps](MS_AzureAPIApps)
+        - [AppService閉域構成テクニカルリファレンス](MS_AppServiceClosedNetwork)
+      - [Azure WebJobs](MS_AzureWebJobs) / [Azure Functions](MS_AzureFunctions)
+      - [Azure SQL Database](MS_AzureSQLDatabase)（[プライベート化](MS_AzureSQLDatabasePrivate)）
+      - [Azure Kubernetes Service (AKS)](MS_AKS) / [Azure Red Hat OpenShift](MS_AzureRedHatOpenShift)
+        - [AKSをセキュアに利用するためのテクニカルリファレンス](MS_AKSSecureReference)
+          - [プライベートAKSクラスタを作成する。](MS_PrivateAKSCluster)
+          - [ACR（コンテナ・レジストリ）をプライベート化する。](MS_AKSPrivateACR)
+          - [AKSのアウトバウンドをAzure Firewallで制限する。](MS_AKSOutboundFirewall)
+        - [AKSクラスタ作成・操作に必要な権限](MS_AKSClusterPermissions)
+        - [AKS Master APIにAzAD認証を統合する。](MS_AKSMasterAPIAzAD) / [AKSユーザ・アプリからのリソース・アクセス](MS_AKSResourceAccess)
+        - [AKSのバージョン、サポート、基盤保守について。](MS_AKSVersionSupport)
+        - [Azure Kubernetes Service ワークショップ](MS_AKSWorkshop)
+      - [Azure Container Instances (ACI)](MS_AzureContainerInstances) / [Azure Web App for Containers](MS_AzureWebAppForContainers)
+      - コンテナ・レジストリ
+        - [Azure Container Registry](MS_AzureContainerRegistry) / [Microsoft Container Registry](MS_MicrosoftContainerRegistry)
+      - [Azure API Management](MS_AzureAPIManagement)
+    - データ・分析
+      - [Azureのデータ・ストア](MS_AzureDataStore)
+        - [Azure Data Lake](MS_AzureDataLake) / [Azure Cosmos DB](MS_AzureCosmosDB)
+      - [Azureのストリーム処理テクノロジ](MS_AzureStreamProcessing) / [Azureのビッグデータ処理テクノロジ](MS_AzureBigDataProcessing)
+        - [Azure HDInsight](MS_AzureHDInsight) / [Azure Databricks](MS_AzureDatabricks)（[Notebook](MS_AzureDatabricksNotebook)）
+        - [Azure Data Factory](MS_AzureDataFactory) / [Azure Stream Analytics](MS_AzureStreamAnalytics) / [Elastic on Azure](MS_ElasticOnAzure)
+        - [.NET for Apache Spark](MS_DotNetForApacheSpark)
+      - [AzureのBI系サービス](MS_AzureBIServices)
+        - [Azure Synapse](MS_AzureSynapse) / [Azure Data Explorer](MS_AzureDataExplorer)
+        - [Power BI](MS_PowerBI)
+      - [AzureのAI系サービス](MS_AzureAIServices)
+        - [Azure Machine Learning](MS_AzureMachineLearning) / [Azure Cognitive Services](MS_AzureCognitiveServices)
+        - [ML.NET](MS_MLNET) / [Microsoft Bot Framework](MS_BotFramework) / [Bing Search API](MS_BingSearchAPI)
     - [Azureのメッセージング・サービス](MS_AzureMessagingServices)
       - [Azure Event Hubs](MS_AzureEventHubs)
+      - [Azure Event Grid](MS_AzureEventGrid) / [Azure Service Bus](MS_AzureServiceBus)
     - [Microsoft Azure IoT](MS_AzureIoT)
       - [Azure IoT Hub](MS_AzureIoTHub) / [Azure IoT Edge](MS_AzureIoTEdge)
-    - [Azure Kubernetes Service (AKS)](MS_AKS)
-    - [Azureの障害復旧](MS_AzureDisasterRecovery)
+      - [Azure IoT Hub DPS](MS_AzureIoTHubDPS) / [Azure IoT Central](MS_AzureIoTCentral)（[チュートリアル](MS_AzureIoTCentralTutorial)）
+      - [Azure Time Series Insights](MS_AzureTimeSeriesInsights)
+      - [Azure Digital Twins](MS_AzureDigitalTwins)
+    - [Azure DevOps](MS_AzureDevOps)（[Azure Dev Spaces](MS_AzureDevSpaces)）
+    - その他
+      - [Azure Stack](MS_AzureStack)（オンプレミス / エッジ）
+      - [Azure Media Services](MS_AzureMediaServices)（提供終了）
+      - [Azure Managed ID](MS_AzureManagedID)
   - [Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)
 - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)
   - [Hyper-V](MS_HyperV)（[ネットワークの仮想化](MS_HyperVNetworkVirtualization)）
     - [Hyper-V 機能一覧](MS_HyperVFeatures)
     - [Hyper-V バックアップ](MS_HyperVBackup)
+    - [VHD](MS_VHD)
   - [コンテナ技術](MS_ContainerTechnology)
     - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
+    - [Rancher Desktop for Windows](MS_RancherDesktop) / [Podman Desktop for Windows](MS_PodmanDesktop)
     - [Windows Serverコンテナ](MS_WindowsServerContainer) / [Hyper-V コンテナ](MS_HyperVContainer)
 - [冗長化アーキテクチャ](MS_RedundancyArchitecture)
   - [NLB](MS_NLB) / [MSCS/WSFC](MS_MSCSWSFC)
@@ -208,7 +314,7 @@
 - [.NET config](MS_DotNetConfig)（[.NET Core config](MS_DotNetCoreConfig)）
 - [データアクセスのいろいろ](MS_DataAccessTopics)
   - 基本
-    - [SQL](MS_SQL) / [ストアド プロシージャ](MS_StoredProcedure)
+    - [SQL](MS_SQL)（[再帰クエリ](MS_RecursiveQuery)） / [ストアド プロシージャ](MS_StoredProcedure)
     - [ADO.NET](MS_ADONET)（[DataAdapter](MS_DataAdapter) / [TableAdapter](MS_TableAdapter)）
     - [データプロバイダ](MS_DataProvider)
       - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)（[接続文字列](MS_ADONETConnectionString)） / [ADO.NET以外のデータプロバイダ](MS_NonADONETDataProvider)

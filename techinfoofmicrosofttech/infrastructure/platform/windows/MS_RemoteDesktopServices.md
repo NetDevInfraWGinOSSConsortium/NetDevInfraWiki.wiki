@@ -261,10 +261,10 @@ Remote Desktop Users（RDU グループ）というビルトイン グループ�
 
 ## 周辺機能
 
-- RD ライセンス（リモート デスクトップ ライセンス：`MS_RDLicensing.md`）
-- RD ゲートウェイ（リモート デスクトップ ゲートウェイ：`MS_RDGateway.md`）
-- RD Web アクセス（リモート デスクトップ Web アクセス：`MS_RDWebAccess.md`）
-- RD 接続ブローカ（リモート デスクトップ接続ブローカー：`MS_RDConnectionBroker.md`）
+- RD ライセンス（[リモート デスクトップ ライセンス](MS_RDLicensing)）
+- RD ゲートウェイ（[リモート デスクトップ ゲートウェイ](MS_RDGateway)）
+- RD Web アクセス（[リモート デスクトップ Webアクセス](MS_RDWebAccess)）
+- RD 接続ブローカ（[リモート デスクトップ接続ブローカー](MS_RDConnectionBroker)）
 
 ## 補足
 

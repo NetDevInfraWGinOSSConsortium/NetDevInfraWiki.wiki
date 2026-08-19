@@ -1,6 +1,6 @@
 # Visual Studio App Center
 
-- 戻る（[Visual Studio](MS_VisualStudio)、Azure DevOps（`MS_AzureDevOps.md`））
+- 戻る（[Visual Studio](MS_VisualStudio)、[Azure DevOps](MS_AzureDevOps)）
   - Visual Studio App Center
   - [CI/CD](MS_CICD)
 

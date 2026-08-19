@@ -68,7 +68,7 @@ Active Directory では、インターネットの標準技術を採用してお
 ### 関係する機能
 
 - 移動ユーザプロファイル
-- 分散ファイル システム (DFS)（`MS_DFS.md`）
+- [分散ファイル システム (DFS)](MS_DFS)
 
 ## Microsoft Azure Active Directory
 

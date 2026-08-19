@@ -1,10 +1,10 @@
 # Azureの障害復旧
 
-- 戻る（[Azure](MS_Azure)）（[バックアップのいろいろ](MS_BackupVariations)、Azureの高可用性設計（`MS_AzureHighAvailability.md`））
-  - Azureの冗長化（`MS_AzureRedundancy.md`）
+- 戻る（[Azure](MS_Azure)）（[バックアップのいろいろ](MS_BackupVariations)、[Azureの高可用性設計](MS_AzureHighAvailability)）
+  - [Azureの冗長化](MS_AzureRedundancy)
   - Azureの障害復旧
-  - AzureのDDoS対策（`MS_AzureDDoSProtection.md`）
-  - Azure上でのリトライ設計・実装（`MS_AzureRetryDesign.md`）
+  - [AzureのDDoS対策](MS_AzureDDoSProtection)
+  - [Azure上でのリトライ設計・実装](MS_AzureRetryDesign)
 
 ## 概要
 
@@ -33,17 +33,17 @@
 
 ### スナップショット
 
-#### マイディスク的な（`MS_AzureQuickSetup.md`）
+#### [マイディスク的な](MS_AzureQuickSetup)
 
-#### VM復元ポイント（`MS_VMRestorePoint.md`）
+#### [VM復元ポイント](MS_VMRestorePoint)
 
 ### バックアップ
 
-#### Azure Backup（`MS_AzureBackup.md`）
+#### [Azure Backup](MS_AzureBackup)
 
 より細かいレベルでデータの保護と復元を行う場合。
 
-#### Azure Site Recovery（`MS_AzureSiteRecovery.md`）
+#### [Azure Site Recovery](MS_AzureSiteRecovery)
 
 VM 上の構成とデータを別のデータセンターにレプリケートする場合。
 

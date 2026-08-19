@@ -1,12 +1,12 @@
 # Azure Kubernetes Service (AKS)
 
-- 戻る（AzureのPaaS（`MS_AzurePaaS.md`）（CaaS））
+- 戻る（[AzureのPaaS](MS_AzurePaaS)（CaaS））
   - Azure Kubernetes Service (AKS)
-  - Azure Container Instances (ACI)（`MS_AzureContainerInstances.md`）
-  - Azure Web App for Containers（`MS_AzureWebAppForContainers.md`）
-  - Azure Functions（`MS_AzureFunctions.md`） on Docker
+  - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
+  - [Azure Web App for Containers](MS_AzureWebAppForContainers)
+  - [Azure Functions](MS_AzureFunctions) on Docker
   - Tools: Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）
-  - Container Registry: Azure Container Registry（`MS_AzureContainerRegistry.md`） / Microsoft Container Registry（`MS_MicrosoftContainerRegistry.md`）
+  - Container Registry: [Azure Container Registry](MS_AzureContainerRegistry) / [Microsoft Container Registry](MS_MicrosoftContainerRegistry)
 
 ## 概要
 
@@ -46,7 +46,7 @@ Kubernetes のアーキテクチャに追加されたアーキテクチャ。
 
 - Azure Virtual Machine Scale Sets (VMSS)
 - AKS 基盤の**制御プレーン**側にある\
-  （AKSをセキュアに利用するためのテクニカルリファレンス：`MS_AKSSecureReference.md`）。
+  （[AKSをセキュアに利用するためのテクニカルリファレンス](MS_AKSSecureReference)）。
 - **実行ノード**側に払い出すノードのプール。
 - ノードプール内のノードは
   - ノードプールに所属する。
@@ -69,28 +69,28 @@ Kubernetes のアーキテクチャに追加されたアーキテクチャ。
 #### コンテナ・レジストリ
 
 AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VSToolsForDocker.md`）は、\
-**Azure Container Registry (ACR)**（`MS_AzureContainerRegistry.md`）と言う。
+**[Azure Container Registry (ACR)](MS_AzureContainerRegistry)** と言う。
 
 ### ネットワーク関連の情報
 
 - Azureネットワークの基礎的な情報 → [Azure](MS_Azure) /\
   [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
-- テクニカルリファレンス（ネットワーク構成）（`MS_AKSSecureReference.md`）
-- ACR（コンテナ・レジストリ）をプライベート化する。（`MS_AKSPrivateACR.md`）
-- Azure SQL Databaseをプライベート化する。（`MS_AzureSQLDatabasePrivate.md`）
-- AKSのアウトバウンドをAzure Firewallで制限する。（`MS_AKSOutboundFirewall.md`）
-- プライベートAKSクラスタを作成する。（`MS_PrivateAKSCluster.md`）
-- ※ OA-LANとAzureのVNETの分離（`MS_OALANAndAzureVNet.md`）
+- [テクニカルリファレンス（ネットワーク構成）](MS_AKSSecureReference)
+- [ACR（コンテナ・レジストリ）をプライベート化する。](MS_AKSPrivateACR)
+- [Azure SQL Databaseをプライベート化する。](MS_AzureSQLDatabasePrivate)
+- [AKSのアウトバウンドをAzure Firewallで制限する。](MS_AKSOutboundFirewall)
+- [プライベートAKSクラスタを作成する。](MS_PrivateAKSCluster)
+- ※ [OA-LANとAzureのVNETの分離](MS_OALANAndAzureVNet)
 
 ### 認証・認可関連の情報
 
-- テクニカルリファレンス（認証・認可）（`MS_AKSSecureReference.md`）
+- [テクニカルリファレンス（認証・認可）](MS_AKSSecureReference)
 - [サービス プリンシパル](MS_AzureServicePrincipal)と\
   [Managed ID](MS_AzureManagedIdentity)
-- AKSクラスタ作成・操作に必要な権限（`MS_AKSClusterPermissions.md`）
-- AzADによる条件付きアクセス機能を構成する。（`MS_AzADConditionalAccess.md`）
-- AKS Master APIにAzAD認証を統合する。（`MS_AKSMasterAPIAzAD.md`）
-- AKSユーザ・アプリからのリソース・アクセス（`MS_AKSResourceAccess.md`）
+- [AKSクラスタ作成・操作に必要な権限](MS_AKSClusterPermissions)
+- [AzADによる条件付きアクセス機能を構成する。](MS_AzADConditionalAccess)
+- [AKS Master APIにAzAD認証を統合する。](MS_AKSMasterAPIAzAD)
+- [AKSユーザ・アプリからのリソース・アクセス](MS_AKSResourceAccess)
 
 > **移行メモ（最新化：サービス プリンシパルより Managed ID）**: 本ページの\
 > チュートリアルは `--service-principal` / `--client-secret` で\
@@ -102,7 +102,7 @@ AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VST
 > | --- | --- | --- |
 > | シークレット | **自分で管理・失効対応が必要** | **不要**（Azure が管理） |
 > | 期限切れ | **1 年で切れて事故になる**（既定） | 無し |
-> | ACR（`MS_AzureContainerRegistry.md`） 連携 | `role assignment` を自分で | `--attach-acr` で自動 |
+> | [ACR](MS_AzureContainerRegistry) 連携 | `role assignment` を自分で | `--attach-acr` で自動 |
 >
 > 本ページで「パスワードをメモしておかないと再利用が不可能」と\
 > 書かれている手間そのものが、マネージド ID では発生しない。\
@@ -113,13 +113,13 @@ AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VST
 
 #### 基盤保守
 
-- テクニカルリファレンス（基盤保守）（`MS_AKSSecureReference.md`）
-- AKSのバージョン、サポート、基盤保守について。（`MS_AKSVersionSupport.md`）
+- [テクニカルリファレンス（基盤保守）](MS_AKSSecureReference)
+- [AKSのバージョン、サポート、基盤保守について。](MS_AKSVersionSupport)
 
 #### 開発～デプロイ
 
-- テクニカルリファレンス（開発～デプロイ）（`MS_AKSSecureReference.md`）
-- ACR（コンテナ・レジストリ）をプライベート化する。（`MS_AKSPrivateACR.md`）
+- [テクニカルリファレンス（開発～デプロイ）](MS_AKSSecureReference)
+- [ACR（コンテナ・レジストリ）をプライベート化する。](MS_AKSPrivateACR)
 - [CI/CD](MS_CICD)
   - [コンテナのチェーン](MS_ContainerChain)
   - [CI/CD パイプライン](MS_CICDPipeline)
@@ -127,7 +127,7 @@ AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VST
 ### 参考情報
 
 - K8sのポイント / AKSのポイント\
-  （AKSをセキュアに利用するためのテクニカルリファレンス：`MS_AKSSecureReference.md`）
+  （[AKSをセキュアに利用するためのテクニカルリファレンス](MS_AKSSecureReference)）
 
 ## チュートリアル
 
@@ -184,7 +184,7 @@ docker-compose down
 
 #### (2) コンテナ・レジストリを作成
 
-コンテナ・レジストリ ≒ Azure Container Registry (ACR)（`MS_AzureContainerRegistry.md`）
+コンテナ・レジストリ ≒ [Azure Container Registry (ACR)](MS_AzureContainerRegistry)
 
 - **ログイン**
 
@@ -668,7 +668,7 @@ spec:
 - `kind: StorageClass`（前半はストレージ・クラス用）
   - `metadata.name: azure-disk`: 名前は `azure-disk`
   - `provisioner: kubernetes.io/azure-disk`:\
-    ストレージ実行サービスとして Azureのディスク ストレージ（`MS_AzureDiskStorage.md`）を指定
+    ストレージ実行サービスとして [Azureのディスク ストレージ](MS_AzureDiskStorage)を指定
     - **Azure Disk**: **1 つのポッドのみ**がアクセスする場合
     - **Azure Files**: **複数のポッド**からアクセスする場合
   - `parameters`: 渡すパラメタを指定
@@ -1271,8 +1271,8 @@ kubectl get ingress   # FQDN 名の確認
 
 ## その他のコンテンツ
 
-- Azure Kubernetes Service ワークショップ（`MS_AKSWorkshop.md`）
-- AKSをセキュアに利用するためのテクニカルリファレンス（`MS_AKSSecureReference.md`）
+- [Azure Kubernetes Service ワークショップ](MS_AKSWorkshop)
+- [AKSをセキュアに利用するためのテクニカルリファレンス](MS_AKSSecureReference)
 
 ## 参考
 

@@ -128,7 +128,7 @@ WSFC: クラスタ環境でのウィルス スキャンの除外設定につい�
 - 既定の仮想マシン構成ディレクトリ
   - `C:\ProgramData\Microsoft\Windows\Hyper-V`
 - カスタムの仮想マシン構成ディレクトリ
-- 既定の VHD（`MS_VHD.md`）ディレクトリ
+- 既定の [VHD](MS_VHD) ディレクトリ
   - `C:\Users\Public\Documents\Hyper-V\Virtual hard disks`
 - カスタムの VHD ディレクトリ
 - CSVパス

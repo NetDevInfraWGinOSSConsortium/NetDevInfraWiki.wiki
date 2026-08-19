@@ -27,7 +27,7 @@
   - VBAは何故、最強EUCツールなのか？（`MS_WhyVBAIsTheBestEUCTool.md`）
 - Microsoft Power Platform（`MS_PowerPlatform.md`）
   - Power Apps（`MS_PowerApps.md`）
-  - Power BI（`MS_PowerBI.md`）
+  - [Power BI](MS_PowerBI)
 - RPA (Robotic Process Automation)（`MS_RPA.md`）
 
 ### [障害対応に使用するツールの一覧](MS_TroubleshootingToolsList)

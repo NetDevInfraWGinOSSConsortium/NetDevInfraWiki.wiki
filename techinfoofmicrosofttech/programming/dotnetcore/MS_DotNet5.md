@@ -95,7 +95,7 @@ CoreFX 拡張で .NET の静的コンパイル、フットプリントの縮小
 > | 単一の実行ファイル | .NET のインストール不要 |
 > | 制約 | **リフレクション・動的コード生成が制限される** |
 >
-> サーバーレス（Azure Functions（`MS_AzureFunctions.md`））や\
+> サーバーレス（[Azure Functions](MS_AzureFunctions)）や\
 > コンテナで効果が大きい。\
 > なお [ReadyToRun + Tiered Compilation](MS_ReadyToRunAndTieredCompilation)とは\
 > 別の技術（あちらは JIT を前提とした事前コンパイル）である。

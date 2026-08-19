@@ -12,7 +12,7 @@
 
 ### IaC
 
-IaC (Infrastructure as Code)（`MS_IaC.md`）
+[IaC (Infrastructure as Code)](MS_IaC)
 
 ### 冪等性
 
@@ -45,7 +45,7 @@ IaC (Infrastructure as Code)（`MS_IaC.md`）
 
 #### VM構成
 
-- Azure Resource Manager テンプレート（`MS_ARMTemplate.md`）
+- [Azure Resource Manager テンプレート](MS_ARMTemplate)
 
 #### VMカスタマイズ
 
@@ -58,7 +58,7 @@ IaC (Infrastructure as Code)（`MS_IaC.md`）
 
 #### デプロイと配信
 
-- Azure DevOps Services（`MS_AzureDevOps.md`）
+- [Azure DevOps](MS_AzureDevOps) Services
 
 ### Azure系以外
 

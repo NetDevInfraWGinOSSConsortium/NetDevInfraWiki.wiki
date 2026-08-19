@@ -1542,6 +1542,706 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 ActiveX は Edge 非対応である旨を冒頭と各節で補足。
 　 `overflow-x` / `overflow-y` は現在 **CSS 標準**である旨を訂正。
 
+### フェーズ59（10ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure 導入・環境構築・基盤）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azureの評価環境を入手する | [`MS_AzureTrialEnvironment.md`](MS_AzureTrialEnvironment) | `azure/` | 2025-06-11 |
+| AzureのPoC環境を契約する | [`MS_AzurePoCContract.md`](MS_AzurePoCContract) | `azure/` | 2025-09-24 |
+| AzureのPoC環境を構築する | [`MS_AzurePoCSetup.md`](MS_AzurePoCSetup) | `azure/` | 2025-06-12 |
+| Azure上に素早く環境を構築する | [`MS_AzureQuickSetup.md`](MS_AzureQuickSetup) | `azure/` | 2025-06-11 |
+| Azureの課金 | [`MS_AzureBilling.md`](MS_AzureBilling) | `azure/` | 2020-06-16 |
+| Azureの仮想マシン | [`MS_AzureVirtualMachine.md`](MS_AzureVirtualMachine) | `azure/` | 2021-08-31 |
+| Azureの冗長化 | [`MS_AzureRedundancy.md`](MS_AzureRedundancy) | `azure/` | 2025-06-11 |
+| Azureの高可用性設計 | [`MS_AzureHighAvailability.md`](MS_AzureHighAvailability) | `azure/` | 2025-06-12 |
+| Azureによる基盤開発法 | [`MS_AzureInfraDevelopment.md`](MS_AzureInfraDevelopment) | `azure/` | 2025-06-11 |
+| Azureの管理ポータルとARM API | [`MS_AzurePortalAndARMAPI.md`](MS_AzurePortalAndARMAPI) | `azure/` | 2021-06-23 |
+
+※ 正誤・最新化の主なもの。
+　 `Azureの課金`: **OS からシャットダウンしても課金は止まらない**
+　 （「停止済み」と「停止（割り当て解除）」の違い）ことを明記。
+　 課金の型を「実行時間 / 確保している間 / 使用量」の 3 分類で整理。
+　 `Azureの仮想マシン`: 「Virtual **Maschine** Contributor」の誤字、
+　 「30秒**異常**必要」→「以上」、「バッ**グ**アップ」を修正。
+　 **NLB / WSFC が使えない理由**（SDN でブロードキャスト・GARP が通らない）、
+　 **ADE の略称が Azure Disk Encryption である**旨（原典は Advanced Data Encryption）を訂正。
+　 `Azureの高可用性設計`: 「アプリケション」「冗長されている」「稼働する化ホスト」
+　 「保持メンテナ」「一部 の更新み」などの脱字を補った。
+　 本文が空だった「セルフサービス再デプロイ」「スケジュールされたメンテナンス」に要点を補足。
+　 `Azureによる基盤開発法`: 「プロタイピング」→「プロトタイピング」。
+　 「IoCによる再生成」は文脈から **IaC** を指すものと判断し、その旨を明記。
+　 PukiWiki のセル結合記法を使用した 3 環境マトリックスを展開して表現。
+　 `Azureの管理ポータルとARM API`: **ARM API がすべての操作の唯一の入口**である
+　 （ポータルも CLI も同じ API を叩く）点、ASM と ARM の対比を補足。
+
+### フェーズ60（10ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure PaaS／運用）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| AzureのPaaS | [`MS_AzurePaaS.md`](MS_AzurePaaS) | `azure/` | 2021-09-30 |
+| Azure App Service | [`MS_AzureAppService.md`](MS_AzureAppService) | `azure/` | 2021-05-10 |
+| Azure Web Apps | [`MS_AzureWebApps.md`](MS_AzureWebApps) | `azure/` | 2021-06-24 |
+| Azure API Apps | [`MS_AzureAPIApps.md`](MS_AzureAPIApps) | `azure/` | 2021-05-10 |
+| Azure WebJobs | [`MS_AzureWebJobs.md`](MS_AzureWebJobs) | `azure/` | 2021-05-10 |
+| Azure Functions | [`MS_AzureFunctions.md`](MS_AzureFunctions) | `azure/` | 2022-09-12 |
+| Azure SQL Database | [`MS_AzureSQLDatabase.md`](MS_AzureSQLDatabase) | `azure/` | 2021-02-25 |
+| Azure Red Hat OpenShift | [`MS_AzureRedHatOpenShift.md`](MS_AzureRedHatOpenShift) | `azure/` | 2020-05-07 |
+| Azure DevOps | [`MS_AzureDevOps.md`](MS_AzureDevOps) | `azure/` | 2020-04-20 |
+| Azureの監視と管理 | [`MS_AzureMonitoring.md`](MS_AzureMonitoring) | `azure/` | 2025-06-11 |
+
+※ 正誤・最新化の主なもの。
+　 `Azure WebJobs`: 原典の「中身は HTTP をサポートしない Azure Functions」は
+　 **因果が逆**である旨を補足（**Functions が WebJobs SDK の上に構築された**）。
+　 `Azure Functions`: 「バインディング」節が空だったため、
+　 **バインディングこそが Functions の中核**である旨と例を補った。
+　 mono に関する疑問（「今なら Core や .NET5 だろうか？」）に対し、
+　 **現在は分離ワーカー モデル**である旨を回答。
+　 `Azure SQL Database`: 論理サーバーが**物理インスタンスではない**
+　 （DB 同士は完全に独立し、クロス DB クエリができない）点を明記。
+　 `Azureの監視と管理`: 診断ログの保存期間「？」に対し、
+　 **既定ではどこにも保存されない**（診断設定が必要）ことを回答。
+　 「今後、統合されていく予定」とされたエージェント統合が
+　 **Azure Monitor エージェント（AMA）で完了**した旨を補足。
+　 `Azure DevOps` / `Azure Red Hat OpenShift`: 本文がほぼ空だったため概要を補足。
+　 参考に挙がっていた **Azure Dev Spaces（2023 廃止）**、
+　 **Visual Studio App Center（2025 廃止）**の状況を追記。
+
+### フェーズ61（11ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure ネットワーク）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azureのサブネッティング | [`MS_AzureSubnetting.md`](MS_AzureSubnetting) | `azure/` | 2021-06-24 |
+| Azure ExpressRoute | [`MS_AzureExpressRoute.md`](MS_AzureExpressRoute) | `azure/` | 2021-08-31 |
+| Azure Peering Service | [`MS_AzurePeeringService.md`](MS_AzurePeeringService) | `azure/` | 2021-03-17 |
+| Azureの仮想ネットワーク ピアリング | [`MS_AzureVNetPeering.md`](MS_AzureVNetPeering) | `azure/` | 2023-07-26 |
+| Azure Private Link | [`MS_AzurePrivateLink.md`](MS_AzurePrivateLink) | `azure/` | 2021-09-30 |
+| Azure Private Endpoint | [`MS_AzurePrivateEndpoint.md`](MS_AzurePrivateEndpoint) | `azure/` | 2021-03-17 |
+| AzureのDNS | [`MS_AzureDNS.md`](MS_AzureDNS) | `azure/` | 2021-03-31 |
+| Network Security Group (NSG) | [`MS_AzureNSG.md`](MS_AzureNSG) | `azure/` | 2021-08-26 |
+| AzureのGW / LB的なモノ。 | [`MS_AzureGatewayAndLB.md`](MS_AzureGatewayAndLB) | `azure/` | 2021-03-15 |
+| Azureのアウトバウンド設計 | [`MS_AzureOutboundDesign.md`](MS_AzureOutboundDesign) | `azure/` | 2021-03-17 |
+| Azureのプロキシ的なモノ。 | [`MS_AzureProxy.md`](MS_AzureProxy) | `azure/` | 2021-03-15 |
+
+※ 正誤・最新化の主なもの。
+　 `Azureのサブネッティング`: 例 3 の見出しリンクが `192.168.16.0/16` と
+　 なっていたが、本文の Address space（`192.168.0.0/20`）と整合しないため
+　 誤記と判断しリンクを外した。
+　 **サブネットで 5 個の IP が予約される**点、`GatewaySubnet` 等の
+　 **名前が予約語**である点を補足。
+　 `Azureの仮想ネットワーク ピアリング`: 「2 **ポップ**通信」→「2 **ホップ**通信」を修正。
+　 **VNET ピアリングは推移的でない**という性質を図で整理し、
+　 `--allow-gateway-transit` / `--use-remote-gateways` の役割を補足。
+　 `Azure Private Endpoint`: 「引込と遮断は別」が**閉域化最大の落とし穴**である旨、
+　 **プライベート DNS ゾーンが無いと閉域化が機能しない**旨を強調。
+　 本文の「リソース・ファイアウォール（NSG）」は正確には
+　 **各リソースが持つファイアウォール設定**であり NSG とは別物である旨を訂正。
+　 `Network Security Group (NSG)`: 「拒否**すする**」、
+　 「NSGを**サブネットを**関連付ける」の助詞の誤りを修正。
+　 **既定でアウトバウンドが全開**である点、
+　 **ILB のフロントエンド IP を NSG の宛先に書けない理由**（DNAT 済み）を補足。
+　 `Azureのアウトバウンド設計`: 「**NA**にルーティング」は
+　 **NVA（Network Virtual Appliance）**の脱字と判断し修正。
+　 PukiWiki の 2 段ヘッダ＋セル結合の表を 1 行ヘッダに展開して表現。
+
+### フェーズ62（10ページ）
+
+配置先: `infrastructure/windowsos/`（IIS 周辺）、`infrastructure/platform/windows/`（RDS 役割）、
+`infrastructure/platform/virtualization/`（VHD）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| IISの動作モデル | [`MS_IISOperationModel.md`](MS_IISOperationModel) | `windowsos/` | 2018-02-06 |
+| IIS config | [`MS_IISConfig.md`](MS_IISConfig) | `windowsos/` | 2020-10-28 |
+| ホストヘッダー | [`MS_HostHeader.md`](MS_HostHeader) | `windowsos/` | 2020-01-04 |
+| Web/APの分離 | [`MS_WebAPSeparation.md`](MS_WebAPSeparation) | `windowsos/` | 2020-03-21 |
+| ISAPI、HttpPlatformHandler | [`MS_ISAPIandHttpPlatformHandler.md`](MS_ISAPIandHttpPlatformHandler) | `windowsos/` | 2020-07-02 |
+| リモート デスクトップ ライセンス | [`MS_RDLicensing.md`](MS_RDLicensing) | `platform/windows/` | 2020-10-22 |
+| リモート デスクトップ ゲートウェイ | [`MS_RDGateway.md`](MS_RDGateway) | `platform/windows/` | 2022-08-29 |
+| リモート デスクトップ Webアクセス | [`MS_RDWebAccess.md`](MS_RDWebAccess) | `platform/windows/` | 2018-02-08 |
+| リモート デスクトップ接続ブローカー | [`MS_RDConnectionBroker.md`](MS_RDConnectionBroker) | `platform/windows/` | 2017-10-06 |
+| VHD | [`MS_VHD.md`](MS_VHD) | `platform/virtualization/` | 2021-05-08 |
+
+※ 添付図: `MS_RDLicensing_1.png`、`MS_RDGateway_1.png`。
+
+※ 正誤・最新化の主なもの。
+　 `VHD`: 原文で**容量固定と容量可変のメリット・デメリットが入れ替わっていた**ため訂正
+　 （固定 = 性能・安定性で有利／可変 = ディスク使用量で有利）。
+　 併せて VM 構成バージョンと vTPM（第 2 世代 VM）について補足。
+　 `IISの動作モデル`: クラシック / 統合パイプライン モードの説明に、
+　 現在の **ASP.NET Core Module（ANCM）への系譜**（in-process / out-of-process）を補足。
+　 `IIS config`: 構成の**委任（delegation）**の仕組みと、`appcmd` / PowerShell の
+　 2 系統の管理方法を整理。`maxconnection` の**既定値は 2**である点を明示。
+　 `ホストヘッダー`: Host ヘッダが **HTTP/1.1 で必須になった理由**（IP アドレスの節約）を補足し、
+　 IP / ポート / ホストヘッダーによるサイト識別 3 方式を表で比較。
+　 `Web/APの分離`: IIS と ASP.NET が**不可分**である（= Web 層に ASP.NET を置かない構成は取れない）
+　 という原文の主張を尊重しつつ、現在は **Gatekeeper パターン**として整理されている旨を補足。
+　 `ISAPI、HttpPlatformHandler`: ISAPI → FastCGI → HttpPlatformHandler → ANCM という
+　 **世代交代の流れ**を整理。`%HTTP_PLATFORM_PORT%` によるポート受け渡しの仕組みを明示。
+　 `リモート デスクトップ ゲートウェイ`: **RDP over HTTPS** の意義と、
+　 **RD CAP / RD RAP の二段階認可**を整理。
+
+### フェーズ63（10ページ）
+
+配置先: `infrastructure/shell/`（SSH クライアント）、`infrastructure/windowsos/`（ファイル系）、
+`infrastructure/platform/virtualization/`（コンテナ）、`infrastructure/platform/azure/`（クラウド一般）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OpenSSH | [`MS_OpenSSH.md`](MS_OpenSSH) | `shell/` | 2025-09-18 |
+| Tera Term | [`MS_TeraTerm.md`](MS_TeraTerm) | `shell/` | 2025-09-18 |
+| RLogin | [`MS_RLogin.md`](MS_RLogin) | `shell/` | 2025-09-18 |
+| KiTTY(PuTTY) | [`MS_KiTTYPuTTY.md`](MS_KiTTYPuTTY) | `shell/` | 2025-09-18 |
+| DFS | [`MS_DFS.md`](MS_DFS) | `windowsos/` | 2024-12-17 |
+| robocopy | [`MS_Robocopy.md`](MS_Robocopy) | `windowsos/` | 2025-01-07 |
+| Rancher Desktop for Windows | [`MS_RancherDesktop.md`](MS_RancherDesktop) | `platform/virtualization/` | 2026-07-13 |
+| Podman Desktop for Windows | [`MS_PodmanDesktop.md`](MS_PodmanDesktop) | `platform/virtualization/` | 2026-07-12 |
+| メガクラウドサービス | [`MS_MegaCloudServices.md`](MS_MegaCloudServices) | `platform/azure/` | 2020-10-20 |
+| クラウド利用時の注意事項 | [`MS_CloudUsageConsiderations.md`](MS_CloudUsageConsiderations) | `platform/azure/` | 2020-03-16 |
+
+※ 図以外の添付ファイル: `MS_DFS_サポートされるシナリオ訳.txt`。
+
+※ 正誤・最新化の主なもの。
+　 `DFS`: **DFS 名前空間（DFS-N）と DFS レプリケーション（DFS-R）は別機能**である点を明確化。
+　 DFS-R は**同時書き込み競合を解決しない**（＝ HA ストレージではない）旨を補足。
+　 `robocopy`: `/MIR` は**バックアップではない**（削除も同期される）点を強調し、
+　 実務では `/R:3 /W:5` 相当の指定が事実上必須である旨を補足。
+　 `OpenSSH`: Windows の**オプション機能としての OpenSSH**（クライアント / サーバー）と、
+　 既定シェルの変更方法を最新化。
+　 `Rancher Desktop` / `Podman Desktop`: Docker Desktop の**ライセンス条件変更**を契機とした
+　 代替として位置付けられている原文の文脈を保持しつつ、現行の実装（containerd / moby、
+　 rootless、`docker` 互換 CLI）を補足。
+
+### フェーズ64（10ページ）
+
+配置先: `infrastructure/webapi/`（JSON / CBOR / メッセージング）、
+`infrastructure/platform/azure/`（Azure メッセージング・クォータ）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| JSONを送信するRESTサービスを作成する方法 | [`MS_JSONRestService.md`](MS_JSONRestService) | `webapi/` | 2020-07-02 |
+| JSONを受信するJSON-RPCサービスを作成する方法 | [`MS_JSONRPCService.md`](MS_JSONRPCService) | `webapi/` | 2018-05-10 |
+| JSONのparseを色々試してみた。 | [`MS_JSONParseExperiments.md`](MS_JSONParseExperiments) | `webapi/` | 2021-06-11 |
+| PeterO.Cbor | [`MS_PeterOCbor.md`](MS_PeterOCbor) | `webapi/` | 2019-03-14 |
+| Dahomey.Cbor | [`MS_DahomeyCbor.md`](MS_DahomeyCbor) | `webapi/` | 2020-01-10 |
+| クラウド環境にFTPサーバを構築する場合 | [`MS_FTPServerOnCloud.md`](MS_FTPServerOnCloud) | `webapi/` | 2021-06-23 |
+| RabbitMQ | [`MS_RabbitMQ.md`](MS_RabbitMQ) | `webapi/` | 2021-10-13 |
+| Azure Event Grid | [`MS_AzureEventGrid.md`](MS_AzureEventGrid) | `platform/azure/` | 2022-09-14 |
+| Azure Service Bus | [`MS_AzureServiceBus.md`](MS_AzureServiceBus) | `platform/azure/` | 2022-09-14 |
+| Azureのクォータ | [`MS_AzureQuota.md`](MS_AzureQuota) | `platform/azure/` | 2021-10-07 |
+
+※ 添付図: `MS_JSONParseExperiments_1.png`、`MS_AzureEventGrid_1.png`。
+
+※ 正誤・最新化の主なもの。
+　 `JSONを送信するRESTサービスを作成する方法` / `JSONを受信するJSON-RPCサービスを作成する方法`:
+　 原文は ASP.NET（.NET Framework）の `DataContractJsonSerializer` / `JavaScriptSerializer` 前提。
+　 現在の標準が **`System.Text.Json`**（ASP.NET Core 既定）であること、
+　 ASP.NET Web API / Minimal API での書き方を補足。
+　 `JSONのparseを色々試してみた。`: 比較対象に **`System.Text.Json`** が無い時代の記事のため、
+　 現在の選択指針（性能重視なら `System.Text.Json`、機能重視なら `Json.NET`）を補足。
+　 `RabbitMQ`: **AMQP 0-9-1 のモデル**（Exchange / Binding / Queue）と
+　 メッセージングの信頼性設計（`publisher confirms`、`ack`、DLX）を整理。
+　 クラスタリングと**ミラーリング → Quorum Queue** への移行を最新化。
+　 `Azure Event Grid` / `Azure Service Bus`: **イベント（軽量・多数・pub/sub）と
+　 メッセージ（業務データ・順序・トランザクション）の使い分け**を明確化。
+　 `Azureのクォータ`: クォータは**サブスクリプション×リージョン単位**であり、
+　 vCPU クォータは**ファミリ単位**でも掛かる点を補足。
+
+### フェーズ65（12ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure ネットワーク・セキュリティ）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Firewall | [`MS_AzureFirewall.md`](MS_AzureFirewall) | `azure/` | 2021-03-17 |
+| Azure Service Endpoint | [`MS_AzureServiceEndpoint.md`](MS_AzureServiceEndpoint) | `azure/` | 2021-03-13 |
+| Azure Load Balancer | [`MS_AzureLoadBalancer.md`](MS_AzureLoadBalancer) | `azure/` | 2021-03-16 |
+| Azure Application Gateway | [`MS_AzureApplicationGateway.md`](MS_AzureApplicationGateway) | `azure/` | 2021-03-17 |
+| Azure Traffic Manager | [`MS_AzureTrafficManager.md`](MS_AzureTrafficManager) | `azure/` | 2020-05-04 |
+| AzureのDDoS対策 | [`MS_AzureDDoSProtection.md`](MS_AzureDDoSProtection) | `azure/` | 2025-06-11 |
+| Azure DDoS Protection | [`MS_AzureDDoSProtectionService.md`](MS_AzureDDoSProtectionService) | `azure/` | 2021-04-19 |
+| Azure Front Door（AFD） | [`MS_AzureFrontDoor.md`](MS_AzureFrontDoor) | `azure/` | 2021-03-31 |
+| AzureのCDN | [`MS_AzureCDN.md`](MS_AzureCDN) | `azure/` | 2021-05-08 |
+| Azure Virtual Data Center | [`MS_AzureVDC.md`](MS_AzureVDC) | `azure/` | 2025-06-11 |
+| Azure Security Center | [`MS_AzureSecurityCenter.md`](MS_AzureSecurityCenter) | `azure/` | 2021-03-17 |
+| Azure Policy | [`MS_AzurePolicy.md`](MS_AzurePolicy) | `azure/` | 2021-03-17 |
+
+※ `AzureのDDoS対策` が参照する 2 ページ（`Azure DDoS Protection`、`Azure Front Door（AFD）`）は\
+　 本体が短く、単独では意味を成さないため同一フェーズで移行した（12 ページ）。\
+　 `Azure DDoS Protection` は `AzureのDDoS対策`（`MS_AzureDDoSProtection.md`）と\
+　 ファイル名が競合するため、`MS_AzureDDoSProtectionService.md` とした。
+
+※ 正誤・最新化の主なもの。
+　 `Azure Firewall`: **FQDN タグはアプリケーション ルール専用、サービス タグは\
+　 ネットワーク ルール専用**であり互換ではない点、FQDN タグは Microsoft 定義の\
+　 少数のみで「SQL Database や KeyVault、ストレージ」を FQDN タグで許可はできない点を訂正。\
+　 **評価順序（DNAT → ネットワーク → アプリケーション）により、\
+　 ネットワーク ルールを広く開けると FQDN 制御が効かなくなる**という事故を補足。\
+　 SKU が Basic / Standard / Premium の 3 種になった点、ネットワーク ルールでも\
+　 FQDN が使えるようになった点（DNS プロキシ前提）を最新化。
+　 `Azure Load Balancer`: 「可用性セットで利用可能」は Basic でも可能であるため、\
+　 Standard の本来の差分（**任意の VM をバックエンドにできる／可用性ゾーン対応／\
+　 既定でクローズ／SLA**）を表で訂正。**Basic SKU は 2025 年 9 月末で提供終了**を補足。
+　 `Azure Service Endpoint`: 「対応サービスは実質 Azure AD 位」は現在は当たらない\
+　 （主要 PaaS はおおむね対応）ため訂正。本文の「リソース・ファイアウォール（NSG）」は\
+　 正確には**各 PaaS が持つファイアウォール設定**であり NSG とは別物である旨を訂正。\
+　 **Service Endpoint はオンプレミスから使えない**という決定的な制約を補足。
+　 `Azure Traffic Manager`: 「ペアリージョンは Traffic Manager が決定する」は誤りで、\
+　 **リージョン ペアは Azure が定義した固定の対**である旨を訂正。\
+　 ルーティング方式が 6 種類（地理的 / サブネット / 複数値を追加）になった点、\
+　 「ラウンドロビン」＝重み付け、「レイテンシ」＝パフォーマンスという\
+　 現行名称を最新化。**DNS ベースゆえに切替に TTL 分の遅延がある**点を補足。
+　 `AzureのCDN`: Verizon / Akamai の各 SKU は**既にサービス終了**、\
+　 Standard from Microsoft (classic) も 2027 年 9 月廃止予定であり、\
+　 **現行の推奨は Azure Front Door Standard / Premium** である旨を冒頭に明記。
+　 `Azure Security Center`: **Microsoft Defender for Cloud** への改称・再編を最新化。
+　 `Azure Policy`: **Basic / Premium という有償エディションは存在しない**（本体は無償）\
+　 ため訂正。効果（effect）の一覧と、`audit` → `deny` の段階適用という定石を補足。
+　 `Azure Virtual Data Center`: VDC は現在 **CAF の Enterprise-scale ランディング ゾーン**に\
+　 発展的に置き換わっている旨を補足（考え方自体は現在も有効）。\
+　 **Azure Blueprints は非推奨**（2026 年 7 月廃止予定）である旨を明記。
+
+### フェーズ66（10ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure 監視・バックアップ）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Monitor | [`MS_AzureMonitor.md`](MS_AzureMonitor) | `azure/` | 2021-04-19 |
+| Azure Alerts | [`MS_AzureAlerts.md`](MS_AzureAlerts) | `azure/` | 2021-04-19 |
+| Azure Portal Dashboard | [`MS_AzurePortalDashboard.md`](MS_AzurePortalDashboard) | `azure/` | 2021-09-08 |
+| Azure Sentinel | [`MS_AzureSentinel.md`](MS_AzureSentinel) | `azure/` | 2021-04-19 |
+| Log Analytics | [`MS_LogAnalytics.md`](MS_LogAnalytics) | `azure/` | 2021-04-16 |
+| KQL (Kusto Query Language) | [`MS_KQL.md`](MS_KQL) | `azure/` | 2022-03-15 |
+| Application Insights | [`MS_ApplicationInsights.md`](MS_ApplicationInsights) | `azure/` | 2021-03-17 |
+| Azure Backup | [`MS_AzureBackup.md`](MS_AzureBackup) | `azure/` | 2025-06-12 |
+| Azure Site Recovery | [`MS_AzureSiteRecovery.md`](MS_AzureSiteRecovery) | `azure/` | 2025-06-12 |
+| VM復元ポイント | [`MS_VMRestorePoint.md`](MS_VMRestorePoint) | `azure/` | 2025-06-12 |
+
+※ 正誤・最新化の主なもの。
+　 `Azure Monitor`: **Log Analytics エージェント（MMA/OMS）と Azure 診断拡張（WAD/LAD）は\
+　 2024 年 8 月に廃止**され、**Azure Monitor エージェント（AMA）＋データ収集規則（DCR）**に\
+　 一本化された旨を最新化。**Metrics と Logs の使い分け**（安価・高速な Metrics で\
+　 まずアラートを組む）を表で整理。`Views` は Workbooks に統合済み。\
+　 「Azure Alerts の入力は Logs」とあるが**Metrics も入力である**旨を補足。
+　 `Azure Alerts`: シグナル別のルール型（メトリック / ログ / アクティビティ ログ）を整理。\
+　 **アクション グループはルールと独立したリソース**であり共有できる点、\
+　 メンテナンス時の抑止に使う**アラート処理ルール**を補足。
+　 `Log Analytics`: 「Log Analytics」が**ワークスペース / クエリ UI / 旧エージェント**の\
+　 3 つを指す点を整理。本文後半の 4 機能（ふるまい検知、不正 IP 検知、更新管理、\
+　 ベースライン評価）は、現在は **Sentinel / Defender for Cloud / Azure Update Manager** が\
+　 担う機能であり、ワークスペース自体の機能ではない旨を訂正。\
+　 **分析ログ / 基本ログ / アーカイブの層分け**という費用設計の要点を補足。
+　 `KQL (Kusto Query Language)`: **SharePoint の KQL は Keyword Query Language という\
+　 まったく別の言語**である旨を明記（本ページは Kusto についてのもの）。\
+　 原文が空欄だった「構文」節に、パイプ構造・主要演算子・SQL 対応表を補足。
+　 `Azure Sentinel`: **Microsoft Sentinel** への改称と、SIEM ＋ SOAR という位置づけ、\
+　 **Log Analytics ワークスペース上に構築される**という構造を補足（原文は詳細が空欄）。
+　 `Application Insights`: 原文は見出しのみのため、\
+　 [Azureの監視と管理](MS_AzureMonitoring) での位置づけ（アプリ層の監視）に沿って\
+　 主要機能・導入方法・**ワークスペース ベースへの統合**・サンプリングの注意を補足。
+　 `Azure Backup`: VM 内 SQL Server は現在**専用のワークロード バックアップ**\
+　 （ポイントインタイム リストア対応）である旨を最新化。\
+　 **論理的な削除 / 不変コンテナー / MFA 保護**というランサムウェア・内部不正対策を補足。\
+　 VM バックアップがプラットフォーム内部経路を使う（＝閉域でも動く）のに対し、\
+　 **MARS エージェントは通常のネットワーク経路を使う**という差を明示。
+　 `VM復元ポイント`: アプリケーション整合性とクラッシュ整合性の選択基準を表で整理し、\
+　 **同一リージョンに作られるためリージョン障害への備えにはならない**点、\
+　 **自動削除されない**ため手順に削除を含めるべき点を補足。
+
+### フェーズ67（8ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure コンテナ / AKS / API 管理）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Container Instances (ACI) | [`MS_AzureContainerInstances.md`](MS_AzureContainerInstances) | `azure/` | 2021-09-30 |
+| Azure Container Registry | [`MS_AzureContainerRegistry.md`](MS_AzureContainerRegistry) | `azure/` | 2023-09-19 |
+| Microsoft Container Registry | [`MS_MicrosoftContainerRegistry.md`](MS_MicrosoftContainerRegistry) | `azure/` | 2021-09-30 |
+| Azure Web App for Containers | [`MS_AzureWebAppForContainers.md`](MS_AzureWebAppForContainers) | `azure/` | 2021-09-30 |
+| Azure API Management | [`MS_AzureAPIManagement.md`](MS_AzureAPIManagement) | `azure/` | 2021-05-10 |
+| ACR（コンテナ・レジストリ）をプライベート化する。 | [`MS_AKSPrivateACR.md`](MS_AKSPrivateACR) | `azure/` | 2021-09-30 |
+| プライベートAKSクラスタを作成する。 | [`MS_PrivateAKSCluster.md`](MS_PrivateAKSCluster) | `azure/` | 2020-06-30 |
+| AKSのアウトバウンドをAzure Firewallで制限する。 | [`MS_AKSOutboundFirewall.md`](MS_AKSOutboundFirewall) | `azure/` | 2020-06-30 |
+
+※ フェーズ65 で 2 ページを追加したため、本フェーズは 8 ページ（3 フェーズ計 30 ページ）。
+
+※ 正誤・最新化の主なもの。
+　 `Azure Container Instances (ACI)`: 本文が期待した **Docker Compose CLI（ACI 統合）は\
+　 提供終了**である旨を訂正。「手軽だが低機能」という評価はそのままに、\
+　 中間を埋める **Azure Container Apps** を含めた現在の選択肢を表で整理。\
+　 AKS の仮想ノード（Virtual Kubelet）としてのバースト用途を補足。
+　 `Azure Container Registry`: **SKU による機能差**（Private Endpoint は Premium 必須）を明示。\
+　 CMD の例が**バッチ ファイル内では `%%A` になる**点、`az acr login` が Docker を要する点、\
+　 **管理者ユーザーは本番で無効にする**（マネージド ID を使う）点を補足。
+　 `Microsoft Container Registry`: **MCR（Microsoft 提供の公開レジストリ）と\
+　 ACR（利用者のプライベート レジストリ）**の違いを表で整理（原文は詳細が空欄）。\
+　 閉域 AKS では**MCR への到達性が必須**である点を補足。
+　 `Azure Web App for Containers`: 原文が空欄のため、App Service の枠組みを使える利点、\
+　 **HTTP(S) のみ・`WEBSITES_PORT`・ファイル システムは揮発**といった制約、\
+　 **デプロイ スロットが使える**（ACI に無い利点）ことを補足。
+　 `Azure API Management`: 「機能はポリシー定義から読み取れる」という原文の把握に沿って、\
+　 **inbound / backend / outbound / on-error のパイプライン**と 4 階層のスコープを補足。\
+　 「キー（基本認証）」は正確には **API キー方式**であり、現在の主流は\
+　 **`validate-jwt` による OIDC 認可**である旨を補足。\
+　 **レート制限とクォータの違い**、**閉域構成には Premium 系が必要**という\
+　 設計初期の判断点を明示。
+　 `プライベートAKSクラスタを作成する。`: 原文の推測どおり\
+　 **Private Endpoint 方式である**ことを確認したうえで、\
+　 プライベート クラスターと承認済み IP 範囲は**排他**である点、\
+　 作成後に切り替えられない点、`az aks command invoke` 等の運用回避策を補足。
+　 `AKSのアウトバウンドをAzure Firewallで制限する。`: 原文が空欄のため、\
+　 **`userDefinedRouting` ＋ UDR ＋ `AzureKubernetesService` FQDN タグ**という\
+　 構成の型と、必要な宛先の一覧、`0.0.0.0/0` を向けた際の落とし穴を補足。
+
+### フェーズ68（10ページ）
+
+配置先: `infrastructure/platform/azure/`（エンプラ統制・閉域構成）、\
+`infrastructure/identity/azuread/`（PIM）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Subscriptionの管理@エンプラ | [`MS_AzureSubscriptionMgmt.md`](MS_AzureSubscriptionMgmt) | `azure/` | 2025-09-24 |
+| Azure Subscriptionの管理手順@エンプラ | [`MS_AzureSubscriptionMgmtSteps.md`](MS_AzureSubscriptionMgmtSteps) | `azure/` | 2025-06-11 |
+| FgCF (Financial-grade Cloud Fundamentals) | [`MS_FgCF.md`](MS_FgCF) | `azure/` | 2021-04-26 |
+| Azure Well-Architected Framework - Security | [`MS_AzureWAFSecurity.md`](MS_AzureWAFSecurity) | `azure/` | 2021-08-31 |
+| OA-LANとAzureのVNETの分離 | [`MS_OALANAndAzureVNet.md`](MS_OALANAndAzureVNet) | `azure/` | 2021-06-24 |
+| AppService閉域構成テクニカルリファレンス | [`MS_AppServiceClosedNetwork.md`](MS_AppServiceClosedNetwork) | `azure/` | 2021-06-24 |
+| Azure SQL Databaseをプライベート化する。 | [`MS_AzureSQLDatabasePrivate.md`](MS_AzureSQLDatabasePrivate) | `azure/` | 2021-02-25 |
+| Azure Blueprints | [`MS_AzureBlueprints.md`](MS_AzureBlueprints) | `azure/` | 2021-03-17 |
+| Azure AD Privileged Identity Management (PIM) | [`MS_AzureADPIM.md`](MS_AzureADPIM) | `identity/azuread/` | 2021-04-16 |
+| Azure上でのリトライ設計・実装 | [`MS_AzureRetryDesign.md`](MS_AzureRetryDesign) | `azure/` | 2025-06-11 |
+
+※ 正誤・最新化の主なもの。
+　 `Azure Subscriptionの管理@エンプラ`: **共同管理者・サービス管理者は\
+　 2024 年 8 月末で提供終了**（クラシック デプロイ モデルの廃止）である旨を最新化。\
+　 サブスクリプションの上位に**管理グループ**階層ができた点、\
+　 **テナントを移すと RBAC のロール割り当てがすべて失われる**点を補足。
+　 `Azure Subscriptionの管理手順@エンプラ`: **非管理ディスクは 2025 年 9 月末で提供終了**\
+　 のため「非管理ディスクの方が安い」という選択は現存しない旨を訂正。\
+　 パブリック IP が Standard SKU・静的割り当て既定になった点も最新化。
+　 `FgCF`: **ゼロトラストには NIST SP 800-207 という参照定義ができた**旨を補足\
+　 （ただし「製品を買えばゼロトラストになるわけではない」という主張は現在も有効）。\
+　 「微妙なゼロトラスト」の 4 分類は現在も判定基準として使える旨を補足。
+　 `Azure Well-Architected Framework - Security`: **仮想ネットワーク TAP は\
+　 提供されなかった**（プレビューのまま廃止）ため、Flow Logs ＋ Traffic Analytics へ読み替える旨を訂正。\
+　 原文の「バードニング」は**ハードニング（hardening）**の誤記として修正。\
+　 STRIDE の内訳表、W-AF の柱が CIA トライアド軸に再編された点を補足。
+　 `OA-LANとAzureのVNETの分離`: **Azure Bastion は DaaS ではなく踏み台サービス**である旨を訂正\
+　 （AVD との用途の違いを表で整理）。RDP リダイレクト遮断で防げるもの／防げないもの（画面キャプチャ）を明示。
+　 `AppService閉域構成テクニカルリファレンス`: **入口（Private Endpoint）と\
+　 出口（リージョン VNET 統合）は別機能で、両方やらないと閉域にならない**という要点を図解。\
+　 `WEBSITE_VNET_ROUTE_ALL` とプライベート DNS ゾーンの必要性を補足。
+　 `Azure SQL Databaseをプライベート化する。`: 「マネージド インスタンスには適用されない」は\
+　 **MI が最初から VNET インジェクションされるため**であり、\
+　 「閉域化できない」意味ではない旨を訂正。接続ポリシー（Redirect / Proxy）の違いを補足。
+　 `Azure Blueprints`: **非推奨（2026 年 7 月廃止予定）**である旨を冒頭に明記し、\
+　 Deployment Stacks ＋ Azure Policy ＋ Bicep という後継の組み合わせを提示（原文は詳細が空欄）。
+　 `Azure AD PIM`: 「AADP2」＝ Entra ID P2 が必要である旨、\
+　 資格（Eligible）とアクティブ化の仕組み、**緊急事態用アカウントは PIM 対象外にする**点を補足。
+　 `Azure上でのリトライ設計・実装`: 原文はリンクのみのため、\
+　 一時的／恒久的な失敗の切り分け、指数バックオフとジッター、サーキット ブレーカー、\
+　 **SDK 組み込みのリトライと二重実装しない**こと、**冪等性が前提になる**ことを補足。
+
+### フェーズ69（10ページ）
+
+配置先: `infrastructure/platform/azure/`（AKS セキュア構成）、\
+`infrastructure/identity/azuread/`（AzAD テナント・条件付きアクセス）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| AKSをセキュアに利用するためのテクニカルリファレンス | [`MS_AKSSecureReference.md`](MS_AKSSecureReference) | `azure/` | 2021-09-30 |
+| AKSクラスタ作成・操作に必要な権限 | [`MS_AKSClusterPermissions.md`](MS_AKSClusterPermissions) | `azure/` | 2021-09-30 |
+| AzADによる条件付きアクセス機能を構成する。 | [`MS_AzADConditionalAccess.md`](MS_AzADConditionalAccess) | `azure/` | 2021-05-14 |
+| AKS Master APIにAzAD認証を統合する。 | [`MS_AKSMasterAPIAzAD.md`](MS_AKSMasterAPIAzAD) | `azure/` | 2021-03-04 |
+| AKSユーザ・アプリからのリソース・アクセス | [`MS_AKSResourceAccess.md`](MS_AKSResourceAccess) | `azure/` | 2020-07-16 |
+| AKSのバージョン、サポート、基盤保守について。 | [`MS_AKSVersionSupport.md`](MS_AKSVersionSupport) | `azure/` | 2020-06-30 |
+| Azure Kubernetes Service ワークショップ | [`MS_AKSWorkshop.md`](MS_AKSWorkshop) | `azure/` | 2020-06-30 |
+| Azure Active Directoryのテナント作成方法 | [`MS_AzureADTenantCreation.md`](MS_AzureADTenantCreation) | `identity/azuread/` | 2025-06-11 |
+| Azure Active Directory 条件付きアクセス | [`MS_AzureConditionalAccess.md`](MS_AzureConditionalAccess) | `identity/azuread/` | 2021-08-31 |
+| Azure Dev Spaces | [`MS_AzureDevSpaces.md`](MS_AzureDevSpaces) | `azure/` | 2020-04-20 |
+
+※ 正誤・最新化の主なもの。
+　 `AKSをセキュアに利用するためのテクニカルリファレンス`: 原文の「DemonSet」を\
+　 **DaemonSet** に、`--outbound-type userDefinedRoutiong` を\
+　 **`userDefinedRouting`** に修正。\
+　 **kubenet は非推奨**となり **Azure CNI Overlay** が既定・推奨になった旨\
+　 （原文が指摘する「プライベート IP の大量消費」問題が解消）を最新化。\
+　 **`--admin` で取得するローカル アカウントが閉域化の抜け穴になる**ため\
+　 `--disable-local-accounts` を併用すべき旨、\
+　 Kubernetes ダッシュボード アドオンの廃止、dockershim の削除を補足。\
+　 Ingress / Prometheus / Grafana / Istio が AKS のマネージド アドオンで提供される旨も追記。
+　 `AKSクラスタ作成・操作に必要な権限`: 「`kubectl apply` に ACR の権限が必要」は\
+　 正確には**イメージを Pull するのはノード（kubelet）**であるため訂正。\
+　 **SPN 方式は非推奨で、マネージド ID が既定**（シークレット失効による\
+　 「1 年後に突然壊れる」事故を構造的に消せる）である旨を最新化。\
+　 `--attach-acr` で AcrPull 付与を自動化できる点、\
+　 既存 VNET には **Network Contributor** で足りる点を補足。
+　 `AKS Master APIにAzAD認証を統合する。`: 原文の推測（Loopback Interface Redirection）は\
+　 `kubelogin` の `interactive` モードについては正しい旨を確認したうえで、\
+　 当時の既定はデバイス コード フローであった旨を補足。\
+　 「プライベート化で事足りる」という判断は**境界型の前提**に立つもので、\
+　 **kube config 持ち出し・監査要件には Azure AD 統合でないと対応できない**旨を補足。
+　 `AKSユーザ・アプリからのリソース・アクセス`: **Kubernetes Secret は既定では\
+　 Base64 であって暗号化ではない**旨を訂正。\
+　 **AAD Pod Identity は非推奨で Workload ID に置換**、\
+　 **FlexVolume は削除され Secrets Store CSI Driver に置換**された旨を最新化。
+　 `AKSのバージョン、サポート、基盤保守について。`: 「マイナー バージョン アップも比較的安全」に\
+　 **API の非推奨・削除が起こり得る**という留保を追加。\
+　 「対象外性」→**耐障害性**の誤変換を修正。\
+　 現在の標準サポートは **GA から 12 ヶ月**、**LTS で 2 年**である旨、\
+　 自動アップグレード チャネルとノード OS 自動アップグレードで\
+　 Kured が不要になった旨を最新化。
+　 `Azure Active Directoryのテナント作成方法`: **AzureAD PowerShell モジュールは廃止**され\
+　 Microsoft Graph PowerShell SDK に置換された旨、\
+　 現在のクラウド テナントは既定でパスワード無期限である旨を最新化。\
+　 「4 アカウント構成」が**職務の分離**（権限を配る役と使う役を分ける）である点、\
+　 **サブスクリプションのディレクトリ変更で RBAC 割り当てが消える**点を補足。
+　 `Azure Active Directory 条件付きアクセス`: **SMS / 音声通話は非推奨**であり、\
+　 フィッシング耐性のある方式（FIDO2 / パスキー、証明書ベース認証）が推奨される旨を最新化。\
+　 **継続的アクセス評価 (CAE)** により発行済みトークンにも変化を反映できる旨を補足。
+　 `Azure Dev Spaces`: **2023 年 10 月に提供終了**（後継の Bridge to Kubernetes も\
+　 2025 年 4 月に終了）である旨を明記し、何を解決しようとしたサービスだったかを補足（原文は詳細が空欄）。
+
+### フェーズ70（10ページ）
+
+配置先: `infrastructure/platform/azure/`（データ・ストア / ビッグデータ / BI / IoT）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azureのデータ・ストア | [`MS_AzureDataStore.md`](MS_AzureDataStore) | `azure/` | 2022-06-29 |
+| Azureのディスク ストレージ | [`MS_AzureDiskStorage.md`](MS_AzureDiskStorage) | `azure/` | 2022-04-20 |
+| Azureのストリーム処理テクノロジ | [`MS_AzureStreamProcessing.md`](MS_AzureStreamProcessing) | `azure/` | 2022-03-08 |
+| Azureのビッグデータ処理テクノロジ | [`MS_AzureBigDataProcessing.md`](MS_AzureBigDataProcessing) | `azure/` | 2021-10-18 |
+| AzureのBI系サービス | [`MS_AzureBIServices.md`](MS_AzureBIServices) | `azure/` | 2022-03-08 |
+| Azure Data Explorer | [`MS_AzureDataExplorer.md`](MS_AzureDataExplorer) | `azure/` | 2022-08-08 |
+| Azure Synapse | [`MS_AzureSynapse.md`](MS_AzureSynapse) | `azure/` | 2024-11-26 |
+| Azure IoT Central | [`MS_AzureIoTCentral.md`](MS_AzureIoTCentral) | `azure/` | 2022-12-28 |
+| Azure IoT Hub Device Provisioning Service | [`MS_AzureIoTHubDPS.md`](MS_AzureIoTHubDPS) | `azure/` | 2023-02-13 |
+| Azure Digital Twins | [`MS_AzureDigitalTwins.md`](MS_AzureDigitalTwins) | `azure/` | 2023-02-09 |
+
+※ 図以外の添付ファイル:\
+　 `MS_AzureDiskStorage_Get-BlobBytes.ps1`、\
+　 `MS_AzureDiskStorage_rm-convert-vm-manageddisk-to-vhd.ps1`。
+
+※ 正誤・最新化の主なもの。
+　 `Azureのデータ・ストア`: **Azure Database for MariaDB（2025 年 9 月終了）**、\
+　 **Azure Time Series Insights（2024 年 7 月終了）**、\
+　 **非管理ディスク（2025 年 9 月終了）**を最新化。\
+　 原文がリンクしている「Azure Files」は**元 Wiki 側にページが存在しない**\
+　 （リンク切れ）ため、内容が [Azureのストレージ](MS_AzureStorage) に含まれる旨を注記。
+　 `Azureのディスク ストレージ`: **非管理ディスクは提供終了**しており、\
+　 本文の「管理ディスク → 非管理ディスクへの切り替え」手順は現在実行できない旨を冒頭に明記。\
+　 原文の「IaaC」を **IaC (Infrastructure as Code)** に修正。\
+　 スクリプト中の **AzureRM モジュールは 2024 年 2 月に終了**し Az モジュールに置換された旨、\
+　 **Premium SSD v2**（容量と IOPS を独立指定）が加わった旨を最新化。\
+　 管理ディスクが「ストレージ アカウント単位の IOPS 上限と SPOF」を解消した点を補足。
+　 `Azureのストリーム処理テクノロジ`: 4 サービスの性格の違い\
+　 （**Data Factory は本来バッチ ETL でストリーム処理ではない**点を含む）を表で整理。\
+　 HDInsight の Storm がサポート終了している旨を最新化。
+　 `Azureのビッグデータ処理テクノロジ`: 4 サービスが並列ではなく\
+　 「運ぶ / 計算する / 探す」という**役割分担**である旨を図解（原文は各項が見出しのみ）。\
+　 **Microsoft Fabric** による統合の動きを補足。
+　 `AzureのBI系サービス`: 原文が空欄のため、**BI と AI の違い**、\
+　 蓄積側と表現側の役割分担を補足。\
+　 **Azure Analysis Services は Power BI Premium / Fabric への移行が案内されている**旨を最新化。
+　 `Azure Data Explorer`: [Log Analytics](MS_LogAnalytics) と**同じ Kusto エンジン**であり、\
+　 違いは用途と課金体系（取り込み量 vs クラスタ稼働時間）である旨を整理。\
+　 **クラスタは起動している間ずっと課金される**ため停止・自動停止を使うべき旨を補足。
+　 `Azure Synapse`: 原文が空欄のため、専用 SQL プール / サーバーレス SQL プール /\
+　 Spark プール / パイプラインという構成、**MPP における分散方式の選択**が\
+　 性能を左右する点を補足。**Microsoft Fabric** が後継の統合基盤である旨を最新化。
+　 `Azure IoT Central`: **2027 年 3 月末で提供終了**が予告されている旨、\
+　 **IoT solution accelerators は既に提供終了**である旨を明記。\
+　 IoT Hub（PaaS）と IoT Central（SaaS）の関係を「部品と完成品」として整理し、\
+　 **移行は事実上の作り直しになる**点を補足。
+　 `Azure IoT Hub Device Provisioning Service`: 原文が「不明」としていた\
+　 シナリオ・シーケンスを補完し、DPS の本質が\
+　 **「出荷時に接続先を決めなくてよくなる」**ことである旨を図解。\
+　 **再プロビジョニング ポリシー**（障害時・移行時の寄せ替え）を補足。
+　 `Azure Digital Twins`: 本ページが**デバイス ツイン（IoT Hub の機能）**と\
+　 **Azure Digital Twins（独立したサービス）**という別物を続けて説明している点を明示し、\
+　 混同しないよう表で整理。DTDL、典型的な構成、\
+　 **プレビューが 2025 年 10 月に終了**している旨を補足。
+
+### フェーズ71（10ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure データ基盤）、\
+`infrastructure/identity/azuread/`（マネージド ID）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Data Lake | [`MS_AzureDataLake.md`](MS_AzureDataLake) | `azure/` | 2022-03-08 |
+| Azure Cosmos DB | [`MS_AzureCosmosDB.md`](MS_AzureCosmosDB) | `azure/` | 2021-05-13 |
+| Azure HDInsight | [`MS_AzureHDInsight.md`](MS_AzureHDInsight) | `azure/` | 2022-03-08 |
+| Azure HDInsightチュートリアル | [`MS_AzureHDInsightTutorial.md`](MS_AzureHDInsightTutorial) | `azure/` | 2021-06-22 |
+| Azure Data Factory | [`MS_AzureDataFactory.md`](MS_AzureDataFactory) | `azure/` | 2022-03-08 |
+| Azure Stream Analytics | [`MS_AzureStreamAnalytics.md`](MS_AzureStreamAnalytics) | `azure/` | 2022-08-08 |
+| Elastic on Azure | [`MS_ElasticOnAzure.md`](MS_ElasticOnAzure) | `azure/` | 2022-03-08 |
+| Azure Databricks | [`MS_AzureDatabricks.md`](MS_AzureDatabricks) | `azure/` | 2024-05-28 |
+| Azure DatabricksのNotebook | [`MS_AzureDatabricksNotebook.md`](MS_AzureDatabricksNotebook) | `azure/` | 2022-02-22 |
+| .NET for Apache Spark | [`MS_DotNetForApacheSpark.md`](MS_DotNetForApacheSpark) | `azure/` | 2022-02-28 |
+| Azure Managed ID | [`MS_AzureManagedID.md`](MS_AzureManagedID) | `identity/azuread/` | 2021-03-17 |
+
+※ 上表は 11 行あるが、`Azure HDInsightチュートリアル` は\
+　 本文が「もうやらない」旨の 2 行のみのページであり、\
+　 `Azure HDInsight` からの参照を成立させるために併せて移行した。
+
+※ 正誤・最新化の主なもの。
+　 `.NET for Apache Spark`: **2024 年 12 月にサポート終了**し、開発が終了している旨を\
+　 冒頭に明記（リポジトリはアーカイブ扱い）。\
+　 なぜ普及しきらなかったか（Spark の中心が Python / SQL であった等）と、\
+　 現在の代替（PySpark、Microsoft.Data.Analysis、[ML.NET](MS_MLNET)）を補足。
+　 `Azure Data Lake`: **Data Lake Analytics と Storage Gen1 は予告どおり\
+　 2024 年 2 月に廃止**された旨を最新化。\
+　 Gen2 の実体が**ストレージ アカウントの「階層構造の名前空間 (HNS)」**であり、\
+　 **HNS はアカウント作成時にしか有効化できない**点を補足。
+　 `Azure HDInsight`: 原文の「メイン ストリームは Databricks に移る」という\
+　 **予測が当たった**旨を確認し、Storm 等のクラスタ種別の提供終了、\
+　 **HDInsight on AKS の廃止**を最新化。`wasbs://` → **`abfss://`** への置換も補足。
+　 `Azure Databricks`: ブロンズ／シルバー／ゴールドが\
+　 **メダリオン アーキテクチャ**である旨、\
+　 **Delta Lake がトランザクション ログで ACID を実現する仕組み**を図解。\
+　 コントロール プレーンとデータ プレーンの分離が閉域設計の要である点、\
+　 **Unity Catalog** による現在のガバナンスを補足。
+　 `Azure Cosmos DB`: 複数 API が**同一エンジン上のプロトコル互換**である旨、\
+　 **パーティション キー / RU / 整合性レベル**という 3 つの設計の鍵を補足。\
+　 SQL API は現在 **API for NoSQL** に改称。
+　 `Azure Stream Analytics`: 原文の「TumbingWindow」を **TumblingWindow** に修正。\
+　 ウィンドウ関数の違いを図解し、**遅延・順序乱れの扱いを設定すべき**点、\
+　 **SU 使用率の監視**、閉域には専用クラスタが要る点を補足。
+　 `Azure Data Factory`: 原文が空欄のため、構成要素と\
+　 **統合ランタイム (IR) の 3 種**（特に Azure-SSIS IR による [SSIS](MS_SSIS) 資産の移行）を補足。
+　 `Elastic on Azure` / `Azure DatabricksのNotebook`: 原文が空欄・転送のみのため、\
+　 位置づけと [Log Analytics](MS_LogAnalytics) 等との比較を補足。
+　 `Azure Managed ID`: 原文の自問「何が簡単になるのか？」に対し、\
+　 **「秘密を持たないこと」が本質**である旨を明示。\
+　 **クライアント ID とプリンシパル ID の使い分け**、IMDS の実体（`169.254.169.254`）、\
+　 **IaC で作り直すならユーザー割り当てが扱いやすい**点を補足。
+
+### フェーズ72（10ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure AI / BI）、\
+`officeandclericaltopics/`（Power BI）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| AzureのAI系サービス | [`MS_AzureAIServices.md`](MS_AzureAIServices) | `azure/` | 2025-12-03 |
+| Azure Cognitive Services | [`MS_AzureCognitiveServices.md`](MS_AzureCognitiveServices) | `azure/` | 2024-11-26 |
+| Azure Machine Learning | [`MS_AzureMachineLearning.md`](MS_AzureMachineLearning) | `azure/` | 2024-11-26 |
+| ML.NET | [`MS_MLNET.md`](MS_MLNET) | `azure/` | 2022-01-06 |
+| Power BI | [`MS_PowerBI.md`](MS_PowerBI) | `officeandclericaltopics/` | 2022-03-10 |
+| Microsoft Bot Framework | [`MS_BotFramework.md`](MS_BotFramework) | `azure/` | 2020-11-17 |
+| Bing Search API | [`MS_BingSearchAPI.md`](MS_BingSearchAPI) | `azure/` | 2021-10-18 |
+| Azure Media Services | [`MS_AzureMediaServices.md`](MS_AzureMediaServices) | `azure/` | 2022-06-28 |
+| Azure Time Series Insights | [`MS_AzureTimeSeriesInsights.md`](MS_AzureTimeSeriesInsights) | `azure/` | 2022-09-12 |
+
+※ 添付図: `MS_BotFramework_1.png`。
+
+※ 正誤・最新化の主なもの。
+　 `Azure Cognitive Services`: **Azure AI サービスへの改称**と、\
+　 個々のサービスの提供終了を網羅的に最新化。\
+　 特に **LUIS（2025 年 10 月）・QnA Maker（2025 年 3 月）の廃止**、\
+　 「決定」カテゴリ 3 種（Anomaly Detector / Content Moderator / Personalizer）の\
+　 廃止予定、Face API の**利用申請制**を明記。\
+　 生成 AI により意図解釈が LLM ＋ RAG へ移った構図も補足。
+　 `Bing Search API`: **2025 年 8 月に提供終了**し、\
+　 用途が **Grounding with Bing Search**（LLM の裏付け）に絞られた旨を明記。
+　 `Azure Media Services`: **2024 年 6 月末で提供終了**である旨を冒頭に明記。\
+　 マルチ DRM が必要な理由（PlayReady / Widevine / FairPlay の環境差）と、\
+　 **AES-128 は DRM ではない**点を補足。Video Indexer は単独で継続。
+　 `Azure Time Series Insights`: **2024 年 7 月に提供終了**（予告より前倒し）。\
+　 ウォーム／コールド ストアの層分けが\
+　 [Log Analytics](MS_LogAnalytics) と同じ発想である旨を補足。
+　 `Azure Machine Learning`: 「措定したエンドポイント」→**指定した**の誤変換を修正。\
+　 **Studio (classic) は予告どおり 2024 年 8 月末に終了**した旨を確認。\
+　 Notebooks / Designer / AutoML の**3 つの入口を問題の性質で使い分ける**という\
+　 構成の意図、**Compute Instance の止め忘れ**という最大のコスト事故、\
+　 マネージド オンライン エンドポイントへの移行を補足。\
+　 ONNX による「学習は Python、推論は .NET」という構成も補足。
+　 `ML.NET`: **現在も継続提供**されており [.NET for Apache Spark](MS_DotNetForApacheSpark) と\
+　 異なり終息していない旨を明示。\
+　 シナリオ一覧を**「やりたいこと」と「タスクの種類」の対応表**として整理し、\
+　 Model Builder / CLI / API という 3 つの作り方を補足。
+　 `Power BI`: 原文が空欄のため、製品構成、\
+　 **「Desktop が無償でも共有にはライセンスが要る」**という落とし穴、\
+　 **M / DAX の違い**、接続モード（インポート / DirectQuery / Direct Lake）を補足。
+　 `Microsoft Bot Framework`: **Bot Directory と Bot State Service は廃止**され、\
+　 「公開が前提（プライベート Bot 不可）」という制約は**現在は存在しない**旨を訂正。\
+　 v4 SDK は .NET Core 対応済み。\
+　 Gateway ＋ Queue ＋ Dispatcher という構成が\
+　 **Webhook のタイムアウト対策としての非同期化**である旨を補足。
+　 `AzureのAI系サービス`: **Azure AI サービス / Azure AI Foundry** への再編を最新化。\
+　 SaaS / PaaS / IaaS の三層を**「どこまで自分でやるか」の選定軸**として整理。
+
+### フェーズ73（10ページ）
+
+配置先: `infrastructure/platform/azure/`（Azure 残り）、`testing/`（IaC）、\
+`infrastructure/platform/sqlserver/`、`programming/data_access/`、`infrastructure/webapi/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Virtual Desktop（AVD） | [`MS_AzureVirtualDesktop.md`](MS_AzureVirtualDesktop) | `azure/` | 2021-06-24 |
+| Azure Stack | [`MS_AzureStack.md`](MS_AzureStack) | `azure/` | 2022-06-30 |
+| IaC (Infrastructure as Code) | [`MS_IaC.md`](MS_IaC) | `testing/` | 2020-06-30 |
+| Azure Resource Manager テンプレート | [`MS_ARMTemplate.md`](MS_ARMTemplate) | `azure/` | 2021-06-24 |
+| メモリ最適化データベースエンジン | [`MS_InMemoryOLTP.md`](MS_InMemoryOLTP) | `sqlserver/` | 2017-04-05 |
+| バッファー プール拡張 | [`MS_BufferPoolExtension.md`](MS_BufferPoolExtension) | `sqlserver/` | 2017-04-05 |
+| 再帰クエリ | [`MS_RecursiveQuery.md`](MS_RecursiveQuery) | `programming/data_access/` | 2020-01-29 |
+| Azure IoT Centralチュートリアル | [`MS_AzureIoTCentralTutorial.md`](MS_AzureIoTCentralTutorial) | `azure/` | 2023-07-31 |
+| Mosquitto | [`MS_Mosquitto.md`](MS_Mosquitto) | `webapi/` | 2022-01-30 |
+| Intelligent Tracking Prevention (ITP) | [`MS_IntelligentTrackingPrevention.md`](MS_IntelligentTrackingPrevention) | `webapi/` | 2021-08-31 |
+
+※ 正誤・最新化の主なもの。
+　 `Azure Resource Manager テンプレート`: **Bicep** が現在の推奨であり、\
+　 本ページが述べる `dependsOn` / `resourceId` の手作業の多くが\
+　 **自動推論で解消される**旨を補足。**`what-if`** による事前差分確認、\
+　 パスワードは `secureString` または [Key Vault](MS_AzureKeyVault) 参照にすべき点、\
+　 サブ・リソースの入れ子／独立の**混在が事故を生む**理由を補足。\
+　 「テンプレート化は構成が確定してから」という結論の妥当性も明記。
+　 `IaC (Infrastructure as Code)`: 冒頭の「IaC であって IaaC じゃない」を活かしつつ、\
+　 **命令的と宣言的の違い（冪等性）**、Azure での DSL の選択肢\
+　 （Bicep / Terraform / Pulumi）を補足。
+　 `Azure Virtual Desktop（AVD）`: 「ネイティブでは完全な閉域化ができない」は\
+　 **AVD の Private Link により現在は解消**している旨を最新化\
+　 （サードパーティ製品を入れる必要は薄れた）。\
+　 [RDS](MS_RemoteDesktopServices) の各役割との対応、FSLogix の重要性を補足。
+　 `Azure Stack`: **Azure Local への統合・再編**と、\
+　 **Azure Stack Hub の新規販売終了**を最新化。\
+　 原文の「Stack はハードウェア、Arc はソフトウェア」という対比を活かし、\
+　 **「まず Arc を検討し、足りなければ Stack」**という現在の順序を補足。
+　 `メモリ最適化データベースエンジン` / `バッファー プール拡張`: 原文が空欄のため、\
+　 **In-Memory OLTP はロック／ラッチ競合の解消、BPE は I/O 待ちの削減**という\
+　 **解決する問題の違い**を明示。\
+　 BPE は**クリーン ページのみを保持する**ため書き込みには効かない点、\
+　 現在は RAM 増設や NVMe SSD が素直である点を補足。
+　 `再帰クエリ`: 一覧に SQL Server が挙がっているが\
+　 **SQL Server は `RECURSIVE` キーワードを取らない**旨を訂正し、\
+　 T-SQL での書き換え（`REPLICATE`、`+` 連結）を提示。\
+　 **`MAXRECURSION` による無限ループ防止**、経路による循環検出、\
+　 **結合キーのインデックス**が性能を左右する点を補足。
+　 `Mosquitto`: 「Azure：AWS IoT Core」を **AWS** に修正。\
+　 **Topic 設計がそのままルーティング設計になる**点と QoS の 3 段階を補足。\
+　 [Azure IoT Hub](MS_AzureIoTHub) は**汎用 MQTT ブローカーではない**\
+　 （Topic 固定、デバイス間 Pub/Sub 不可）という重要な違いを明示。\
+　 **Paho M2Mqtt は更新停止**、**MQTTnet は v4 で API が大きく変わった**旨、\
+　 サンプルの証明書検証無効化・秘密鍵の 644 権限・CA 秘密鍵の配置についての\
+　 注意を補足。現在は SAN が必須である点も追記。
+　 `Intelligent Tracking Prevention (ITP)`: 原文が見出しのみのため、\
+　 **なぜフェデレーション認証が巻き添えになるのか**（トラッカーと挙動が同じ）を図解し、\
+　 ITP の版ごとの制限強化、Bounce Tracking Protection、\
+　 **WebID が FedCM として結実した**こと、\
+　 Chrome の 3rd Party Cookie 廃止方針の転換を最新化。
+　 `Azure IoT Centralチュートリアル`: 加速度 Z 軸「-9 未満」が\
+　 **重力加速度による裏返し判定**である旨、\
+　 「5 分ごと・最小値」の集計が**アラート疲れの回避**である旨を補足。\
+　 エクスポート先の認証に**マネージド ID** が使われている点も明示。
+
 ## opentouryo
 
 （未着手）

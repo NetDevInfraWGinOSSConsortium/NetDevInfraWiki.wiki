@@ -174,16 +174,16 @@
 
 ### ビッグデータ
 
-- .NET for Apache Spark（`MS_DotNetForApacheSpark.md`）
-- Azure Databricks（`MS_AzureDatabricks.md`）
+- [.NET for Apache Spark](MS_DotNetForApacheSpark)
+- [Azure Databricks](MS_AzureDatabricks)
 - , etc.
 - 参考：[開発基盤部会 Wiki > ビッグデータ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%93%E3%83%83%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF)
 
 ### 人工知能（AI）
 
-- ML.NET（`MS_MLNET.md`）
-- Azure Cognitive Services（`MS_AzureCognitiveServices.md`）
-- Azure Machine Learning（`MS_AzureMachineLearning.md`）
+- [ML.NET](MS_MLNET)
+- [Azure Cognitive Services](MS_AzureCognitiveServices)
+- [Azure Machine Learning](MS_AzureMachineLearning)
 - , etc.
 - 参考：[開発基盤部会 Wiki > 人工知能（AI）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD%EF%BC%88AI%EF%BC%89)
 

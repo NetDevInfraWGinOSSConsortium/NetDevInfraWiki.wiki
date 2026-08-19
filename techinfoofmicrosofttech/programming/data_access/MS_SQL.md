@@ -17,7 +17,7 @@ SQL のトピック。
 
 ### 再帰クエリ
 
-再帰クエリ（`MS_RecursiveQuery.md`）
+[再帰クエリ](MS_RecursiveQuery)
 
 ### , etc.
 

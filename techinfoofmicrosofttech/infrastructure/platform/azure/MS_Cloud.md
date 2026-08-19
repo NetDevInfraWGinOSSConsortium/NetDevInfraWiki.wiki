@@ -36,7 +36,7 @@
 - プロダクト
   - [OpenShift](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS#l45b0b87)
   - [Kubernetes](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Kubernetes)
-  - Azure Container Instances (ACI)（`MS_AzureContainerInstances.md`）
+  - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
   - Elastic Container Service (ECS)
 
 #### FaaS
@@ -72,11 +72,11 @@
 
 ### メガクラウドサービス
 
-（`MS_MegaCloudServices.md`）
+（[メガクラウドサービス](MS_MegaCloudServices)）
 
-- Azure（メガクラウドサービス: `MS_MegaCloudServices.md`）
-- AWS（メガクラウドサービス: `MS_MegaCloudServices.md`）
-- GCP（メガクラウドサービス: `MS_MegaCloudServices.md`）
+- Azure（[メガクラウドサービス](MS_MegaCloudServices)）
+- AWS（[メガクラウドサービス](MS_MegaCloudServices)）
+- GCP（[メガクラウドサービス](MS_MegaCloudServices)）
 
 ### クラウド系開発
 
@@ -88,7 +88,7 @@
 
 ### クラウド利用時の注意事項
 
-（`MS_CloudUsageConsiderations.md`）
+（[クラウド利用時の注意事項](MS_CloudUsageConsiderations)）
 
 ---
 

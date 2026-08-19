@@ -72,7 +72,7 @@
 
 - オンプレミス ネットワークを Azure に接続するためのソリューション
 - VPN を使用して Azure に接続されたオンプレミス ネットワーク
-- Azure ExpressRoute（`MS_AzureExpressRoute.md`）を使用した Azure へのオンプレミス ネットワークの接続
+- [Azure ExpressRoute](MS_AzureExpressRoute)を使用した Azure へのオンプレミス ネットワークの接続
 - 仮想ネットワーク ピアリングと VPN ゲートウェイのいずれかを選択
 - ハイブリッド VPN 接続のトラブルシューティング
 - 高可用性のネットワーク仮想アプライアンスをデプロイする

@@ -2,7 +2,7 @@
 
 - 戻る（[プロダクト](MS_Products)、[データアクセスのいろいろ](MS_DataAccessTopics)）
   - SQL Server
-  - [Azure](MS_Azure)（Azure SQL Database（`MS_AzureSQLDatabase.md`））
+  - [Azure](MS_Azure)（[Azure SQL Database](MS_AzureSQLDatabase)）
 
 ## 概要
 

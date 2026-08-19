@@ -147,11 +147,11 @@ DoS 攻撃から保護するため、サブスクリプションごとの IoT �
 - 複数のエンドポイントにメッセージをルーティング
   - [ストレージ・コンテナ](MS_AzureStorage)
   - [Azure Event Hubs](MS_AzureEventHubs)
-  - Azure Service Bus（`MS_AzureServiceBus.md`）
+  - [Azure Service Bus](MS_AzureServiceBus)
 
 #### イベント・ルーティング
 
-Azure Event Grid（`MS_AzureEventGrid.md`）でのルーティング。
+[Azure Event Grid](MS_AzureEventGrid)でのルーティング。
 
 > **補足（メッセージとイベントの違い）**: 2 つのルーティングが並ぶが、\
 > 対象が違う。

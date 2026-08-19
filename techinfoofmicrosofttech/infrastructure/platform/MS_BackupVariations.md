@@ -18,9 +18,9 @@
 
 #### ファイルのバックアップ
 
-- robocopy（`MS_Robocopy.md`）\
+- [robocopy](MS_Robocopy)\
   フォルダーの同期機能を始め、さまざまなオプションを指定してのコピーができる。
-- DFS（`MS_DFS.md`）\
+- [DFS](MS_DFS)\
   フォルダーの同期機能がある。robocopy より高級。
 
 #### 各プロダクトのバックアップ

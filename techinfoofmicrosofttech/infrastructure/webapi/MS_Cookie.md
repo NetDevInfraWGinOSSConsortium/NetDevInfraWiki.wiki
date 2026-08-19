@@ -83,7 +83,7 @@
 #### 対応
 
 - Chrome は、[SameSite 属性](MS_SameSiteAttribute)
-- Safari は、Intelligent Tracking Prevention（ITP）（`MS_IntelligentTrackingPrevention.md`）
+- Safari は、[Intelligent Tracking Prevention（ITP）](MS_IntelligentTrackingPrevention)
 
 > **補足（最新化）**: Safari（ITP）と Firefox（Total Cookie Protection）は
 > **3rd Party Cookie を既定でブロック**済みである。

@@ -17,7 +17,7 @@
 | **Table** | 大規模な半構造化データセットを使える **NoSQL KVS** | `https://<account>.table.core.windows.net` |
 | **Queue** | 大容量のクラウド サービス向けの**永続 Queue** | `https://<account>.queue.core.windows.net` |
 | **File** | [SMB](MS_NetworkBasics)プロトコルでアクセスできる**管理されたファイル共有** | `https://<account>.file.core.windows.net` |
-| **Disk** | 仮想マシンのディスク（Azureのディスク ストレージ：`MS_AzureDiskStorage.md`） | － |
+| **Disk** | 仮想マシンのディスク（[Azureのディスク ストレージ](MS_AzureDiskStorage)） | － |
 | **Data Lake** | Blob をベースにした**ビッグ データ分析専用**の機能群 | `https://<account>.dfs.core.windows.net` |
 
 ### Blob の 3 種類

@@ -46,7 +46,7 @@
 >
 > ブラウザのサードパーティ Cookie 制限
 > （[SameSite属性の件](MS_SameSiteAttribute)、
-> Intelligent Tracking Prevention（`MS_IntelligentTrackingPrevention.md`））が
+> [Intelligent Tracking Prevention](MS_IntelligentTrackingPrevention)）が
 > 強まった現在、この「Cookie に依存しない設計」の価値はむしろ上がっている。
 
 ## 用語

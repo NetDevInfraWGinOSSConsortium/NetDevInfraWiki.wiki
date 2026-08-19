@@ -24,7 +24,7 @@
 
 #### メモリ最適化データベースエンジン
 
-メモリ最適化データベースエンジン（`MS_InMemoryOLTP.md`）
+[メモリ最適化データベースエンジン](MS_InMemoryOLTP)
 
 > **補足**: SQL Server 2014 で導入された **In-Memory OLTP**（旧称 Hekaton）。\
 > メモリ最適化テーブルとネイティブ コンパイル ストアド プロシージャにより、\
@@ -35,7 +35,7 @@
 
 ### SSDアプライアンス、インスタンス
 
-SQL Server 2014 のバッファー プール拡張（`MS_BufferPoolExtension.md`）のような\
+SQL Server 2014 の[バッファー プール拡張](MS_BufferPoolExtension)のような\
 テンポラリの領域として如何に使用する。
 
 #### SQL Server SSD Appliance
@@ -93,8 +93,8 @@ SQL Server 2014 のバッファー プール拡張（`MS_BufferPoolExtension.md`
 #### プロダクト
 
 - [SSAS](MS_SSAS)
-- Azure Synapse（`MS_AzureSynapse.md`）
-- Azure Analysis Services（Azureのデータ・ストア（`MS_AzureDataStore.md`））
+- [Azure Synapse](MS_AzureSynapse)
+- Azure Analysis Services（[Azureのデータ・ストア](MS_AzureDataStore)）
 
 > **補足（最新化）**: **Azure Synapse Analytics** は、\
 > 現在 **Microsoft Fabric** に統合される方向にある\
@@ -147,7 +147,7 @@ NoSQL（`DNET_NoSQL.md`）を参照。
 
 ### Spark SQL
 
-Spark（.NET for Apache Spark（`MS_DotNetForApacheSpark.md`））向けのクエリ。
+Spark（[.NET for Apache Spark](MS_DotNetForApacheSpark)）向けのクエリ。
 
 ### HiveQL
 

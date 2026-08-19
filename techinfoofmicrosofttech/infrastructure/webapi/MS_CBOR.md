@@ -101,8 +101,8 @@
 
 ## ライブラリ
 
-- PeterO.Cbor（`MS_PeterOCbor.md`）
-- Dahomey.Cbor（`MS_DahomeyCbor.md`）
+- [PeterO.Cbor](MS_PeterOCbor)
+- [Dahomey.Cbor](MS_DahomeyCbor)
 
 > **補足（最新化）**: .NET には
 > **`System.Formats.Cbor`**（.NET 5 以降の標準ライブラリ）が追加されている。

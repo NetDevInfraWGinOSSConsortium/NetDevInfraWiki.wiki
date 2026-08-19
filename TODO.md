@@ -18,7 +18,6 @@
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | Wiresharkの操作方法 | `MS_WiresharkUsage.md` |
-| Azureの監視と管理 | `MS_AzureMonitoring.md` |
 
 #### ダンプ・デバッグ ツール
 
@@ -34,39 +33,13 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| JSONを送信するRESTサービスを作成する方法 | `MS_JSONRestService.md` |
-| JSONを受信するJSON-RPCサービスを作成する方法 | `MS_JSONRPCService.md` |
-| JSONのparseを色々試してみた。 | `MS_JSONParseExperiments.md` |
-| PeterO.Cbor | `MS_PeterOCbor.md` |
-| Dahomey.Cbor | `MS_DahomeyCbor.md` |
-| クラウド環境にFTPサーバを構築する場合 | `MS_FTPServerOnCloud.md` |
 | CRMの電子メールの管理 | `MS_CRMEmailManagement.md` |
-| Intelligent Tracking Prevention (ITP) | `MS_IntelligentTrackingPrevention.md` |
 | Content Security Policy (CSP) | `MS_ContentSecurityPolicy.md` |
-| RabbitMQ | `MS_RabbitMQ.md` |
 
 ### インフラストラクチャ
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Rancher Desktop for Windows | `MS_RancherDesktop.md` |
-| Podman Desktop for Windows | `MS_PodmanDesktop.md` |
-| リモート デスクトップ ライセンス | `MS_RDLicensing.md` |
-| リモート デスクトップ ゲートウェイ | `MS_RDGateway.md` |
-| リモート デスクトップ Webアクセス | `MS_RDWebAccess.md` |
-| リモート デスクトップ接続ブローカー | `MS_RDConnectionBroker.md` |
-| IISの動作モデル | `MS_IISOperationModel.md` |
-| IIS config | `MS_IISConfig.md` |
-| ホストヘッダー | `MS_HostHeader.md` |
-| ISAPI、HttpPlatformHandler | `MS_ISAPIandHttpPlatformHandler.md` |
-| Web/APの分離 | `MS_WebAPSeparation.md` |
-| OpenSSH | `MS_OpenSSH.md` |
-| Tera Term | `MS_TeraTerm.md` |
-| RLogin | `MS_RLogin.md` |
-| KiTTY(PuTTY) | `MS_KiTTYPuTTY.md` |
-| VHD | `MS_VHD.md` |
-| DFS | `MS_DFS.md` |
-| robocopy | `MS_Robocopy.md` |
 
 ### バックアップ
 
@@ -78,86 +51,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Azure Event Grid | `MS_AzureEventGrid.md` |
-| Azure Service Bus | `MS_AzureServiceBus.md` |
-| Azureのサブネッティング | `MS_AzureSubnetting.md` |
-| Azureの管理ポータルとARM API | `MS_AzurePortalAndARMAPI.md` |
-| Azureのクォータ | `MS_AzureQuota.md` |
-| Azure Subscriptionの管理@エンプラ | `MS_AzureSubscriptionMgmt.md` |
-| Azure Subscriptionの管理手順@エンプラ | `MS_AzureSubscriptionMgmtSteps.md` |
-| FgCF (Financial-grade Cloud Fundamentals) | `MS_FgCF.md` |
-| Azure Well-Architected Framework - Security | `MS_AzureWAFSecurity.md` |
-| Azure ExpressRoute | `MS_AzureExpressRoute.md` |
-| Azure Peering Service | `MS_AzurePeeringService.md` |
-| Azureの仮想ネットワーク ピアリング | `MS_AzureVNetPeering.md` |
-| Azure Private Link | `MS_AzurePrivateLink.md` |
-| Azure Private Endpoint | `MS_AzurePrivateEndpoint.md` |
-| OA-LANとAzureのVNETの分離 | `MS_OALANAndAzureVNet.md` |
-| Azure Virtual Desktop（AVD） | `MS_AzureVirtualDesktop.md` |
-| AzureのDNS | `MS_AzureDNS.md` |
-| Network Security Group (NSG) | `MS_AzureNSG.md` |
-| AzureのGW / LB的なモノ。 | `MS_AzureGatewayAndLB.md` |
-| Azureのプロキシ的なモノ。 | `MS_AzureProxy.md` |
-| Azureのアウトバウンド設計 | `MS_AzureOutboundDesign.md` |
-| Azure DevOps | `MS_AzureDevOps.md` |
-| Microsoft Bot Framework | `MS_BotFramework.md` |
-| Azureの評価環境を入手する | `MS_AzureTrialEnvironment.md` |
-| AzureのPoC環境を契約する | `MS_AzurePoCContract.md` |
-| AzureのPoC環境を構築する | `MS_AzurePoCSetup.md` |
-| Azure上に素早く環境を構築する | `MS_AzureQuickSetup.md` |
-| Azureの高可用性設計 | `MS_AzureHighAvailability.md` |
-| Azureによる基盤開発法 | `MS_AzureInfraDevelopment.md` |
-| Azureの課金 | `MS_AzureBilling.md` |
-| Azureの仮想マシン | `MS_AzureVirtualMachine.md` |
-| Azureの冗長化 | `MS_AzureRedundancy.md` |
-| AzureのPaaS | `MS_AzurePaaS.md` |
-| Azure App Service | `MS_AzureAppService.md` |
-| Azure Web Apps | `MS_AzureWebApps.md` |
-| Azure API Apps | `MS_AzureAPIApps.md` |
-| Azure Red Hat OpenShift | `MS_AzureRedHatOpenShift.md` |
-| Azure WebJobs | `MS_AzureWebJobs.md` |
-| Azure Functions | `MS_AzureFunctions.md` |
-| Azure SQL Database | `MS_AzureSQLDatabase.md` |
-| Azureのデータ・ストア | `MS_AzureDataStore.md` |
-| Azureのストリーム処理テクノロジ | `MS_AzureStreamProcessing.md` |
-| Azureのビッグデータ処理テクノロジ | `MS_AzureBigDataProcessing.md` |
-| AzureのBI系サービス | `MS_AzureBIServices.md` |
-| AzureのCDN | `MS_AzureCDN.md` |
-| Azure Media Services | `MS_AzureMediaServices.md` |
-| Bing Search API | `MS_BingSearchAPI.md` |
-| Azure Stack | `MS_AzureStack.md` |
-| Azure AD Privileged Identity Management (PIM) | `MS_AzureADPIM.md` |
-| Azure Policy | `MS_AzurePolicy.md` |
-| Network Security Group (NSG) | `MS_NetworkSecurityGroup.md` |
-| Azure API Management | `MS_AzureAPIManagement.md` |
-| メガクラウドサービス | `MS_MegaCloudServices.md` |
-| Azure Container Instances (ACI) | `MS_AzureContainerInstances.md` |
-| クラウド利用時の注意事項 | `MS_CloudUsageConsiderations.md` |
-| Azure Container Registry | `MS_AzureContainerRegistry.md` |
-| Microsoft Container Registry | `MS_MicrosoftContainerRegistry.md` |
-| Azure Web App for Containers | `MS_AzureWebAppForContainers.md` |
-| ACR（コンテナ・レジストリ）をプライベート化する。 | `MS_AKSPrivateACR.md` |
-| Azure SQL Databaseをプライベート化する。 | `MS_AzureSQLDatabasePrivate.md` |
-| AKSのアウトバウンドをAzure Firewallで制限する。 | `MS_AKSOutboundFirewall.md` |
-| プライベートAKSクラスタを作成する。 | `MS_PrivateAKSCluster.md` |
-| AKSクラスタ作成・操作に必要な権限 | `MS_AKSClusterPermissions.md` |
-| AzADによる条件付きアクセス機能を構成する。 | `MS_AzADConditionalAccess.md` |
-| AKS Master APIにAzAD認証を統合する。 | `MS_AKSMasterAPIAzAD.md` |
-| AKSユーザ・アプリからのリソース・アクセス | `MS_AKSResourceAccess.md` |
-| AKSのバージョン、サポート、基盤保守について。 | `MS_AKSVersionSupport.md` |
-| Azure Kubernetes Service ワークショップ | `MS_AKSWorkshop.md` |
-| Azureのディスク ストレージ | `MS_AzureDiskStorage.md` |
-| Azure Data Explorer | `MS_AzureDataExplorer.md` |
-| Azure Digital Twins | `MS_AzureDigitalTwins.md` |
-| Azure IoT Central | `MS_AzureIoTCentral.md` |
-| Azure IoT Hub Device Provisioning Service | `MS_AzureIoTHubDPS.md` |
-| Azure Time Series Insights | `MS_AzureTimeSeriesInsights.md` |
-| Azure Synapse | `MS_AzureSynapse.md` |
-| Azure Backup | `MS_AzureBackup.md` |
-| Azure Site Recovery | `MS_AzureSiteRecovery.md` |
-| VM復元ポイント | `MS_VMRestorePoint.md` |
-| AzureのDDoS対策 | `MS_AzureDDoSProtection.md` |
-| Azure上でのリトライ設計・実装 | `MS_AzureRetryDesign.md` |
 
 ### ミドルウェア（SQL Server）
 
@@ -166,9 +59,6 @@
 | CRM セキュリティモデルの作成 | `MS_DynamicsSecurityModel.md` |
 | CRM 追加のセキュリティ オプション | `MS_DynamicsSecurityOptions.md` |
 | 自習書シリーズとステップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
-| メモリ最適化データベースエンジン | `MS_InMemoryOLTP.md` |
-| バッファー プール拡張 | `MS_BufferPoolExtension.md` |
-| 再帰クエリ | `MS_RecursiveQuery.md` |
 
 ### プログラミング（.NET 系）
 
@@ -189,6 +79,7 @@
 | Python for Visual Studio Code | `MS_PythonForVSCode.md` |
 | DLL作成手順 | `MS_DLLCreationSteps.md` |
 | .NET 10への移行 | `MS_MigrationToDotNet10.md` |
+| .NETアセンブリのバージョン情報 | `MS_DotNetAssemblyVersion.md` |
 | VSデザイナの問題 | `MS_VSDesignerProblem.md` |
 | VB6→VB.NET移行 FAQ | `MS_VB6ToVBNETFAQ.md` |
 | async/await | `MS_AsyncAwait.md` |
@@ -322,17 +213,30 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| .NET for Apache Spark | `MS_DotNetForApacheSpark.md` |
-| Azure Databricks | `MS_AzureDatabricks.md` |
-| ML.NET | `MS_MLNET.md` |
-| Azure Cognitive Services | `MS_AzureCognitiveServices.md` |
-| Azure Machine Learning | `MS_AzureMachineLearning.md` |
+| Azure Databricksチュートリアル | `MS_AzureDatabricksTutorial.md` |
+| Azure IoT Hubチュートリアル | `MS_AzureIoTHubTutorial.md` |
+| .NET for Apache Sparkチュートリアル | `MS_DotNetForApacheSparkTutorial.md` |
+| .NET for Apache Sparkのデータ接続 | `MS_DotNetForApacheSparkDataAccess.md` |
+| AzureのNotebook | `MS_AzureNotebook.md` |
+| Azure Applied AI Services | `MS_AzureAppliedAIServices.md` |
+| Azure AI インフラストラクチャ | `MS_AzureAIInfrastructure.md` |
+| Microsoft Cognitive Services | `MS_MicrosoftCognitiveServices.md` |
+| Azure LUIS(Language Understanding Intelligent Service) | `MS_AzureLUIS.md` |
+| Azure DSVM / DLVM | `MS_AzureDSVM.md` |
+| Azure Machine Learningチュートリアル | `MS_AzureMachineLearningTutorial.md` |
+| Azure Machine Learningのアルゴリズム・モデル | `MS_AzureMachineLearningAlgorithms.md` |
+| Azure Machine Learningのモデルのデプロイ | `MS_AzureMachineLearningDeploy.md` |
+| Azure IoT Edgeチュートリアル | `MS_AzureIoTEdgeTutorial.md` |
+| Azure AI 資格（AI-900） | `MS_AzureAI900.md` |
+| Azure AI 資格（AI-102） | `MS_AzureAI102.md` |
+| Azure AI 資格（AI-102）対策 | `MS_AzureAI102Prep.md` |
 
 ### テスト
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| AKSをセキュアに利用するためのテクニカルリファレンス | `MS_AKSSecureReference.md` |
+| AKSをセキュアに利用する構築デモ | `MS_AKSSecureDemo.md` |
+| AKSをセキュアに利用する構築デモ（コピペ用） | `MS_AKSSecureDemoCopy.md` |
 | .NETアプリをコンテナにデプロイ | `MS_DeployDotNetAppToContainer.md` |
 | Docker for Windowsのネットワーク設定 | `MS_DockerForWindowsNetwork.md` |
 | Visual Studio Tools for Docker | `MS_VSToolsForDocker.md` |
@@ -348,8 +252,7 @@
 | CodePush | `MS_CodePush.md` |
 | XSS対策 | `MS_XSSCountermeasures.md` |
 | SQLインジェクション対策 | `MS_SQLInjectionCountermeasures.md` |
-| IaC (Infrastructure as Code) | `MS_IaC.md` |
-| ARMテンプレート | `MS_ARMTemplate.md` |
+| Visual Studio Code Docker extension | `MS_VSCodeDockerExtension.md` |
 
 #### JMeter 関連
 
@@ -448,7 +351,6 @@
 | Windows shell | `MS_WindowsShell.md` |
 | Windows Explorer | `MS_WindowsExplorer.md` |
 | Bash（Bourne-Again Shell） | `MS_Bash.md` |
-| Azure Databricks の Notebook | `MS_AzureDatabricksNotebook.md` |
 | .NET for Apache Sparkチュートリアル | `MS_DotNetForApacheSparkTutorial.md` |
 | Nano Server | `MS_NanoServer.md` |
 | Server Core | `MS_ServerCore.md` |
@@ -538,7 +440,6 @@
 | VBAは何故、最強EUCツールなのか？ | `MS_WhyVBAIsTheBestEUCTool.md` |
 | Microsoft Power Platform | `MS_PowerPlatform.md` |
 | Power Apps | `MS_PowerApps.md` |
-| Power BI | `MS_PowerBI.md` |
 | Dynamics | `MS_Dynamics.md` |
 | Dynamics CRM | `MS_DynamicsCRM.md` |
 | Dynamics AX | `MS_DynamicsAX.md` |
@@ -547,7 +448,6 @@
 | 構成管理ツール | `MS_ConfigurationManagementTools.md` |
 | 便利ツール | `MS_UtilityTools.md` |
 | PowerToys | `MS_PowerToys.md` |
-| AzureのAI系サービス | `MS_AzureAIServices.md` |
 | Azure OpenAI Service | `MS_AzureOpenAIService.md` |
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
@@ -626,4 +526,30 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | クラウドの自動化ツール | `DNET_CloudAutomationTools.md` | フェーズ56 |
 | GitLab | `DNET_GitLab.md` | フェーズ56 |
 | mBaaS | `DNET_mBaaS.md` | フェーズ56 |
+| PMP：計画 - リスク | `DNET_PMPPlanningRisk.md` | フェーズ65 |
+| SC：脅威 - DoS攻撃 | `DNET_SecurityThreatsDoS.md` | フェーズ65 |
+| サーバレス・アーキテクチャ | `DNET_Serverless.md` | フェーズ67 |
+| ゼロトラスト | `DNET_ZeroTrust.md` | フェーズ68 |
+| SC：対策技術 - 防御・侵入検知 | `DNET_SecurityCountermeasureDefense.md` | フェーズ68 |
+| SC（セキュリティ管理／ISMS） | `DNET_SecurityManagement.md` | フェーズ68 |
+| SM（サービス管理／ITIL） | `DNET_ServiceManagement.md` | フェーズ68 |
+| WWWブラウザのセッション等を別にする。 | `DNET_BrowserSessionSeparation.md` | フェーズ69 |
+| コンテナの標準仕様 | `DNET_ContainerStandards.md` | フェーズ69 |
+| 人工知能（AI） | `DNET_AI.md` | フェーズ71-73 |
+| 機械学習（machine learning） | `DNET_MachineLearning.md` | フェーズ71-73 |
+| 深層学習（deep learning） | `DNET_DeepLearning.md` | フェーズ71-73 |
+| Apache Spark | `DNET_ApacheSpark.md` | フェーズ71-73 |
+| Spark SQL | `DNET_SparkSQL.md` | フェーズ71-73 |
+| Spark MLlib | `DNET_SparkMLlib.md` | フェーズ71-73 |
+| Spark Structured Streaming | `DNET_SparkStructuredStreaming.md` | フェーズ71-73 |
+| PySpark | `DNET_PySpark.md` | フェーズ71-73 |
+| Hadoop | `DNET_Hadoop.md` | フェーズ71-73 |
+| scikit-learn | `DNET_ScikitLearn.md` | フェーズ71-73 |
+| MongoDB | `DNET_MongoDB.md` | フェーズ71-73 |
+| Cassandra | `DNET_Cassandra.md` | フェーズ71-73 |
+| Elasticsearch | `DNET_Elasticsearch.md` | フェーズ71-73 |
+| NoSQL - 時系列型 | `DNET_NoSQLTimeSeries.md` | フェーズ71-73 |
+| 統合開発環境 (IDE) | `DNET_IDE.md` | フェーズ71-73 |
+| チャット | `DNET_Chat.md` | フェーズ71-73 |
+| ユースケース検証（DX系） | `DNET_UseCaseVerificationDX.md` | フェーズ71-73 |
 

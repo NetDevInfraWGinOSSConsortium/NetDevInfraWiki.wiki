@@ -86,7 +86,7 @@
 
 ### その他 config関連
 
-#### IIS config（`MS_IISConfig.md`）
+#### [IIS config](MS_IISConfig)
 
 [IIS](MS_IIS) 関連の config ファイルを纏めた。
 

@@ -52,7 +52,7 @@ API Gateway を置くことで、これらを 1 箇所に集約できる。
 
 | 分類 | 例 |
 | --- | --- |
-| マネージド サービス | Azure API Management（`MS_AzureAPIManagement.md`）、Azure Front Door、AWS API Gateway |
+| マネージド サービス | [Azure API Management](MS_AzureAPIManagement)、[Azure Front Door](MS_AzureFrontDoor)、AWS API Gateway |
 | セルフ ホスト | Kong、KrakenD、Envoy、NGINX |
 | .NET ライブラリ | **YARP**（Yet Another Reverse Proxy）、Ocelot |
 

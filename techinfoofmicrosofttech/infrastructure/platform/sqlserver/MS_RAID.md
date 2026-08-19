@@ -179,7 +179,7 @@ RAID 0, 1 以上の信頼性を必要とする場合は、
 > | 書き込みペナルティ | 支配的 | SSD でも RAID 5/6 では残る（加えて書き込み寿命の問題） |
 >
 > クラウド（[Azureのストレージ](MS_AzureStorage)、\
-> Azureのディスク ストレージ（`MS_AzureDiskStorage.md`））では、\
+> [Azureのディスク ストレージ](MS_AzureDiskStorage)）では、\
 > RAID レベルを選ぶのではなく\
 > **ディスクの SKU（Premium SSD / Ultra Disk）と\
 > IOPS・スループットの上限**を選ぶ設計になる。\

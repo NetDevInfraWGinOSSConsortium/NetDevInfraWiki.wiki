@@ -1,6 +1,6 @@
 # Copilot
 
-- 戻る（[事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)、AzureのAI系サービス（`MS_AzureAIServices.md`））
+- 戻る（[事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)、[AzureのAI系サービス](MS_AzureAIServices)）
   - Copilot
 
 ## 概要

@@ -3,7 +3,7 @@
 - 戻る（[Azureのメッセージング・サービス](MS_AzureMessagingServices)）
   - Azure Event Hubs
   - [Azure IoT Hub](MS_AzureIoTHub)
-  - Azure Event Grid（`MS_AzureEventGrid.md`） / Azure Service Bus（`MS_AzureServiceBus.md`）
+  - [Azure Event Grid](MS_AzureEventGrid) / [Azure Service Bus](MS_AzureServiceBus)
 
 ## 概要
 

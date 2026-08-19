@@ -38,8 +38,8 @@
 
 以下が参考になる。
 
-- JSONを送信するRESTサービスを作成する方法（`MS_JSONRestService.md`）
-- JSONを受信するJSON-RPCサービスを作成する方法（`MS_JSONRPCService.md`）
+- [JSONを送信するRESTサービスを作成する方法](MS_JSONRestService)
+- [JSONを受信するJSON-RPCサービスを作成する方法](MS_JSONRPCService)
 
 ### 認証
 

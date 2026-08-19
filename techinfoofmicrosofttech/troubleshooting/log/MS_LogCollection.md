@@ -113,7 +113,7 @@ schtasks /QUERY /FO CSV /V /S <サーバ名> > TasksLog.log
 
 ## クラウド系
 
-- Azureの監視と管理（`MS_AzureMonitoring.md`）
+- [Azureの監視と管理](MS_AzureMonitoring)
 
 ※ クラウド／コンテナ前提では、各ノードのファイルを個別に集めるのではなく、\
 **エージェントで集約**する構成が標準\

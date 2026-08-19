@@ -64,7 +64,7 @@
   - Swagger の仕様に準じた [REST](MS_REST)ful API のインターフェイスであれば、\
     Swagger Spec Files という、WebAPI 定義書を自動生成・提供できる。
   - これにより、特定のプラットフォームに依存しないデータ交換が可能\
-    （JSONを送信するRESTサービスを作成する方法（`MS_JSONRestService.md`）で言った、\
+    （[JSONを送信するRESTサービスを作成する方法](MS_JSONRestService)で言った、\
     データコントラクトに JSON フォーマットを使用するのと同じ手法）。
 
 | ツール | 役割 |

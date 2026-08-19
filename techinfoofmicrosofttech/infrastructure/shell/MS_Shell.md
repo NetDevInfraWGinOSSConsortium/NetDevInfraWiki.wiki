@@ -107,7 +107,7 @@ CUIシェルには、以下のものがある。
 
 ### Notebook系はインタラクティブ
 
-Notebook系（`MS_AzureDatabricksNotebook.md`）では、CUIシェルを持たないスクリプト言語（代表的なものはPython）でも、インタラクティブに実行可能。
+[Notebook系](MS_AzureDatabricksNotebook)では、CUIシェルを持たないスクリプト言語（代表的なものはPython）でも、インタラクティブに実行可能。
 
 ## UNIX / Linuxのシェル
 

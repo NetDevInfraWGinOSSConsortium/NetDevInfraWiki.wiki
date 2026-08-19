@@ -1,9 +1,9 @@
 # SSAS
 
-- 戻る（[SQL Server](MS_SQLServer)、AzureのBI系サービス（`MS_AzureBIServices.md`））
+- 戻る（[SQL Server](MS_SQLServer)、[AzureのBI系サービス](MS_AzureBIServices)）
   - SSAS
   - [SSMS](MS_SSMS) / [SSIS](MS_SSIS) / [SSRS](MS_SSRS)
-  - Power BI（`MS_PowerBI.md`） / Azure Data Explorer（`MS_AzureDataExplorer.md`） / Azure Synapse（`MS_AzureSynapse.md`）
+  - [Power BI](MS_PowerBI) / [Azure Data Explorer](MS_AzureDataExplorer) / [Azure Synapse](MS_AzureSynapse)
 
 ## 概要
 
@@ -291,7 +291,7 @@ STEP 2. Analysis Services 多次元モデルの基本操作
 > | 製品 | 位置付け |
 > |---|---|
 > | **SSAS** | オンプレミス。多次元／表形式 |
-> | **Azure Analysis Services** | SSAS 表形式モードの PaaS 版（AzureのBI系サービス（`MS_AzureBIServices.md`）） |
+> | **Azure Analysis Services** | SSAS 表形式モードの PaaS 版（[AzureのBI系サービス](MS_AzureBIServices)） |
 > | **Power BI Premium / Fabric のセマンティック モデル** | 表形式エンジンの発展形。**現在の主軸** |
 >
 > Microsoft は Azure Analysis Services から\

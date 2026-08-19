@@ -109,7 +109,7 @@
 > どこまで守れているのかを説明できない\
 > （[SQL Server の障害復旧](MS_SQLServerDisasterRecovery)）。
 
-### Security（`MS_AzureWAFSecurity.md`）
+### [Security](MS_AzureWAFSecurity)
 
 脅威からアプリケーションとデータを保護
 
