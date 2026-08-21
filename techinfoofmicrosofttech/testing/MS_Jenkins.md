@@ -28,15 +28,15 @@ Hudson は Sun Microsystems の下でオープンソースとして開発され�
 
 ### 構成管理ツール
 
-構成管理ツール（`MS_ConfigurationManagementTools.md`）
+[構成管理ツール](MS_ConfigurationManagementTools)
 
-Git（`MS_Git.md`） -> GitHub（`MS_GitHub.md`）
+[Git](MS_Git) -> [GitHub](MS_GitHub)
 
 ### ビルド
 
 [ビルド](MS_Build)
 
-ビルドスクリプト（`MS_BuildScript.md`） -> MSBuild（`MS_MSBuild.md`）
+[ビルドスクリプト](MS_BuildScript) -> [MSBuild](MS_MSBuild)
 
 ### テスト
 
@@ -93,7 +93,7 @@ Git（`MS_Git.md`） -> GitHub（`MS_GitHub.md`）
 
 ### Jenkins構築手順
 
-Jenkins構築手順（`MS_JenkinsSetup.md`）
+[Jenkins構築手順](MS_JenkinsSetup)
 
 ---
 

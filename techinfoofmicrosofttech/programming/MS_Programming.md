@@ -10,7 +10,7 @@
 
 - [Visual Basic](MS_VisualBasic)
 - [.NET開発](MS_DotNetDevelopment) > [.NET言語](MS_DotNetLanguages)
-- モバイル系開発（`MS_MobileDevelopment.md`）
+- [モバイル系開発](MS_MobileDevelopment)
 - [クラウド系開発](MS_CloudDevelopment)
 - [その他、開発の色々](MS_MiscDevelopmentTopics)
 

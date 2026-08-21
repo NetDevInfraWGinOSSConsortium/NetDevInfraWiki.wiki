@@ -1,6 +1,6 @@
 # IIS Express
 
-- 戻る（[IIS](MS_IIS)、Express関連（`MS_VisualStudioExpress.md`））
+- 戻る（[IIS](MS_IIS)、[Express関連](MS_VisualStudioExpress)）
   - IIS Express
   - [Visual Studio](MS_VisualStudio)
 
@@ -120,7 +120,7 @@ Project ファイルで以下の様な設定を行う。
 ### SSL設定 / クライアント証明書
 
 いずれも可能らしい。\
-クライアント証明書については ASP.NET＋クライアント証明書（`MS_ASPNETClientCert.md`）を参照。
+クライアント証明書については [ASP.NET＋クライアント証明書](MS_ASPNETClientCert)を参照。
 
 ## ハマリ
 

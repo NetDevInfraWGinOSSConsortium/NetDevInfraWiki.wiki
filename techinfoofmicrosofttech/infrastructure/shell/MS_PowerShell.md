@@ -389,7 +389,7 @@ Windows Server 2012以降は管理コンソールの裏はPowerShellコマンド
 
 #### リモート
 
-（`MS_PowerShellRemoting.md`）
+（[PowerShellをリモートコンピューターで実行](MS_PowerShellRemoting)）
 
 ```powershell
 Invoke-Command -ComputerName マシン名 -ScriptBlock { ・・・コード・・・ }

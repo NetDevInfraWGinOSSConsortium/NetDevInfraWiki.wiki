@@ -17,7 +17,7 @@
 
 ## 詳細
 
-### Sharp Develop（`MS_SharpDevelop.md`）
+### [Sharp Develop](MS_SharpDevelop)
 
 私は、Sharp Develop ver4.4 を使ってました。\
 （Open棟梁の VB プロジェクトを作成する際に）

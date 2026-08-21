@@ -6,12 +6,12 @@
 
 ## 概要
 
-JMeter では、フィルタや抽出などで正規表現（`MS_RegularExpression.md`）を\
+JMeter では、フィルタや抽出などで[正規表現](MS_RegularExpression)を\
 使用することが多い。
 
 ## 正規表現
 
-Perl5 互換の正規表現（`MS_RegularExpression.md`）を使用できる模様\
+Perl5 互換の[正規表現](MS_RegularExpression)を使用できる模様\
 （なお、.NET Framework の正規表現も Perl5 互換）。
 
 > **補足（実装の系譜）**: JMeter が使っているのは\
@@ -226,7 +226,7 @@ name="xxxx" value="(.+?)"
 
 ### 正規表現
 
-正規表現（`MS_RegularExpression.md`）
+[正規表現](MS_RegularExpression)
 
 ---
 

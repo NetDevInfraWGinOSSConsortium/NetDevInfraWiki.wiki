@@ -120,8 +120,8 @@ Windows、Linux などのクロスプラットフォーム環境下での\
 
 ### 言語拡張
 
-- CSharp for Visual Studio Code（`MS_CSharpForVSCode.md`）
-- Python for Visual Studio Code（`MS_PythonForVSCode.md`）
+- [CSharp for Visual Studio Code](MS_CSharpForVSCode)
+- [Python for Visual Studio Code](MS_PythonForVSCode)
 
 > **補足（C# 拡張の現状）**: C# 拡張は\
 > **OmniSharp ベースから Roslyn ベースの新実装（C# Dev Kit）** に\
@@ -139,7 +139,7 @@ Windows、Linux などのクロスプラットフォーム環境下での\
 
 ## 用例
 
-- Visual Studio CodeによるSPA開発（`MS_VSCodeSPADevelopment.md`）
+- [Visual Studio CodeによるSPA開発](MS_VSCodeSPADevelopment)
 
 ## 参考
 

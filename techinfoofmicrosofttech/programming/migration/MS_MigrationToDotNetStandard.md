@@ -198,7 +198,7 @@
 > （`IHostingEnvironment` も .NET Core 3.0 で非推奨になった）。
 
 - 参考
-  - Webサイトのパスを取得する方法（`MS_GettingWebSitePaths.md`）
+  - [Webサイトのパスを取得する方法](MS_GettingWebSitePaths)
   - Getting the Web Root Path and the Content Root Path in ASP.NET Core | Marius Schulz\
     https://blog.mariusschulz.com/2016/05/22/getting-the-web-root-path-and-the-content-root-path-in-asp-net-core
 
@@ -225,7 +225,7 @@
 
 #### Session / Cookie
 
-- Session — ASP.NET CoreのSession利用方法（`MS_ASPNETCoreSession.md`）\
+- Session — [ASP.NET CoreのSession利用方法](MS_ASPNETCoreSession)\
   ※ HttpContext 経由でアクセスする。
 - [Cookie](MS_Cookie)
   - ASP.NET Core Working With Cookie\

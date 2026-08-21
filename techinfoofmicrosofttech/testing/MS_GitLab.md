@@ -1,8 +1,8 @@
 # GitLab
 
-- 戻る（OSSホスティング・サービス（`MS_OSSHostingServices.md`））
+- 戻る（[OSSホスティング・サービス](MS_OSSHostingService)）
   - GitLab
-  - GitHub（`MS_GitHub.md`） / GitBucket（`MS_GitBucket.md`）
+  - [GitHub](MS_GitHub) / GitBucket（`MS_GitBucket.md`）
 
 ## 概要
 

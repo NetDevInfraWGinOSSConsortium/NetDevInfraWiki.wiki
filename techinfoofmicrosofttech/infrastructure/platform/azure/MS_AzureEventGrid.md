@@ -287,7 +287,7 @@
 
 - [Azure Functions](MS_AzureFunctions)
 - [Azure Event Hubs](MS_AzureEventHubs)
-- Power Automate（RPA (Robotic Process Automation)（`MS_RPA.md`））
+- Power Automate（[RPA (Robotic Process Automation)](MS_RPA)）
 - [Azure Service Bus](MS_AzureServiceBus)
 - [Queue Storage](MS_AzureStorage)
 - WebHooks\

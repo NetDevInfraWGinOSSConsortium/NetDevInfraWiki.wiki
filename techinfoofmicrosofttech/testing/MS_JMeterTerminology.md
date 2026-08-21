@@ -618,7 +618,7 @@ System プロパティまたは JMeter プロパティの値が表示される�
 
 |#|アサーション名|説明|
 |---|---|---|
-|1|Response Assertion|Perl 互換の正規表現（`MS_RegularExpression.md`）かプレインテキストで比較チェック|
+|1|Response Assertion|Perl 互換の[正規表現](MS_RegularExpression)かプレインテキストで比較チェック|
 |2|Compare Assertion|応答の比較チェック（大量のリソースを消費）|
 |3|HTML Assertion|JTidy を使って応答の HTML 文法をチェック|
 |4|XML Assertion|応答の XML 文法をチェック|

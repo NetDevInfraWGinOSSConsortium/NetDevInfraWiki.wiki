@@ -128,15 +128,15 @@ appsettings.json に変更されている。
 
 ### ASP.NET Core における DI
 
-ASP.NET Core における DI（`MS_ASPNETCoreDI.md`）を参照。
+[ASP.NET Core における DI](MS_ASPNETCoreDI)を参照。
 
 ### ASP.NET Coreのデータ保護
 
-ASP.NET Coreのデータ保護（`MS_ASPNETCoreDataProtection.md`）を参照。
+[ASP.NET Coreのデータ保護](MS_ASPNETCoreDataProtection)を参照。
 
 ### ASP.NET CoreのSession利用方法
 
-ASP.NET CoreのSession利用方法（`MS_ASPNETCoreSession.md`）を参照。
+[ASP.NET CoreのSession利用方法](MS_ASPNETCoreSession)を参照。
 
 ## 参考
 

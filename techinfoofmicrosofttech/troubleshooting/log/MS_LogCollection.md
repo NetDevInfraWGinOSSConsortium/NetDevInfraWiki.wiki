@@ -14,7 +14,7 @@
 
 | 種別 | 参照先 |
 | --- | --- |
-| アプリケーション・ログ | .NETのログ（`MS_DotNetLogging.md`） |
+| アプリケーション・ログ | [.NETのログ](MS_DotNetLogging) |
 | イベント・ログ | [イベント・ログ](MS_EventLog) |
 | IISのログ | [IISのログ](MS_IISLog) |
 | SQL Server のログ | [SQL Server のログ](MS_SQLServerLog) |

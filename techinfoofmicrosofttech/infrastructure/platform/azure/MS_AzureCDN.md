@@ -2,7 +2,7 @@
 
 - 戻る
   - [Azure](MS_Azure)
-  - CDN（Content Delivery Network）（`MS_CDN.md`）
+  - [CDN（Content Delivery Network）](MS_CDN)
 
 ## 概要
 

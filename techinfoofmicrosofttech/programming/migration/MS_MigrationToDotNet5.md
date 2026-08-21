@@ -3,8 +3,8 @@
 - 戻る（[移行・マイグレーション](MS_Migration) > [各種、技術毎の移行性](MS_MigratabilityByTechnology) > [.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)、[.NET 5](MS_DotNet5)）
   - [.NET Coreへの移行](MS_MigrationToDotNetCore)
   - .NET 5への移行
-  - .NET 6への移行（`MS_MigrationToDotNet6.md`）
-  - .NET 8への移行（`MS_MigrationToDotNet8.md`）
+  - [.NET 6への移行](MS_MigrationToDotNet6)
+  - [.NET 8への移行](MS_MigrationToDotNet8)
 
 ## 概要
 
@@ -28,7 +28,7 @@
 
 ### BinaryFormatter
 
-.NET の Serialize（`MS_DotNetSerialize.md`）の件。
+[.NET の Serialize](MS_DotNetSerialize)の件。
 
 > **補足（これが最大の非互換）**: [.NET 5](MS_DotNet5)で\
 > **`BinaryFormatter` は既定で無効**になった\
@@ -61,7 +61,7 @@
 
 ### VSデザイナの問題
 
-VSデザイナの問題（`MS_VSDesignerProblem.md`）
+[Visual Studioデザイナの問題](MS_VSDesignerProblem)
 
 - 以下のような対応が必要だった。
 - 参考

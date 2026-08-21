@@ -1,6 +1,6 @@
 # AutoMapper
 
-- 戻る（ASP.NET MVCの利用方法（`MS_ASPNETMVCUsage.md`））
+- 戻る（[ASP.NET MVCの利用方法](MS_ASPNETMVCUsage)）
   - AutoMapper
   - [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
 

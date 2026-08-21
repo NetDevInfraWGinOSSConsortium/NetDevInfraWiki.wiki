@@ -80,7 +80,7 @@
 
 などにより、若干のプログラム修正が必要になることもある。
 
-- 例： .NETバージョンアップ（`MS_DotNetVersionUpgrade.md`）、VC++バージョンアップ（`MS_VCPlusPlusUpgrade.md`）など。
+- 例： [.NETバージョンアップ](MS_DotNetVersionUpgrade)、VC++バージョンアップ（`MS_VCPlusPlusUpgrade.md`）など。
 
 #### 手修正有りのコンバージョン移行
 
@@ -107,7 +107,7 @@
 
 による代替品の利用により、ライブラリのI/O、I/F変更が発生するため、修正の範囲が非常に大きくなることがあるので注意が必要。
 
-- 例：[VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)、ASP.NET 1.1 → ASP.NET 2.0（.NETバージョンアップ: `MS_DotNetVersionUpgrade.md`）など。
+- 例：[VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)、ASP.NET 1.1 → ASP.NET 2.0（[.NETバージョンアップ](MS_DotNetVersionUpgrade)）など。
 
 ### その他の移行
 

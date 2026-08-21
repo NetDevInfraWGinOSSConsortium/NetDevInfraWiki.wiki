@@ -1,8 +1,8 @@
 # SVN vs Git vs TFS
 
-- 戻る（構成管理ツール（`MS_ConfigurationManagementTools.md`）、[VS系コンテンツ](MS_VisualStudioContents)）
+- 戻る（[構成管理ツール](MS_ConfigurationManagementTools)、[VS系コンテンツ](MS_VisualStudioContents)）
   - SVN vs Git vs TFS
-  - [GitLab](MS_GitLab) / GitHub（`MS_GitHub.md`）
+  - [GitLab](MS_GitLab) / [GitHub](MS_GitHub)
 
 ## 概要
 
@@ -10,8 +10,8 @@
 
 トレンドとしては、
 
-- Windows 環境でも OSS の SVN（Subversion）or Git（`MS_Git.md`）が利用されることが多い。
-- 分散型バージョン管理システムが必要であれば、Git（`MS_Git.md`）。ただし、難易度が高い。
+- Windows 環境でも OSS の SVN（Subversion）or [Git](MS_Git)が利用されることが多い。
+- 分散型バージョン管理システムが必要であれば、[Git](MS_Git)。ただし、難易度が高い。
 - 分散型バージョン管理システムが不要であれば、\
   以下の中央集中型のバージョン管理システムを使用する。
   - SVN（Subversion）
@@ -38,7 +38,7 @@
 ### TFS
 
 - バージョン管理システムに中央集中型の TFVC だけでなく\
-  分散型の Git（`MS_Git.md`）も選択できる。
+  分散型の [Git](MS_Git)も選択できる。
 - バージョン管理システムの機能だけでなく、ALM ソリューションとしての機能を持つ。\
   ALM とは、ソフトウェア開発における要件管理から変更・構成管理、\
   テスト管理（[CI](MS_CI)）など、アプリケーション・ライフサイクル全般を\

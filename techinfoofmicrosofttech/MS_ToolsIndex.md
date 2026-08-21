@@ -15,8 +15,8 @@
 
 （[開発ツール](MS_DevelopmentTools)）
 
-- 開発支援ツール（`MS_DevelopmentSupportTools.md`）
-- 構成管理ツール（`MS_ConfigurationManagementTools.md`）
+- [開発支援ツール](MS_DevelopmentSupportTools)
+- [構成管理ツール](MS_ConfigurationManagementTools)
 - [ドキュメンテーション・ツール](MS_DocumentationTools)
 
 #### [End User Computing (EUC)](MS_EndUserComputing)
@@ -28,7 +28,7 @@
 - Microsoft Power Platform（`MS_PowerPlatform.md`）
   - Power Apps（`MS_PowerApps.md`）
   - [Power BI](MS_PowerBI)
-- RPA (Robotic Process Automation)（`MS_RPA.md`）
+- [RPA (Robotic Process Automation)](MS_RPA)
 
 ### [障害対応に使用するツールの一覧](MS_TroubleshootingToolsList)
 

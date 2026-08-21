@@ -79,7 +79,7 @@ https://portal.azure.com
 L7 プロキシを使用
 
 - 自テナントへのアクセスのみに制限する。
-- ただし、CDN（`MS_CDN.md`）も利用するので、
+- ただし、[CDN](MS_CDN)も利用するので、
   - [VNET](MS_AzureVirtualNetwork)上の管理用踏み台＋[Azure Firewall](MS_AzureFirewall)での構築が吉。
   - VNET への接続は、[Microsoft Peering](MS_AzureExpressRoute) or [Azure Peering Service](MS_AzurePeeringService)
 

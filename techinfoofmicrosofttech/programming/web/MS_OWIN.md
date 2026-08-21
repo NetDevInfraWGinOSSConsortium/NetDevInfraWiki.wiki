@@ -90,7 +90,7 @@ Func<IDictionary<string, object>, Task>
 - ログイン処理を行うOWINミドルウェアの作成 - Qiita\
   http://qiita.com/ken200/items/fea146f0bad9d21fe302
 
-### OWIN化手順（`MS_OWINMigrationSteps.md`）
+### [OWIN化手順](MS_OWINMigrationSteps)
 
 シンプルに
 

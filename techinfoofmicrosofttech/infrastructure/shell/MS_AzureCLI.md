@@ -90,7 +90,7 @@ and enter the code ＜認証コード＞ to authenticate.
 >
 > なお、CI/CD で使う場合は対話ログインではなく\
 > **サービス プリンシパル**（[Azure Service Principal](MS_AzureServicePrincipal)）\
-> または **マネージド ID**（[Azure Managed Identity](MS_AzureManagedIdentity)）を使う。
+> または **マネージド ID**（[Azure Managed Identity](MS_AzureManagedID)）を使う。
 >
 > ```bash
 > az login --service-principal -u <appId> -p <secret> --tenant <tenantId>

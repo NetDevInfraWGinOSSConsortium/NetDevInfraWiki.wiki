@@ -86,7 +86,7 @@
   [Microsoft Store](https://www.microsoft.com/ja-jp/store/b/home) に登録し\
   Edge で利用可能にする計画が発表されている。
 
-- その他、React Native for Windows（`MS_ReactNativeForWindows.md`） や\
+- その他、[React Native for Windows](MS_ReactNativeForWindows) や\
   Electron（`DNET_Electron.md`）を、\
   UWPアプリとしてストア登録する事も出来る模様。
 

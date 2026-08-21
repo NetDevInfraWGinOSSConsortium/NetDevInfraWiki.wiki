@@ -46,7 +46,7 @@
 ### CLI
 
 - 共通言語基盤（CLI : Common Language Infrastructure）
-- .NET Framework（`MS_DotNetFramework.md`）の基幹を構成する仕様\
+- [.NET Framework](MS_DotNetFramework)の基幹を構成する仕様\
   （ECMA-335 および ISO/IEC 23271）
 - CLI は、言語やプラットフォームに依存しない環境を定義しており、\
   様々な言語で書いたソースコードを他のプラットフォームでも使える。
@@ -93,7 +93,7 @@
 
 ### .NET Framework
 
-皆さんご存知の .NET Framework（`MS_DotNetFramework.md`）。
+皆さんご存知の [.NET Framework](MS_DotNetFramework)。
 
 #### BCL
 
@@ -162,7 +162,7 @@ Target Framework Monikers (TFMs)
 > | `net8.0` | プラットフォーム非依存（Windows / Linux / macOS で動く） |
 > | `net8.0-windows` | Windows 専用 API を使う（[Windows Forms](MS_WindowsForms) / [WPF](MS_WPF) / [COM](MS_COM)） |
 > | `net8.0-android` / `net8.0-ios` / `net8.0-maccatalyst` | [.NET MAUI](MS_DotNetMAUI) 等 |
-> | `netstandard2.0` | .NET Framework（`MS_DotNetFramework.md`）とも共有したいライブラリ向け（現役） |
+> | `netstandard2.0` | [.NET Framework](MS_DotNetFramework)とも共有したいライブラリ向け（現役） |
 >
 > つまり「[.NET Core](MS_DotNetCore) / [Mono](MS_Mono) / .NET Framework という\
 > 3 系統をどう繋ぐか」という本ページの問題意識は、\
@@ -257,7 +257,7 @@ Roslyn ベースのアナライザー
 ## アンマネージド
 
 - [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
-- アンマネージドコードのクロスプラットフォーム化（`MS_UnmanagedCodeCrossPlatform.md`）
+- [アンマネージドコードのクロスプラットフォーム化](MS_UnmanagedCodeCrossPlatform)
 
 ## 事例
 

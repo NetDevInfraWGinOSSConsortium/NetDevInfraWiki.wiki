@@ -251,7 +251,7 @@ Windows 7(64bit) / Office 2010(32bit) 環境での検証結果
 
 ### コード・アクセス・セキュリティ ポリシーの設定
 
-（`MS_CodeAccessSecurity.md`）
+（[コード・アクセス・セキュリティ](MS_CodeAccessSecurity)）
 
 こちらにも同様に32bit設定と64bit設定があるようです。\
 ホストするアプリが32bitの場合、対象アプリが64bitでも、\

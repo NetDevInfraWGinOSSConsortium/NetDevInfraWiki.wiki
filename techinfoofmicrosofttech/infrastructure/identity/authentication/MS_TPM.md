@@ -199,7 +199,7 @@ Trusted Computing Group (TCG) による仕様を満たす制御が実装され�
 > **補足（最新化）**: この仕組みは現在\
 > **Device Health Attestation (DHA)** と呼ばれ、\
 > Microsoft Intune および Microsoft Entra ID の\
-> [条件付きアクセス](MS_AzureADConditionalAccess)と連動する。\
+> [条件付きアクセス](MS_AzureConditionalAccess)と連動する。\
 > 検証基盤としては **Microsoft Azure Attestation** が使われる。
 >
 > 「デバイスが正常でなければ、\

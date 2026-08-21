@@ -18,7 +18,7 @@ Access Control Service（ACS）が担ってきた\
 [Azure AD](MS_AzureActiveDirectory) と Azure Active Directory B2C で\
 **異なる機能**である模様。
 
-（B2C は、[Managed ID](MS_AzureManagedIdentity) や [RBAC](MS_RBAC) との連携等の機能が無いもよう）
+（B2C は、[Managed ID](MS_AzureManagedID) や [RBAC](MS_RBAC) との連携等の機能が無いもよう）
 
 > **補足**: この整理は正しい。B2C は
 > **Azure AD とは別種のテナント**であり、用途が異なる。
@@ -28,7 +28,7 @@ Access Control Service（ACS）が担ってきた\
 > | 対象 | **社員・組織内**のユーザ | **一般消費者**（自社サービスの顧客） |
 > | アカウント | 管理者が発行 | **利用者が自分でサインアップ** |
 > | 認証元 | 組織のディレクトリ | ローカル アカウント＋ソーシャル ログイン |
-> | Azure リソースの認可 | [RBAC](MS_RBAC)・[Managed ID](MS_AzureManagedIdentity) と統合 | **統合されない** |
+> | Azure リソースの認可 | [RBAC](MS_RBAC)・[Managed ID](MS_AzureManagedID) と統合 | **統合されない** |
 > | 画面 | 組織のブランド | **完全にカスタマイズ可能** |
 >
 > つまり B2C は「Azure AD の B2C 版」ではなく、

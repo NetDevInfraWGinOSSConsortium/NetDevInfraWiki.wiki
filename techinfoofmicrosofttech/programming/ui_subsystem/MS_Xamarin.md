@@ -1,6 +1,6 @@
 # Xamarin
 
-- 戻る（[Mono](MS_Mono)、[XAML](MS_XAML)、.NETとスマホ（`MS_DotNetAndSmartphone.md`））
+- 戻る（[Mono](MS_Mono)、[XAML](MS_XAML)、[.NETとスマホ](MS_DotNetAndSmartphone)）
   - [UWP](MS_UWP)
   - Xamarin
   - [Uno Platform](MS_UnoPlatform)
@@ -11,7 +11,7 @@
 - 各種ネイティブ・アプリの開発が可能な SDK や IDE の開発ツール群の総称
 
 - もともと、
-  - Xamarin Studio（`MS_XamarinStudio.md`）で開発可能だったが、
+  - [Xamarin Studio](MS_XamarinStudio)で開発可能だったが、
   - 2016年2月、Microsoft に買収され、\
     [Visual Studio](MS_VisualStudio)に無償で同梱された。
 
@@ -39,7 +39,7 @@
 
 > ※ ≒ 予想したとおり。
 
-### Xamarin Studio（`MS_XamarinStudio.md`）
+### [Xamarin Studio](MS_XamarinStudio)
 
 開発環境の変遷
 

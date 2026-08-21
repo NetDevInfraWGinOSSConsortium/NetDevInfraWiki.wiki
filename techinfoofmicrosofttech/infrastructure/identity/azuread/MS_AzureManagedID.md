@@ -46,6 +46,16 @@
 > **補足（最新化）**: 現在の呼称は\
 > **Microsoft Entra マネージド ID** である。
 
+> **補足（「仮想アカウント的」という喩えについて）**: この喩えは的確である。\
+> どちらも「**パスワードを管理しなくてよい、リソースに紐づいた ID**」であり、\
+> 資格情報のライフサイクルをプラットフォームが面倒を見る。
+>
+> - [仮想アカウント](MS_VirtualAccount) — マシン アカウントの資格情報を使う
+> - マネージド ID — Azure プラットフォームが証明書を管理・ローテーションする
+>
+> [gMSA](MS_gMSA) がドメイン環境で解いた問題を、\
+> Azure で解いたものと考えるとよい。
+
 ## 詳細
 
 ### 用語
@@ -106,6 +116,14 @@
 > 逆に言えば、**SSRF 脆弱性でこの URL を叩かれると危険**なので、\
 > Web アプリでは外部入力による URL アクセスに注意が要る\
 > （IMDS 側も `Metadata: true` ヘッダーを必須にして対策している）。
+>
+> SSRF への対策としては、次の 3 点を押さえる。
+>
+> - IMDS 側の保護として、`Metadata: true` ヘッダーの付与が\
+>   **必須**になっている（**リダイレクトも不可**）
+> - アプリ側で**外部から与えられた URL を取得しない**設計にする
+> - マネージド ID に与える [RBAC](MS_RBAC) は**最小限**にする\
+>   （盗まれた場合の被害範囲がそのまま権限範囲になる）
 >
 > なお、実装では**この URL を直接叩く必要はない**。\
 > **Azure Identity ライブラリ**（`DefaultAzureCredential`）が\
@@ -181,6 +199,15 @@
 
 ## 参考
 
+### 本 Wiki 内
+
+- [Azure サービス プリンシパル](MS_AzureServicePrincipal)
+- [Role Based Access Control (RBAC)](MS_RBAC)
+- [Azureのアクセス制御と権限](MS_AzureAccessControl)
+- [仮想アカウント](MS_VirtualAccount)
+- [gMSA](MS_gMSA)
+- [WebAPIの認証](MS_WebAPIAuthentication)
+
 ### Microsoft Learn
 
 - Azure リソースのマネージド ID のドキュメント\
@@ -189,6 +216,16 @@
     https://learn.microsoft.com/ja-jp/entra/identity/managed-identities-azure-resources/overview
   - マネージド ID をサポートする Azure サービス\
     https://learn.microsoft.com/ja-jp/entra/identity/managed-identities-azure-resources/managed-identities-status
+
+> **移行メモ（重複ページの統合）**: 本ページは、同一の元ページが\
+> `MS_AzureManagedIdentity` と `MS_AzureManagedID` の\
+> **2 つのファイル名で二重に移行されていた**ものを統合した結果である。\
+> 元ページ名（`Azure Managed ID`）に合わせて\
+> `MS_AzureManagedID` を残し、\
+> `MS_AzureManagedIdentity` 側の固有記述\
+> （[仮想アカウント](MS_VirtualAccount) / [gMSA](MS_gMSA) との対比、\
+> SSRF 対策の具体策）を取り込んだうえで当該ファイルを削除し、\
+> 参照元のリンクを本ページへ張り替えた。
 
 ---
 

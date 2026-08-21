@@ -144,7 +144,7 @@ SI界隈へのフィッティング案
   - 今後のLinuxシフトの中で WSL（Windows Subsystem for Linux: [Windows Subsystem for Linux](MS_WSL)）が使えそう。
   - WSL から、（オンプレ）コンテナへ繋げるとよさそう。
 
-  > ※ 参考：WSL上での.NET Core開発（`MS_DotNetCoreOnWSL.md`）
+  > ※ 参考：[WSL上での.NET Core開発](MS_DotNetCoreOnWSL)
 - 飛ぶべきハードルは、先ずローカル。\
   ローカルが出来上がってからがCI。\
   https://twitter.com/openhishopjpo/status/1196189967233347584

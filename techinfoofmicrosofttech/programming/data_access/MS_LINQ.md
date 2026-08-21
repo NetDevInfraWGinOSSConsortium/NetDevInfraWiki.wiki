@@ -14,10 +14,10 @@
 > | 機能 | 役割 |
 > |---|---|
 > | 拡張メソッド | `IEnumerable<T>` に `Where` / `Select` 等を後付けする |
-> | ラムダ式 | 述語や射影を簡潔に書く（ラムダ式って（`MS_LambdaExpression.md`）） |
+> | ラムダ式 | 述語や射影を簡潔に書く（[ラムダ式って](MS_LambdaExpression)） |
 > | 匿名型 | 射影結果の型を都度定義せずに済ませる |
 > | 型推論（`var`） | 匿名型を受け取る |
-> | 式ツリー | ラムダを**データとして**保持し、SQL 等へ翻訳する（式木（Expression Tree）（`MS_ExpressionTree.md`）） |
+> | 式ツリー | ラムダを**データとして**保持し、SQL 等へ翻訳する（[式木（Expression Tree）](MS_ExpressionTree)） |
 >
 > このうち**式ツリー**が、LINQ to Objects と LINQ to Entities を\
 > 分ける決定的な要素である（後述）。
@@ -488,8 +488,8 @@ Console.ReadKey();
 
 ### 内部
 
-- ラムダ式って（`MS_LambdaExpression.md`）
-- 式木（Expression Tree）（`MS_ExpressionTree.md`）
+- [ラムダ式って](MS_LambdaExpression)
+- [式木（Expression Tree）](MS_ExpressionTree)
 
 ### Microsoft Learn
 

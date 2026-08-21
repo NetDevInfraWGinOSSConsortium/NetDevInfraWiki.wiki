@@ -120,7 +120,7 @@ Visual Basic 2008 でコンバージョンするのが主流になっていま�
 ### VB6系
 
 - VB6の保守（`MS_VB6Maintenance.md`）
-- VB6→VB.NET移行 FAQ（`MS_VB6ToVBNETFAQ.md`）
+- [VB6→VB.NET移行 FAQ](MS_VB6ToVBNETFAQ)
 
 ### リエンジ
 

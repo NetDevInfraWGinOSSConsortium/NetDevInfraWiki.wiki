@@ -5,7 +5,7 @@
   - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
   - [Azure Web App for Containers](MS_AzureWebAppForContainers)
   - [Azure Functions](MS_AzureFunctions) on Docker
-  - Tools: Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）
+  - Tools: [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
   - Container Registry: [Azure Container Registry](MS_AzureContainerRegistry) / [Microsoft Container Registry](MS_MicrosoftContainerRegistry)
 
 ## 概要
@@ -68,7 +68,7 @@ Kubernetes のアーキテクチャに追加されたアーキテクチャ。
 
 #### コンテナ・レジストリ
 
-AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VSToolsForDocker.md`）は、\
+AKS のコンテナ・レジストリ（[Visual Studio Tools for Docker](MS_VSToolsForDocker)）は、\
 **[Azure Container Registry (ACR)](MS_AzureContainerRegistry)** と言う。
 
 ### ネットワーク関連の情報
@@ -86,7 +86,7 @@ AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VST
 
 - [テクニカルリファレンス（認証・認可）](MS_AKSSecureReference)
 - [サービス プリンシパル](MS_AzureServicePrincipal)と\
-  [Managed ID](MS_AzureManagedIdentity)
+  [Managed ID](MS_AzureManagedID)
 - [AKSクラスタ作成・操作に必要な権限](MS_AKSClusterPermissions)
 - [AzADによる条件付きアクセス機能を構成する。](MS_AzADConditionalAccess)
 - [AKS Master APIにAzAD認証を統合する。](MS_AKSMasterAPIAzAD)
@@ -95,7 +95,7 @@ AKS のコンテナ・レジストリ（Visual Studio Tools for Docker：`MS_VST
 > **移行メモ（最新化：サービス プリンシパルより Managed ID）**: 本ページの\
 > チュートリアルは `--service-principal` / `--client-secret` で\
 > クラスタを作成しているが、**現在の既定は\
-> [マネージド ID](MS_AzureManagedIdentity)** である\
+> [マネージド ID](MS_AzureManagedID)** である\
 > （`az aks create` は指定しなければマネージド ID を使う）。
 >
 > | | サービス プリンシパル | **マネージド ID** |
@@ -994,7 +994,7 @@ mssql-deployment  ClusterIP  10.0.254.191  <none>       1433/TCP  6s
 #### (2) アプリを開発
 
 - チュートリアルのサンプルが微妙なので\
-  Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）のものを使用する。
+  [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)のものを使用する。
 - ポイント
   - voting-app と同様に **Redis を使用**する\
     （チュートリアルでは、Redis を使用していない）。
@@ -1407,8 +1407,8 @@ https://tech-lab.sios.jp/archives/category/azure/
 #### Wiki
 
 - マイクロソフト系技術情報 Wiki（当該 Wiki）
-  - Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
-  - Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）
+  - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
+  - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 
 - .NET 開発基盤部会 Wiki
   - Kubernetes（`DNET_Kubernetes.md`）

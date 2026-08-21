@@ -49,16 +49,16 @@
 ### 暗号化
 
 - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
-- `*.config` の暗号化（`MS_ConfigEncryption.md`）
+- [`*.config` の暗号化](MS_ConfigEncryption)
 
 ### 認証フレームワーク
 
 - [ASP.NET Forms認証](MS_ASPNETFormsAuthentication)
 - [ASP.NET Identity](MS_ASPNETIdentity) / [ASP.NET Core Identity](MS_ASPNETCoreIdentity)
 
-### コード・アクセス・セキュリティ（`MS_CodeAccessSecurity.md`）
+### [コード・アクセス・セキュリティ](MS_CodeAccessSecurity)
 
-- .NET4におけるサンドボックス化API（`MS_DotNet4Sandbox.md`）
+- [.NET4におけるサンドボックス化API](MS_DotNet4Sandbox)
 
 > **移行メモ（CAS は廃止された）**: **コード アクセス セキュリティ (CAS) は\
 > セキュリティ境界としてサポートされない**（.NET Framework 4 以降）。\

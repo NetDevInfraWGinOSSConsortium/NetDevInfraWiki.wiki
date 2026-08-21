@@ -3,15 +3,29 @@
 - 戻る
   - [Azure Active Directory](MS_AzureActiveDirectory)
   - [Azureのアクセス制御と権限](MS_AzureAccessControl)
+    - Azure Active Directory 条件付きアクセス
+    - [Azure Active Directory Identity Protection](MS_AzureADIdentityProtection)
+    - [Role Based Access Control (RBAC)](MS_RBAC)
 
 ## 概要
 
 AzADP1, AzADP2 で利用可能。
 
+**シグナル**（状況）を評価して、**ポリシー**（許可／MFA 要求／ブロック）を適用する。
+
 > **補足**: **Microsoft Entra ID P1 以上**が必要という意味。\
 > 無償版では利用できない。\
 > なお、機能の一部（サインイン リスク / ユーザー リスクによる制御 ＝\
 > Identity Protection）は **P2** が必要である。
+
+> **補足（何を判断する仕組みか）**: 条件付きアクセスは、\
+> 「**認証が成功したか**」ではなく\
+> 「**この状況で通してよいか**」を判断する仕組みである。\
+> [LoA(Level of Assurance)](MS_LoA) の\
+> 「要求されるレベルに応じて認証を強める」という考え方の実装と言える。
+>
+> ゼロ トラストの文脈では、\
+> **すべてのアクセスを明示的に検証する**ための中核機能に位置付けられる。
 
 > **補足（位置づけ）**: 条件付きアクセスは、\
 > [FgCF](MS_FgCF) が言う\
@@ -126,6 +140,15 @@ MFA を要求する。
 > また、**認証強度（Authentication Strengths）**という機能により、\
 > 「この操作にはフィッシング耐性のある方式のみ許可」といった\
 > 指定ができるようになっている。
+>
+> SMS / 音声通話は、SIM スワップや SS7 の脆弱性で傍受されうるため、\
+> **NIST SP 800-63B でも「制限付き」の扱い**になっている。\
+> また、承認を連打させる **MFA 疲労攻撃**への対策として、\
+> Microsoft Authenticator の**番号一致（Number Matching）**が\
+> 既定で有効化されている。\
+> [ワンタイム・パスワード](MS_OneTimePassword) の補足のとおり、\
+> **MFA を入れてもフィッシング耐性は得られない**ため、\
+> 重要な系では [FIDO](MS_FIDO) 系への移行を検討すること。
 
 #### ブロック
 
@@ -135,6 +158,8 @@ MFA を要求する。
 >
 > - **緊急事態用アカウント（break glass）を除外する**\
 >   除外し忘れると設定ミスで全員が締め出される。\
+>   条件付きアクセスの対象外にした管理者アカウントを **2 つ**用意し、\
+>   長く強力なパスワードで保護してオフライン保管する。\
 >   詳細は [AzADのテナント作成方法](MS_AzureADTenantCreation)、\
 >   [Azure Subscriptionの管理@エンプラ](MS_AzureSubscriptionMgmt) を参照。
 > - **「レポート専用」モードで影響を先に確認する**。
@@ -144,8 +169,21 @@ MFA を要求する。
 > 発行済みトークンの有効期間中は条件の変化が反映されない。\
 > これを補うのが **継続的アクセス評価 (CAE)** で、\
 > IP の変化やアカウント無効化を**ほぼ即時に**反映できる。
+>
+> なお、複数のポリシーは **AND で合成**され、\
+> **ブロックが常に優先**される点も押さえておくこと。
 
 ## 参考
+
+### 本 Wiki 内
+
+- [Microsoft Azure Active Directory](MS_AzureActiveDirectory)
+- [Azureのアクセス制御と権限](MS_AzureAccessControl)
+- [Azure Active Directory Identity Protection](MS_AzureADIdentityProtection)
+- [Role Based Access Control (RBAC)](MS_RBAC)
+- [LoA(Level of Assurance)](MS_LoA)
+- [ワンタイム・パスワード](MS_OneTimePassword)
+- [FIDO](MS_FIDO)
 
 ### Microsoft Learn
 
@@ -162,6 +200,16 @@ MFA を要求する。
   https://learn.microsoft.com/ja-jp/entra/identity-platform/v2-conditional-access-dev-guide
 
 ### [AzADによる条件付きアクセス機能を構成する。](MS_AzADConditionalAccess)
+
+> **移行メモ（重複ページの統合）**: 本ページは、同一の元ページが\
+> `MS_AzureADConditionalAccess` と `MS_AzureConditionalAccess` の\
+> **2 つのファイル名で二重に移行されていた**ものを統合した結果である。\
+> Azure AD が **Microsoft Entra ID へ改称**されたことを踏まえ、\
+> 製品名を含まない `MS_AzureConditionalAccess` を残し、\
+> `MS_AzureADConditionalAccess` 側の固有記述\
+> （LoA / ゼロ トラストとの関係、NIST SP 800-63B、MFA 疲労攻撃、\
+> break-glass アカウントの運用、ポリシーの合成規則）を取り込んだうえで\
+> 当該ファイルを削除し、参照元のリンクを本ページへ張り替えた。
 
 ---
 

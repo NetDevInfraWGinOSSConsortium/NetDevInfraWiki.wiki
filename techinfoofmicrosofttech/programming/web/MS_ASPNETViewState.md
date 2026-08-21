@@ -74,7 +74,7 @@ Web ガーデン / Web ファーム構成でもサーバ間で状態を共有す
 > ASP.NET Core（MVC / Razor Pages / Blazor）には**存在しない**。\
 > ASP.NET Core へ移行する場合、ページ内の状態の持ち回りは\
 > フォーム フィールド・`TempData`・クエリ文字列・\
-> ASP.NET Coreのデータ保護（`MS_ASPNETCoreDataProtection.md`）を利用した\
+> [ASP.NET Coreのデータ保護](MS_ASPNETCoreDataProtection)を利用した\
 > 保護付きトークンなどで代替する。
 
 ## 参考

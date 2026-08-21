@@ -77,7 +77,7 @@ SQL Server 2014 の[バッファー プール拡張](MS_BufferPoolExtension)の�
 
 ### 参考
 
-- .NETでバッチは書けるか？（`MS_DotNetBatch.md`）
+- [.NETでバッチは書けるか？](MS_DotNetBatch)
 - [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance)
 
 ## not RDB

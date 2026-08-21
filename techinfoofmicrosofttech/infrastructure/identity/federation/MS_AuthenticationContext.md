@@ -80,7 +80,7 @@
 > - **IdP 独自の `acr` 値** — 例えば Microsoft Entra ID の\
 >   条件付きアクセスでは認証強度（Authentication Strength）を\
 >   ポリシーとして定義し、`acr` ではなく\
->   [条件付きアクセス](MS_AzureADConditionalAccess)側で強制する設計をとる。
+>   [条件付きアクセス](MS_AzureConditionalAccess)側で強制する設計をとる。
 > - **NIST SP 800-63-3 の AAL**（`urn:...:aal2` など）を acr 値として使う流儀
 
 ## 参考

@@ -108,19 +108,19 @@ Target Platform Moniker (TPM) : `netcoreapp` 1.0 〜 3.0 の実装になる。
 
 ### 開発 - デプロイ
 
-- 開発（.NET Coreの開発: `MS_DotNetCoreDevelopment.md`）— 開発の方法。
-- デプロイ（.NET Coreのデプロイ: `MS_DotNetCoreDeployment.md`）\
+- 開発（[.NET Coreの開発](MS_DotNetCoreDevelopment)）— 開発の方法。
+- デプロイ（[.NET Coreのデプロイ](MS_DotNetCoreDeployment)）\
   — プラットフォームに合わせてビルド・配置する方法。
-- dotnetコマンド（`MS_DotNetCommand.md`）
+- [dotnetコマンド](MS_DotNetCommand)
 - コンテナ化
   - .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
-  - コンテナ化前後の差異（.NET CoreのDockerコンテナ化: `MS_DotNetCoreDockerization.md`）
+  - コンテナ化前後の差異（[.NET CoreのDockerコンテナ化](MS_DotNetCoreDockerization)）
 
 ### 移行
 
 - [.NET Coreへの移行](MS_MigrationToDotNetCore)
 - [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
-- Windows Desktop Packsへの移行（`MS_MigrationToWindowsDesktopPacks.md`）
+- [Windows Desktop Packsへの移行](MS_MigrationToWindowsDesktopPacks)
 
 ## 他の情報
 

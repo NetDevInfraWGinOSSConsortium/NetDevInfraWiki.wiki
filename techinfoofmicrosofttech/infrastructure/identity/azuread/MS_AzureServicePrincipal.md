@@ -2,7 +2,7 @@
 
 - 戻る（[SPN](MS_SPN)、[Role Based Access Control (RBAC)](MS_RBAC)）
   - Azure サービス プリンシパル
-  - [Azure Managed ID](MS_AzureManagedIdentity)
+  - [Azure Managed ID](MS_AzureManagedID)
 
 ## 概要
 
@@ -36,7 +36,7 @@
 - **パスワード（シークレット）ベースの認証**
 - **証明書ベースの認証**
 
-また、[Azure Managed ID](MS_AzureManagedIdentity) は\
+また、[Azure Managed ID](MS_AzureManagedID) は\
 ラッパとして機能し、パスワードを使用しないで利用できる。
 
 > **補足**: 選択の優先順位は明確である。
@@ -86,7 +86,7 @@
 > **補足（最新化）**: Azure Automation の
 > **実行アカウント（Run As アカウント）は 2023 年 9 月に廃止**された。
 > 現在は **マネージド ID** を使用する
-> （[Azure Managed ID](MS_AzureManagedIdentity) 参照）。
+> （[Azure Managed ID](MS_AzureManagedID) 参照）。
 > これも「サービス プリンシパル＋証明書」から
 > シークレットレスへ移行した例である。
 
@@ -94,7 +94,7 @@
 
 - [SPN](MS_SPN)
 - [Role Based Access Control (RBAC)](MS_RBAC)
-- [Azure Managed ID](MS_AzureManagedIdentity)
+- [Azure Managed ID](MS_AzureManagedID)
 - [Azureのアクセス制御と権限](MS_AzureAccessControl)
 - [Microsoft Azure Active Directory](MS_AzureActiveDirectory)
 - [アプリケーション オブジェクトとサービス プリンシパル オブジェクト - Microsoft Learn](https://learn.microsoft.com/ja-jp/entra/identity-platform/app-objects-and-service-principals)

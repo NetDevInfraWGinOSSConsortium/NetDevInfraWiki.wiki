@@ -601,13 +601,17 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | Azure Active Directory B2C | [`MS_AzureADB2C.md`](MS_AzureADB2C) | 2021-07-24 |
 | Azure Active Directory B2B collaboration | [`MS_AzureADB2B.md`](MS_AzureADB2B) | 2021-08-30 |
 | Azure Active Directory Domain Services | [`MS_AzureADDomainServices.md`](MS_AzureADDomainServices) | 2021-08-31 |
-| Azure Active Directory 条件付きアクセス | [`MS_AzureADConditionalAccess.md`](MS_AzureADConditionalAccess) | 2021-08-31 |
 | Azure Active Directory Identity Protection | [`MS_AzureADIdentityProtection.md`](MS_AzureADIdentityProtection) | 2021-03-17 |
 | Web Account Manager API | [`MS_WebAccountManagerAPI.md`](MS_WebAccountManagerAPI) | 2017-10-11 |
 | Azureのアクセス制御と権限 | [`MS_AzureAccessControl.md`](MS_AzureAccessControl) | 2025-06-11 |
 | Azure Resource Manager (ARM) | [`MS_AzureResourceManager.md`](MS_AzureResourceManager) | 2021-03-17 |
 | Azure サービス プリンシパル | [`MS_AzureServicePrincipal.md`](MS_AzureServicePrincipal) | 2021-09-30 |
-| Azure Managed ID | [`MS_AzureManagedIdentity.md`](MS_AzureManagedIdentity) | 2021-03-17 |
+
+※ 「Azure Active Directory 条件付きアクセス」と「Azure Managed ID」の 2 行は、\
+　 **後のフェーズで別ファイル名により再度移行されていた**ことが判明したため、\
+　 統合のうえ本表から削除した（詳細はフェーズ94 の注記を参照）。\
+　 統合後の記載は `MS_AzureConditionalAccess.md` /\
+　 `MS_AzureManagedID.md` の行（後述）に一本化されている。
 
 ※ フェーズ28〜30 は、AGENTS.md 改訂後の**プレフィックス必須ルール**で作成した
 （全ファイルが `MS_` 付き）。※ フェーズ28 の `MS_OpenIDOAuth.md` は OAuth / OIDC のハブ ページであり、
@@ -2241,6 +2245,1837 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 **重力加速度による裏返し判定**である旨、\
 　 「5 分ごと・最小値」の集計が**アラート疲れの回避**である旨を補足。\
 　 エクスポート先の認証に**マネージド ID** が使われている点も明示。
+
+### フェーズ74（10ページ）
+
+配置先: `programming/dotnetcore/`（.NET Core 系）、`programming/migration/`（移行系）、\
+`programming/`（コンテナ配置）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| .NET Framework | [`MS_DotNetFramework.md`](MS_DotNetFramework) | `dotnetcore/` | 2019-03-18 |
+| .NET Coreの開発 | [`MS_DotNetCoreDevelopment.md`](MS_DotNetCoreDevelopment) | `dotnetcore/` | 2019-08-08 |
+| .NET Coreのデプロイ | [`MS_DotNetCoreDeployment.md`](MS_DotNetCoreDeployment) | `dotnetcore/` | 2020-03-14 |
+| .NET CoreのDockerコンテナ化 | [`MS_DotNetCoreDockerization.md`](MS_DotNetCoreDockerization) | `dotnetcore/` | 2026-05-25 |
+| dotnetコマンド | [`MS_DotNetCommand.md`](MS_DotNetCommand) | `dotnetcore/` | 2022-04-05 |
+| .NETアプリをコンテナにデプロイ | [`MS_DeployDotNetAppToContainer.md`](MS_DeployDotNetAppToContainer) | `programming/` | 2020-11-30 |
+| .NETバージョンアップ | [`MS_DotNetVersionUpgrade.md`](MS_DotNetVersionUpgrade) | `migration/` | 2026-01-15 |
+| .NET 6への移行 | [`MS_MigrationToDotNet6.md`](MS_MigrationToDotNet6) | `migration/` | 2026-01-15 |
+| .NET 8への移行 | [`MS_MigrationToDotNet8.md`](MS_MigrationToDotNet8) | `dotnetcore/` | 2026-01-15 |
+| .NET 10への移行 | [`MS_MigrationToDotNet10.md`](MS_MigrationToDotNet10) | `dotnetcore/` | 2026-01-15 |
+
+※ 正誤・最新化の主なもの。
+　 `.NET Framework`: 原文は 1 行のリダイレクトのみだったため、\
+　 **.NET Framework と .NET（Core 系）の関係**を整理する内容を補足。\
+　 4.8.1 が最終版で**新機能は入らない**こと、Windows に同梱され\
+　 **サポートは OS に従う**こと、移行可否の目安を表で示した。
+　 `.NET Coreのデプロイ`: **FDD / SCD** の対比に加え、\
+　 現在の **単一ファイル発行・トリミング・Native AOT** を補足。\
+　 RID が `ubuntu.16.04-x64` のような細かい指定から\
+　 **`linux-x64` へ簡素化**された点を最新化。
+　 `.NET CoreのDockerコンテナ化`: コンテナ化で**必ず問題になる 3 点**\
+　 （データ保護キーの共有、TLS 終端、環境変数の `__` による階層表現）を補足。
+　 `.NETバージョンアップ`: 原文の「.NET Framework と .NET Core の同居は\
+　 **恐らく不可能**」は**誤り**で、**同一マシンに共存できる**旨を訂正。\
+　 また「4.7 → 4.7.2 → 4.7.2」は **「4.7 → 4.7.1 → 4.7.2」**の誤記と判断し修正。
+　 `.NET 8への移行` / `.NET 10への移行`: 「.NET として最初の LTS」という記述は\
+　 **.NET 6 が最初の LTS** であるため訂正。\
+　 併せて **LTS / STS の周期**を表で整理し、\
+　 .NET 8 での **`BinaryFormatter` 既定無効化**の意味を補足。
+　 `.NET 6への移行`: 移行難易度の表は PukiWiki のセル結合を使用していたため、\
+　 **同じ値を展開**して掲載。Web Forms に後継が無く\
+　 **Blazor / MVC への作り直しになる**点を補足。
+
+### フェーズ75（10ページ）
+
+配置先: `programming/`（ビルド・パッケージ・デプロイ系）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| .NETコンパイラ | [`MS_DotNetCompiler.md`](MS_DotNetCompiler) | `programming/` | 2020-12-11 |
+| NuGet | [`MS_NuGet.md`](MS_NuGet) | `programming/` | 2025-08-29 |
+| MSBuild | [`MS_MSBuild.md`](MS_MSBuild) | `programming/` | 2020-12-11 |
+| .NET Aspire | [`MS_DotNetAspire.md`](MS_DotNetAspire) | `programming/` | 2026-05-25 |
+| .NETアセンブリ | [`MS_DotNetAssembly.md`](MS_DotNetAssembly) | `programming/` | 2018-08-26 |
+| .NETアセンブリのバージョン情報 | [`MS_DotNetAssemblyVersion.md`](MS_DotNetAssemblyVersion) | `programming/` | 2020-05-07 |
+| デプロイ | [`MS_Deploy.md`](MS_Deploy) | `programming/` | 2019-09-04 |
+| ビルド環境と開発環境のソースファイルパスを一致させる（PDB）。 | [`MS_PDBSourcePath.md`](MS_PDBSourcePath) | `programming/` | 2018-05-10 |
+| パッケージ名と名前空間の違い | [`MS_PackageNameVsNamespace.md`](MS_PackageNameVsNamespace) | `programming/` | 2018-02-03 |
+| VSソリューション プロジェクトの構成検討 | [`MS_VSSolutionStructure.md`](MS_VSSolutionStructure) | `programming/` | 2021-11-16 |
+
+※ 正誤・最新化の主なもの。
+　 `.NETコンパイラ`: **2 段階コンパイル（IL → ネイティブ）**の整理に加え、\
+　 Roslyn が **「API としてのコンパイラ」**であること、\
+　 そこから生まれた**ソース ジェネレーター**の意義を補足。\
+　 `mcs`（Mono C# コンパイラ）は Roslyn の登場で**役目を終えた**旨を最新化。
+　 `NuGet`: **GAC 時代からの文脈**を残しつつ、\
+　 `packages.config` と **`PackageReference`** の違いを表で整理。\
+　 原文が列挙するエラー群について、**推移的依存とバージョン統一**という\
+　 共通の根本原因を明示した。\
+　 また、原文が参照する Open棟梁 Wiki「NuGet対応」は\
+　 **元 Wiki 側に実体が無い**ためリンクを外し、注記に変更。
+　 `MSBuild`: **`.csproj` そのものが MSBuild スクリプトである**という要点を明示。\
+　 インストール場所が `14.0` 以前（レジストリ）から\
+　 **`15.0` 以降（VS 配下・`vswhere` で探す）**に変わった経緯を補足。
+　 `.NET Aspire`: **本番のオーケストレーターではない**（開発時の構成と観測が主眼で、\
+　 デプロイ先は Kubernetes 等）点を明確化。AppHost の C# 例を追加。
+　 `.NETアセンブリ`: **自己記述的**であることの意味を補足し、\
+　 **.NET Core 以降で GAC が廃止**された点を最新化。
+　 `.NETアセンブリのバージョン情報`: **AssemblyVersion / FileVersion /\
+　 InformationalVersion** の役割の違いを表で整理。\
+　 **ワイルドカード `1.0.*` は決定的ビルドを壊す**ため避けるべき点を補足。
+　 `ビルド環境と開発環境のソースファイルパスを一致させる（PDB）。`: 原文の\
+　 「パスを一致させる」という運用に対し、現在は **Source Link** と\
+　 **`DeterministicSourcePaths`** が正攻法である旨を最新化。
+　 `VSソリューション プロジェクトの構成検討`: **`.slnx`**（新しいソリューション形式）を最新化。\
+　 **AppDomain が .NET Core で廃止**されたため、\
+　 分離の議論はプロセス／コンテナ単位に移った点を補足。
+
+### フェーズ76（10ページ）
+
+配置先: `programming/`（.NET 言語機能・基盤ライブラリ）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| async/await | [`MS_AsyncAwait.md`](MS_AsyncAwait) | `programming/` | 2020-05-15 |
+| ラムダ式って | [`MS_LambdaExpression.md`](MS_LambdaExpression) | `programming/` | 2019-04-27 |
+| 式木（Expression Tree） | [`MS_ExpressionTree.md`](MS_ExpressionTree) | `programming/` | 2019-08-27 |
+| 拡張メソッド | [`MS_ExtensionMethods.md`](MS_ExtensionMethods) | `programming/` | 2020-06-17 |
+| 列挙型(Enum)の定義 | [`MS_EnumDefinition.md`](MS_EnumDefinition) | `programming/` | 2020-02-13 |
+| .NET の Reflection | [`MS_DotNetReflection.md`](MS_DotNetReflection) | `programming/` | 2019-08-27 |
+| .NET の Serialize | [`MS_DotNetSerialize.md`](MS_DotNetSerialize) | `programming/` | 2021-05-17 |
+| 動的言語ランタイム (DLR) | [`MS_DLR.md`](MS_DLR) | `programming/` | 2019-02-08 |
+| Reactive Extensions（Rx） | [`MS_ReactiveExtensions.md`](MS_ReactiveExtensions) | `programming/` | 2020-11-18 |
+| 正規表現 | [`MS_RegularExpression.md`](MS_RegularExpression) | `programming/` | 2025-02-20 |
+
+※ 正誤・最新化の主なもの。
+　 `async/await`: 原文が詳述する**同期コンテキストとデッドロック**は、\
+　 **ASP.NET Core で同期コンテキストが撤廃された**ことにより\
+　 構造的に解消した旨を最新化（ただしスレッド プール枯渇は残るため\
+　 `.Result` / `.Wait()` を使わない結論は不変）。\
+　 `async` 修飾子自体には「同じ同期コンテキストで実行する」意味は無く、\
+　 それは **`await` 側の既定動作**である点を補足。\
+　 `Task.FromResult` を `async` 付きで待つ書き方は\
+　 **`Task.CompletedTask` を返す**形に改める旨、`ValueTask<T>`、\
+　 `CallContext` → **`AsyncLocal<T>`**（.NET Core 以降）への移行を補足。\
+　 「非同期 t タスク」「Steam クラス」は誤記と判断し修正。
+　 `ラムダ式って`: 原文は「式形式」と「ステートメント形式」の\
+　 **説明が入れ替わっていた**ため、C# の用語に合わせて訂正\
+　 （`{ }` なしが式形式、`{ }` ありがステートメント形式）。\
+　 この区別は **式木にできるのは式形式だけ**という実務上の帰結を持つ。\
+　 「SELECTやWHEHE句」は **WHERE 句**の誤記と判断し修正。\
+　 併せて C# 6.0〜12 の拡張（**`static` ラムダ**、既定引数値など）と\
+　 **クロージャの落とし穴**（`for` の変数捕捉、寿命）を補足。
+　 `式木（Expression Tree）`: **`IEnumerable` と `IQueryable` の分岐点**が\
+　 「デリゲートか式木か」である点を明示し、\
+　 `AsEnumerable()` を挟むと**全件取得になる**という\
+　 EF Core での性能事故の典型を補足。
+　 `拡張メソッド`: 「同じ名前空間内に将とするメソッド」「使ものに」は\
+　 誤変換・脱字と判断し修正。\
+　 実体は**静的メソッド呼び出しである**こと、\
+　 **インスタンス メソッドが常に優先される**ため\
+　 ライブラリ更新で呼び先が静かに変わり得ることを補足\
+　 （原文が引用する「型の提供者以外は作るべきでない」の根拠）。\
+　 発見可能性の問題は **`global using`**（C# 10）で緩和できる旨を最新化。
+　 `列挙型(Enum)の定義`: **`[Flags]` が無くてもビット演算自体はできる**\
+　 （変わるのは主に `ToString()` の出力と意図表明）点を明確化。\
+　 値を明示しないと**メンバー追加で永続化データの意味が変わる**危険、\
+　 `HasFlag` のボックス化、`Enum.GetName<T>` などを補足。
+　 `.NET の Reflection`: 原文が「不明」としていた\
+　 **`Reflection.Emit` / 式木の .NET Core 互換性**は\
+　 **いずれも利用可能**と最新化。\
+　 ただし制約は**トリミング / Native AOT 側**に生じるため、\
+　 現在の第一候補は**ソース ジェネレーター**である旨を補足。
+　 `.NET の Serialize`: 本ページの主題である **`BinaryFormatter` は\
+　 .NET 9 で実装ごと削除**された旨を冒頭で最新化。\
+　 「型情報をデータ側が持ち、それを信じて復元する」という設計自体が\
+　 **修正不能な脆弱性（CWE-502）**であったこと、\
+　 原文が遭遇した net ⇔ netcoreapp の非互換の原因（内部実装差）を補足。
+　 `動的言語ランタイム (DLR)`: **IronPython / IronRuby は Microsoft の手を離れた**が\
+　 **`dynamic` 自体は現役**である旨を最新化。\
+　 Reflection / 式木 / `Reflection.Emit` / `dynamic` の**速度と用途の違い**を整理。
+　 `Reactive Extensions（Rx）`: **`IAsyncEnumerable<T>` の登場**により\
+　 Rx の用途の一部が言語機能に吸収された旨を最新化し、\
+　 現在の使い分け（単発は `async/await`、有限の列は `IAsyncEnumerable`、\
+　 **時間・イベントの合成は Rx**）を明示。\
+　 リポジトリは `Reactive-Extensions/Rx.NET` から **`dotnet/reactive`** に\
+　 移管されているため URL を更新。\
+　 原文の「事件」の節については、**Hot / Cold や購読解除の難しさ**という\
+　 技術的な論点として整理し直した。「Asynchronus」「正指定した範囲」は誤記と判断し修正。
+　 `正規表現`: 原文に無い **ReDoS（正規表現による DoS）**の節を追加し、\
+　 タイムアウト指定・**`NonBacktracking`**（.NET 7+）・\
+　 「最短マッチより否定文字クラス」といった対策を補足。\
+　 **`[GeneratedRegex]`**（.NET 7+）が現在の第一候補である旨も最新化。\
+　 「グループ番号はグループ名の付与の影響を受けない」は **.NET では成り立たない**\
+　 （無名グループに先に採番される）ため訂正。\
+　 グループ番号の例「グループ1 ： ad」→ **ab**、\
+　 入れ子の例で「グループ5」が 2 回 → 後者は **グループ6**、\
+　 「最短マッチ」を「最短マッチ」にする → **「最長マッチ」を「最短マッチ」に**、\
+　 `Regex.Matchs()` → **`Regex.Matches()`**、「長文字列」→ **文字列長** を\
+　 それぞれ誤記と判断し修正。\
+　 また、`(123)(\d)+(789)` の例で原文が「Groups（４つ）」としつつ 6 件を\
+　 列挙していた点は、**`Group.Value` は最後の 1 回しか返さず\
+　 `Group.Captures` に全回分が残る**という仕組みの説明として整理し直した。\
+　 メール / HTML / URL の各例には、**`MailAddress`・HTML パーサー・`Uri`** を\
+　 使うべき旨の注記を追加。
+
+### フェーズ77（12ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`\
+（アセンブリ基盤・コンパイル配置系、および IoC / AOP / DI 系）
+
+※ 「IoC、AOP → DI → 依存性反転原則」は 5 ページが 1 セットで相互参照するため、\
+　 分割せず同一フェーズで移行した（このため 12 ページ）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| アセンブリ | [`MS_Assembly.md`](MS_Assembly) | `programming/` | 2017-03-27 |
+| アプリケーション ドメイン | [`MS_ApplicationDomain.md`](MS_ApplicationDomain) | `programming/` | 2017-03-27 |
+| ターゲット フレームワークのバージョン | [`MS_TargetFrameworkVersion.md`](MS_TargetFrameworkVersion) | `programming/` | 2018-08-26 |
+| .NETアセンブリのtargetFrameworkを確認する方法 | [`MS_DotNetAssemblyTargetFramework.md`](MS_DotNetAssemblyTargetFramework) | `programming/` | 2018-08-26 |
+| プリコンパイル | [`MS_Precompile.md`](MS_Precompile) | `programming/` | 2017-04-05 |
+| System.Reflection.Emit | [`MS_SystemReflectionEmit.md`](MS_SystemReflectionEmit) | `programming/` | 2020-12-11 |
+| IoC、AOP → DI → 依存性反転原則 | [`MS_IoCAOPDI.md`](MS_IoCAOPDI) | `programming/` | 2020-02-09 |
+| IoC | [`MS_IoC.md`](MS_IoC) | `programming/` | 2020-03-05 |
+| AOP | [`MS_AOP.md`](MS_AOP) | `programming/` | 2020-08-02 |
+| DI | [`MS_DI.md`](MS_DI) | `programming/` | 2020-08-02 |
+| 依存性反転原則 | [`MS_DependencyInversionPrinciple.md`](MS_DependencyInversionPrinciple) | `programming/` | 2020-03-05 |
+| .NET Core における DI | [`MS_DotNetCoreDI.md`](MS_DotNetCoreDI) | `programming/` | 2022-04-05 |
+
+添付ファイル（図）:
+
+| 移行先ファイル | 元の添付ファイル名 |
+| --- | --- |
+| `MS_AOP_1.png` | AOP-Logging.png |
+| `MS_AOP_2.png` | ExampleOfAOP.png |
+
+※ 正誤・最新化の主なもの。
+　 `アセンブリ`: 「NET Framework」→ **.NET Framework** の誤記を修正。\
+　 **厳密名は「ID の一意性」であって「発行元の証明」ではない**点、\
+　 .NET Core 以降は**署名の検証を行わない**ため\
+　 **セキュリティ機構ではなく単なる ID の一部**になった点を最新化。\
+　 発行元の証明が要るなら **Authenticode を併用**する旨も補足。
+　 `アプリケーション ドメイン`: 原文の「.NET ではアプリケーション ドメイン単位で\
+　 メモリが分割される」は **.NET Framework については正しいが、\
+　 .NET Core 以降では成り立たない**（`CreateDomain` は\
+　 `PlatformNotSupportedException`）ため訂正。\
+　 代替として **`AssemblyLoadContext`（collectible）**とプロセス分離を補足。\
+　 `AppDomain.CurrentDomain.BaseDirectory` 等は現在も有効である点も明記。
+　 `ターゲット フレームワークのバージョン`: 原文の警告（`netcore` は\
+　 .NET Core ではない）を活かしつつ、**`net48` と `net8.0` の紛らわしさ**\
+　 （小数点の有無で .NET Framework と .NET を区別する）を表で整理。\
+　 複数ターゲットと **`NET8_0_OR_GREATER` 系の定数**の使い方を補足。
+　 `.NETアセンブリのtargetFrameworkを確認する方法`: ildasm（Windows + VS 前提）に加え、\
+　 **PowerShell / `MetadataLoadContext` / `ilspycmd`** による\
+　 クロスプラットフォームな確認方法を補足。
+　 `プリコンパイル`: 本ページは **.NET Framework 版 ASP.NET 専用**であり、\
+　 **ASP.NET Core では既定でビルド時コンパイル済みのため問題が構造的に解消**\
+　 している旨を最新化。\
+　 原文がメリット欄に置いていた 2 項目（「本番環境にソースを格納する必要がある」\
+　 「配置前にコンパイルを個別に実行する必要がある」）は\
+　 **実質デメリット（制約）**である旨を注記。\
+　 「利用することもで、」の脱字を修正。\
+　 **`-u` の有無が実質的な分岐点**である点、\
+　 **差分配置よりイミュータブルなデプロイが現在の主流**である点を補足。
+　 `System.Reflection.Emit`: **Native AOT / フル AOT では利用不可**である点、\
+　 現在の第一候補が**ソース ジェネレーター**である点を最新化。\
+　 `DynamicMethod` の具体例と、Reflection / 式木 / Emit の使い分けを補足。\
+　 `AssemblyBuilder` の永続化保存が **.NET 9 で復活**した点も追記。
+　 `IoC、AOP → DI → 依存性反転原則`: **IoC / DIP / DI の 3 つを\
+　 「構造の特徴」「設計原則」「実装技法」として層別に整理**。\
+　 タイトルの矢印が「目的 → 手段」を表すという読み方を明示。
+　 `IoC`: 「アルゴリズム差し替えるための」の脱字を修正。\
+　 **ハリウッド原則**による説明、**ライブラリとフレームワークの違い**、\
+　 **サービス ロケータが現在アンチパターン扱いである理由**を補足。\
+　 原文が「・・・」で空欄にしていた「他パラダイムでの技法」に\
+　 高階関数 / Rx / async / FaaS を補った。
+　 `AOP`: **`RealProxy`（透過プロキシ）は .NET Core 以降で利用不可**であり、\
+　 現在は **`DispatchProxy` / Castle DynamicProxy / ソース ジェネレーター**に\
+　 置き換わっている旨を最新化。\
+　 原文の「AOP、不評ですね」という感想について、\
+　 **デバッグ困難・ポイントカットの脆さ・AOT 非対応**という理由と、\
+　 **ミドルウェア／フィルターという「見える拡張点」への置換**が\
+　 進んだ経緯を整理した。
+　 `DI`: 「依存性の注入」という訳語が理解を妨げているという原文の指摘を\
+　 補強しつつ、「依存性を無くす」のではなく\
+　 **「具象への依存を抽象への依存に置き換える」**である旨を注記。\
+　 「共通I/Fが無いDI場合のDI」の重複入力を修正。\
+　 **Captive Dependency（Singleton が Scoped を掴む事故）**と\
+　 `ValidateScopes` / `ValidateOnBuild` による検出方法を補足。\
+　 `CallContext` は .NET Core で使えず **`AsyncLocal<T>`** に移行する点、\
+　 DI が **ASP.NET Core の機能ではなく .NET の機能**になった点を最新化。
+　 `依存性反転原則`: 原文は移動先へのリダイレクトのみのため、\
+　 参照先として成立するよう **SOLID の D としての定義と、\
+　 「インターフェイスは使う側に置く」という要点**を補って残した。\
+　 移動先は dotnetdevelopmentinfrastructure 側の未移行ページのため TODO に登録。
+　 `.NET Core における DI`: 原文が「対象 > Program」で空欄だった箇所に、\
+　 **登録（合成ルート）と解決（constructor 注入）の実際**を補足。\
+　 「Public constructor は 1 つ」という制約の正確な条件、\
+　 **.NET 8 のキー付きサービス**、\
+　 .NET Framework からの移行時に問題になりやすい点（`HttpContext.Current` →\
+　 `IHttpContextAccessor` 等）を追記。
+
+### フェーズ78（7ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`（NuGet 系、および ASP.NET Core の DI）
+
+※ 「NuGetパッケージの開発と公開」（32KB）「NuGet を使用したパッケージ管理」（18KB）が\
+　 大部のため、フェーズとしては 7 ページとした。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ASP.NET Core における DI | [`MS_ASPNETCoreDI.md`](MS_ASPNETCoreDI) | `programming/` | 2022-04-05 |
+| NuGet を使用したパッケージ管理 | [`MS_NuGetPackageManagement.md`](MS_NuGetPackageManagement) | `programming/` | 2025-08-29 |
+| NuGetパッケージの開発と公開 | [`MS_NuGetPackageDevelopment.md`](MS_NuGetPackageDevelopment) | `programming/` | 2025-09-01 |
+| NuGetプライベート・リポジトリ | [`MS_NuGetPrivateRepository.md`](MS_NuGetPrivateRepository) | `programming/` | 2025-08-29 |
+| NuGetパッケージのデバッグ | [`MS_NuGetPackageDebugging.md`](MS_NuGetPackageDebugging) | `programming/` | 2025-09-03 |
+| NuGetパッケージのプレリリース版 | [`MS_NuGetPrerelease.md`](MS_NuGetPrerelease) | `programming/` | 2025-08-29 |
+| NuGetでインストールすると依存関係が増えすぎる問題 | [`MS_NuGetDependencyBloat.md`](MS_NuGetDependencyBloat) | `programming/` | 2025-08-29 |
+
+添付ファイル（図）:
+
+| 移行先ファイル | 元の添付ファイル名 |
+| --- | --- |
+| `MS_NuGetPackageDevelopment_1.png` | Nuget.png |
+
+※ 正誤・最新化の主なもの。
+　 `ASP.NET Core における DI`: 「AddSigleton」→ **`AddSingleton`** の誤記を修正。\
+　 本節が前提とする **`Startup.cs`（`ConfigureServices` / `Configure`）は\
+　 .NET 6 の最小ホスティング モデルで既定では生成されなくなった**旨を最新化\
+　 （ライフタイムの意味自体は不変）。\
+　 原文の「`ConfigureServices` が `IServiceProvider` を返す」方式による\
+　 コンテナー差し替えは **.NET Core 3.0 以降は非対応**であり、\
+　 現在は **`UseServiceProviderFactory`** を使う旨を訂正。\
+　 `@inject` は表示専用の関心事に限り、\
+　 **ビューから DB を引かない**という指針も補足。
+　 `NuGet を使用したパッケージ管理`: 本ページの問題群の大半が\
+　 **`packages.config` の三重管理（参照設定 / config / packages フォルダ）**に\
+　 起因すること、**PackageReference では構造的に消える**ことを明示。\
+　 `.nuget` フォルダ方式（Enable NuGet Package Restore）は\
+　 **NuGet 2.7 で非推奨**である旨、\
+　 `repositoryPath` は PackageReference では効かず\
+　 **`globalPackagesFolder`** である旨を最新化。\
+　 `bindingRedirect` が何を解決しているか（DLL Hell）と、\
+　 **.NET Core 以降では不要になった**点も補足。
+　 `NuGetパッケージの開発と公開`: **SDK スタイルでは `.nuspec` が不要**\
+　 （`.csproj` から `dotnet pack`）である旨を冒頭で最新化。\
+　 原文の **`authors` / `owners` の説明は NuGet における意味と逆**であるため訂正\
+　 （`owners` は nuget.org 上の所有アカウントで、`.nuspec` からは設定できない）。\
+　 `nuget spec` で `$id$` 等が展開されないのは**仕様**（`nuget pack` 時に解決）\
+　 である旨を補足。\
+　 **`licenseUrl` / `iconUrl` は非推奨**となり\
+　 **`license` / `icon` / `readme` の同梱**に変わった点、\
+　 **`DotnetCliTool` は廃止され `DotnetTool` に置換**された点、\
+　 **`content` / `install.ps1` / `web.config.transform` は\
+　 PackageReference では機能しない**点を最新化。\
+　 「*.nspec」「Dependenciesタグ明記した」「リリースビル」「高度なタクス」の\
+　 誤記・脱字を修正。\
+　 原文が「自動的に追加される依存はバイナリ解析か？」と疑問を呈している点について、\
+　 **`.nuspec` の記述のみを辿った推移的依存の展開である**と回答を補足。
+　 `NuGetプライベート・リポジトリ`: **NuGet.Server は現在ほぼ使われない**ため、\
+　 **Azure Artifacts / GitHub Packages / BaGet / Sleet** といった\
+　 現在の選択肢を補足。\
+　 **依存関係かく乱（Dependency Confusion）**と、\
+　 対策としての **`packageSourceMapping`** を追記。
+　 `NuGetパッケージのプレリリース版`: **中央パッケージ管理\
+　 （`Directory.Packages.props`）**により、原文の\
+　 「後で Grep & Replace」という手順が不要になった旨を最新化。\
+　 原文の「ASCII のソートの逆順」という説明は不正確なため、\
+　 **SemVer 2.0.0 の比較規則**（数値識別子は数値比較、\
+　 プレリリース付きは無し版より常に小さい等）として整理し直した。
+　 `NuGetパッケージのデバッグ`: 原文が「紆余曲折」として整理を保留した点について、\
+　 **`.symbols.nupkg` → `.snupkg` → Source Link** という変遷を整理。\
+　 **「シンボル（pdb）」と「ソース（.cs）」は別々に配られる**という\
+　 理解の枠組みを提示し、原文が「詳細不明」としていた\
+　 **Source Link の仕組みと設定**を補足。\
+　 .NET Framework でシンボル サーバーが動かない原因を\
+　 **PDB 形式の違い（`full` と `portable`）**として説明した。
+　 `NuGetでインストールすると依存関係が増えすぎる問題`: 問題の本質が\
+　 「依存が多い」ではなく\
+　 **「`packages.config` が推移的依存まで全部列挙する」**ことである旨を明示。\
+　 原文の回避策（集約プロジェクトを挟む）は\
+　 **PackageReference + `Directory.Packages.props` / `Directory.Build.props`**\
+　 で不要になる旨を補足。\
+　 `PrivateAssets="all"` の付け忘れが\
+　 「意図しない依存の伝播」の主因である点も追記。
+
+### フェーズ79（11ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`（NuGet / MSBuild のビルド エラー集）
+
+※ エラー個票が 11 件で 1 群を成すため、分割せず同一フェーズで移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Nuget使用時に「error MSB3086 Task could not find AL.exe」が発生 | [`MS_NuGetMSB3086.md`](MS_NuGetMSB3086) | `programming/` | 2019-03-27 |
+| Nuget使用時に「error MSB4036 'GetReferenceNearestTargetFrameworkTask' task was not found.」が発生 | [`MS_NuGetMSB4036.md`](MS_NuGetMSB4036) | `programming/` | 2019-03-27 |
+| Nuget使用時に「warning MSB3247 Found conflicts between different versions of the same dependent assembly.」が発生 | [`MS_NuGetMSB3247.md`](MS_NuGetMSB3247) | `programming/` | 2020-07-02 |
+| Nuget使用時に「which has a higher version X than the version Y in the current target framework...」が発生 | [`MS_NuGetHigherVersion.md`](MS_NuGetHigherVersion) | `programming/` | 2018-11-27 |
+| PackageReferenceに切り替え後のビルドで「error CS0246 The type or namespace name ...」が発生 | [`MS_NuGetCS0246.md`](MS_NuGetCS0246) | `programming/` | 2020-06-05 |
+| dotnetコマンドのビルドで「error NU1605 Detected package downgrade」が発生 | [`MS_NuGetNU1605.md`](MS_NuGetNU1605) | `programming/` | 2018-11-27 |
+| dotnetコマンドのビルドで、＃if-＃endifのDefineConstantsを認識しない | [`MS_MSBuildDefineConstants.md`](MS_MSBuildDefineConstants) | `programming/` | 2018-11-13 |
+| ビルド時に「error CS0012 The type 'xxxxx' is defined in an assembly that is not referenced.」が発生 | [`MS_MSBuildCS0012.md`](MS_MSBuildCS0012) | `programming/` | 2019-03-26 |
+| ビルド時に「error CS1519 Unexpected symbol 'xxxxx' in class, struct, or interface member declaration.」が発生 | [`MS_MSBuildCS1519.md`](MS_MSBuildCS1519) | `programming/` | 2018-11-08 |
+| ビルド時に「error MSB4019 ... Microsoft.WebApplication.targets was not found...」が発生 | [`MS_MSBuildMSB4019.md`](MS_MSBuildMSB4019) | `programming/` | 2019-09-02 |
+| ビルド時に「due to its being in the Internet or Restricted zone or having the mark of the web on the file.」が発生 | [`MS_MSBuildMarkOfTheWeb.md`](MS_MSBuildMarkOfTheWeb) | `programming/` | 2018-09-14 |
+
+※ 正誤・最新化の主なもの。
+　 `MSB3086`: 原文の「MSBuild の問題ではない？」という疑問に対し、\
+　 **`AL.exe` は Windows SDK（.NET Framework SDK）に含まれ、\
+　 サテライト アセンブリ生成時に呼ばれる**という仕組みを補足して回答。\
+　 リンク切れが多い個別 SDK の入手先に代えて、\
+　 **Visual Studio Installer / Build Tools のコンポーネント**での\
+　 導入方法を最新化。**SDK スタイル（.NET Core 以降）では発生しない**点も明記。\
+　 セル結合で 2 列にまたがっていた SDK 一覧表は、値を展開して掲載。
+　 `MSB4036`: 原文の「各エディションの方からやった場合、解決しなかった」\
+　 という観測について、**IDE 側と Build Tools 側で MSBuild の実体が別**である\
+　 ことが原因である旨を補足（`vswhere` での特定方法を追記）。\
+　 **`dotnet build` では .NET SDK に同梱されるため発生しない**点も最新化。
+　 `MSB3247`: MSB3247 が\
+　 **「このままだと実行時に落ちる」という予告（警告なのでビルドは通る）**である\
+　 点を明示。\
+　 `AutoGenerateBindingRedirects` は **クラス ライブラリや ASP.NET では効かない**\
+　 という制約を補足。\
+　 **.NET Core 以降はバインドの規則自体が変わり、\
+　 復元時に版が統一されるため問題が構造的に減った**旨を最新化。\
+　 バイナリ ログ（`-bl`）による調査方法も追記。
+　 `higher version`: 対応するエラー番号が **MSB3268** である点、\
+　 原因が **BCL 組み込みのアセンブリと NuGet 版の同名アセンブリの衝突**\
+　 （`System.Net.Http` が典型）である点を補足。\
+　 対処として **① NuGet 版を外す ② ターゲットを上げる**を\
+　 バインディング リダイレクトより優先すべき旨を整理。
+　 `CS0246`: 原文の「オチ」（`nuget.exe restore` ではなく\
+　 MSBuild の `Restore` ターゲットが必要）が**本質的な原因**である旨を明示し、\
+　 `obj\project.assets.json` の役割と\
+　 **`-restore` スイッチ**（`-t:Restore;Build` と繋がない理由）を補足。\
+　 原文の結論「.NET Framework 版は PackageReference にしない方がイイ」は\
+　 **VS 2017 初期の話であり、現在は PackageReference が推奨**である旨を最新化。
+　 `NU1605`: 原文が「詳細不明」とした `NoWarn` について、\
+　 **エラーを抑止しているだけで問題は残る**（実行時に落ち得る）ことを明示し、\
+　 **直接参照の版を引き上げるのが本来の対処**である旨を補足。\
+　 .NET Core 2.0 で警告からエラーに格上げされた経緯も追記。
+　 `DefineConstants`: 原文の「Linux 環境と異なるっぽい」という見立てについて、\
+　 原因が **`$(Platform)` の既定値の差（IDE / `.sln` 経由かどうか）**であり\
+　 **Linux 固有ではない**旨を補足。\
+　 対処として **SDK が自動定義する定数（`NETCOREAPP` 等）を使う**ことと、\
+　 `$(DefineConstants)` を展開して追記する書き方を提示。
+　 `CS0012`: `netstandard.dll` が**型フォワーディング用の中継アセンブリ**である\
+　 という仕組みを補足。\
+　 原文が試して revert した `NETStandard.Library.NETFramework`（preview）は\
+　 **正式版にならず、現在は使うべきでない**旨、\
+　 **`net472` 以降では標準搭載のため発生しない**旨を最新化。
+　 `CS1519`: 構文エラーではなく\
+　 **「コンパイラが古く、その C# 構文を知らない」**ことが原因である旨を明示。\
+　 `Microsoft.Net.Compilers` は**現在は非推奨**であり、\
+　 **ビルド環境の更新か `dotnet build`** が正しい対処である旨を最新化。\
+　 原文の「auto-implemented property」は C# 6.0 の\
+　 **自動実装プロパティの初期化子**等を指すと読める旨を注記。
+　 `MSB4019`: `Microsoft.WebApplication.targets` を\
+　 **Import から削除すると通るが、Web Deploy / `web.config` 変換 /\
+　 プリコンパイルが使えなくなる**という代償を明示。\
+　 原文が「解決しなかった」と記録している Build Tools のインストールについて、\
+　 **選んでいたのが C++ 系ワークロードで、\
+　 必要なのは `Workload.WebBuildTools`** である旨を補足。\
+　 VS 2017 以降で MSBuild の配置場所が\
+　 **マシン共通から VS インストール先配下に変わった**点も追記。
+　 `mark of the web`: `ls ... -r unblock-file` のパイプ脱字を修正。\
+　 **MotW（`Zone.Identifier` 代替データ ストリーム）**の仕組みと ZoneId の一覧、\
+　 **「zip 展開時に中身全部に付く」**という最頻の遭遇経路、\
+　 **`git clone` なら付かない**という予防策を補足。\
+　 一括解除はセキュリティ機構の解除であるため、\
+　 取得元の信頼性を確認した上で行う旨も明記。
+
+### フェーズ80（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/web/`（ASP.NET Core 系、および近代化・構成）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ASP.NET Coreの開発 | [`MS_ASPNETCoreDevelopment.md`](MS_ASPNETCoreDevelopment) | `web/` | 2019-08-08 |
+| ASP.NET Coreのデプロイ | [`MS_ASPNETCoreDeployment.md`](MS_ASPNETCoreDeployment) | `web/` | 2026-07-13 |
+| ASP.NET CoreのWebサーバ | [`MS_ASPNETCoreWebServer.md`](MS_ASPNETCoreWebServer) | `web/` | 2020-03-18 |
+| ASP.NET CoreのSession利用方法 | [`MS_ASPNETCoreSession.md`](MS_ASPNETCoreSession) | `web/` | 2022-04-05 |
+| ASP.NET Coreのデータ保護 | [`MS_ASPNETCoreDataProtection.md`](MS_ASPNETCoreDataProtection) | `web/` | 2022-04-05 |
+| ASP.NET Coreの分散キャッシュ | [`MS_ASPNETCoreDistributedCache.md`](MS_ASPNETCoreDistributedCache) | `web/` | 2020-07-22 |
+| ASP.NET Core SPAテンプレート | [`MS_ASPNETCoreSPATemplate.md`](MS_ASPNETCoreSPATemplate) | `web/` | 2026-06-10 |
+| JavaScript Services | [`MS_JavaScriptServices.md`](MS_JavaScriptServices) | `web/` | 2021-05-27 |
+| ASP.NET の Modernization | [`MS_ASPNETModernization.md`](MS_ASPNETModernization) | `web/` | 2021-03-31 |
+| ASP.NETの構成（Webサイト・Webアプリ） | [`MS_ASPNETSiteVsApp.md`](MS_ASPNETSiteVsApp) | `web/` | 2021-11-17 |
+
+※ 正誤・最新化の主なもの。
+　 `ASP.NET Coreの開発`: 本ページは **ASP.NET Core 1.0〜2.0 時代（VS 2015〜2017）の\
+　 検証記録**である旨を明示し、現在の `dotnet new` / `dotnet watch` による\
+　 開発サイクルを補足。「2st Step」「3st Step」は誤記だが節構造を保つため見出しは維持。
+　 `ASP.NET Coreのデプロイ`: 原文が取り消し線で記録している\
+　 **「dotnet.exe → w3wp.exe に戻った」**という観測について、\
+　 **ホスティング モデルの変更（アウトプロセス → インプロセス）**が原因であり、\
+　 正確には .NET 5 ではなく **ASP.NET Core 2.2 での追加・3.0 での既定化**である旨を補足。\
+　 IIS の 500.19 / 500.30 / 500.34 等の切り分けと `stdout` ログも追記。\
+　 原文の「wwwroot にアクセスできないのでコピーが必要」は\
+　 **`dotnet publish` を使えば不要**である旨を補足。
+　 `ASP.NET CoreのWebサーバ`: 「Kestrel は libuv に基づく」は\
+　 **ASP.NET Core 3.0 で libuv のサポートが削除**され、\
+　 現在は**マネージド ソケット**である旨を最新化。\
+　 「外部公開する場合はリバース プロキシと併用」は **1.x 時代のガイダンス**で、\
+　 **現在は Kestrel の直接公開もサポートされる**旨を訂正\
+　 （ただしリバース プロキシを置く実務上の理由は別途整理して残した）。\
+　 「バース プロキシ」「nginx と Kestre」の脱字を修正。\
+　 **インプロセス／アウトプロセス ホスティング**の違い、\
+　 リバース プロキシ配下で必須の **`UseForwardedHeaders`** を補足。
+　 `ASP.NET CoreのSession利用方法`: 原文が「少し難しい」とする理由を、\
+　 **①明示的な有効化が必要 ②`byte[]`/`string` しか入らない\
+　 ③複数台では分散キャッシュとデータ保護の両方が要る**として整理。\
+　 `CookieBuilder.Expiration` が「効かない」のは**仕様**（セッション Cookie は\
+　 有効期限を持たない）である旨を補足。`Startup.cs` から `Program.cs` への移行、\
+　 **`UseSession()` の配置順**、`IsEssential` も追記。
+　 `ASP.NET Coreのデータ保護`: 原文の到達点（**machineKey の後継**）は正確である旨を\
+　 確認した上で、**`PersistKeysTo*`（どこに置くか）と `ProtectKeysWith*`（何で守るか）**の\
+　 役割の違い、**`SetApplicationName` を揃えないと鍵を共有できない**点、\
+　 コンテナ／IIS／Linux での既定の保管場所の違いを補足。
+　 `ASP.NET Coreの分散キャッシュ`: `AddDistributedRedisCache` は**廃止**され\
+　 **`AddStackExchangeRedisCache`** を使う旨を最新化。\
+　 **`AddDistributedMemoryCache` は「分散」という名前だがプロセス内メモリ**である点、\
+　 `abortConnect=false` / `ssl=true` 等の実務的な接続オプション、\
+　 「複数台でセッションが切れる」症状の切り分け手順を補足。
+　 `ASP.NET Core SPAテンプレート`: 原文の結論（**Visual Studio と統合しない方がよい**）は\
+　 **その後の Microsoft 自身の方針転換と一致**した旨を最新化\
+　 （`dotnet new angular` / `react` は **.NET 8 で削除**）。\
+　 分離した場合の繋ぎ方（開発時はプロキシ、本番は `MapFallbackToFile`）を補足。
+　 `JavaScript Services`: 原文が「廃止らしい」とした件は**完了している**\
+　 （.NET 5 でパッケージ提供終了）旨を最新化。\
+　 廃止の理由を **「.NET プロセスから Node.js を抱える構造の無理」**として整理し、\
+　 各機能の現在の代替を対応表で示した。
+　 `ASP.NET の Modernization`: **JS/CSS を NuGet で配る方式は現在は非推奨**\
+　 （npm / libman へ）である旨、\
+　 `modernizr` / `Respond.js` / jQuery UI は**役目を終えている**旨を最新化。\
+　 **CDN のキャッシュ共有の利点はブラウザ側の仕様変更で失われた**ため\
+　 SRI が必須である点、`defer` によるスクリプト配置も補足。\
+　 「パッケージの特定する」の助詞誤りを修正。\
+　 `System.Net.Http` の差し替えは **`net472` 以降では版衝突を招く**旨も注記。
+　 `ASP.NETの構成（Webサイト・Webアプリ）`: Microsoft の推奨（Web アプリケーション）が\
+　 その後も変わらず、**Web サイト プロジェクトは事実上終息**した旨を最新化。\
+　 この変換が **[ASP.NET Coreへの移行](MS_MigrationToASPNETCore) の第一歩**になる\
+　 という位置づけと、変換時の主な作業を補足。
+
+### フェーズ81（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/web/`（ASP.NET / MVC 系）、\
+`programming/`（リソースファイル）
+
+※ 「ASP.NET MVCの用語」（36KB）「ASP.NET MVCの利用方法」（34KB）\
+　 「ASP.NET でのアセンブリ DLL 読み込み」（14KB）と大部が続くため、\
+　 関連の深い「リソースファイル」を含めて 10 ページとした。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ASP.NET config | [`MS_ASPNETConfig.md`](MS_ASPNETConfig) | `web/` | 2020-09-23 |
+| ASP.NETの配置（Web Deploy・Web Deployパッケージ） | [`MS_ASPNETDeployment.md`](MS_ASPNETDeployment) | `web/` | 2019-08-07 |
+| ASP.NET でのアセンブリ DLL 読み込み | [`MS_ASPNETAssemblyLoading.md`](MS_ASPNETAssemblyLoading) | `web/` | 2020-07-02 |
+| HttpApplication（Global.asax）、HttpModule、HttpHandler | [`MS_HttpApplicationModuleHandler.md`](MS_HttpApplicationModuleHandler) | `web/` | 2021-10-12 |
+| IIS、ASP.NETでのHTTPメソッドの制御 | [`MS_HTTPMethodControl.md`](MS_HTTPMethodControl) | `web/` | 2020-10-28 |
+| ASP.NET MVCの用語 | [`MS_ASPNETMVCTerms.md`](MS_ASPNETMVCTerms) | `web/` | 2020-12-22 |
+| ASP.NET MVCの利用方法 | [`MS_ASPNETMVCUsage.md`](MS_ASPNETMVCUsage) | `web/` | 2018-09-06 |
+| ASP.NET Web Formsのイベント発生順 | [`MS_ASPNETWebFormsEventOrder.md`](MS_ASPNETWebFormsEventOrder) | `web/` | 2018-02-02 |
+| 部分描画とJavaScript | [`MS_PartialRenderingAndJavaScript.md`](MS_PartialRenderingAndJavaScript) | `web/` | 2020-02-05 |
+| リソースファイル | [`MS_ResourceFiles.md`](MS_ResourceFiles) | `programming/` | 2020-10-13 |
+
+※ 正誤・最新化の主なもの。
+　 `ASP.NET config`: 設定場所が **IIS 版 × パイプライン モード × .NET 版**で\
+　 変わるという本ページの主旨を冒頭の表に整理。\
+　 推奨値は **.NET 1.1 時代のもの**でそのまま適用してはならない旨、\
+　 **`maxconnection`（既定 2）だけは統合モードでも有効**で現在も踏みやすい旨を補足。\
+　 `applicationHost.config` のパスは全角疑問符区切り・綴り誤り\
+　 （`ApplcationHost.config`）だったため修正。\
+　 **`idleTimeout` / 定期リサイクル**の方が実務では効く旨、\
+　 .NET 4 で `maxConcurrentRequestsPerCPU` の既定が **12 → 5000** に\
+　 緩和された経緯も追記。
+　 `ASP.NETの配置（Web Deploy・Web Deployパッケージ）`: 「利用しているものを思われる」の\
+　 誤字を修正。**WebMatrix はサポート終了**、\
+　 **Azure Cloud Services（`.cspkg`）は 2024 年に廃止**、\
+　 現在は **Zip Deploy が主流**である旨を最新化。\
+　 `MsDepSvc`（80）と `WMSvc`（8172）の違い、\
+　 **`-whatIf` と `-skip` を使わないとユーザー データを消す**という\
+　 典型的な事故も補足。
+　 `ASP.NET でのアセンブリ DLL 読み込み`: PukiWiki の脚注記法を\
+　 GitHub Markdown の脚注（`[^n]`）と本文展開に置き換え。\
+　 「起動時に `bin` を全部読む」という挙動が\
+　 **`.aspx` の動的コンパイルのため**である背景、\
+　 `BadImageFormatException` 等の具体的な症状、\
+　 **`<clear/>` より `<remove>` の方が現実的**である旨を補足。\
+　 外部サイトの図（＠IT の gif）は**埋め込まずリンクに変更**。
+　 `HttpApplication（Global.asax）、HttpModule、HttpHandler`: 原文が\
+　 「思わぬ落とし穴」とする**インスタンスの使い回し**について、\
+　 リクエスト単位の状態は **`HttpContext.Items`** に持つべき旨を補足\
+　 （ASP.NET Core のミドルウェアでも同根の問題がある点も）。\
+　 「ReleaserequestState」の表記揺れを統一。\
+　 **`Session_End` は InProc でしか発火しない**点、\
+　 **`AcquireRequestState` より前にセッションは存在しない**点、\
+　 URL Rewrite / セキュリティ ヘッダーは `web.config` で対処できる点を追記。
+　 `IIS、ASP.NETでのHTTPメソッドの制御`: 原文の\
+　 **「通常、制限を加える必要は無い」**という注意書きが本ページの核心である旨を\
+　 補強し、TRACE / OPTIONS / PUT の**実際のリスク**を整理\
+　 （**OPTIONS を塞ぐと CORS が壊れる**、XST は現在成立しない）。\
+　 本文が `HttpForbiddenHandler`（403）、例が `HttpMethodNotAllowedHandler`（405）と\
+　 **食い違っている**点を指摘し、用途別に整理。\
+　 原文の例（`verb="*" path="*"`）は**そのまま入れるとアプリが動かない**旨も注記。
+　 `ASP.NET MVCの用語`: `[Route("{action=Top")]` の閉じ波括弧欠落、\
+　 「ValuProvider」の表記揺れ、`@Model ViewModel`（`@model` との混同）、\
+　 `Html.TextBoxFor?()` の余分な `?`、`return View("YYYY, "_XXXXLayout")` の\
+　 引用符位置、`"C:\temp\file.zip"` の逐語的文字列リテラル漏れを修正。\
+　 `FromBody` の説明（「Form から取得」）は**リクエスト本文から取得**が正しい旨を訂正。\
+　 セル結合していた ActionResult 表・Override フィルタ表は**値を展開**。\
+　 **オーバーポスティング攻撃**の具体例と対策の優先順位、\
+　 ASP.NET Core での対応物（タグ ヘルパー、ビュー コンポーネント、\
+　 `[FromRoute]` 等のバインド元属性）を補足。
+　 `ASP.NET MVCの利用方法`: 「From タグの切り方」→ **Form**、\
+　 「Razer」→ **Razor**、「Mobil」→ **Mobile**、\
+　 「EditFor/EditForModel」→ **`EditorFor`/`EditorForModel`**、\
+　 `IClientValidation` → **`IClientValidatable`**、\
+　 `GetClientValidationRule` → **`GetClientValidationRules`**、\
+　 `$.Validator` → **`$.validator`** を修正。\
+　 「機能や、＝『全体View ごとに…』」の重複も文脈に合わせて訂正。\
+　 原文の疑問（**偽造防止トークンの複数ウィンドウ対応**）に\
+　 **対応している**旨を回答。\
+　 **`DisplayModes` は ASP.NET Core に移植されず、\
+　 レスポンシブ デザインに一本化された**旨、\
+　 `Ajax.BeginForm` / WebGrid / jQuery Mobile の廃止も最新化。\
+　 **`[HttpPost]` の付け忘れが GET での削除を許す**という\
+　 セキュリティ上の指摘、PRG パターン、`[ApiController]` による\
+　 `ModelState.IsValid` の自動化も補足。
+　 `ASP.NET Web Formsのイベント発生順`: 継承時の Page.Init / Page.Load の内訳が\
+　 原文ではすべて「コンストラクタ」と記載されていたため、\
+　 **イベント ハンドラ**の誤記と判断し修正。\
+　 **ViewState 復元・ポストバック データ処理と `Page_Load` の前後関係**、\
+　 **`if (!IsPostBack)` が基本作法**である理由、\
+　 **`AutoPostBack=false` 時は Changed 系 → Click の順**で発火する点を補足。
+　 `部分描画とJavaScript`: 原文に「戻る」が無かったため補完。\
+　 「レスポンスに時間が抱える」の誤記を注記。\
+　 **UpdatePanel は見た目が変わるだけで通信量・処理量は全体更新と同じ**\
+　 である点を明示。原文が挙げる 2 つの問題点（JavaScript の干渉、\
+　 待ち状態が不可視）が**そのまま廃止理由になった**旨、\
+　 現在の代替（htmx / Blazor Server / fetch）を整理。
+　 `リソースファイル`: 「App_GlobalResouces」等の綴りを修正。\
+　 制限事項（`=` と LF）は **`.txt` 形式の制限で `.resx` には該当しない**旨を注記。\
+　 `MissingManifestResourceException` の原因（リソース名の解決失敗）と確認方法、\
+　 **`SatelliteResourceLanguages` による出力言語の絞り込み**、\
+　 ASP.NET Core の **`IStringLocalizer`**（キーが無くても落ちない）を補足。
+
+### フェーズ82（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`（国際化・パス）、\
+`programming/web/`（ASP.NET 系の国際化）、`programming/ui_subsystem/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 国際化対応項目 | [`MS_InternationalizationItems.md`](MS_InternationalizationItems) | `programming/` | 2020-07-02 |
+| カルチャ | [`MS_Culture.md`](MS_Culture) | `programming/` | 2020-07-02 |
+| 文字コード | [`MS_CharacterEncoding.md`](MS_CharacterEncoding) | `programming/` | 2017-03-27 |
+| ASP.NET の 国際化対応 | [`MS_ASPNETI18N.md`](MS_ASPNETI18N) | `web/` | 2017-03-27 |
+| ASP.NET Web Formsの国際化対応 | [`MS_ASPNETWebFormsI18N.md`](MS_ASPNETWebFormsI18N) | `web/` | 2017-02-27 |
+| ASP.NET MVCの国際化対応 | [`MS_ASPNETMVCI18N.md`](MS_ASPNETMVCI18N) | `web/` | 2019-08-02 |
+| Windows Formsの国際化対応 | [`MS_WindowsFormsGlobalization.md`](MS_WindowsFormsGlobalization) | `ui_subsystem/` | 2017-03-27 |
+| 各種パスを取得する方法 | [`MS_GettingVariousPaths.md`](MS_GettingVariousPaths) | `programming/` | 2018-08-22 |
+| アプリケーションの様々なパスを取得する方法 | [`MS_GettingApplicationPaths.md`](MS_GettingApplicationPaths) | `programming/` | 2018-12-17 |
+| Webサイトのパスを取得する方法 | [`MS_GettingWebSitePaths.md`](MS_GettingWebSitePaths) | `programming/` | 2018-08-01 |
+
+※ 正誤・最新化の主なもの。
+　 `国際化対応項目`: 「Unicode 似しか含まれない」の誤変換、\
+　 「MUI(Multi User Inteface)」の綴り、\
+　 レジストリ パス `Microsoft.NETFramework`（区切り欠落）を修正。\
+　 同名の見出し「[キーボードと言語]タブ」が 2 つ連続していたため\
+　 **（表示言語）／（入力ロケール）**を補って区別。\
+　 「平成以降、元号が配信された実績はまだない」は執筆時点の記述で、\
+　 **令和改元では実際に配信された**旨を最新化。\
+　 **i18n / L10n の区別**、`Parse` の側がより危険である点、\
+　 サマータイムで**存在しない時刻・2 回ある時刻**が生じる帰結、\
+　 **`{0:C}` は記号を変えるだけで換算しない**（通貨の重大な事故）点、\
+　 **U+005C（YEN SIGN）問題**、RTL 対応は論理プロパティで行う点、\
+　 Linux / コンテナでは **tzdata / ICU** が情報源になる点を補足。
+　 `カルチャ`: サンプル コードに **VB 構文の混在（`public sub`）、\
+　 `th,Start()` のカンマ誤り、戻り値型の欠落**があり、\
+　 さらに **`th.CurrentCulture` へ 2 回とも同じ値を代入**していた\
+　 （2 行目は `CurrentUICulture` が正しい）ため修正。\
+　 「新しいスレッドではカルチャが既定値に戻る」という本ページの前提は\
+　 **.NET 4.5 の `DefaultThreadCurrent*`、4.6 以降の非同期での引き継ぎ**により\
+　 改善している旨を最新化。\
+　 **コンテナで ICU が無いと Invariant で動き、静かに壊れる**点、\
+　 `zh-Hans` / `zh-Hant` を使う（`zh-CHS` / `zh-CHT` は非推奨）点も補足。
+　 `文字コード`: **文字集合・符号位置・エンコーディングの 3 層**を\
+　 Unicode の例で具体化し、**Shift_JIS と CP932 は別物**である点を補足。\
+　 **.NET Core 以降は `Encoding.GetEncoding("shift_jis")` が例外**になり\
+　 `CodePagesEncodingProvider` の登録が要る点、\
+　 **`Encoding.Default` の意味が変わった**点を最新化。
+　 `ASP.NET の 国際化対応`: 原文の指摘\
+　 「必ずしも App_GlobalResources 等に配置する必要はない」を補強し、\
+　 **これらのフォルダは動的コンパイルされる等の制約がある**ため\
+　 **通常の `.resx` を使うのが現在の推奨**である旨を整理。\
+　 `jquery-globalize` は現在使われず **`Intl` API / i18next** に\
+　 置き換わっている旨、ASP.NET Core の\
+　 `RequestLocalizationMiddleware` と 3 つのプロバイダーを補足。
+　 `ASP.NET Web Formsの国際化対応`: 「App_GlobalResouces」の綴りを修正。\
+　 **明示的ローカライズと暗黙的ローカライズ**の違いを整理。\
+　 引用されている「Web オークション サイト」の例が\
+　 **`CurrentCulture` と `CurrentUICulture` を分ける理由**を\
+　 端的に示している旨を補足。\
+　 DB 方式の利点と代償（キャッシュ必須、フォールバック設計）、\
+　 ASP.NET Core では **`IStringLocalizer` を自作して DB から引く**のが\
+　 同等かつ素直である旨も追記。
+　 `ASP.NET MVCの国際化対応`: 原文の主張\
+　 「MVC では Razor が使えるので通常の `.resx` が便利」を補強し、\
+　 **`[DisplayName]` では国際化できず `[Display]` を使う**点、\
+　 **リソースを `Public` にする必要がある理由**\
+　 （`DataAnnotations.dll` 経由のリフレクション）を整理。\
+　 ASP.NET Core の `DataAnnotationLocalizerProvider` により\
+　 **`ResourceType` の記述と `Public` 問題が不要になった**旨を最新化。
+　 `Windows Formsの国際化対応`: `Localizable` / `Language` プロパティによる\
+　 デザイナ ローカライズの仕組みを補足し、\
+　 原文が挙げる「できないこと」（階層型プロパティ、DataGrid の列順）の\
+　 **回避策（コードで `ResourceManager` から適用）**を提示。\
+　 **起動後の言語切り替えは反映されない**（画面の作り直しが要る）点も追記。
+　 `各種パスを取得する方法` / `アプリケーションの様々なパスを取得する方法` /\
+　 `Webサイトのパスを取得する方法`: 3 ページで 1 セット。\
+　 原文の結論（**`AppDomain.CurrentDomain.BaseDirectory` が推奨**）は\
+　 現在も妥当である旨を確認し、\
+　 **.NET 6 以降は `AppContext.BaseDirectory` / `Environment.ProcessPath`** が\
+　 素直である旨を最新化。\
+　 `GetEntryAssembly` のサンプルは\
+　 **変数宣言が二重でコンパイルできない**ため修正。\
+　 **単一ファイル発行・Native AOT では `Assembly.Location` が空文字列になる**\
+　 （.NET 5 以降の破壊的変更）点を補足。\
+　 Web 側は**物理パスと仮想パスの区別**、`ApplicationPath` と `~/` 記法、\
+　 ASP.NET Core の **`ContentRootPath` / `WebRootPath` / `PathBase`** への\
+　 対応関係を整理した。
+
+### フェーズ83（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`（文字コード・.NET 基礎）、\
+`infrastructure/shell/`（CLI）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| エンコーディング | [`MS_Encoding.md`](MS_Encoding) | `programming/` | 2017-03-27 |
+| 文字のチェック方式 | [`MS_CharacterValidation.md`](MS_CharacterValidation) | `programming/` | 2019-01-18 |
+| アプリケーションのUnicode化 | [`MS_ApplicationUnicodeMigration.md`](MS_ApplicationUnicodeMigration) | `programming/` | 2020-02-25 |
+| JIS文字･漢字コード | [`MS_JISCharacterCode.md`](MS_JISCharacterCode) | `programming/` | 2017-03-27 |
+| JIS2004関連 | [`MS_JIS2004.md`](MS_JIS2004) | `programming/` | 2018-03-20 |
+| Windowsの外字 | [`MS_WindowsGaiji.md`](MS_WindowsGaiji) | `programming/` | 2018-09-07 |
+| .NETのログ | [`MS_DotNetLogging.md`](MS_DotNetLogging) | `programming/` | 2025-07-02 |
+| 数値の計算方法 | [`MS_NumericCalculation.md`](MS_NumericCalculation) | `programming/` | 2019-03-17 |
+| 自作CUI（CLI）の話 | [`MS_BuildingYourOwnCLI.md`](MS_BuildingYourOwnCLI) | `infrastructure/shell/` | 2026-07-09 |
+| 帳票出力 | [`MS_ReportOutput.md`](MS_ReportOutput) | `programming/` | 2019-11-08 |
+
+添付ファイル（図）:
+
+| 移行先ファイル | 画像 | 元の添付ファイル名 |
+| --- | --- | --- |
+| `MS_ApplicationUnicodeMigration.md` | `MS_ApplicationUnicodeMigration_1.png` | `UnicodeSupport.png` |
+| `MS_WindowsGaiji.md` | `MS_WindowsGaiji_1.png` | `IMEパッド外字.png` |
+| `MS_JIS2004.md` | `MS_JIS2004_1.png` … `MS_JIS2004_7.png` | `CombiningCharacter_Input.png`、`CombiningCharacter_VerticalWriting.png`、`jis90_font.png`、`jis90_ime_config1.png`、`jis90_ime_config2.png`、`jis90_ime_result1.png`、`jis90_ime_result2.png` |
+
+※ 正誤・最新化の主なもの。
+
+　 `数値の計算方法`: **`System.UnderflowException` は .NET に存在しない**\
+　 （浮動小数点のアンダーフローは例外にならず、**静かに 0 になる**）点を訂正。\
+　 コンパイラ オプションの `/checked` が効くのは**整数型だけ**である点、\
+　 **`Math.Round` の既定が四捨五入ではなく銀行丸め**である点、\
+　 **浮動小数点の加算に結合則が成り立たない**点を補足。\
+　 現在の `CheckForOverflowUnderflow`、`Half` / `Int128` / `INumber<T>` も追記。
+　 `エンコーディング`: 事例４（波ダッシュ問題）の記述で\
+　 **1 番目も 2 番目も「JA16SJIS → Unicode 方向」**となっていたため、\
+　 1 番目は**逆方向が正しい**旨を注記。\
+　 XML 宣言が `?>` で閉じられていない点も修正。\
+　 `SJIS` は Java でも `Shift_JIS` と CP932 の差が残るため\
+　 「同義語」という表現は誤解を招く旨を注記。\
+　 **.NET Core 以降は `CodePagesEncodingProvider` の登録が必須**、\
+　 **`Encoding.Default` が常に UTF-8 になった**点、\
+　 `Uri.EscapeDataString` と `HttpUtility.UrlEncode` の使い分け、\
+　 **CSV は BOM 付き UTF-8、XML は BOM なし**という逆の指針を補足。
+　 `文字のチェック方式`: 「Unicode の外字範囲チェック」のサンプルが\
+　 **`char`（16 ビット）で走査しているため 15 面・16 面を検出できない**\
+　 （仕様を実装が満たしていない）点を指摘し、`Rune` を使う修正版を提示。\
+　 「HasError」は正しくは **`HasErrors`**。\
+　 正規表現版が**空文字列で結果が反転する**点、\
+　 .NET 5 で **`StringInfo` が UAX #29（書記素クラスタ）準拠**になった点、\
+　 SQL Server の照合順序は **`_SC` 付き**が必要な点を補足。
+　 `JIS2004関連`: サロゲート ペア文字の表は本文が「304 文字」とするが\
+　 **実際に含まれるのは 303 字**であり、`U+20E6D` のセルはコロンが\
+　 欠落していた（他と揃えた）。\
+　 問題点 6 の括弧書きが問題点 5 と同文（**逆方向が正しい**）である点も注記。\
+　 **JIS90 互換フォントは現在入手できない**ため、\
+　 **IVS（異体字セレクタ）**が本筋の解である旨を最新化。\
+　 IME の入力制限は**コピー＆ペーストや他端末を防げない**ため、\
+　 **サーバ側の検査が唯一の保証**である点を補足。
+　 `JIS文字･漢字コード`: 「JIS X 0213:2000 は 0xF000～0xFFFC を外字領域として使用」は\
+　 **逆で、この領域を第 3・第 4 水準に割り当てた**（外字に使えなくなった）旨を注記。\
+　 セル結合（`~`）は GitHub の表が非対応のため**同じ値を展開**。\
+　 2010 年の**常用漢字表改定**、**IVS の実用化**、**MJ 文字情報一覧表**など\
+　 2009 年以降の動きを追記。
+　 `Windowsの外字`: 外字の作成 API は現在も存在せず、\
+　 **配布は依然としてファイル差し替えしかない**点を確認。\
+　 **Session 0 分離の問題は現行 Windows にも残っており、\
+　 IIS のアプリケーション プール配下でも同じ症状が出る**旨を補足。\
+　 `EnableEUDC` は **GDI にしか効かず、DirectWrite 系では効かない**点、\
+　 外字を減らすための**棚卸し → 分類 → 変換表 → IVS 移行**の手順も追記。
+　 `.NETのログ`: 現在の第一候補が **`Microsoft.Extensions.Logging`（`ILogger<T>`）**\
+　 である点、**構造化ログ**（文字列を組み立てずテンプレートで渡す）、\
+　 `Debug` と `Trace` の違い（**Release で消えるか**）、\
+　 Serilog を含む現在のライブラリ選択、OpenTelemetry を補足。
+　 `自作CUI（CLI）の話`: `System.CommandLine` / Sharprompt / ConsoleAppFramework の\
+　 **役割の違い**（引数解析・対話入力・ホスティング）を整理。\
+　 CLI のログインは **Device Code Flow / Loopback + PKCE** が定石で、\
+　 **CLI に ID・パスワードを直接入力させない**点、\
+　 トークンの保存先（DPAPI / キーチェーン / libsecret）、\
+　 終了コード・stdout と stderr の分離・機械可読な出力形式など\
+　 **CLI 設計の作法**、Native AOT による起動高速化を補足。
+　 `帳票出力`: 2018 年時点の「製品系は .NET Core 対応なし」は**現在は逆転**しており、\
+　 ActiveReports・CoReports・SVF は対応済み。\
+　 **ReportViewer だけは今も .NET Framework 専用**である点を明示。\
+　 `wkhtmltopdf` 系（DinkToPdf / Rotativa）は**本体がアーカイブ済み**で\
+　 新規採用を推奨しない旨、**QuestPDF / Playwright / ClosedXML** など\
+　 現在の選択肢とライセンス上の注意（iText の AGPL、QuestPDF の年商条件）、\
+　 Linux コンテナでの**日本語フォント欠落**を補足。
+
+### フェーズ84（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/web/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ASP.NET の RouteConfig | [`MS_ASPNETRouteConfig.md`](MS_ASPNETRouteConfig) | `web/` | 2018-04-25 |
+| ASP.NET の BundleConfig | [`MS_ASPNETBundleConfig.md`](MS_ASPNETBundleConfig) | `web/` | 2018-04-25 |
+| ASP.NET のプロジェクト・テンプレートの変遷 | [`MS_ASPNETTemplateHistory.md`](MS_ASPNETTemplateHistory) | `web/` | 2018-04-26 |
+| *.aspx.designer.cs(vb)を生成する方法 | [`MS_ASPXDesignerGeneration.md`](MS_ASPXDesignerGeneration) | `web/` | 2021-06-15 |
+| ASP.NET MVCのWebGrid | [`MS_ASPNETMVCWebGrid.md`](MS_ASPNETMVCWebGrid) | `web/` | 2017-03-27 |
+| ASP.NET MVCでDataTableを使用する。 | [`MS_ASPNETMVCDataTable.md`](MS_ASPNETMVCDataTable) | `web/` | 2018-01-16 |
+| ASP.NET Web Forms の Modernization | [`MS_ASPNETWebFormsModernization.md`](MS_ASPNETWebFormsModernization) | `web/` | 2018-04-25 |
+| ASP.NET MVC の Modernization | [`MS_ASPNETMVCModernization.md`](MS_ASPNETMVCModernization) | `web/` | 2018-04-25 |
+| OWIN化手順 | [`MS_OWINMigrationSteps.md`](MS_OWINMigrationSteps) | `web/` | 2018-04-26 |
+| ASP.NETとSSRSの連携と認証 | [`MS_ASPNETAndSSRS.md`](MS_ASPNETAndSSRS) | `web/` | 2020-05-15 |
+
+※ 正誤・最新化の主なもの。
+
+　 `ASP.NET の RouteConfig`: ルーティングの導入は\
+　 **「URL と物理ファイルを切り離した」**ことに意味がある旨を整理。\
+　 規約ベース ルーティングの**登録順の原則**（具体的なものを先に）、\
+　 現在の主流である**属性ルーティング**、\
+　 ASP.NET Core では**ルーティングがミドルウェア**になり\
+　 MVC 以外（Minimal API / SignalR / gRPC）も同じ基盤に載る点を補足。
+　 `ASP.NET の BundleConfig`: 見出しの誤字「プロムラム」を修正。\
+　 **HTTP/2 以降、まとめる利点が小さくなった**（むしろコード分割が有利）点、\
+　 **CDN のキャッシュ共有の利点はブラウザのキャッシュ分離で失われた**点、\
+　 バンドルの仮想パスを**実在しないパスにする**理由、\
+　 `CssRewriteUrlTransform`、キャッシュ バスティング（`?v=` ハッシュ）を補足。
+　 `ASP.NET のプロジェクト・テンプレートの変遷`: 「ASP.NET 5 / MVC 6」は\
+　 **2016 年に ASP.NET Core 1.0 へ改称**された旨、\
+　 「ASP.NET Core 自体が OWIN 互換レイヤーを実装」は正確には\
+　 **OWIN の思想を採用したもので、互換は別パッケージ**である旨を注記。\
+　 VS2019 / VS2022 の続き（**Blazor、Minimal API、`Startup.cs` の廃止、\
+　 SPA テンプレートの `.esproj` 化**）を追記。
+　 `*.aspx.designer.cs(vb)を生成する方法`: 原文の疑問\
+　 「最近の VS で使えなくなってませんかね？」に対し、\
+　 **[Web アプリケーションに変換] は現在も存在するが表示条件が分かりにくい**\
+　 （コード ビハインドを選択していると出ない）旨を回答。\
+　 サンプルのプロジェクト ファイルで**`Default2` と `Default` が混在**している点、\
+　 `.designer` が VS のデザイナでしか再生成されない仕組み\
+　 （＝ VS 外で編集すると壊れる理由）、整合条件の一覧を補足。
+　 `ASP.NET MVCでDataTableを使用する。`: 見出しの誤字「Hidenn」を修正。\
+　 「DataRow の public property が **HasError**」は正しくは **`HasErrors`**。\
+　 **Hidden へのバイナリ シリアライズは現在は使ってはならない**\
+　 （改竄可能、かつ **`BinaryFormatter` は .NET 9 で削除**）旨を明示し、\
+　 **都度 DB から取得（DB 側ページング）が正解**である理由、\
+　 `row.Field<T>()` による `DBNull` の扱いを補足。
+　 `ASP.NET MVCのWebGrid`: 原文はリンクのみのため、\
+　 **`System.Web.Helpers.WebGrid` は .NET Framework 専用で\
+　 ASP.NET Core には存在しない**こと、廃れた理由、\
+　 現在の代替（素の `foreach`、クライアント側グリッド、Blazor `QuickGrid`）を補足。
+　 `ASP.NET Web Forms の Modernization`: 本ページの核心である\
+　 「**ScriptManager の中から ScriptBundle を組み合わせて使っている**」という\
+　 結論を図示（**2 つの仕組みは競合ではなく上下に積み重なる**）。\
+　 「webopt:bundlereference と言う**タブ**」は「タグ」。\
+　 `<pages>` は `<system.web>` の中の要素である点、\
+　 **`ajax.aspnetcdn.com` は 2022 年に提供終了**しており\
+　 既存アプリは毎回 404 → フォールバックになる点、\
+　 `Modernizr` / `Respond.js` は IE 終了により不要である点を補足。\
+　 `WebFormsJs` の各ファイルが何をしているか（原文が「詳細は不明」とした部分）も補足。
+　 `ASP.NET MVC の Modernization`: レイアウトが参照する **`~/bundles/jqueryuno` は\
+　 BundleConfig 側に定義がなく（`jqueryvaluno` の誤りと読める）、\
+　 404 になる `<script>` が出力される**点を指摘。\
+　 jQuery 3.1.1 / Bootstrap 3.3.7 の**既知の脆弱性・サポート終了**、\
+　 `Unobtrusive` の仕組み（`data-val-*` 属性と読み込み順）、\
+　 `<body onload>` は **CSP と衝突する**ため属性に JS を書かない点、\
+　 Model Binding と非同期コントローラーが**最も本質的な近代化**である点を補足。
+　 `OWIN化手順`: OWIN 化は **ASP.NET Core への中間ステップ**として\
+　 今も意味がある旨を整理。\
+　 `Microsoft.Owin.Host.SystemWeb` の実体は **HttpModule 1 つ**であり\
+　 **IIS / System.Web からの脱却ではない**点、\
+　 Startup クラスの**検出の優先順位**、\
+　 `CreatePerOwinContext` が Core では**標準 DI に置き換わる**点、\
+　 「Global.**aspx**」は `Global.asax`、Web API の Routing 定義は\
+　 `RouteConfig` ではなく **`WebApiConfig.Register`** である点を注記。
+　 `ASP.NETとSSRSの連携と認証`: 原文の疑問「昔は委任が必要だったが、\
+　 簡単に実装可能な方法がサポートされた？」に対し、\
+　 **`IReportServerCredentials` で固定アカウント接続にできるが、\
+　 その代償として認可の責任がアプリ側に移る**（SSRS 側の権限が効かなくなる）\
+　 というトレードオフを明示。\
+　 `<identity impersonate userName password>` は**平文パスワード**であり、\
+　 現在は **gMSA / マネージド ID / アプリケーション プール ID** を使う旨、\
+　 レポート パラメータを**サーバ側で導出する**必要がある点を補足。\
+　 **ReportViewer に .NET（Core 系）版はない**ため、\
+　 移行時は **SSRS の REST API で PDF を取得する**方式になる点も追記。
+
+### フェーズ85（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/web/`
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ASP.NET Core Angularテンプレート | [`MS_ASPNETCoreAngularTemplate.md`](MS_ASPNETCoreAngularTemplate) | `web/` | 2026-06-10 |
+| ASP.NET Core React.jsテンプレート | [`MS_ASPNETCoreReactTemplate.md`](MS_ASPNETCoreReactTemplate) | `web/` | 2026-06-10 |
+| ASP.NET Core React+Reduxテンプレート | [`MS_ASPNETCoreReactReduxTemplate.md`](MS_ASPNETCoreReactReduxTemplate) | `web/` | 2026-06-10 |
+| Node Services | [`MS_NodeServices.md`](MS_NodeServices) | `web/` | 2019-09-04 |
+| Spa Services | [`MS_SpaServices.md`](MS_SpaServices) | `web/` | 2019-09-04 |
+| Visual Studio CodeによるSPA開発 | [`MS_VSCodeSPADevelopment.md`](MS_VSCodeSPADevelopment) | `web/` | 2019-08-08 |
+| Web Essentials | [`MS_WebEssentials.md`](MS_WebEssentials) | `web/` | 2026-06-10 |
+| .esproj（JavaScript・TypeScriptプロジェクトシステム） | [`MS_ESProj.md`](MS_ESProj) | `web/` | 2026-06-10 |
+| TypeScript | [`MS_TypeScript.md`](MS_TypeScript) | `web/` | 2019-01-05 |
+| JavaScript | [`MS_JavaScript.md`](MS_JavaScript) | `web/` | 2018-11-27 |
+
+添付ファイル（図）:
+
+| 移行先ファイル | 画像 | 元の添付ファイル名 |
+| --- | --- | --- |
+| `MS_VSCodeSPADevelopment.md` | `MS_VSCodeSPADevelopment_1.png` | `Debug.png` |
+
+※ 正誤・最新化の主なもの。
+
+　 `ASP.NET Core Angularテンプレート`: 原文がサンプルを取り消し線で消し\
+　 「流行ってないので削除しました」と記録した判断は**結果として正しかった**旨、\
+　 「IDE のテンプレート一覧から消えた」が**段階的な廃止の第 1 段階**である旨を補足。\
+　 .NET 8 以降のテンプレートは**2 プロジェクト構成（`.esproj`）**に変わった。
+　 `ASP.NET Core React.jsテンプレート`: 解説の構造（エントリ ポイント →\
+　 ルーティング → コンポーネント）は今も有効だが、\
+　 **`ReactDOM.render` → `createRoot`、クラス コンポーネント → Hooks、\
+　 react-router v4 → v6、`exact` の廃止**など API の変化を併記。\
+　 「exact は初期表示」は正確には**パスの完全一致の指定**である旨を注記。\
+　 `isomorphic-fetch` は **Node 18 以降 `fetch` が標準搭載**され不要になった点、\
+　 サンプルに**エラー処理・中断処理・失敗状態の表示が欠けている**点、\
+　 `fetch` は **404 / 500 でも例外を投げない**点を補足。\
+　 `create-react-app` は**React 公式から非推奨**（現在は Vite）。
+　 `ASP.NET Core React+Reduxテンプレート`: 「非同期処理は Reducer に書かれる」は\
+　 **Redux の原則に照らすと逆**（Reducer は純粋関数で、非同期は thunk 側）である旨を注記。\
+　 「redux-thunk の導入により isomorphic-fetch が削除された」も、\
+　 **fetch 自体は必要**で、SSR 対応のため `domain-task` に置き換わった経緯を補足。\
+　 store の構成が **Ducks パターン**であること、\
+　 `connect` → Hooks（`useSelector` / `useDispatch`）、\
+　 **Redux Toolkit が公式推奨**である点、\
+　 そして**サーバの状態は Redux ではなく TanStack Query を使う**という\
+　 現在の状態管理の分類を追記。
+　 `Node Services`: 原文が「Edge.js はメンテナンスが止まっている」と記録した\
+　 その `NodeServices` 自身も**廃止済み**である旨を明示。\
+　 「.NET から JavaScript を実行したい」への現在の答え\
+　 （**別サービス + HTTP、Jint、ClearScript**）を整理。
+　 `Spa Services`: **`SpaServices` は廃止されたが\
+　 `SpaServices.Extensions` は残っている**という分かりにくい状況を整理。\
+　 残った機能（`UseSpa` / プロキシ）と消えた機能（Webpack Dev Middleware / SSR）の\
+　 境目に設計判断が表れている点、\
+　 **`MapFallbackToFile` がなぜ必要か**（SPA の直接アクセス・再読込）を補足。
+　 `Visual Studio CodeによるSPA開発`: 原文の予測\
+　 「主流は VS Code + Node.js 系ツールになる可能性がある」は**その通りになった**旨。\
+　 `C# for Visual Studio Code` は **OmniSharp から Roslyn LSP / C# Dev Kit** に変わり、\
+　 **C# Dev Kit はライセンス条件が VS に準じる**点を補足。\
+　 フロントとバックを繋ぐ実務上の課題（**CORS より Vite の proxy が優れる**理由、\
+　 認証方式、**OpenAPI からの型生成**）も追記。
+　 `Web Essentials`: 拡張機能が **VS 本体に吸収されて役割を終えたのは成功**である旨。\
+　 2015 年の「**コンパイラの削除**」が本ページ最大の転換点で、\
+　 **BundleConfig の廃止・JavaScript Services の廃止と同じ方向**（.NET 側が\
+　 フロントの面倒を見るのをやめる）を向いている点を整理。\
+　 Gulp / Grunt は現在ほぼ使われず **npm scripts** が標準である点、\
+　 Lint / Format は**エディタではなく `package.json` と CI に置く**点を補足。
+　 `.esproj（JavaScript・TypeScriptプロジェクトシステム）`: 原文の\
+　 「...VSCode 使えば良いのでは？...」に対し、\
+　 **`.esproj` でなければできないことはほぼなく、利点は利便性と CI の一本化**\
+　 である旨を公平に整理（VS Code 側の利点も併記）。\
+　 **`.esproj` は独自のビルド機構を持たず npm を呼ぶだけ**なので\
+　 「VS がないとビルドできない」状態にはならない点、\
+　 `ShouldRunNpmInstall` が **`package-lock.json` を更新し得る**点\
+　 （CI では `npm ci` を使う）、本番にはプロキシが存在しない点を補足。
+　 `TypeScript`: 参考リンクの **`goo.gl` 短縮 URL は解決終了で辿れない**ため\
+　 公式ハンドブックの該当箇所を併記。\
+　 「\*.ts ファイルを**ビルコンパイル**」の誤記を修正。\
+　 DefinitelyTyped のリポジトリ移管（`borisyankov/` → `DefinitelyTyped/`）、\
+　 **C# の公称型に対し TypeScript は構造的部分型**である点、\
+　 **型は実行時に消える**（実行時検証には Zod 等が要る）点、\
+　 `strict` / `strictNullChecks` / `unknown` の重要性、\
+　 **グローバル インストール（`-g`）ではなくプロジェクト単位**にする理由、\
+　 現在は **`tsc --noEmit` で型チェックのみ**を行い変換は esbuild が担う点、\
+　 **NuGet で JS ライブラリを取る方式は廃れた**点を補足。
+　 `JavaScript`: 原文はリンク集のみのため、\
+　 本 Wiki 内の JavaScript 関連ページを分類して集約し、\
+　 **Node.js とブラウザは別の実行環境**である点、\
+　 .NET 開発者が押さえるべき言語差（`===`、`this`、シングル スレッド）を補足。
+
+### フェーズ86（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、`infrastructure/windowsos/`（IME）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| アップロード・ダウンロード | [`MS_UploadAndDownload.md`](MS_UploadAndDownload) | `programming/` | 2019-09-25 |
+| アップロードのいろいろ | [`MS_UploadTopics.md`](MS_UploadTopics) | `programming/` | 2019-09-25 |
+| ダウンロードのいろいろ | [`MS_DownloadTopics.md`](MS_DownloadTopics) | `programming/` | 2023-12-13 |
+| Grid | [`MS_Grid.md`](MS_Grid) | `programming/` | 2020-01-07 |
+| IME | [`MS_IME.md`](MS_IME) | `infrastructure/windowsos/` | 2018-02-03 |
+| IME制御 | [`MS_IMEControl.md`](MS_IMEControl) | `programming/` | 2018-02-03 |
+| *.configの暗号化 | [`MS_ConfigEncryption.md`](MS_ConfigEncryption) | `programming/` | 2020-09-23 |
+| FaaS config | [`MS_FaaSConfig.md`](MS_FaaSConfig) | `programming/` | 2021-05-10 |
+| プロセス間通信 | [`MS_InterProcessCommunication.md`](MS_InterProcessCommunication) | `programming/` | 2020-10-12 |
+| 逆コンパイル・難読化 | [`MS_DecompileAndObfuscation.md`](MS_DecompileAndObfuscation) | `programming/` | 2021-11-05 |
+
+※ 正誤・最新化の主なもの。
+
+　 `アップロードのいろいろ`: 「Streaming 対応が無いと**メモリ・リーク**に陥る」は\
+　 厳密には**メモリ枯渇**（解放漏れではない）である旨を注記。\
+　 「PUT は multipart と組み合わせられない」も**プロトコルの制約ではなく\
+　 当時のフレームワーク実装の都合**である旨を補足。\
+　 `RFC 1867` は**現在 RFC 7578 に置き換えられている**点、\
+　 **`filename` を信用してはならない**（パス トラバーサル）点、\
+　 **保存先を公開ディレクトリにしない**点、\
+　 現在は **SAS URL によるストレージへの直接アップロード**が定石である点、\
+　 `jQuery-File-Upload` は**アーカイブ済み**で `tus` / `Uppy` が後継である点を補足。
+　 `ダウンロードのいろいろ`: `Response.Flash()` は **`Response.Flush()`** の誤記。\
+　 **`Response.End()` は `ThreadAbortException` を投げる**ため\
+　 `try/catch` に入る問題があり、`CompleteRequest()` を使う旨を明示。\
+　 原文のヘッダ ダンプに**サーバのフル パスが漏れている**\
+　 （`filename=e:xxx.pdf`）点、`charset` がバイナリに付いている点を指摘。\
+　 **日本語ファイル名は `filename*=UTF-8''…`（RFC 6266）で出す**必要がある点、\
+　 **`X-Content-Type-Options: nosniff`** と\
+　 **利用者由来のファイルは必ず `attachment`** にする点、\
+　 `Content-Range`（原文は「Content-Ranges」）の綴り、\
+　 **ZoneId は現在 MOTW と呼ばれ、Office のマクロ ブロックで影響が拡大した**点を補足。
+　 `IME制御`: **`ime-mode` は Chromium 系で一度も実装されておらず、\
+　 現在はほぼ効かない**旨を明示（原文の「使わない方が良い」は正しかった）。\
+　 `inputmode` は**現在は主要ブラウザで使えるが、\
+　 デスクトップの IME には影響しない**点、\
+　 [Windows Forms](MS_WindowsForms) の `ImeMode` は**今も有効**で\
+　 `Off` と `Disable` の違いが実務で効く点、\
+　 [WPF](MS_WPF) は `InputMethod` 添付プロパティで制御する点、\
+　 別スレッドで IME が壊れるのは**IME コンテキストがスレッド単位**のためである点を補足。
+　 `*.configの暗号化`: **保護された構成は .NET Framework の仕組みで、\
+　 .NET（Core 系）には存在しない**（設計が「隠す」から「持たない」へ移った）旨を明示。\
+　 「CNG のプロバイダを使用している模様」は正しくは **CryptoAPI(CAPI) の RSA キー コンテナ**。\
+　 暗号化できないセクションがある理由（**復号の仕組みより先に読まれる**）、\
+　 **`aspnet_regiis -pa` によるアクセス権付与を忘れて落ちる**という最頻出の障害、\
+　 Web ファームでの鍵のエクスポート／インポート手順、\
+　 現在は **User Secrets / Key Vault / マネージド ID** を使う旨を補足。
+　 `プロセス間通信`: 「HandleInheritability.Inheritable は内部的に DuplicateHandle」\
+　 という推測は方向として正しく、**実際は `bInheritHandle` + `CreateProcess` で\
+　 OS がまとめて複製する**点を補足。\
+　 `fork` と `CreateProcess` の違い、\
+　 **`DisposeLocalCopyOfClientHandle()` の呼び忘れで子が終了を検知できない**点、\
+　 **`.NET Remoting` / WCF は .NET Core 以降に存在しない**ため\
+　 現在は **gRPC / メッセージ キュー**である点、\
+　 **標準入出力 IPC は LSP / MCP で今も現役**（stderr を読まないとデッドロックする）点を補足。
+　 `逆コンパイル・難読化`: 「難読化は単なる時間稼ぎ」という原文の核心は**今も最も正確**。\
+　 C/C++ の逆コンパイルは「不可能」ではなく\
+　 **Ghidra / IDA で擬似コードまでは読める**（非常に手間がかかる、が正しい）旨を更新。\
+　 「スクリプト言語は難読化もできない」は**正確でない**（JS の難読化は広く行われている）。\
+　 **ConfuserEx / Telerik JustDecompile / dnSpy は開発停止**、\
+　 **難読化はリフレクション・シリアライズ・XAML バインディングを壊す**点、\
+　 **秘密情報は難読化しても守れない**（サーバに置く／Native AOT）点を補足。
+
+### フェーズ87（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、`infrastructure/shell/`（CLI 系）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| CLI開発（Sharprompt） | [`MS_CLISharprompt.md`](MS_CLISharprompt) | `infrastructure/shell/` | 2021-06-23 |
+| CLI開発（System.CommandLine） | [`MS_CLISystemCommandLine.md`](MS_CLISystemCommandLine) | `infrastructure/shell/` | 2021-06-23 |
+| Apache log4net | [`MS_ApacheLog4net.md`](MS_ApacheLog4net) | `programming/` | 2025-07-02 |
+| NLog | [`MS_NLog.md`](MS_NLog) | `programming/` | 2025-07-02 |
+| CSharp for Visual Studio Code | [`MS_CSharpForVSCode.md`](MS_CSharpForVSCode) | `programming/` | 2026-06-10 |
+| Python for Visual Studio Code | [`MS_PythonForVSCode.md`](MS_PythonForVSCode) | `programming/` | 2026-06-10 |
+| OmniSharp | [`MS_OmniSharp.md`](MS_OmniSharp) | `programming/` | 2021-04-19 |
+| DLL作成手順 | [`MS_DLLCreationSteps.md`](MS_DLLCreationSteps) | `programming/` | 2018-02-03 |
+| .NETにおいてAOPを実現する透過プロキシ | [`MS_TransparentProxyForAOP.md`](MS_TransparentProxyForAOP) | `programming/` | 2020-08-02 |
+| Windows App Development CLI（winapp CLI） | [`MS_WinAppCLI.md`](MS_WinAppCLI) | `programming/` | 2026-06-29 |
+
+添付ファイル:
+
+| 移行先ファイル | ファイル | 元の添付ファイル名 |
+| --- | --- | --- |
+| `MS_CSharpForVSCode.md` | `MS_CSharpForVSCode_1.png` … `_3.png` | `Win-1.png`、`Win-2.png`、`Win-3.png` |
+| `MS_TransparentProxyForAOP.md` | `MS_TransparentProxyForAOP_1.png` … `_3.png` | `BasicOperationOfRealProxy1.png` … `3.png` |
+| `MS_TransparentProxyForAOP.md` | `MS_TransparentProxyForAOP_RealProxy.zip` | `RealProxy.zip`（図以外の添付） |
+
+※ 正誤・最新化の主なもの。
+
+　 `CLI開発（Sharprompt）`: [CLI開発（System.CommandLine）](MS_CLISystemCommandLine) との\
+　 **役割の違い**（引数解析 vs 対話入力）を明示し、\
+　 **両方を組み合わせる**のが実際の使い方である旨を整理。\
+　 **端末でない環境（CI・パイプ）では対話をやめる**必要がある点、\
+　 全角文字の表示幅の問題、Spectre.Console との使い分けを補足。
+　 `CLI開発（System.CommandLine）`: 本ライブラリは**長期間 beta で API が\
+　 何度も破壊的に変更された**ため、**バージョンを固定して使う**必要がある旨を明示。\
+　 `[parse]` / `[debug]` ディレクティブの実用的な価値、\
+　 レスポンス ファイル（コマンドライン長の上限）、\
+　 **`Rendering` は開発停止**（現在は Spectre.Console）、\
+　 **DragonFruit も更新が止まっている**点、\
+　 `Hosting` により **Web / バッチ / CLI で実装を共有できる**点を補足。
+　 `Apache log4net`: 原文の「**lon4net**」の綴りを修正。\
+　 **log4net は 2020 年に開発休止が示唆されたが、その後メンテナンスが再開**した旨を最新化。\
+　 「composite では**ファイル数を一定に保てない**（古い日付が消えない）」という\
+　 原文の指摘は**ディスク枯渇の実障害に直結する**ため補強し、対策を追記。\
+　 **`AdoNetAppender` / `SmtpAppender` は推奨しない**理由、\
+　 **複数プロセスからの書き込み**（`MinimalLock`）、\
+　 `ThreadContext` と **`LogicalThreadContext`（async をまたぐ）**の違い、\
+　 コンテナでは**標準出力に出す**のが定石である点を補足。
+　 `NLog`: **ラッパー ターゲット**（`AsyncWrapper` / `FallbackGroup` / `LimitingWrapper`）が\
+　 log4net の `AdoNetAppender` の問題を解決する仕組みである点を具体化。\
+　 参考リンクが依拠する「log4net の開発休止」という前提は\
+　 **現在は当てはまらない**旨を注記。\
+　 **`maxArchiveFiles` により世代数を制限できる**点（log4net にない利点）、\
+　 `ILogger` との統合と `JsonLayout` による構造化ログ、\
+　 **`LogManager.Shutdown()` を呼ばないとログが失われる**点を補足。
+　 `CSharp for Visual Studio Code`: 原文は図が中心で本文が乏しいため、\
+　 拡張機能の構成（**C# / C# Dev Kit / IntelliCode**）と\
+　 **C# Dev Kit は Visual Studio のライセンス条件に従う**点を補足。\
+　 言語サービスが **OmniSharp から Roslyn LSP へ移行した**（2023）点、\
+　 `launch.json` の **`console: integratedTerminal`** を指定しないと\
+　 `Console.ReadLine` が効かない点、Visual Studio との使い分けを追記。
+　 `Python for Visual Studio Code`: 拡張の分割（**Pylance が言語サービス**）、\
+　 **WSL2 上で動かす構成の理由**（ライブラリが Linux 前提、本番との差を減らす）、\
+　 プロジェクトを **`/mnt/c` ではなく WSL2 側に置く**点、\
+　 **インタープリターの選択が最初の関門**である点、\
+　 `.ipynb` をソース管理する際の**出力のクリア**を補足。
+　 `OmniSharp`: 「Visual Studio Code 開発の中で派生してしまった感」は\
+　 **順序が逆**（OmniSharp が先。VS Code が採用した）である旨を注記。\
+　 これが **LSP（M×N 問題を M+N にする）**の先駆けであった点、\
+　 **VS Code の C# 拡張は 2023 年に Roslyn ベースへ置き換わり、\
+　 現在は OmniSharp を経由していない**点、\
+　 それでも **Vim / Emacs では現役**である点を補足。
+　 `DLL作成手順`: 冒頭の表が**「DLL 側の公開方法」×「呼ぶ側の読み込み方」**の\
+　 2 軸である旨を図解。\
+　 `#include <stdafx.h>` は引用符が正しく、**VS 2017 以降は `pch.h`** である点、\
+　 **`extern "C"` と `.def` が「装飾なしの名前」を得るために要る**理由、\
+　 **`__stdcall` と `__cdecl` の不一致でスタックが壊れる**（最頻出の不具合）点、\
+　 **C++ 例外を DLL 境界の外へ投げてはならない**点、\
+　 **DLL 検索順序と DLL Hijacking**、\
+　 `[LibraryImport]`（.NET 7 以降、AOT 対応）を補足。
+　 `.NETにおいてAOPを実現する透過プロキシ`: **`RealProxy` は\
+　 `System.Runtime.Remoting` に属し、.NET（Core 系）では使えない**旨を明示。\
+　 `MarshalByRefObject` の継承要求が**単一継承・sealed で適用できない**という\
+　 実用上の障害である点、\
+　 `Invoke` で **`TargetInvocationException` を剥がす**必要がある点、\
+　 現在の代替（**`DispatchProxy`（標準）/ Castle DynamicProxy /\
+　 DI のデコレーター / Source Generator**）を補足。
+　 `Windows App Development CLI（winapp CLI）`: 原文の\
+　 「Visual Studio モノリシック（ロックイン）」という診断を、\
+　 **「GUI 操作が前提だと CI にもエージェントにも載らない」**という形で整理。\
+　 対応フレームワークに **Rust / Electron / Flutter / Tauri** が並ぶことが\
+　 「作り方は自由、配り方を標準化する」設計を示す点、\
+　 **CLI が本体で GUI（VS Code 拡張）はその上の層**という順序が\
+　 [.esproj](MS_ESProj) や [Web Essentials](MS_WebEssentials) と同じである点を補足。
+
+### フェーズ88（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、`programming/data_access/`（バッチ）
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| CDN（Content Delivery Network） | [`MS_CDN.md`](MS_CDN) | `programming/` | 2021-03-31 |
+| C10k problem (C10K問題) | [`MS_C10kProblem.md`](MS_C10kProblem) | `programming/` | 2021-06-23 |
+| WebAssembly | [`MS_WebAssembly.md`](MS_WebAssembly) | `programming/` | 2020-03-09 |
+| ネイティブ vs ハイブリッド | [`MS_NativeVsHybrid.md`](MS_NativeVsHybrid) | `programming/` | 2021-06-15 |
+| ネイティブ vs SPA（Single-page Application） | [`MS_NativeVsSPA.md`](MS_NativeVsSPA) | `programming/` | 2021-06-15 |
+| ネイティブ vs クロスプラットフォーム | [`MS_NativeVsCrossPlatform.md`](MS_NativeVsCrossPlatform) | `programming/` | 2021-06-15 |
+| モバイル系開発 | [`MS_MobileDevelopment.md`](MS_MobileDevelopment) | `programming/` | 2021-06-15 |
+| .NETとスマホ | [`MS_DotNetAndSmartphone.md`](MS_DotNetAndSmartphone) | `programming/` | 2021-05-31 |
+| .NETでバッチは書けるか？ | [`MS_DotNetBatch.md`](MS_DotNetBatch) | `data_access/` | 2026-05-27 |
+| アンマネージドコードのクロスプラットフォーム化 | [`MS_UnmanagedCodeCrossPlatform.md`](MS_UnmanagedCodeCrossPlatform) | `programming/` | 2020-12-08 |
+
+※ 当初「Content Security Policy (CSP)」を予定していたが、\
+　 **3 サイトのダンプいずれにも実体がなかった**ため\
+　 「アンマネージドコードのクロスプラットフォーム化」に差し替えた\
+　 （CSP は TODO.md の「元 Wiki 側のリンク切れ」へ移動）。
+
+※ 正誤・最新化の主なもの。
+
+　 `CDN（Content Delivery Network）`: 原文はリンク集のため、\
+　 CDN の効果（低遅延だけでなく**オリジンの負荷軽減・DDoS 緩和・TLS 終端**）、\
+　 **キャッシュ設計の誤りで他人のレスポンスが返る**という最も危険な事故、\
+　 **第三者 CDN からライブラリを借りる方式はキャッシュ分離により利点を失った**点、\
+　 **`ajax.aspnetcdn.com` は 2022 年に提供終了**した点を補足。
+　 `C10k problem (C10K問題)`: 「.NET の `async/await` は ≒ イベントループ、\
+　 ノンブロッキング I/O で動作する」は**本質は正しいが、\
+　 .NET はシングル スレッドのイベントループではない**（スレッド プール + IOCP）旨を明示。\
+　 [ノンプリエンプティブ・マルチタスク](MS_NonPreemptiveMultitasking) との対比が\
+　 秀逸である点を補強し、\
+　 **epoll（準備完了通知）と IOCP（完了通知）の違い**、\
+　 「ノンブロッキング I/O」と「非同期 I/O」の用語の違い、\
+　 **`.Result` / `.Wait()` によるスレッド プール枯渇**、\
+　 現在のボトルネックは **DB 接続プール・ソケット枯渇**へ移った点を補足。
+　 `WebAssembly`: 原文はリンク集のため、\
+　 **Wasm は DOM を直接操作できず、JS を置き換えるものではない**点、\
+　 [Blazor](MS_Blazor) の **Server と WebAssembly の違い**（.NET 8 の\
+　 レンダー モードで二者択一ではなくなった）、\
+　 **WASI（ブラウザ外の Wasm）**の位置付けを補足。
+　 `ネイティブ vs ハイブリッド`: **本文が転送リンク 1 行のみ**のページのため、\
+　 転送であることを明示したうえで、\
+　 「ハイブリッド」が 3 分類のうちの 1 つに再整理された経緯を補足。
+　 `ネイティブ vs SPA（Single-page Application）`: セル結合を展開。\
+　 比較表のうち**「デバイスの機能」の評価が最も変化した**（Web API が大幅に増えた）旨を更新し、\
+　 **iOS Safari の対応が実質的な上限**である点、\
+　 **ストア審査の存在が業務システムではネイティブを避ける決め手になる**点を補足。
+　 `ネイティブ vs クロスプラットフォーム`: セル結合を展開。\
+　 **3 分類（ハイブリッド型 / ネイティブ UI 型 / 独自レンダラ型）は今も有効**と評価し、\
+　 描画の仕組みの違いを図解。\
+　 **Cordova は 2025 年にアーカイブ、Xamarin は 2024 年 5 月サポート終了**を明示し、\
+　 **MAUI Blazor Hybrid** が第 4 の分類として加わった点、\
+　 原文が挙げる技術の多くが終了した事実自体が\
+　 **「技術の寿命もコストに含める」**という教訓を裏付ける点を補足。
+　 `モバイル系開発`: **User-Agent は凍結・削減が進み、Client Hints へ移行**した点、\
+　 **GraphQL はトレードオフのある別方式**（キャッシュ・認可・重いクエリ）であり\
+　 **REST + BFF で足りることも多い**点を補足。
+　 `.NETとスマホ`: **Xamarin はサポート終了、CodePush / App Center は 2025 年に終了**を明示。\
+　 「FCM 経由にすると APNs の複雑さがブラックボックス化される」という\
+　 原文の判断は**今も正しい**旨を補強し、\
+　 **`serviceAccountKey.json` は Key Vault に置く**点、\
+　 **トークンは変わるため失効時に削除する／ログアウト時に無効化する**\
+　 （しないと他人の端末に通知が届く）点、\
+　 **通知本文に個人情報を入れない**点を補足。\
+　 APNs の参考リンクが依拠する**バイナリ プロバイダ API は 2021 年に廃止**された点も注記。
+　 `.NETでバッチは書けるか？`: サンプルの `UPDATE SET …` は\
+　 **テーブル名が欠けている**（疑似コードと読める）旨を注記。\
+　 **SQL Server のパラメータ上限 2,100**、`INSERT ... VALUES` の 1,000 行上限を明示。\
+　 **テーブル値パラメータが原文の課題（パラメータ数の制約）への解**である点、\
+　 **`SQL CLR` は Azure SQL Database で使えず、CLR strict security で導入が煩雑になった**点、\
+　 **ラウンドトリップが支配的**（同一サーバ 50 秒 → クラウド越し 83 分）という数字、\
+　 結論の「ステージング + DB 機能へ委譲」が\
+　 **現在の ELT の考え方そのもの**である点、\
+　 現在は **Worker Service / `SqlBulkCopy`** が定石である点を補足。
+　 `アンマネージドコードのクロスプラットフォーム化`: **`Environment.OSVersion` による分岐は\
+　 現在は非推奨**で `OperatingSystem.IsWindows()` を使う旨を明示\
+　 （アナライザーが `[SupportedOSPlatform]` と連動する）。\
+　 「ラッパー内部で分岐させる」という原文の結論は\
+　 **.NET のランタイム自身が採る設計**であり\
+　 [依存性反転原則](MS_DependencyInversionPrinciple) そのものである点を補強。\
+　 **`DllImport` は拡張子を書かない**（書くと移植性が落ちる）点、\
+　 **glibc と musl の差**、NuGet の `runtimes/` 規約による\
+　 ネイティブ ライブラリの配布、`DllNotFoundException` の切り分け手順を補足。
+
+### フェーズ89（6ページ）
+
+配置先: `techinfoofmicrosofttech/programming/ui_subsystem/`、`programming/`（Invoke）
+
+※ **6 ページに減らした**。`XAMLの書き方（１）`（138KB / 図 42 点）と\
+　 `XAMLの書き方（２）`（67KB / 図 12 点）が突出して大きく、\
+　 分割すると図番号と本文の対応が崩れるため、\
+　 一括で移行することを優先した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| WPFのコントロール | [`MS_WPFControls.md`](MS_WPFControls) | `ui_subsystem/` | 2020-04-20 |
+| VSデザイナの問題 | [`MS_VSDesignerProblem.md`](MS_VSDesignerProblem) | `ui_subsystem/` | 2021-03-26 |
+| Control.Invoke、.BeginInvoke | [`MS_ControlInvoke.md`](MS_ControlInvoke) | `programming/` | 2018-09-14 |
+| WPFのアーキテクチャ | [`MS_WPFArchitecture.md`](MS_WPFArchitecture) | `ui_subsystem/` | 2020-04-20 |
+| XAMLの書き方（１） | [`MS_XAMLWriting1.md`](MS_XAMLWriting1) | `ui_subsystem/` | 2020-04-20 |
+| XAMLの書き方（２） | [`MS_XAMLWriting2.md`](MS_XAMLWriting2) | `ui_subsystem/` | 2020-04-20 |
+
+※ 添付ファイル（図）。
+
+　 `XAMLの書き方（１）`: 図 42 点を `MS_XAMLWriting1_1.png` 〜 `_42.png` として配置。\
+　 `#ref` の出現順で採番したが、`RenderingResultOfStyleTemplate2.png` のみ\
+　 **2 箇所から参照される同一ファイル**のため、1 つだけ配置し両方から参照している。
+　 `XAMLの書き方（２）`: 図 12 点を `MS_XAMLWriting2_1.png` 〜 `_12.png` として配置。
+
+※ 体裁の主なもの。
+
+　 `XAMLの書き方（１）`: 移行元では、PukiWiki の表セル内に `&br;` / `&nbsp;` で\
+　 コードを詰め込んでいる箇所が多数あったため、\
+　 **表には説明列のみを残し、コード例は表の直後にフェンス付きコード ブロックとして展開**した。\
+　 併せて、PukiWiki のセル結合（`>` / `~`）は GitHub Wiki に対応機能がないため\
+　 **同じ値を展開**している。
+
+※ 正誤・最新化の主なもの。
+
+　 `WPFのコントロール`: **UWP / WinUI 3 / .NET MAUI / Avalonia** への系譜を整理し、\
+　 WPF が **.NET 8/9 でも継続保守**されている点を明示。
+　 `Visual Studioデザイナの問題`: **.NET Core 世代でデザイナが再実装**され、\
+　 Windows Forms デザイナは **VS 2019 16.10（2021 年 5 月）で正式提供**された点を補足。
+　 `コントロールのInvokeメソッド`: **UI サブシステムごとのマーシャリング手段**\
+　 （`Control.Invoke` / `Dispatcher` / `DispatcherQueue`）を対比し、\
+　 現在は **`async`/`await` + `IProgress<T>`** で書くのが定石である点を補足。
+　 `WPFのアーキテクチャ`: 見出しアンカーへのリンク\
+　 （`[...](#wpfプロパティ-システム)`）は GitHub Wiki では解決が不安定なため、\
+　 **プレーン テキストに変更**した。
+　 `XAMLの書き方（１）`: **暗黙のスタイル（`x:Key` なし）は完全一致でのみ適用される**点、\
+　 **`TemplateBinding` と `RelativeSource TemplatedParent` の性能・機能差**、\
+　 **依存関係プロパティの優先順位（ローカル値はトリガーより強い）**、\
+　 **`ItemsPanel` を差し替えると仮想化が止まる**点、\
+　 `ListView`+`GridView` と `DataGrid` の使い分けを補足。\
+　 また「データトリガには、Trigger と、MultiTrigger の 2 つがある」を\
+　 **「プロパティ トリガには」の誤記**と判断して修正した。
+　 `XAMLの書き方（２）`: 「アニメーション」節が**見出しのみで本文がない**ため、\
+　 参照元（`XAMLの書き方（１）` のイベント トリガ）から辿る読者のために\
+　 `Storyboard` / `FillBehavior` / `VisualStateManager` の骨子を補足。\
+　 「WindowNavigation / Window が使用出来ない」を **`NavigationWindow` の誤記**として修正。\
+　 `Application.Properties` は**プロセス単位の静的辞書であり Session とは異なる**点、\
+　 **`Owner` を設定しないモーダル ダイアログが操作不能に見える**問題、\
+　 `MessageBox` が **Win32 API のラッパーでスタイルが効かない**理由、\
+　 **`OpenFolderDialog` が .NET 8 で標準化**された点、\
+　 バリデーションの 4 方式（`INotifyDataErrorInfo` 推奨）と\
+　 **フォーカス制御が難しい理由（論理フォーカスとキーボード フォーカス）**を補足。
+
+### フェーズ90（12ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、`techinfoofmicrosofttech/testing/`
+
+※ **12 ページに増やした**。開発ツール系（`Sharp Develop` / `Mono Develop` /\
+　 `Xamarin Studio` / `Visual Studio for Mac`）は相互に参照し合う 1 セットであり、\
+　 分割すると未移行リンクが大量に発生するため、まとめて移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| .NETコントロールのカスタマイズ方法 | [`MS_DotNetControlCustomization.md`](MS_DotNetControlCustomization) | `programming/` | 2019-04-04 |
+| Gridのヘッダ固定方法 | [`MS_GridHeaderFix.md`](MS_GridHeaderFix) | `programming/` | 2017-03-27 |
+| GridViewとjQGrid | [`MS_GridViewAndjQGrid.md`](MS_GridViewAndjQGrid) | `programming/` | 2017-03-27 |
+| Sharp Develop | [`MS_SharpDevelop.md`](MS_SharpDevelop) | `programming/` | 2020-09-02 |
+| Mono Develop | [`MS_MonoDevelop.md`](MS_MonoDevelop) | `programming/` | 2021-04-14 |
+| Xamarin Studio | [`MS_XamarinStudio.md`](MS_XamarinStudio) | `programming/` | 2021-05-19 |
+| Express関連 | [`MS_VisualStudioExpress.md`](MS_VisualStudioExpress) | `programming/` | 2025-06-09 |
+| Visual Studio for Mac | [`MS_VisualStudioForMac.md`](MS_VisualStudioForMac) | `programming/` | 2021-06-15 |
+| Visual Studio＋Apache Cordova | [`MS_VSApacheCordova.md`](MS_VSApacheCordova) | `programming/` | 2020-02-21 |
+| Visual Studio＋Monaca | [`MS_VSMonaca.md`](MS_VSMonaca) | `programming/` | 2017-08-07 |
+| OSSホスティング・サービス | [`MS_OSSHostingService.md`](MS_OSSHostingService) | `testing/` | 2023-12-13 |
+| Dart・Flutter for Visual Studio Code | [`MS_DartFlutterForVSCode.md`](MS_DartFlutterForVSCode) | `programming/` | 2026-01-13 |
+
+※ 添付ファイルなし。
+
+※ 正誤・最新化の主なもの。
+
+　 `.NETコントロールのカスタマイズ方法`: `[DefaultValue]` は\
+　 **既定値を設定する属性ではなく、デザイナがコードを出すかどうかの目印**である点、\
+　 `HtmlTextWriter` は **`AddAttribute` を使わないと属性値がエスケープされず XSS になる**点、\
+　 カスタム コントロールの `name` 属性には **`UniqueID`（`ClientID` ではない）**を使う点、\
+　 `RenderControl` で HTML を後から `ToUpper()` すると\
+　 **`id` / `name` まで大文字化されて壊れる**点、\
+　 Windows Forms 側は **`Refresh()` より `Invalidate()`** が適切である点、\
+　 `new` による隠蔽が危険な理由（変数の型で呼ばれる実装が決まる）を補足。\
+　 また、Windows Forms の `OnPaint` 節の冒頭が\
+　 **ASP.NET 側からのコピー残り（「出力される HTML のカスタマイズは Render 系メソッドで」）**\
+　 になっていたため削除した。\
+　 MSDN の URL 群は Microsoft Learn の `previous-versions` アーカイブへ置換。
+　 `Gridのヘッダ固定方法`: 列挙されている 6 手法は\
+　 **CSS に固定手段がなかった時代の回避策**であり、\
+　 現在は **`position: sticky` の 1 行で済む**点、\
+　 効かないときの典型原因（祖先の `overflow`、背景色の指定漏れ）を補足。\
+　 `readonly` と `disabled` の差は **POST されるかどうか**が最重要である旨を表で整理。\
+　 jqGrid のライセンス変更の警告は**現実になった**（Guriddo は商用有償、\
+　 `free-jqgrid` は MIT のまま分岐）ことを追記。
+　 `GridViewとjQGrid`: 「更新処理があるならサーバ側で完結させた方が楽」という\
+　 **判断軸は今も有効**と評価したうえで、\
+　 **Web Forms が .NET Core 以降に移植されていない**という前提の変化を明示し、\
+　 現在の読み替え（Blazor / API + AG Grid 等）を補足。\
+　 `DataTable` をバインドした場合 `SelectedValue` は **`DataRowView`** であり\
+　 `DataRow` へのキャストは失敗する点を指摘。
+　 `Sharp Develop`: **2016 年 4 月を最後にリリースなし、リポジトリはアーカイブ済み**。\
+　 ただし **AvalonEdit / ILSpy / NRefactory** という遺産は今も広く使われている点を補足。
+　 `Mono Develop`: **2024 年に GitHub リポジトリがアーカイブ**され、\
+　 **Mono 本体も 2024 年に WineHQ へ移管**された点、\
+　 現在 Linux で .NET を開発するなら **VS Code + C# Dev Kit / Rider** である点、\
+　 GTK の GUI なら **Avalonia UI** が最も現実的な移行先である点を補足。
+　 `Xamarin Studio`: MonoDevelop → Xamarin Studio → Visual Studio for Mac という\
+　 系譜が **2024 年 8 月 31 日に終着**した点、\
+　 **Xamarin 自体も 2024 年 5 月 1 日にサポート終了**（後継は .NET MAUI）を明示。
+　 `Express関連`: **Visual Studio Express は 2017 版を最後に廃止**（Community に統合）、\
+　 **SQL Server Compact は廃止**、`IIS Express` は現役だが\
+　 **ASP.NET Core の既定は Kestrel** である点を表で整理。\
+　 移行元のアンカー リンク（`Visual Studio#...`）は\
+　 GitHub Wiki で解決が不安定なため**節の参照に変更**した。
+　 `Visual Studio for Mac`: **2024 年 8 月 31 日にサポート終了**。\
+　 原文の「MonoDevelop 寄りで Visual Studio っぽくない」という評価が、\
+　 **Windows 版とコードベースを共有しなかったこと＝廃止の実質的な理由**を\
+　 言い当てていた点を補足。
+　 `Visual Studio＋Apache Cordova`: **Visual Studio Tools for Apache Cordova は\
+　 VS 2019 で提供されなくなり、2020 年に公式サイトも閉鎖**された点、\
+　 **Adobe PhoneGap は 2020 年 10 月にサポート終了**し、\
+　 Cordova 自体も Attic 入りが議論される状況である点、\
+　 後継は **Capacitor / PWA / MAUI Blazor Hybrid** である点を補足。\
+　 「Window 上でエミュレータを」を「**Windows 上**」に修正。
+　 `Visual Studio＋Monaca`: **本文が「...。」のみで未執筆**のページ。\
+　 見出しは残したうえで、Monaca が **Cordova のクラウド ビルド サービス**であること、\
+　 **Monaca for Visual Studio は現在提供されていない**ことを補足。
+　 `OSSホスティング・サービス`: 3 者（GitHub / GitLab / GitBucket）の\
+　 選定の観点を補い、**ホスティング サービスの価値は Git そのものではない**\
+　 （Issue / PR / CI / 権限管理）という点、近年の選択肢を補足。
+　 `Dart・Flutter for Visual Studio Code`: 「参考」の 3 件が\
+　 **すべて Jupyter / Python に関するもので、本ページの主題と無関係**\
+　 （`Python for Visual Studio Code` からのコピー時の混入と思われる）である旨を明記し、\
+　 本来参照すべき一次情報（Flutter 公式 / dartcode.org / Marketplace）を補った。
+
+### フェーズ91（12ページ）
+
+配置先: `techinfoofmicrosofttech/`（RPA）、`infrastructure/platform/`、\
+`infrastructure/platform/virtualization/`、`infrastructure/identity/certificate/`、\
+`programming/`、`programming/ui_subsystem/`、`programming/desktop/`、\
+`programming/dotnetcore/`、`programming/migration/`
+
+※ **12 ページに増やした**。組み込み系（`Windows 10 IoT Core` /\
+　 `.NET Micro Framework` / `TinyCLR OS`）が相互に参照し合う 1 セットであるため、\
+　 まとめて移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Windows 10 IoT Core | [`MS_Windows10IoTCore.md`](MS_Windows10IoTCore) | `platform/` | 2021-05-01 |
+| Visual Studio Kubernetes Tools | [`MS_VSKubernetesTools.md`](MS_VSKubernetesTools) | `virtualization/` | 2026-07-09 |
+| GitHub Copilot Coding Agent | [`MS_GitHubCopilotCodingAgent.md`](MS_GitHubCopilotCodingAgent) | `programming/` | 2026-07-13 |
+| Windows Desktop Packsへの移行 | [`MS_MigrationToWindowsDesktopPacks.md`](MS_MigrationToWindowsDesktopPacks) | `dotnetcore/` | 2020-12-08 |
+| VB6→VB.NET移行 FAQ | [`MS_VB6ToVBNETFAQ.md`](MS_VB6ToVBNETFAQ) | `migration/` | 2017-03-27 |
+| ASP.NET＋クライアント証明書 | [`MS_ASPNETClientCert.md`](MS_ASPNETClientCert) | `certificate/` | 2021-08-25 |
+| .NET Micro Framework | [`MS_DotNetMicroFramework.md`](MS_DotNetMicroFramework) | `platform/` | 2017-08-07 |
+| RPA (Robotic Process Automation) | [`MS_RPA.md`](MS_RPA) | ルート | 2021-05-19 |
+| React Native for Windows | [`MS_ReactNativeForWindows.md`](MS_ReactNativeForWindows) | `desktop/` | 2020-12-08 |
+| .NET4におけるサンドボックス化API | [`MS_DotNet4Sandbox.md`](MS_DotNet4Sandbox) | `programming/` | 2017-03-27 |
+| TinyCLR OS | [`MS_TinyCLROS.md`](MS_TinyCLROS) | `platform/` | 2017-08-07 |
+| コンストラクタで子コントロール追加すると二重追加される件 | [`MS_DoubleAddedControls.md`](MS_DoubleAddedControls) | `ui_subsystem/` | 2017-10-17 |
+
+※ 添付ファイル（図）。
+
+　 `Windows 10 IoT Core`: 図 7 点を `MS_Windows10IoTCore_1.png` 〜 `_7.jpg` として配置\
+　 （`#ref` の出現順。`_2` と `_7` は `.jpg`）。
+　 `Visual Studio Kubernetes Tools`: 図 4 点を\
+　 `MS_VSKubernetesTools_1.png` 〜 `_4.png` として配置。
+
+※ 正誤・最新化の主なもの。
+
+　 `Windows 10 IoT Core`: **Windows 11 IoT Core は存在せず、\
+　 Raspberry Pi 4 への正式対応もついに提供されなかった**点を明示し、\
+　 現在は **Raspberry Pi OS + .NET（`System.Device.Gpio` / `Iot.Device.Bindings`）**が\
+　 定番である点を補足。\
+　 移行元にパンくずがなかったため、Tags から\
+　 [組み込み系のWindowsを調査](MS_EmbeddedWindows) を戻り先として補った。\
+　 LCD のコード中の疑問「先頭 `0x40` は？」に対し、\
+　 **ST7032 系コントローラの制御バイト（RS ビット）**である旨を回答。\
+　 BME280 の 600 行超のクラスは **Bosch のデータシート由来の補正計算**であり、\
+　 **温度を先に読まないと気圧・湿度が狂う（`t_fine` 依存）**点を明示。\
+　 **Twitter API は 2023 年に有料化**され本節の手順はそのままでは実行できない点、\
+　 IoT の通知先としては **Slack Webhook / MQTT / InfluxDB + Grafana** が現実的である点を補足。\
+　 併せて **Android Things も 2021 年 1 月に終了**しており、\
+　 「汎用 OS を IoT へ持ち込む」路線自体が終息した旨を追記。
+　 `Visual Studio Kubernetes Tools`: **Azure Dev Spaces は 2023 年 10 月に廃止**、\
+　 後継の **Bridge to Kubernetes も 2025 年に非推奨化**された点を明示。\
+　 **Compose on Kubernetes も 2021 年頃に非推奨化**されており、\
+　 作者が到達した「Kompose を移行ツールのように使うしかない」という結論が\
+　 **正しかった**点を評価。\
+　 「その文字は使えない」＝ **RFC 1123 に反する `_` を含むリソース名**、\
+　 「ファイルをマウントしろ」＝ **`hostPath` ではなく `ConfigMap` を使う**という\
+　 具体的な原因を補足。\
+　 「ASK を使いこなす」を「**AKS**」に修正。
+　 `GitHub Copilot Coding Agent`: **エージェント（`.agent.md`）とスキル（`SKILL.md`）の\
+　 役割の違い**（人格・ツール vs 手順・知識、独立コンテキスト vs 読み込み）を表で整理し、\
+　 **Progressive Disclosure** により description の書き方が最重要である点を補足。\
+　 レガシー .NET 開発でエージェントが躓く 2 点\
+　 （**旧形式 `.csproj` の編集競合**、**BOM 付き UTF-8 の要求**）を一般化し、\
+　 `.editorconfig` / `AGENTS.md` での対処を提示。\
+　 「文字化が発生して」を「**文字化け**が発生して」に修正。
+　 `Windows Desktop Packsへの移行`: 「VS2019 ではデザイナ使用不可」は当時として正しいが、\
+　 **WPF は 16.3 頃、Windows Forms は 16.10（2021 年 5 月）で正式提供**された点、\
+　 現在は **`Microsoft.NET.Sdk` + `net8.0-windows`** で書け\
+　 `Microsoft.NET.Sdk.WindowsDesktop` は不要である点、\
+　 **ClickOnce は .NET 5 以降で正式サポート**され\
+　 **VB のテンプレートも提供された**点（本ページの予測どおり）を補足。\
+　 条件付きコンパイル シンボルの **`NETCOREAPP_3_0` は `NETCOREAPP3_0` の誤り**を修正。\
+　 「designs/compat-pack.md」のリンクが**直前の項目と同一 URL**だったため\
+　 GitHub の設計文書へ張り替えた。
+　 `VB6→VB.NET移行 FAQ`: **2020 年の民法改正で「瑕疵担保責任」は\
+　 「契約不適合責任」に変わり、準委任も履行割合型／成果完成型が明文化**された点を補足。\
+　 **アップグレード ウィザードは VS 2010 で削除済み**であり、\
+　 現在は VS 2008 での 2 段階変換か商用ツール（Mobilize.Net 等）である点、\
+　 **VB6 ランタイムは Windows に同梱され今も動くこと自体が塩漬けの一因**である点、\
+　 「変換率はスクリーニング指標であって見積もりの根拠にはならない」という\
+　 本ページの洞察を補強。\
+　 `ADODB` → `ADO.NET` の対応表と **`DBNull` の扱い**を補足。
+　 `ASP.NET＋クライアント証明書`: **証明書をヘッダで渡す構成は、\
+　 前段プロキシが同名ヘッダを必ず上書きしないと\
+　 任意の証明書になりすませる**という致命的な落とし穴を明示。\
+　 Kestrel の `ClientCertificateMode` と\
+　 **`CertificateForwarding` ミドルウェア**という現在の解を提示し、\
+　 作者が保留した「OpenSSL と何が違うか不明」に対しては\
+　 **EKU（`clientAuth`）の欠落**が最有力である旨を回答。\
+　 未執筆だった Linux 配下 3 節（Kestrel / Apache / nginx）の設定要点を補い、\
+　 nginx では **`$ssl_client_cert` は改行を含むため `$ssl_client_escaped_cert` を使う**点を明記。\
+　 **PEM の読み書きは .NET 5/6 で標準化され Bouncy Castle は不要**になった点も補足。\
+　 「クラアント」（イの欠落）を「クライアント」に統一。
+　 `.NET Micro Framework`: **2018 年にリポジトリがアーカイブ**され、\
+　 実質的な後継は **.NET nanoFramework**（ESP32 / STM32 対応）である点、\
+　 **Netduino も 2019 年に販売終了**し後継は Meadow である点を補足。\
+　 .NET Gadgeteer の「ハンダ付け不要のモジュール式」という思想自体は\
+　 **Grove / M5Stack / Qwiic として業界に定着した**旨を追記。
+　 `RPA (Robotic Process Automation)`: 「UI オートメーション ベースなので\
+　 多分そんな簡単じゃない」という留保が**的中した**と評価し、\
+　 三大失敗パターン（**野良ロボット / 画面変更で壊れる / 非効率を固定化する**）を整理。\
+　 **Power Automate for desktop の Windows への無償同梱（2021 年）**が\
+　 実際に淘汰をもたらした点、\
+　 **UiPath が WF4 の `.xaml` を使っている**という観察が正確である点、\
+　 次の波は **生成 AI との統合（Copilot / Autopilot）と Computer Use 型エージェント**である点を補足。\
+　 併せて **Google Tables は 2022 年に AppSheet へ統合されて終了**した旨を追記。
+　 `React Native for Windows`: **開発は今も継続中**（Office / Xbox アプリで使用）だが、\
+　 Microsoft の本命は **WinUI 3 / Windows App SDK**（＝本ページが「敗走を重ねた」とした\
+　 XAML 系そのもの）に戻った点を明示。\
+　 原文の問い「Electron はどうなった？」には、\
+　 **VS Code は今も Electron のまま**であり、\
+　 Teams は **WebView2 へ刷新**されたという第三の道が主役になった旨を回答。\
+　 「突っ込んてくる」を「突っ込んでくる」に修正。
+　 `.NET4におけるサンドボックス化API`: **CAS は .NET Framework 4.0 で非推奨、\
+　 .NET Core 以降は AppDomain の複数生成自体が不可能**（`PlatformNotSupportedException`）\
+　 である点を明示。\
+　 現在の代替は **プロセス分離 / OS のサンドボックス / コンテナ / WebAssembly** であり、\
+　 **`AssemblyLoadContext` はセキュリティ境界ではない**点を補足。\
+　 併せて **`BinaryFormatter` は .NET 9 で完全に削除**された旨を追記。
+　 `TinyCLR OS`: **GHC の自社ボード専用**であり汎用の .NET 組み込み基盤ではない点、\
+　 コミュニティ主導の **.NET nanoFramework** が最も活発な後継である点、\
+　 Raspberry Pi のような SBC 向けは **.NET IoT Libraries** と\
+　 対象が異なる点を整理。
+　 `コンストラクタで子コントロール追加すると二重追加される件`: デザイナが\
+　 **コントロールのインスタンスを実際に生成して描画している**という\
+　 事実がこの現象の根本である点を明示。\
+　 Windows Forms 側は `InitLayout` 以外の選択肢\
+　 （`OnHandleCreated` / `OnLoad`）と再入防止の定石を補い、\
+　 **`DesignMode` はコンストラクタ内では常に `false`** であり\
+　 本ページの主題では役に立たない（`LicenseManager.UsageMode` を使う）点を指摘。\
+　 Web Forms 側は、二重化が「永続化される Items」と\
+　 「毎回 DataBind で追加される Items」の**二重の足し算**である点を解説し、\
+　 `GetErrorDesignTimeHtml` / `GetEmptyDesignTimeHtml` の存在、\
+　 **デザイナ クラスは実行時に不要なので別アセンブリに分ける**のが正しい点を補足。\
+　 「カスタム **ラベル** コントロール（`WebCustLabel`）のクラス定義に」は\
+　 直後のコードと一致しない（正しくは `WebCustRadioButtonList`）ため注記した。
+
+※ 当初「データアクセスのいろいろ」を予定していたが、\
+　 **`MS_DataAccessTopics.md` として移行済み**であることが\
+　 検証段階で判明したため、\
+　 「コンストラクタで子コントロール追加すると二重追加される件」に差し替えた\
+　 （本フェーズの `MS_VSDesignerProblem` / `MS_DotNetControlCustomization` の\
+　 双方から参照されており、予約のまま残すと未移行リンクになるため）。
+
+※ TODO.md の「元 Wiki 側のリンク切れ」に記録していた\
+　 「Content Security Policy (CSP)」について、\
+　 **ハイフン区切りの別名 `Content-Security-Policy` には実体がある**ことを確認したため、\
+　 techinfoofmicrosofttech / dotnetdevelopmentinfrastructure の双方で予約し、\
+　 当該行にその旨を追記した（ページ名が異なるため、CSP 側の記載は維持）。
+
+### フェーズ92（10ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、\
+`techinfoofmicrosofttech/infrastructure/windowsos/`
+
+※ 当初 11 ページを予定していたが、「DLL作成手順」が\
+　 **`MS_DLLCreationSteps.md` として移行済み**であることが判明したため、\
+　 10 ページとした（TODO.md に残っていた `MS_DLLCreation.md` の予約行は削除し、\
+　 当該プレースホルダを持っていた 2 ファイルは既存ページへ張り替えた）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| コンポーネント技術 | [`MS_ComponentTechnology.md`](MS_ComponentTechnology) | `programming/` | 2018-09-07 |
+| DLL | [`MS_DLL.md`](MS_DLL) | `programming/` | 2018-02-03 |
+| DLL/COMユーザ | [`MS_DLLandCOMUser.md`](MS_DLLandCOMUser) | `programming/` | 2018-02-03 |
+| マーシャリング | [`MS_Marshaling.md`](MS_Marshaling) | `programming/` | 2021-06-23 |
+| STA | [`MS_STA.md`](MS_STA) | `programming/` | 2021-06-23 |
+| MTA | [`MS_MTA.md`](MS_MTA) | `programming/` | 2021-06-23 |
+| GDI | [`MS_GDI.md`](MS_GDI) | `infrastructure/windowsos/` | 2018-09-07 |
+| ウィンドウ メッセージ | [`MS_WindowMessage.md`](MS_WindowMessage) | `infrastructure/windowsos/` | 2018-11-08 |
+| SendMessage | [`MS_SendMessage.md`](MS_SendMessage) | `infrastructure/windowsos/` | 2025-12-22 |
+| PostMessage | [`MS_PostMessage.md`](MS_PostMessage) | `infrastructure/windowsos/` | 2025-12-22 |
+
+※ 添付ファイルなし。
+
+※ 正誤・最新化の主なもの。
+
+　 `コンポーネント技術` / `DLL`: いずれも**リンク集（ハブ）**のページのため、\
+　 本ページ単体では文脈が掴めない。DLL → COM → .NET アセンブリという\
+　 系譜と、それぞれが「何を解決しようとしたか」を冒頭に補った。
+　 `DLL/COMユーザ`: 言語 × DLL/COM の対応表について、\
+　 移行元で **PHP の行が壊れていた**（`dotnet_l.NET参照で利用可能：oad(実験的実装)`）ため、\
+　 前後の版から `dotnet_load`（実験的実装）と `.NET 参照で利用可能` に復元した。\
+　 併せて、表中の **VB6 / VBA の「DllImport」は誤り**であり\
+　 正しくは **`Declare` ステートメント**である点を補足。
+　 `マーシャリング`: **`Windwos` → `Windows`** に修正。\
+　 移行元の参考 1 件目が**自ページへのリンク**になっていたためリンクを外した。\
+　 marshal の語源（鉄道操車場）の説明を補強し、\
+　 **Blittable / Non-Blittable 型**の区別、構造体マーシャリングの必須知識、\
+　 **`MarshalByRefObject`（.NET Remoting / AppDomain 前提）は事実上役目を終えた**点、\
+　 **DCOM の運用上の注意**が大きく変わった点を補足。
+　 `STA` / `MTA`: 移行元の参考 1 件目が**自ページへのリンク**だったためリンクを外した。\
+　 **アパートメント**の全体像、`[STAThread]` 属性とスレッド生成時の指定という\
+　 「.NET から見れば意識するのはこの 2 つだけ」という要点、\
+　 および STA / MTA の**使い分けの指針**を表で補足。
+　 `GDI`: 「デバイス非依存」という GDI の発想を補い、\
+　 **GDI+ が .NET の描画基盤そのものだったが位置付けが大きく変わった**点\
+　 （`System.Drawing.Common` の Windows 専用化）を補足。
+　 `ウィンドウ メッセージ`: 移行元の誤字を修正した。\
+　 **`Win32PI` → `Win32API`**、**`TransrateMessage` → `TranslateMessage`**、\
+　 **`IsWindowsUnicode` → `IsWindowUnicode`**、\
+　 **`SetForgroundWindow` → `SetForegroundWindow`**、\
+　 **`WinProc` → `WndProc`**、「システムハードウェア入力**キー**」→「キュー」、\
+　 「スレッド２の**ウィンド**に」→「ウィンドウ」、\
+　 全角アンダースコアの `HWND＿TOP` → `HWND_TOP`。\
+　 併せて、**メッセージ キューは遅延生成される**点、\
+　 **`SetForegroundWindow` が失敗する条件は公式に明文化されている**点、\
+　 **`AttachThreadInput` は最後の手段**である点、\
+　 サブクラス化の注意点と現在の推奨 API、\
+　 **ユーザ オブジェクトにも上限がある**点を補足。
+　 `SendMessage` / `PostMessage`: **`SendMessageTimeOut` → `SendMessageTimeout`**\
+　 （正しい綴り）に修正。\
+　 **同期（Send）と非同期（Post）の決定的な違い**を整理し、\
+　 送信系 API の一覧に `FindWindow` が並んでいる理由とその危うさ、\
+　 `PostMessage` / `PostThreadMessage` / `PostQuitMessage` の使い分け、\
+　 「積むだけ」ゆえの落とし穴を補足。\
+　 移行元の MSDN リンク（`cc411022.aspx` / `cc410952.aspx`）は\
+　 **到達しない**旨を注記した。
+
+### フェーズ93（11ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、`techinfoofmicrosofttech/testing/`
+
+※ **11 ページに増やした**。GitHub 系（`GitHub` / `GitHub Actions` /\
+　 `GitHub Copilot` / `GitHub Copilot CLI`）は相互に参照し合う 1 セットであり、\
+　 分割すると未移行リンクが大量に発生するため、まとめて移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 開発支援ツール | [`MS_DevelopmentSupportTools.md`](MS_DevelopmentSupportTools) | `programming/` | 2023-12-13 |
+| 開発支援ツールの種類 | [`MS_DevelopmentSupportToolTypes.md`](MS_DevelopmentSupportToolTypes) | `programming/` | 2020-05-04 |
+| 開発支援ツールの自動生成方式 | [`MS_DevSupportToolCodeGen.md`](MS_DevSupportToolCodeGen) | `programming/` | 2024-07-04 |
+| 構成管理ツール | [`MS_ConfigurationManagementTools.md`](MS_ConfigurationManagementTools) | `testing/` | 2023-12-13 |
+| Git | [`MS_Git.md`](MS_Git) | `testing/` | 2023-12-13 |
+| GitHub | [`MS_GitHub.md`](MS_GitHub) | `testing/` | 2026-07-19 |
+| GitHub Actions | [`MS_GitHubActions.md`](MS_GitHubActions) | `testing/` | 2026-07-19 |
+| GitHub Copilot | [`MS_GitHubCopilot.md`](MS_GitHubCopilot) | `testing/` | 2026-07-19 |
+| GitHub Copilot CLI | [`MS_GitHubCopilotCLI.md`](MS_GitHubCopilotCLI) | `testing/` | 2026-07-13 |
+| ビルドスクリプト | [`MS_BuildScript.md`](MS_BuildScript) | `testing/` | 2020-06-05 |
+| Jenkins構築手順 | [`MS_JenkinsSetup.md`](MS_JenkinsSetup) | `testing/` | 2018-03-15 |
+
+※ 添付ファイルなし。
+
+※ 正誤・最新化の主なもの。
+
+　 `開発支援ツール`: **`TERASORUNA` → `TERASOLUNA`**（正しい製品名）に修正。\
+　 移行元の PukiWiki 記法が残っていた注記 2 箇所を整形。\
+　 「前述の「HTML/CSS/JavaScript」は」の**参照先が欠落**していた点を注記。\
+　 「IDE を中心としたエコシステムへの集約」という見立てが**その後さらに強まった**点、\
+　 3 つの理由のうち**「エンジニアが習得しない」が最も本質的**である点、\
+　 「AltJS が登場した」という論拠は**正しく、しかも決着がついた**（TypeScript）点を補足。
+　 `開発支援ツールの種類`: 「コーディングを行わずシステムを**生成タイプ**の」を修正。\
+　 移行元で **EUC ツールと RAD ツールの見出しが重複**していた点を注記。\
+　 挙げられている **EUC / RAD / BRMS / CASE 各プロダクトのその後**を補足し、\
+　 **BRMS の語の展開**、**Dynamics 製品群の 2016 年以降の改称**、\
+　 **CASE ツールが遺したもの**を追記。\
+　 参考リンクの多く（`itpro.nikkeibp.co.jp` / `readwrite.jp` /\
+　 `developerWorks` / `msdn.microsoft.com`）は**到達しない**旨を注記。
+　 `開発支援ツールの自動生成方式`: **`生産生` → `生産性`** に修正。\
+　 「アプリケーションの柔軟性を高める。」の**閉じ括弧の欠落**を補った。\
+　 **ラウンド トリップ問題**（生成コードに手を入れると再生成で消える）に対する\
+　 4 つの定石（`partial` による物理分離 / 継承 / ソース ジェネレータ /\
+　 スキャフォールディングとして使い捨てる）を整理し、\
+　 「編集しないでください」と書くだけは**アンチパターン**である点を補足。\
+　 併せて **Rete アルゴリズム**、**Excel 設計書型の構造的な問題**、\
+　 **スキーマ定義型が現在の主流である理由**を追記。
+　 `構成管理ツール`: **`Vusial` → `Visual`**、\
+　 「排他ロックを使用**しな**モード」→「しない」に修正。\
+　 PukiWiki のヘッダ行が崩れていた比較表を GitHub 表に整形。\
+　 **VSS は延長サポートも 2017 年 7 月に終了**、\
+　 **TFS は Azure DevOps Server へ改称**した点、\
+　 比較表の出典が **Microsoft の VSS → TFS 移行キャンペーン ページ**であり\
+　 販促資料である点に注意が要る旨、\
+　 Git の「Global Information Tracker」は**公式の正式名称ではない**点を補足。
+　 `Git` / `GitHub`: いずれも**リンク集（ハブ）**であり、\
+　 利用ノウハウは開発基盤部会 Wiki 側にある旨を明示。\
+　 `GitHub` の「買収前の名残」の一行が何を指しているかを補足。
+　 `GitHub Actions`: 「Azure Pipelines の方が上位」という当時の見立てに対し、\
+　 **その後 主従が逆転した**点、導入時に押さえる要点、\
+　 公式ドキュメント（一次情報）を補足。
+　 `GitHub Copilot`: 「GPT を使って**描いた**」、\
+　 「どの**ようか**仕様を」の誤字を修正。\
+　 中身のない箇条書き（`--` のみの行）を削除。\
+　 **「LLM（GPT-4）」はもう固定ではない**点、\
+　 **テスト生成は使い方を誤ると品質を下げる**点、\
+　 **パブリック コード一致フィルタとライセンス上の位置付け**、\
+　 **`proxyStrictSSL: false` は TLS 検証を無効化するため最後の手段**である点、\
+　 「雑感」の見立てを現在から振り返った当否、\
+　 参考リンクの 1 件が**競合製品（Codeium）のブログ**である点を補足。
+　 `GitHub Copilot CLI`: `/allow-all（エイリアス /yolo` など\
+　 **閉じ括弧が欠落**していた箇所（2 箇所）を補い、\
+　 「**仕様**状況の確認」→「使用状況」に修正。\
+　 移行元で**「モード」という同名の見出しが重複**していた点を注記。\
+　 **2 つの「CLI」の違い**、**Instruction ファイル 3 種の使い分け**、\
+　 **Auto Pilot の使いどころと危険**、**Programmatic モードの注意**、\
+　 **`/delegate` と `/fleet` の違い**、**MCP とは何か**を補足。
+　 `ビルドスクリプト`: **`package.config` → `packages.config`**（正しいファイル名）に修正。\
+　 「例えばテスト・ツール「**NAnt**」の」は\
+　 **NAnt 自身の呼び出しでは意味が通らない**ため、取り違えとして注記。\
+　 **`devenv` を CI で使うべきではない理由**、**ビルド イベントの壊れやすさ**、\
+　 **NAnt のその後**、**`packages.config` と `PackageReference` の違い**、\
+　 ビルド自動化の現在の到達点を補足。
+　 `Jenkins構築手順`: **`StyelCop` → `StyleCop`**（4 箇所）、\
+　 **`Generaet` → `Generate`**、**`Marven` → `Maven`**、\
+　 **`Buid` → `Build`** に修正。\
+　 移行元の `[English]([日本語])` 形式（UI 名の英日併記）は\
+　 Markdown ではリンクとして解釈されてしまうため、\
+　 **`[English]（[日本語]）` と全角括弧に置き換えた**（97 箇所）。\
+　 併せて、**Jenkins の Java 要件が 11 / 17 / 21 に上がった**点、\
+　 **FxCop / StyleCop は .NET アナライザー / StyleCop.Analyzers に置き換わった**点、\
+　 **Violations プラグインは廃止（後継は Warnings Next Generation）**、\
+　 **OpenCover は開発停止（後継は Coverlet）**、\
+　 **CodePlex は 2017 年に閉鎖**（本ページのリンクは到達しない）点を補足。
+
+### フェーズ94（9ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、\
+`techinfoofmicrosofttech/programming/dotnetcore/`、\
+`techinfoofmicrosofttech/designpoints/`、\
+`techinfoofmicrosofttech/infrastructure/platform/virtualization/`、\
+`techinfoofmicrosofttech/infrastructure/platform/sqlserver/`、\
+`techinfoofmicrosofttech/infrastructure/shell/`
+
+※ **9 ページに減らした**。`Visual Studio Tools for Docker` が\
+　 **画像 31 枚を含む大部のページ**であるため、その分を差し引いた。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Visual Studio Tools for Docker | [`MS_VSToolsForDocker.md`](MS_VSToolsForDocker) | `infrastructure/platform/virtualization/` | 2026-07-12 |
+| WSL上での.NET Core開発 | [`MS_DotNetCoreOnWSL.md`](MS_DotNetCoreOnWSL) | `programming/dotnetcore/` | 2021-10-04 |
+| Visual Studio Tools for Apache Cordova | [`MS_VSToolsForApacheCordova.md`](MS_VSToolsForApacheCordova) | `programming/` | 2020-02-21 |
+| Cordova Tools Extension | [`MS_CordovaToolsExtension.md`](MS_CordovaToolsExtension) | `programming/` | 2022-03-02 |
+| コード・アクセス・セキュリティ | [`MS_CodeAccessSecurity.md`](MS_CodeAccessSecurity) | `programming/` | 2018-01-18 |
+| Gtk Sharp | [`MS_GtkSharp.md`](MS_GtkSharp) | `programming/` | 2020-09-02 |
+| SQL Server Express | [`MS_SQLServerExpress.md`](MS_SQLServerExpress) | `infrastructure/platform/sqlserver/` | 2025-06-09 |
+| デザイン・パターン | [`MS_DesignPatterns.md`](MS_DesignPatterns) | `designpoints/` | 2020-03-06 |
+| PowerShellをリモートコンピューターで実行 | [`MS_PowerShellRemoting.md`](MS_PowerShellRemoting) | `infrastructure/shell/` | 2020-07-24 |
+
+※ 添付ファイル（画像）。
+
+- `MS_VSToolsForDocker_1.png` 〜 `MS_VSToolsForDocker_31.png`（31 枚）\
+  配置先: `techinfoofmicrosofttech/infrastructure/platform/virtualization/`
+- `MS_DotNetCoreOnWSL_1.png`、`MS_DotNetCoreOnWSL_2.png`（2 枚）\
+  配置先: `techinfoofmicrosofttech/programming/dotnetcore/`
+
+※ 正誤・最新化の主なもの。
+
+　 `Visual Studio Tools for Docker`: 移行元の誤字\
+　 「思われ**れる**」「必要**時**応じて」「設定も必要に**ある**」\
+　 「２つのコンテナを**作成を・管理する**場合」を修正。\
+　 手順が長大なため画面図 31 枚をすべて移送した。\
+　 本ページが **2017〜2020 年の検証記録**である旨を冒頭に明示したうえで、\
+　 **拡張機能は VS に統合された**点、**ボリューム共有でつまずく理由**、\
+　 **`10.0.75.1` はもう使えない**（コンテナからホストへ接続する現行の手段）点、\
+　 **`links` は非推奨・`version` も不要**になった点、\
+　 **Kitematic は廃止**された点、**この Dockerfile はそのままでは動かない**点、\
+　 **IP 直書きではなくサービス名で解決する**点、\
+　 **`keys *` は本番で使ってはいけない**点、\
+　 **`docker-entrypoint-initdb.d` の落とし穴**などを補足。\
+　 `docs.microsoft.com` は **Microsoft Learn へ統合**され、\
+　 イメージのリポジトリも **MCR へ移行**した旨を注記。
+　 `WSL上での.NET Core開発`: 「[**Maneged**(.NET Core for Unix) コード]」、\
+　 「ファイル**を**共有については」の誤字を修正。\
+　 移行元の apt / コンソールのログは**長大なため中略**した（2 箇所）。\
+　 本ページが **WSL1 + .NET Core 2.0 + Ubuntu 16.04（xenial）**の記録であり\
+　 **現在のインストール手順は使えない**点、\
+　 **`/mnt/c` 経由のビルドは WSL2 では性能上の大きな落とし穴**である点\
+　 （初回リクエストに 6.6 秒かかっているログがその特性を示している）、\
+　 **ホーム ディレクトリ直下でプロジェクトを作らない**点、\
+　 **`Environment.OSVersion` による OS 判定は .NET Core 以降 不適切**である点、\
+　 **`UseUrls("http://*:5000")` は WSL2 では意味が変わる**点、\
+　 **テレメトリの無効化**、`vsdbg` / `DebugAdapterHost` の位置付けを補足。\
+　 **Build Insider は 2019 年に更新を終了**している旨を注記。
+　 `Visual Studio Tools for Apache Cordova`: 「メンテナンス・フェーズ」という\
+　 当時の見立てに対し、**その後 完全に廃止された**点を補足。\
+　 記録されているエラーが**「同梱ツールの古さ」の典型例**である点、\
+　 **Ripple エミュレーター**とは何か、\
+　 `vs-mda-remote`（リモート エージェント方式）は\
+　 **現在も形を変えて生きている**点を補足。\
+　 ＠IT 連載の第 2 回と第 3 回が**同一 URL**になっている点を注記。
+　 `Cordova Tools Extension`: 移行元でハイフンが**全角ダッシュ（`–g`）**に\
+　 化けていた箇所を `-g` に修正。\
+　 型定義の拡張子 **`.dts` → `.d.ts`** に修正。\
+　 「プロジェクトを**用に**作成したフォルダ」、見出しの「デバック設定」を修正。\
+　 移行元の概要 2 番目が**自ページへのリンク**だったためリンクを外した。\
+　 **`cordova platform add windows` は使えなくなった**点、\
+　 **型定義の入手方法は変わった**（`.vscode\typings` に手で置く方式は現在使われない）点、\
+　 **Marketplace の発行元 ID が変更**された点を補足。
+　 `コード・アクセス・セキュリティ`: 「アクセス許可**を設定を**評価し」、\
+　 「.NET4 **移行**に残っており」の誤字を修正。\
+　 **CAS は .NET Framework 4.0 で非推奨となり、.NET Core 以降には存在しない**点を\
+　 冒頭に明示したうえで、**4 つのレベルがどう合成されたか**、\
+　 **「ゾーン」だけは Windows の仕組みとして今も生きている**点、\
+　 **`caspol.exe` は同梱されているが機能しない**点を補足。
+　 `Gtk Sharp`: 挙げられている 2 つの開発ツールが**いずれも提供終了**している点、\
+　 **`dotnet new gtkapp` は標準テンプレートではない**点、\
+　 **GUI デザイナの現況**、箇条書きの記述が一見矛盾している点、\
+　 **2 つの GitHub リポジトリは別系統**である点を補足。
+　 `SQL Server Express`: 「Wikipedia などを詳細は確認」の誤記を修正。\
+　 PukiWiki 記法が残っていた箇所を整形。\
+　 **現行バージョンの制限値**を明示し、\
+　 制限一覧のうち **`SQL Server エージェント` がないことの影響が最大**である点、\
+　 **3 パッケージ構成は SQL Server 2014 頃までの形**である点、\
+　 **古いバージョンはすでにサポートが終了している**点を補足。\
+　 `blogs.technet.microsoft.com` は**到達しない**旨を注記。
+　 `デザイン・パターン`: 「例を**上げらながら**」、\
+　 「Transaction ルートを定義する際に**しよう**される」の誤字を修正。\
+　 冒頭の 4 分類のうち\
+　 **「マルチスレッドプログラミングに関するパターン」は GoF に含まれない**\
+　 （GoF は 3 分類）点を明示。\
+　 **`Iterator` は C# の中核機能（`foreach` / `IEnumerable`）になった**点、\
+　 **`System.IO.Stream` は Decorator の教科書的実例**である点、\
+　 **`Service locator` は現在アンチパターン扱い**である点、\
+　 **.NET の並行処理は「パターンを書かない」方向へ進んだ**点、\
+　 **Active Record と DAO の対立軸**、**テスト ダブルの用語整理**を補足。\
+　 Qiita 一覧で **Builder と Bridge が同一 URL** になっている点を注記。
+　 `PowerShellをリモートコンピューターで実行`: 「ネットワー**リ**ソース」、\
+　 「-ComputerName に１つ**つず**指定します」、\
+　 「-Authentication CredSSP を付けて**を**実行」の誤字を修正。\
+　 移行元で `#` 始まりだった注記など、体裁の崩れを整形。\
+　 本ページが **Workgroup（非ドメイン）環境**という最も面倒なケースを扱っている旨を\
+　 冒頭に明示したうえで、**`Enable-PSRemoting` が開けるもの**、\
+　 **`LocalAccountTokenFilterPolicy` の意味と危険性**、\
+　 **パスワードのファイル保存は同一ユーザー・同一マシン限定**である点、\
+　 **ダブルホップ問題**とは何か、**CredSSP の既知の脆弱性**を補足。\
+　 `technet.microsoft.com` は **Microsoft Learn へ統合**され到達しない旨を注記。
+
+※ 「SVN vs Git vs TFS」について。\
+　 フェーズ90 で `programming/MS_SVNVsGitVsTFS.md` として移行したが、\
+　 検証段階で **`testing/MS_SVNvsGitvsTFS.md` として移行済み**\
+　 （フェーズ56）であることが判明した。\
+　 GitHub Wiki はファイル名が**大文字小文字の違いだけでは区別されない**ため、\
+　 衝突を避けるべく後から作成した `MS_SVNVsGitVsTFS.md` を削除し、\
+　 参照していた 5 ファイルを既存の `MS_SVNvsGitvsTFS` へ張り替えた。\
+　 フェーズ90 の枠は「OSSホスティング・サービス」に差し替えている\
+　 （`testing/MS_OSSHostingService.md`、元の更新日 2023-12-13）。\
+　 同ページには、3 者（GitHub / GitLab / GitBucket）の選定の観点、\
+　 **ホスティング サービスの価値は Git そのものではない**という点、\
+　 近年の選択肢を補足した。
+
+※ 既存の重複（本フェーズの成果物ではない）を 2 件検出し、**統合した**。\
+　 いずれも同一の元ページが異なるファイル名で 2 度移行されていたもの。\
+　 残す側に、削除する側の固有記述を取り込んだうえで統合し、\
+　 参照元のリンクを張り替えた（18 ファイル）。
+
+| 元ページ名 | 残したファイル | 削除したファイル | 選定理由 |
+| --- | --- | --- | --- |
+| Azure Active Directory 条件付きアクセス | `MS_AzureConditionalAccess.md` | `MS_AzureADConditionalAccess.md` | Azure AD は **Microsoft Entra ID へ改称**されたため、旧製品名を含まない側を採用 |
+| Azure Managed ID | `MS_AzureManagedID.md` | `MS_AzureManagedIdentity.md` | 元ページ名（`Azure Managed ID`）に一致する側を採用 |
+
+　 取り込んだ固有記述は次のとおり。
+
+　 `MS_AzureConditionalAccess.md`: [LoA](MS_LoA) / ゼロ トラストとの関係、\
+　 **NIST SP 800-63B における SMS / 音声通話の「制限付き」扱い**、\
+　 **MFA 疲労攻撃と番号一致（Number Matching）**、\
+　 **break-glass アカウントは 2 つ用意しオフライン保管する**という運用、\
+　 **複数ポリシーは AND で合成され、ブロックが常に優先される**という規則、\
+　 および本 Wiki 内の関連ページへのリンク。
+　 `MS_AzureManagedID.md`: [仮想アカウント](MS_VirtualAccount) / [gMSA](MS_gMSA) との対比、\
+　 **IMDS に対する SSRF 対策の具体策**（`Metadata: true` 必須・リダイレクト不可、\
+　 外部入力 URL を取得しない設計、[RBAC](MS_RBAC) は最小限）、\
+　 および本 Wiki 内の関連ページへのリンク。
 
 ## opentouryo
 

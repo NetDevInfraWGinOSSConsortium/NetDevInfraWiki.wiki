@@ -2,8 +2,8 @@
 
 - 戻る（[コンテナ技術](MS_ContainerTechnology)、[Windows Subsystem for Linux](MS_WSL)）
   - [Visual Studio](MS_VisualStudio)系
-    - Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
-    - Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）
+    - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
+    - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
   - Desktop 系
     - [Docker for Windows](MS_DockerForWindows)
     - [Docker Desktop for Windows](MS_DockerDesktopForWindows)
@@ -11,7 +11,7 @@
     - [Podman Desktop for Windows](MS_PodmanDesktop)
   - 関連項
     - [Azure Kubernetes Service (AKS)](MS_AKS)
-    - [ASP.NET Core](MS_ASPNETCore) > ASP.NET Coreのデプロイ（`MS_ASPNETCoreDeployment.md`）
+    - [ASP.NET Core](MS_ASPNETCore) > [ASP.NET Coreのデプロイ](MS_ASPNETCoreDeployment)
 
 ## 概要
 

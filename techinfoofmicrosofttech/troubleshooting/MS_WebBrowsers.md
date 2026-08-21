@@ -889,7 +889,7 @@ IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
 
 ### ダウンロード全般
 
-ダウンロードのいろいろ（`MS_DownloadTopics.md`）
+[ダウンロードのいろいろ](MS_DownloadTopics)
 
 ### IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）
 

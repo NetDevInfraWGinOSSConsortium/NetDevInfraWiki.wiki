@@ -53,7 +53,7 @@
 ## 参考
 
 - [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance)
-- .NETでバッチは書けるか？（`MS_DotNetBatch.md`）
+- [.NETでバッチは書けるか？](MS_DotNetBatch)
 - [データアクセスのいろいろ](MS_DataAccessTopics)
 
 ---

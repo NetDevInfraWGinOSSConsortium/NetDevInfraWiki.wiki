@@ -165,7 +165,7 @@ ASOS = AspNet.Security.OpenIdConnect.Server
   - ウワモノ知識だけでは取り回しが難しい。
   - 自作物件はフレームワークではなくライブラリ＆テンプレートになる。
     - フレームワークとは設計思想が違う。
-    - .NET Framework（`MS_DotNetFramework.md`）、\
+    - [.NET Framework](MS_DotNetFramework)、\
       [.NET Core](MS_DotNetCore)の両方をサポートできる。
   - 魔改造で、資産が溜まっているので、新規実装はあまり負担にならない。
 

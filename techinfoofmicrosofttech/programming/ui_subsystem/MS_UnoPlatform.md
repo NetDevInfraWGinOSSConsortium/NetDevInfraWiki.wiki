@@ -1,6 +1,6 @@
 # Uno Platform
 
-- 戻る（WebAssembly（`MS_WebAssembly.md`）、[XAML](MS_XAML)、[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
+- 戻る（[WebAssembly](MS_WebAssembly)、[XAML](MS_XAML)、[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
   - [UWP](MS_UWP)
   - [Xamarin](MS_Xamarin)
   - Uno Platform
@@ -8,7 +8,7 @@
 
 ## 概要
 
-- [UWP](MS_UWP), [Xamarin](MS_Xamarin), WebAssembly（`MS_WebAssembly.md`）に\
+- [UWP](MS_UWP), [Xamarin](MS_Xamarin), [WebAssembly](MS_WebAssembly)に\
   クロスコンパイルできる系っぽい。
 
 - ただ、ヤり過ぎ感あり、且つ、[XAML based UI](MS_WPFSilverlight)では\
@@ -49,7 +49,7 @@
   （Cordova や Flutter は CUI なので、\
   [Visual Studio Code](MS_VisualStudioCode)で開発可能）
 
-- 一方で、マイクロソフトは React Native for Windows（`MS_ReactNativeForWindows.md`）\
+- 一方で、マイクロソフトは [React Native for Windows](MS_ReactNativeForWindows)\
   ってのもやってる。
 
 > **補足（最新化：評価を修正すべき点がある）**: 「流行らない」という予測は\

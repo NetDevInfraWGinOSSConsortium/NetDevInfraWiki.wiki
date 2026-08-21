@@ -325,7 +325,7 @@ SNAC / SQLNCLI の代替として、ODBC / OLE DB ドライバの単品利用が
 
 [ADO.NETデータプロバイダ](MS_ADONETDataProvider)
 
-- .NET Framework（`MS_DotNetFramework.md`）や[.NET Core](MS_DotNetCore)で\
+- [.NET Framework](MS_DotNetFramework)や[.NET Core](MS_DotNetCore)で\
   ネイティブのデータ・プロバイダがリリースされている。
 - [.NET Core](MS_DotNetCore)のデータ・プロバイダなどは 0 依存でリリースされている。
 

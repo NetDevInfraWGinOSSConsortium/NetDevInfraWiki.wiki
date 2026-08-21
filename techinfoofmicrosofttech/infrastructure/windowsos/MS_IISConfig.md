@@ -159,7 +159,7 @@ WebAdministration → IISAdministration cmdlets を使用できる。
   - FastCGI アプリケーション application\
     http://technet.microsoft.com/ja-jp/library/ee431554.aspx
   - .etc
-- ASP.NET config（`MS_ASPNETConfig.md`）
+- [ASP.NET config](MS_ASPNETConfig)
 
 > **補足（同時実行性に効く主なパラメタ）**: 参照先が ASP（クラシック ASP）に\
 > 偏っているため、ASP.NET も含めた要点を挙げておく。
@@ -189,7 +189,7 @@ Windowsの帯域制御（`MS_WindowsBandwidthControl.md`）を参照。
 
 #### HTTPメソッドの制御
 
-IIS、ASP.NETでのHTTPメソッドの制御（`MS_HTTPMethodControl.md`）を参照。
+[IIS、ASP.NETでのHTTPメソッドの制御](MS_HTTPMethodControl)を参照。
 
 ---
 

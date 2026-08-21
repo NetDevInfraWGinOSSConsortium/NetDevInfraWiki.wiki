@@ -69,8 +69,34 @@ X-Content-Type-Options: nosniff
 
 #### Content-Security-Policy
 
-特定の種類の攻撃を検知し、影響を軽減するために追加できるセキュリティ レイヤ。\
-Content-Security-Policy（`MS_ContentSecurityPolicy.md`）
+特定の種類の攻撃を検知し、影響を軽減するために追加できるセキュリティ レイヤ。
+
+> **移行メモ（元 Wiki 側のリンク切れ）**: 移行元では
+> 「Content Security Policy (CSP)」ページへのリンクがあったが、
+> **3 サイトのダンプいずれにも実体が存在しない**ため、リンクを外した。
+>
+> **補足（CSP の要点）**: **信頼できる読み込み元をサーバが宣言し、
+> それ以外の実行をブラウザに拒否させる**仕組みである。
+> **XSS の影響を軽減する最後の砎**として機能する。
+>
+> ```
+> Content-Security-Policy:
+>   default-src 'self';
+>   script-src 'self' 'nonce-{ランダム値}';   ← インライン JS を nonce で許可
+>   object-src 'none';
+>   frame-ancestors 'none';               ← クリックジャッキング対策
+>   base-uri 'self';
+> ```
+>
+> ```
+> 【導入時の注意】
+>  ・'unsafe-inline' / 'unsafe-eval' を許すと【効果が大きく落ちる】★
+>     → インラインの onload 属性などは動かなくなる
+>  ・まず Content-Security-Policy-Report-Only で
+>    違反を収集してから、強制へ切り替える
+>  ・外部 CDN を参照している場合は、許可元に含める必要がある
+>    → [ASP.NET の BundleConfig](MS_ASPNETBundleConfig) 参照
+> ```
 
 #### Strict-Transport-Security (HSTS)
 

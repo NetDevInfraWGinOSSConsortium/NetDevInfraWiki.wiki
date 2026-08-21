@@ -125,14 +125,14 @@ Microsoft の IoT サービス群。
 | 分類 | 手段 |
 | --- | --- |
 | **証明書** | 自己署名証明書 / **CA 署名証明書** |
-| **Azure 独自機構** | SAS トークン（[トークン](MS_Token)）/ [Azure Managed Identity](MS_AzureManagedIdentity) / [Entra ID の OAuth 2.0](MS_AzureActiveDirectory) |
+| **Azure 独自機構** | SAS トークン（[トークン](MS_Token)）/ [Azure Managed Identity](MS_AzureManagedID) / [Entra ID の OAuth 2.0](MS_AzureActiveDirectory) |
 | OSS 独自機構 | SASL 認証 |
 
 使い分け
 
 | 対象 | 推奨 |
 | --- | --- |
-| **Azure サービス** | **[Azure Managed Identity](MS_AzureManagedIdentity)** |
+| **Azure サービス** | **[Azure Managed Identity](MS_AzureManagedID)** |
 | Azure サービス以外（リッチ） | [Entra ID の OAuth 2.0](MS_AzureActiveDirectory) |
 | Azure サービス以外（シン） | 証明書 / SAS トークン / OSS 独自機構 |
 

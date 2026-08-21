@@ -1,6 +1,6 @@
 # .NET MAUI
 
-- 戻る（[.NET Core](MS_DotNetCore) と [Mono](MS_Mono)、[XAML](MS_XAML)、.NETとスマホ（`MS_DotNetAndSmartphone.md`）、[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
+- 戻る（[.NET Core](MS_DotNetCore) と [Mono](MS_Mono)、[XAML](MS_XAML)、[.NETとスマホ](MS_DotNetAndSmartphone)、[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）
   - [UWP](MS_UWP)
   - [Xamarin](MS_Xamarin)
   - [Uno Platform](MS_UnoPlatform)

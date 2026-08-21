@@ -152,12 +152,12 @@ Dynamics CRMのコールセンター・システムのUIマッシュアップ機
 
 ### RPA
 
-（RPA (Robotic Process Automation): `MS_RPA.md`）
+（[RPA (Robotic Process Automation)](MS_RPA)）
 
 - 画面[スクレイピング](#スクレイピング)技術の大幅な技術的進化と言われている。
 - （が、実際は、UIオートメーション技術を寄せ集めたソリューションと思われる）
 
-主なプロダクト（いずれも `MS_RPA.md` を参照）
+主なプロダクト（いずれも [RPA (Robotic Process Automation)](MS_RPA) を参照）
 
 - WinActor
 - UiPath

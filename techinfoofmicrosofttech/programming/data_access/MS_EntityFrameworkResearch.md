@@ -348,7 +348,7 @@ https://github.com/OpenTouryoProject/SampleProgram/issues/3
 > | 手段 | 内容 | 向き |
 > |---|---|---|
 > | `System.Linq.Dynamic`（現在は `System.Linq.Dynamic.Core`） | `Where("Name == @0", name)` のように**文字列で LINQ を書く** | 検索条件が実行時に決まる画面 |
-> | 式木（Expression Tree）（`MS_ExpressionTree.md`） | `Expression<Func<T,bool>>` を組み立てて合成する | 型安全に条件を積み上げたい場合 |
+> | [式木（Expression Tree）](MS_ExpressionTree) | `Expression<Func<T,bool>>` を組み立てて合成する | 型安全に条件を積み上げたい場合 |
 > | `Database.SqlQuery` / `FromSql` | 生 SQL を組み立てる | SQL 自体を動的に編集したい場合 |
 >
 > 現実的には、**条件の有無で `Where` を積み上げる**だけで\

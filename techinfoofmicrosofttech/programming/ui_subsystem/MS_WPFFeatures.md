@@ -2,8 +2,8 @@
 
 - 戻る（[WPF](MS_WPF)）
   - WPFの機能
-  - WPFのアーキテクチャ（`MS_WPFArchitecture.md`）
-  - WPFのコントロール（`MS_WPFControls.md`）
+  - [WPFのアーキテクチャ](MS_WPFArchitecture)
+  - [WPFのコントロール](MS_WPFControls)
 
 ## 概要
 
@@ -17,7 +17,7 @@
 
 従来は、
 
-- 2D（図形、ブラシ、ペン）は GDI（`MS_GDI.md`）
+- 2D（図形、ブラシ、ペン）は GDI（[GDI](MS_GDI)）
 - 3D（光源、カメラ位置情報）は Direct3D
 - ビデオは DirectShow
 
@@ -41,7 +41,7 @@
 CPU 描画の他の技術より高速で、同時に CPU への負担を最小限に抑えることができる。
 
 - CPU によりビットマップ イメージのレンダリングを行っていた\
-  GDI, GDI+（`MS_GDI.md`）から、
+  [GDI](MS_GDI), GDI+から、
 - Direct3D 経由で GPU を使用するレンダリングに変更されている。
 
 #### 透過性

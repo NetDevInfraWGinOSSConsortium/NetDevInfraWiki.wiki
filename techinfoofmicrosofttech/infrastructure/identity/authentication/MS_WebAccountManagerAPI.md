@@ -32,7 +32,7 @@
 > - **トークンとリフレッシュ トークンを OS 側が保護して保持**する\
 >   アプリのプロセス内やファイルに置かないため、盗まれにくい
 > - **デバイスに紐づいたトークン**（PRT: Primary Refresh Token）を使えるため、
->   [条件付きアクセス](MS_AzureADConditionalAccess) の
+>   [条件付きアクセス](MS_AzureConditionalAccess) の
 >   「準拠済みデバイスのみ許可」といった条件を満たせる
 
 > **補足（最新化・重要）**: 記述にある **ADAL は 2022 年 12 月にサポート終了**した。
@@ -60,7 +60,7 @@
 ## 参考
 
 - [Microsoft Azure Active Directory](MS_AzureActiveDirectory)
-- [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+- [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
 - [トークン](MS_Token)
 - [Web アカウント マネージャー - Microsoft Learn](https://learn.microsoft.com/ja-jp/windows/uwp/security/web-account-manager)

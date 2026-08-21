@@ -254,7 +254,7 @@
 
 #### HttpHandler の追加
 
-HttpApplication（Global.asax）、HttpModule、HttpHandler（`MS_HttpApplicationModuleHandler.md`）を参照。
+[HttpApplication（Global.asax）、HttpModule、HttpHandler](MS_HttpApplicationModuleHandler)を参照。
 
 - パス指定（基本的には、全てのパス）
 - HTTP メソッドを指定（基本的には、全ての HTTP メソッド）
@@ -361,7 +361,7 @@ HttpApplication（Global.asax）、HttpModule、HttpHandler（`MS_HttpApplicatio
 ### 注意
 
 ASP.NET をホストするワーカープロセスである `w3wp.exe` を `processPath` に指定できない模様。\
-（ASP.NET の中では HttpPlatformHandler を使用できないので、潔く HttpHandler（HttpApplication（Global.asax）、HttpModule、HttpHandler（`MS_HttpApplicationModuleHandler.md`））を使用する。）
+（ASP.NET の中では HttpPlatformHandler を使用できないので、潔く HttpHandler（[HttpApplication（Global.asax）、HttpModule、HttpHandler](MS_HttpApplicationModuleHandler)）を使用する。）
 
 > **補足（最新化：HttpPlatformHandler の後継）**: HttpPlatformHandler は\
 > **ASP.NET Core モジュール（ANCM）**に発展的に置き換わった。
@@ -413,7 +413,7 @@ ASP.NET をホストするワーカープロセスである `w3wp.exe` を `proc
 
 #### HttpHandler
 
-HttpApplication（Global.asax）、HttpModule、HttpHandler（`MS_HttpApplicationModuleHandler.md`）
+[HttpApplication（Global.asax）、HttpModule、HttpHandler](MS_HttpApplicationModuleHandler)
 
 #### [Application Request Routing (ARR)](MS_ARR)
 

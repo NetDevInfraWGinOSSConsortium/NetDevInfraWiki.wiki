@@ -88,36 +88,36 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 ### コンポーネント技術
 
-（`MS_ComponentTechnology.md`）
+（[コンポーネント技術](MS_ComponentTechnology)）
 
 #### DLL
 
-（`MS_DLL.md`）
+（[DLL](MS_DLL)）
 
-- DLL/COMユーザ（`MS_DLLandCOMUser.md`）
-- DLL作成手順（`MS_DLLCreation.md`）
+- [DLL/COMユーザ](MS_DLLandCOMUser)
+- [DLL作成手順](MS_DLLCreationSteps)
 
 #### COM
 
 - 通信
-  - マーシャリング（`MS_Marshaling.md`）
+  - [マーシャリング](MS_Marshaling)
   - [RPC](MS_RPC)
 - STA/MTA
-  - MTA（`MS_MTA.md`）
-  - STA（`MS_STA.md`）
+  - [MTA](MS_MTA)
+  - [STA](MS_STA)
 
 ### [ウィンドウ・システム](MS_WindowSystem)
 
 #### GDI
 
-（`MS_GDI.md`）
+（[GDI](MS_GDI)）
 
 #### ウィンドウ メッセージ
 
-（`MS_WindowMessage.md`）
+（[ウィンドウ メッセージ](MS_WindowMessage)）
 
-- SendMessage（`MS_SendMessage.md`）
-- PostMessage（`MS_PostMessage.md`）
+- [SendMessage](MS_SendMessage)
+- [PostMessage](MS_PostMessage)
 
 #### その他
 
@@ -140,9 +140,7 @@ Advanced Windowsでも読んだ方が良いと思います。
 > （`LongPathsEnabled`）により長いパスを有効化でき、
 > 上限は約 32,767 文字になる（アプリ側のマニフェスト対応も必要）。
 
-#### Windowsの外字
-
-（`MS_WindowsGaiji.md`）
+#### [Windowsの外字](MS_WindowsGaiji)
 
 #### [Windows上で動くLinux](MS_LinuxOnWindows)
 

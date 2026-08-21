@@ -34,7 +34,6 @@
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | CRMの電子メールの管理 | `MS_CRMEmailManagement.md` |
-| Content Security Policy (CSP) | `MS_ContentSecurityPolicy.md` |
 
 ### インフラストラクチャ
 
@@ -64,109 +63,7 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| ASP.NET＋クライアント証明書 | `MS_ASPNETClientCert.md` |
-| .NET4におけるサンドボックス化API | `MS_DotNet4Sandbox.md` |
-| Windows 10 IoT Core | `MS_Windows10IoTCore.md` |
-| .NET Micro Framework | `MS_DotNetMicroFramework.md` |
-| TinyCLR OS | `MS_TinyCLROS.md` |
-| Windows App Development CLI（winapp CLI） | `MS_WinAppCLI.md` |
-| GitHub Copilot Coding Agent | `MS_GitHubCopilotCodingAgent.md` |
-| ネイティブ vs ハイブリッド | `MS_NativeVsHybrid.md` |
-| XAMLの書き方（１） | `MS_XAMLWriting1.md` |
-| XAMLの書き方（２） | `MS_XAMLWriting2.md` |
-| Visual Studio CodeによるSPA開発 | `MS_VSCodeSPADevelopment.md` |
-| CSharp for Visual Studio Code | `MS_CSharpForVSCode.md` |
-| Python for Visual Studio Code | `MS_PythonForVSCode.md` |
-| DLL作成手順 | `MS_DLLCreationSteps.md` |
-| .NET 10への移行 | `MS_MigrationToDotNet10.md` |
-| .NETアセンブリのバージョン情報 | `MS_DotNetAssemblyVersion.md` |
-| VSデザイナの問題 | `MS_VSDesignerProblem.md` |
-| VB6→VB.NET移行 FAQ | `MS_VB6ToVBNETFAQ.md` |
-| async/await | `MS_AsyncAwait.md` |
-| Control.Invoke、.BeginInvoke | `MS_ControlInvoke.md` |
-| Reactive Extensions（Rx） | `MS_ReactiveExtensions.md` |
-| WPFのアーキテクチャ | `MS_WPFArchitecture.md` |
-| WPFのコントロール | `MS_WPFControls.md` |
-| Windows Formsの国際化対応 | `MS_WindowsFormsGlobalization.md` |
-| React Native for Windows | `MS_ReactNativeForWindows.md` |
-| .NETとスマホ | `MS_DotNetAndSmartphone.md` |
-| アンマネージドコードのクロスプラットフォーム化 | `MS_UnmanagedCodeCrossPlatform.md` |
-| *.configの暗号化 | `MS_ConfigEncryption.md` |
-| FaaS config | `MS_FaaSConfig.md` |
-| OWIN化手順 | `MS_OWINMigrationSteps.md` |
-| ASP.NET Core における DI | `MS_ASPNETCoreDI.md` |
-| IME制御 | `MS_IMEControl.md` |
-| アップロード・ダウンロード | `MS_UploadAndDownload.md` |
-| アップロードのいろいろ | `MS_UploadTopics.md` |
-| ダウンロードのいろいろ | `MS_DownloadTopics.md` |
-| JavaScript | `MS_JavaScript.md` |
-| TypeScript | `MS_TypeScript.md` |
-| Grid | `MS_Grid.md` |
-| 正規表現 | `MS_RegularExpression.md` |
-| プロセス間通信 | `MS_InterProcessCommunication.md` |
-| 逆コンパイル・難読化 | `MS_DecompileAndObfuscation.md` |
-| C10k problem (C10K問題) | `MS_C10kProblem.md` |
-| CDN（Content Delivery Network） | `MS_CDN.md` |
-| .NET 6への移行 | `MS_MigrationToDotNet6.md` |
-| .NET 8への移行 | `MS_MigrationToDotNet8.md` |
-| .NET Coreの開発 | `MS_DotNetCoreDevelopment.md` |
-| .NET Coreのデプロイ | `MS_DotNetCoreDeployment.md` |
-| .NET CoreのDockerコンテナ化 | `MS_DotNetCoreDockerization.md` |
-| Windows Desktop Packsへの移行 | `MS_MigrationToWindowsDesktopPacks.md` |
-| .NETコンパイラ | `MS_DotNetCompiler.md` |
-| NuGet | `MS_NuGet.md` |
-| MSBuild | `MS_MSBuild.md` |
-| .NET Aspire | `MS_DotNetAspire.md` |
-| デプロイ・ツール | `MS_DeploymentTools.md` |
-| 開発支援ツールの自動生成方式 | `MS_DevSupportToolCodeGen.md` |
 | フレームワークの機能について。 | `MS_FrameworkFeatures.md` |
-| OmniSharp | `MS_OmniSharp.md` |
-| Sharp Develop | `MS_SharpDevelop.md` |
-| Mono Develop | `MS_MonoDevelop.md` |
-| Xamarin Studio | `MS_XamarinStudio.md` |
-| Express関連 | `MS_VisualStudioExpress.md` |
-| Visual Studio for Mac | `MS_VisualStudioForMac.md` |
-| Visual Studio Kubernetes Tools | `MS_VSKubernetesTools.md` |
-| Visual Studio＋Apache Cordova | `MS_VSApacheCordova.md` |
-| Visual Studio＋Monaca | `MS_VSMonaca.md` |
-| SVN vs Git vs TFS | `MS_SVNVsGitVsTFS.md` |
-| ASP.NET Web Formsのイベント発生順 | `MS_ASPNETWebFormsEventOrder.md` |
-| ASP.NET Web Formsの国際化対応 | `MS_ASPNETWebFormsI18N.md` |
-| ASP.NET MVCの用語 | `MS_ASPNETMVCTerms.md` |
-| ASP.NET MVCの利用方法 | `MS_ASPNETMVCUsage.md` |
-| ASP.NET MVCの国際化対応 | `MS_ASPNETMVCI18N.md` |
-| ASP.NET config | `MS_ASPNETConfig.md` |
-| ASP.NETの構成（Webサイト・Webアプリ） | `MS_ASPNETSiteVsApp.md` |
-| IIS、ASP.NETでのHTTPメソッドの制御 | `MS_HTTPMethodControl.md` |
-| ASP.NETの配置（Web Deploy・Web Deployパッケージ） | `MS_ASPNETDeployment.md` |
-| ASP.NET でのアセンブリ DLL 読み込み | `MS_ASPNETAssemblyLoading.md` |
-| ASP.NET の 国際化対応 | `MS_ASPNETI18N.md` |
-| ASP.NETとSSRSの連携と認証 | `MS_ASPNETAndSSRS.md` |
-| HttpApplication（Global.asax）、HttpModule、HttpHandler | `MS_HttpApplicationModuleHandler.md` |
-| 部分描画とJavaScript | `MS_PartialRenderingAndJavaScript.md` |
-| ASP.NET Coreの開発 | `MS_ASPNETCoreDevelopment.md` |
-| ASP.NET Coreのデプロイ | `MS_ASPNETCoreDeployment.md` |
-| ASP.NET CoreのSession利用方法 | `MS_ASPNETCoreSession.md` |
-| ASP.NET CoreのWebサーバ | `MS_ASPNETCoreWebServer.md` |
-| ASP.NET Coreのデータ保護 | `MS_ASPNETCoreDataProtection.md` |
-| ASP.NET Core SPAテンプレート | `MS_ASPNETCoreSPATemplate.md` |
-| JavaScript Services | `MS_JavaScriptServices.md` |
-| dotnetコマンド | `MS_DotNetCommand.md` |
-| .esproj（JavaScript・TypeScriptプロジェクトシステム） | `MS_ESProj.md` |
-| Web Essentials | `MS_WebEssentials.md` |
-| ネイティブ vs SPA（Single-page Application） | `MS_NativeVsSPA.md` |
-| ネイティブ vs クロスプラットフォーム | `MS_NativeVsCrossPlatform.md` |
-| WebAssembly | `MS_WebAssembly.md` |
-| DI | `MS_DI.md` |
-| .NET Framework | `MS_DotNetFramework.md` |
-| .NETバージョンアップ | `MS_DotNetVersionUpgrade.md` |
-| モバイル系開発 | `MS_MobileDevelopment.md` |
-| パッケージ名と名前空間の違い | `MS_PackageNameVsNamespace.md` |
-| VSソリューション プロジェクトの構成検討 | `MS_VSSolutionStructure.md` |
-| .NETでバッチは書けるか？ | `MS_DotNetBatch.md` |
-| ラムダ式って | `MS_LambdaExpression.md` |
-| ASP.NETのプロジェクトの種類 | `MS_ASPNETProjectTypes.md` |
-| PDBのソース・パス | `MS_PDBSourcePath.md` |
 
 #### .NET言語・VB系
 
@@ -177,37 +74,12 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| .NETのログ | `MS_DotNetLogging.md` |
-| 数値の計算方法 | `MS_NumericCalculation.md` |
-| .NETアセンブリ | `MS_DotNetAssembly.md` |
-| デプロイ | `MS_Deploy.md` |
-| データアクセスのいろいろ | `MS_DataAccessVariations.md` |
-| リソースファイル | `MS_ResourceFiles.md` |
-| .NET の Serialize | `MS_DotNetSerialize.md` |
-| .NET の Reflection | `MS_DotNetReflection.md` |
-| 動的言語ランタイム (DLR) | `MS_DLR.md` |
-| ラムダ式って | `MS_LambdaExpressions.md` |
-| 式木（Expression Tree） | `MS_ExpressionTree.md` |
-| 列挙型(Enum)の定義 | `MS_EnumDefinition.md` |
-| 各種パスを取得する方法 | `MS_GettingVariousPaths.md` |
-| アプリケーションの様々なパスを取得する方法 | `MS_GettingApplicationPaths.md` |
-| Webサイトのパスを取得する方法 | `MS_GettingWebSitePaths.md` |
-| 自作CUI（CLI）の話 | `MS_BuildingYourOwnCLI.md` |
-| 拡張メソッド | `MS_ExtensionMethods.md` |
-| 国際化対応項目 | `MS_InternationalizationItems.md` |
-| カルチャ | `MS_Culture.md` |
-| 文字コード | `MS_CharacterEncoding.md` |
-| デザイン・パターン | `MS_DesignPatterns.md` |
-| 帳票出力 | `MS_ReportOutput.md` |
-| ASP.NET の Modernization | `MS_ASPNETModernization.md` |
 
 #### UI サブシステム
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | Win32 | `MS_Win32.md` |
-| RPA (Robotic Process Automation) | `MS_RPA.md` |
-| .NETコントロールのカスタマイズ方法 | `MS_DotNetControlCustomization.md` |
 
 #### DX系
 
@@ -230,6 +102,9 @@
 | Azure AI 資格（AI-900） | `MS_AzureAI900.md` |
 | Azure AI 資格（AI-102） | `MS_AzureAI102.md` |
 | Azure AI 資格（AI-102）対策 | `MS_AzureAI102Prep.md` |
+| Content-Security-Policy | `MS_ContentSecurityPolicy.md` |
+| GitHub CLI | `MS_GitHubCLI.md` |
+| GitHub 資格 | `MS_GitHubCertification.md` |
 
 ### テスト
 
@@ -237,17 +112,9 @@
 | --- | --- |
 | AKSをセキュアに利用する構築デモ | `MS_AKSSecureDemo.md` |
 | AKSをセキュアに利用する構築デモ（コピペ用） | `MS_AKSSecureDemoCopy.md` |
-| .NETアプリをコンテナにデプロイ | `MS_DeployDotNetAppToContainer.md` |
 | Docker for Windowsのネットワーク設定 | `MS_DockerForWindowsNetwork.md` |
-| Visual Studio Tools for Docker | `MS_VSToolsForDocker.md` |
 | .NET CoreのDockerfile | `MS_DotNetCoreDockerfile.md` |
-| WSL上での.NET Core開発 | `MS_DotNetCoreOnWSL.md` |
-| ビルド・スクリプト | `MS_BuildScript.md` |
-| Jenkinsのセットアップ | `MS_JenkinsSetup.md` |
-| Git | `MS_Git.md` |
-| GitHub | `MS_GitHub.md` |
 | GitBucket | `MS_GitBucket.md` |
-| OSSホスティング・サービス | `MS_OSSHostingServices.md` |
 | Test Studio | `MS_TestStudio.md` |
 | CodePush | `MS_CodePush.md` |
 | XSS対策 | `MS_XSSCountermeasures.md` |
@@ -279,14 +146,11 @@
 | IEバージョンアップ情報 | `MS_IEUpgradeInfo.md` |
 | シェル（スクリプト）の移行 | `MS_ShellScriptMigration.md` |
 | サーバ更改（バージョン・アップ移行） | `MS_ServerReplacement.md` |
-| ASP.NET MVC の Modernization | `MS_ASPNETMVCModernization.md` |
-| ASP.NET Web Forms の Modernization | `MS_ASPNETWebFormsModernization.md` |
 | .NET Coreバージョンアップ | `MS_DotNetCoreUpgrade.md` |
 | P2V | `MS_P2V.md` |
 | ターミナルサービス系への移行 | `MS_MigrationToTerminalServices.md` |
 | OSバージョンアップ時のプロダクトの対応 | `MS_OSUpgradeProductSupport.md` |
 | サポート切れOSの延命処置 | `MS_EOLOSWorkaround.md` |
-| GitHub Copilot | `MS_GitHubCopilot.md` |
 | MySQL + Connector/NET | `MS_MySQLConnectorNET.md` |
 
 ### 事務・Office・その他
@@ -325,7 +189,6 @@
 | System Center | `MS_SystemCenter.md` |
 | Windowsの帯域制御 | `MS_WindowsBandwidthControl.md` |
 | セーフモードで起動 | `MS_SafeMode.md` |
-| Windowsの外字 | `MS_WindowsGaiji.md` |
 | Windows 自動パラメタとチューニング | `MS_WindowsAutoTuning.md` |
 | マイクロソフト管理コンソール（MMC） | `MS_MMC.md` |
 | Microsoft Web Platform Installer | `MS_WebPlatformInstaller.md` |
@@ -337,11 +200,9 @@
 | PowerShellのPS1ファイルの作成と実行 | `MS_PowerShellPS1File.md` |
 | PowerShell Cmdletの作り方 | `MS_PowerShellCmdlet.md` |
 | PowerShell プロバイダとドライブ | `MS_PowerShellProvider.md` |
-| PowerShellをリモートコンピューターで実行 | `MS_PowerShellRemoting.md` |
 | PowerShell ISE | `MS_PowerShellISE.md` |
 | PowerShell Core | `MS_PowerShellCore.md` |
 | Python on Windows | `MS_PythonOnWindows.md` |
-| コード・アクセス・セキュリティ | `MS_CodeAccessSecurity.md` |
 | ファイル・サイズとディスク使用領域の不一致 | `MS_FileSizeVsDiskUsage.md` |
 | ファイルやパスの文字列長と文字コードの問題 | `MS_PathLengthAndEncoding.md` |
 | クライアント・アクセス・ライセンス（CAL） | `MS_CAL.md` |
@@ -351,7 +212,6 @@
 | Windows shell | `MS_WindowsShell.md` |
 | Windows Explorer | `MS_WindowsExplorer.md` |
 | Bash（Bourne-Again Shell） | `MS_Bash.md` |
-| .NET for Apache Sparkチュートリアル | `MS_DotNetForApacheSparkTutorial.md` |
 | Nano Server | `MS_NanoServer.md` |
 | Server Core | `MS_ServerCore.md` |
 
@@ -409,22 +269,12 @@
 | Windows Mobile | `MS_WindowsMobile.md` |
 | Windows Phone | `MS_WindowsPhone.md` |
 | Windows 10 IoT | `MS_Windows10IoT.md` |
+| .NET Core On Rasbian | `MS_DotNetCoreOnRaspbian.md` |
 
 ### コンポーネント技術・UI
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| コンポーネント技術 | `MS_ComponentTechnology.md` |
-| DLL | `MS_DLL.md` |
-| DLL/COMユーザ | `MS_DLLandCOMUser.md` |
-| DLL作成手順 | `MS_DLLCreation.md` |
-| マーシャリング | `MS_Marshaling.md` |
-| MTA | `MS_MTA.md` |
-| STA | `MS_STA.md` |
-| GDI | `MS_GDI.md` |
-| ウィンドウ メッセージ | `MS_WindowMessage.md` |
-| SendMessage | `MS_SendMessage.md` |
-| PostMessage | `MS_PostMessage.md` |
 
 ### Office・EUC・ビジネス
 
@@ -443,12 +293,12 @@
 | Dynamics | `MS_Dynamics.md` |
 | Dynamics CRM | `MS_DynamicsCRM.md` |
 | Dynamics AX | `MS_DynamicsAX.md` |
-| 開発支援ツール | `MS_DevelopmentSupportTools.md` |
-| 開発支援ツールの種類 | `MS_DevelopmentSupportToolTypes.md` |
-| 構成管理ツール | `MS_ConfigurationManagementTools.md` |
 | 便利ツール | `MS_UtilityTools.md` |
 | PowerToys | `MS_PowerToys.md` |
 | Azure OpenAI Service | `MS_AzureOpenAIService.md` |
+| CRMのカスタマイズ | `MS_CRMCustomization.md` |
+| Dynamicsのカスタマイズ | `MS_DynamicsCustomization.md` |
+| Dynamics AX開発 (AOT) | `MS_DynamicsAXAOT.md` |
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
 
@@ -457,10 +307,26 @@
 | 新アーキテクチャ設計ガイド補足（アプリケーション・アーキテクチャ） | 3サイトのダンプいずれにも実体なし。移行済みの「初回が遅い！」からのリンクは外した。 |
 | nslookupコマンド | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。`DNSサーバ` からのリンクは注記に変更した。 |
 | DNSLintコマンド | 同上。`DNSサーバ` からのリンクは注記に変更した。 |
+| デプロイ・ツール | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「開発ツール」からのリンクは注記に変更した。 |
+| NuGet対応（Open棟梁 Wiki） | opentouryo のダンプに実体なし。移行済みの「NuGet」からのリンクは注記に変更した。 |
+| ASP.NETのプロジェクトの種類 | 3サイトのダンプいずれにも実体なし。移行済みの「ビルド」からのリンクは、実際の参照先である「ASP.NETの構成（Webサイト・Webアプリ）」に張り替えた。 |
+| Content Security Policy (CSP) | この名称のページは3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「HTTPセキュリティ・ヘッダ」からのリンクは注記に変更した。なお、別名の `Content-Security-Policy`（ハイフン区切り）は実体があるため、上記の各サイトの表に予約済み。 |
 
 ## opentouryo
 
 （未着手）
+
+ただし、techinfoofmicrosofttech 側の移行済みページからリンクされているものがあるため、\
+当該サイトの移行を再開する際は、これらのファイル名で作成すること。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| 例外処理方式 | `OTR_ExceptionHandling.md` | フェーズ89 |
+| 開発基盤とは | `OTR_WhatIsDevelopmentInfrastructure.md` | フェーズ93 |
+| ランタイム・フレームワーク | `OTR_RuntimeFramework.md` | フェーズ93 |
+| プロジェクト・テンプレート | `OTR_ProjectTemplate.md` | フェーズ93 |
+| 開発基盤のKPIとKGI | `OTR_DevInfraKPIandKGI.md` | フェーズ93 |
+| Jenkins構築 | `OTR_JenkinsSetup.md` | フェーズ93 |
 
 ## dotnetdevelopmentinfrastructure
 
@@ -489,6 +355,22 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | SC：脅威 | `DNET_SecurityThreats.md` | フェーズ46 |
 | 脆弱性対策のポイント | `OTR_VulnerabilityCountermeasurePoints.md` | フェーズ46 |
 | React | `DNET_React.md` | フェーズ41 |
+| CDN（Content Delivery Network） | `DNET_CDN.md` | フェーズ88 |
+| WebAssembly | `DNET_WebAssembly.md` | フェーズ88 |
+| HTML5 JavaScript API | `DNET_HTML5JavaScriptAPI.md` | フェーズ88 |
+| Python | `DNET_Python.md` | フェーズ87 |
+| Unity | `DNET_Unity.md` | フェーズ88 |
+| iOS (APNs) | `DNET_iOSAPNs.md` | フェーズ88 |
+| Android (FCM) | `DNET_AndroidFCM.md` | フェーズ88 |
+| ファイルのアップロード | `OTR_FileUpload.md` | フェーズ86 |
+| ファイルのダウンロード | `OTR_FileDownload.md` | フェーズ86 |
+| ログ出力方式 (lon4net) | `OTR_LoggingLog4net.md` | フェーズ87 |
+| ログ出力方式 (NLog) | `OTR_LoggingNLog.md` | フェーズ87 |
+| Node.js | `DNET_NodeJs.md` | フェーズ85 |
+| Redux | `DNET_Redux.md` | フェーズ85 |
+| webpack | `DNET_Webpack.md` | フェーズ85 |
+| Reactのファースト・ステップ | `DNET_ReactFirstStep.md` | フェーズ85 |
+| Reactのセカンド・ステップ | `DNET_ReactSecondStep.md` | フェーズ85 |
 | Cordova (PhoneGap) | `DNET_Cordova.md` | フェーズ41 |
 | .NET Core on Linuxのポイント | `DNET_DotNetCoreOnLinux.md` | フェーズ42 |
 | 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | フェーズ43 |
@@ -498,6 +380,16 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | npm | `DNET_npm.md` | フェーズ38 |
 | JavaScript | `DNET_JavaScript.md` | フェーズ38 |
 | Electron | `DNET_Electron.md` | フェーズ38 |
+| ASP.NET Coreをコンテナ化する際の設定ポリシー | `DNET_ASPNETCoreContainerPolicy.md` | フェーズ74 |
+| ASP.NET Coreをスクラッチでコンテナ化する際の手順 | `DNET_ASPNETCoreContainerSteps.md` | フェーズ74・75 |
+| ASP.NET Coreのインストールとデプロイ | `DNET_ASPNETCoreInstallDeploy.md` | フェーズ74 |
+| .NET Coreのインストールとデプロイ | `DNET_DotNetCoreInstallDeploy.md` | フェーズ74 |
+| Docker対応 | `OTR_DockerSupport.md` | フェーズ74 |
+| 依存性反転原則 | `DNET_DependencyInversionPrinciple.md` | フェーズ77 |
+| NuGet導入、NuGet登録 | `OTR_NuGetIntroduction.md` | フェーズ78 |
+| Open棟梁のバージョン番号付与ポリシー | `OTR_VersioningPolicy.md` | フェーズ78 |
+| .NET Core版の初期化処理 | `OTR_DotNetCoreInitialization.md` | フェーズ74 |
+| 部会メモ（2025年） | `OTR_MeetingMemo2025.md` | フェーズ74 |
 | Flutter | `DNET_Flutter.md` | フェーズ38 |
 | ReactNative | `DNET_ReactNative.md` | フェーズ38 |
 | クロスプラットフォーム開発ツール | `DNET_CrossPlatformDevTools.md` | フェーズ38 |
@@ -552,4 +444,36 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | 統合開発環境 (IDE) | `DNET_IDE.md` | フェーズ71-73 |
 | チャット | `DNET_Chat.md` | フェーズ71-73 |
 | ユースケース検証（DX系） | `DNET_UseCaseVerificationDX.md` | フェーズ71-73 |
+| VM起動後の開発環境のセットアップ（Windows） | `DNET_DevEnvSetupWindows.md` | フェーズ90 |
+| VM起動後の開発環境のセットアップ（Linux） | `DNET_DevEnvSetupLinux.md` | フェーズ90 |
+| Androidのデバッグ | `DNET_AndroidDebugging.md` | フェーズ90 |
+| Androidのデプロイ | `DNET_AndroidDeployment.md` | フェーズ90 |
+| iOSのデバッグ | `DNET_iOSDebugging.md` | フェーズ90 |
+| iOSのデプロイ | `DNET_iOSDeployment.md` | フェーズ90 |
+| HTML | `DNET_HTML.md` | フェーズ90 |
+| CSS | `DNET_CSS.md` | フェーズ90 |
+| Content-Security-Policy | `DNET_ContentSecurityPolicy.md` | フェーズ90 |
+| Flutterのファースト・ステップ２ | `DNET_FlutterFirstStep2.md` | フェーズ90 |
+| Apple Pi | `DNET_ApplePi.md` | フェーズ91 |
+| Arduino Wiring sketches | `DNET_ArduinoWiringSketches.md` | フェーズ91 |
+| Raspberry Pi | `DNET_RaspberryPi.md` | フェーズ91 |
+| OpenCV | `DNET_OpenCV.md` | フェーズ91 |
+| OpenShift | `DNET_OpenShift.md` | フェーズ91 |
+| Cloud Foundry | `DNET_CloudFoundry.md` | フェーズ91 |
+| ノーコード・ローコード | `DNET_NoCodeLowCode.md` | フェーズ91 |
+| オリジナル・コンテンツ（イキナリLLMコーディング・エージェント） | `DNET_LLMCodingAgent.md` | フェーズ91 |
+| 生成AIを活用した設計書のブレークダウン | `DNET_DesignDocBreakdownWithAI.md` | フェーズ91 |
+| Master Vibe Coding with AI Coding Agents：Claude Code... | `DNET_MasterVibeCoding.md` | フェーズ91 |
+| オレオレ・フレームワーク | `DNET_OreOreFramework.md` | フェーズ93 |
+| 技術 | `DNET_Technology.md` | フェーズ93 |
+| Git | `DNET_Git.md` | フェーズ93 |
+| GitHub | `DNET_GitHub.md` | フェーズ93 |
+| Kaggle - Competitions - Getting Started | `DNET_KaggleGettingStarted.md` | フェーズ93 |
+| Kitematic | `DNET_Kitematic.md` | フェーズ94 |
+| nginxでASP.NET Coreをホストする | `DNET_NginxHostASPNETCore.md` | フェーズ94 |
+| vi | `DNET_Vi.md` | フェーズ94 |
+| Android Studio | `DNET_AndroidStudio.md` | フェーズ94 |
+| Xcode | `DNET_Xcode.md` | フェーズ94 |
+| GTK+ | `DNET_GTKPlus.md` | フェーズ94 |
+| Glade Interface Designer | `DNET_GladeInterfaceDesigner.md` | フェーズ94 |
 

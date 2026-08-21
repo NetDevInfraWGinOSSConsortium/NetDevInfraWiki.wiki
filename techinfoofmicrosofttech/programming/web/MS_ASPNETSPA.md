@@ -25,8 +25,8 @@
 - Visual Studio（以下 VS）における SPA 開発サポートは劇的に進化している。
 
 - 現在、様々な標準機能・拡張機能が提供されている。
-  - Web Essentials（`MS_WebEssentials.md`）＋\
-    ASP.NET Core SPAテンプレート（`MS_ASPNETCoreSPATemplate.md`）のように\
+  - [Web Essentials](MS_WebEssentials)＋\
+    [ASP.NET Core SPAテンプレート](MS_ASPNETCoreSPATemplate)のように\
     無理やりフロントエンドを組み込む代わりに、\
     バックエンドとフロントエンドを完全に分離して管理する方式が標準化。
   - `.esproj`（JavaScript/TypeScript プロジェクト）は、\
@@ -46,7 +46,7 @@
 > **リポジトリを分ける（あるいはフォルダを分けて CI を分ける）**のも一般的で、\
 > 「.NET 側から見えなくする」ことが要点である。
 
-### Web Essentials（`MS_WebEssentials.md`）
+### [Web Essentials](MS_WebEssentials)
 
 特に SPA 開発ではインストールすると良い。
 
@@ -54,7 +54,7 @@
 > 現在は機能の多くが VS 本体に取り込まれるか、\
 > 個別の拡張に分割されている。
 
-### ASP.NET Core SPAテンプレート（`MS_ASPNETCoreSPATemplate.md`）
+### [ASP.NET Core SPAテンプレート](MS_ASPNETCoreSPATemplate)
 
 最近の SPA による実装を希望する場合は、\
 [ASP.NET Core](MS_ASPNETCore) の SPA テンプレートを使用すると良い。
@@ -71,7 +71,7 @@
 > （CDN や `wwwroot`）、API とは CORS（[CORS](MS_CORS)）または\
 > 同一オリジンのリバース プロキシで繋ぐのが定石である。
 
-### .esproj（JavaScript・TypeScriptプロジェクトシステム）（`MS_ESProj.md`）
+### [.esproj（JavaScript・TypeScriptプロジェクトシステム）](MS_ESProj)
 
 ## 参考
 

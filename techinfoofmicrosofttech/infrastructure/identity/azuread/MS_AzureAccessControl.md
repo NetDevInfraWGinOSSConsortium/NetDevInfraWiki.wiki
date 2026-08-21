@@ -3,7 +3,7 @@
 - 戻る（[Azure](MS_Azure)、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
   - Azureのアクセス制御と権限
   - [Role Based Access Control (RBAC)](MS_RBAC)
-  - [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+  - [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 
 ## 概要
 
@@ -18,7 +18,7 @@ Azure のアクセス制御（の機構）と権限（ロールと管理者）�
 | [Network Security Group (NSG)](MS_AzureNSG) | ネットワーク レベルの制御 |
 | [Role Based Access Control (RBAC)](MS_RBAC) | リソースへの操作権限 |
 | [Azure Policy](MS_AzurePolicy) | [RBAC](MS_RBAC) と異なる Azure の [GPO](MS_GroupPolicy) 的な仕組み |
-| [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess) | サインイン時の条件評価 |
+| [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess) | サインイン時の条件評価 |
 | [Azure Active Directory Identity Protection](MS_AzureADIdentityProtection) | リスク検出と自動対処 |
 | [Azure AD Privileged Identity Management (PIM)](MS_AzureADPIM) | 特権の期限付き付与 |
 
@@ -72,7 +72,7 @@ Just-in-Time（JIT）— **必要なときに、必要な期間だけ**特権を
 >    誤操作・侵害時の被害範囲を絞れる。
 > 2. **全体管理者は緊急用アカウントだけに固定**\
 >    日常業務で全体管理者を使わない。
->    ただし [条件付きアクセス](MS_AzureADConditionalAccess) の補足のとおり、
+>    ただし [条件付きアクセス](MS_AzureConditionalAccess) の補足のとおり、
 >    **緊急用アカウントは条件付きアクセスから除外**しておくこと
 >    （締め出し対策）。
 >
@@ -86,11 +86,11 @@ Just-in-Time（JIT）— **必要なときに、必要な期間だけ**特権を
 ## 参考
 
 - [Role Based Access Control (RBAC)](MS_RBAC)
-- [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+- [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 - [Azure Active Directory Identity Protection](MS_AzureADIdentityProtection)
 - [Microsoft Azure Active Directory](MS_AzureActiveDirectory)
 - [Azure サービス プリンシパル](MS_AzureServicePrincipal)
-- [Azure Managed ID](MS_AzureManagedIdentity)
+- [Azure Managed ID](MS_AzureManagedID)
 - [Microsoft Entra Privileged Identity Management - Microsoft Learn](https://learn.microsoft.com/ja-jp/entra/id-governance/privileged-identity-management/)
 
 ---

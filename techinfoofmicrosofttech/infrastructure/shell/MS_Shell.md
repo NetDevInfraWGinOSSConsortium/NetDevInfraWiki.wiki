@@ -219,7 +219,7 @@ PowerShell Remoting も SSH をトランスポートに使える。
 
 - Windows shell（`MS_WindowsShell.md`）
 - Windows Explorer（`MS_WindowsExplorer.md`）
-- 自作CUI（CLI）の話（`MS_BuildingYourOwnCLI.md`）
+- [自作CUI（CLI）の話](MS_BuildingYourOwnCLI)
 
 ### 体で覚えるLinuxの基本
 

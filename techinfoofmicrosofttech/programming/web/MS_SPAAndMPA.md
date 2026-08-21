@@ -3,8 +3,8 @@
 - 戻る（[.NET開発](MS_DotNetDevelopment)、[ASP.NET](MS_ASPNET)、[VS系コンテンツ](MS_VisualStudioContents)）
   - SPAとMPA
   - [Single-page application](MS_SinglePageApplication)
-  - ネイティブ vs SPA（Single-page Application）（`MS_NativeVsSPA.md`）
-  - ネイティブ vs クロスプラットフォーム（`MS_NativeVsCrossPlatform.md`）
+  - [ネイティブ vs SPA（Single-page Application）](MS_NativeVsSPA)
+  - [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)
 
 ## 概要
 

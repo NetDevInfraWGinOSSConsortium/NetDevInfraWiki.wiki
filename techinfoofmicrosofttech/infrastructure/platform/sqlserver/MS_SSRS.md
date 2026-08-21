@@ -212,7 +212,7 @@ Microsoft Learn の「Reporting Services ツール」を参照。
 
 ## 参考
 
-- ASP.NETとSSRSの連携と認証（`MS_ASPNETAndSSRS.md`）
+- [ASP.NETとSSRSの連携と認証](MS_ASPNETAndSSRS)
 
 - 自習書シリーズ
   - Reporting Services によるレポート作成 (上)(中)(下)

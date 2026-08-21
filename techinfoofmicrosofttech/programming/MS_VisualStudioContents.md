@@ -59,16 +59,16 @@ UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれる
 
 - [従来型のWebアプリ vs SPA（Single-page Application）](MS_SPAAndMPA)\
   — 従来型の Web アプリと SPA の比較。
-- ネイティブ vs SPA（Single-page Application）（`MS_NativeVsSPA.md`）\
+- [ネイティブ vs SPA（Single-page Application）](MS_NativeVsSPA)\
   — （スマホ）ネイティブ・アプリと SPA の比較。
-- ネイティブ vs クロスプラットフォーム（`MS_NativeVsCrossPlatform.md`）\
+- [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)\
   — （スマホ）ネイティブ・アプリとクロスプラットフォーム・アプリの比較。
 
 ### 開発ツール
 
-- IDE vs RAD vs EUC vs Template & Package（開発支援ツールの種類: `MS_DevelopmentSupportToolTypes.md`）
+- IDE vs RAD vs EUC vs Template & Package（[開発支援ツールの種類](MS_DevelopmentSupportToolTypes)）
 - [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
-- SVN vs Git vs TFS（`MS_SVNVsGitVsTFS.md`）
+- [SVN vs Git vs TFS](MS_SVNvsGitvsTFS)
 
 ### その他
 

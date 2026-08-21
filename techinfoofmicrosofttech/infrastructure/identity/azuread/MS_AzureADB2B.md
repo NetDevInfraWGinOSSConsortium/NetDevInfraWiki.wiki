@@ -3,7 +3,7 @@
 - 戻る（[Azure](MS_Azure)、[Active Directory](MS_ActiveDirectory)、[Microsoft Azure Active Directory](MS_AzureActiveDirectory)）
   - Azure Active Directory B2B collaboration
   - [Azure Active Directory B2C](MS_AzureADB2C)
-  - [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+  - [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 
 ## 概要
 
@@ -116,7 +116,7 @@ Remove-AzureADUser -ObjectId "xxxx_yyyy#EXT#@zzzz.onmicrosoft.com"
 
 - [Microsoft Azure Active Directory](MS_AzureActiveDirectory)
 - [Azure Active Directory B2C](MS_AzureADB2C)
-- [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+- [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 - [Role Based Access Control (RBAC)](MS_RBAC)
 - [Azure AD での B2B コラボレーションとは - Microsoft Learn](https://learn.microsoft.com/ja-jp/entra/external-id/what-is-b2b)
 

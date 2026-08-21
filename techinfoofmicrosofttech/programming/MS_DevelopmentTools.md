@@ -14,11 +14,11 @@
 ### IDE
 
 - [Visual Studio](MS_VisualStudio)
-- OmniSharp（`MS_OmniSharp.md`）
-- Sharp Develop（`MS_SharpDevelop.md`）
-- Mono Develop（`MS_MonoDevelop.md`）
-- Xamarin Studio（`MS_XamarinStudio.md`）
-- Express関連（`MS_VisualStudioExpress.md`）
+- [OmniSharp](MS_OmniSharp)
+- [Sharp Develop](MS_SharpDevelop)
+- [Mono Develop](MS_MonoDevelop)
+- [Xamarin Studio](MS_XamarinStudio)
+- [Express関連](MS_VisualStudioExpress)
 
 > **補足（最新化）**: この一覧は 2018 年頃の状況で、\
 > **現在も現役なのは Visual Studio と OmniSharp 系だけ**である。
@@ -39,10 +39,10 @@
 ### ビルド・ツール
 
 - [Visual Studio](MS_VisualStudio)
-- NuGet（`MS_NuGet.md`）/ MSBuild（`MS_MSBuild.md`）
-- コンパイラ（.NETコンパイラ: `MS_DotNetCompiler.md`）
+- [NuGet](MS_NuGet)/ [MSBuild](MS_MSBuild)
+- コンパイラ（[.NETコンパイラ](MS_DotNetCompiler)）
 
-> **補足**: 現在は **`dotnet` CLI**（dotnetコマンド（`MS_DotNetCommand.md`））が\
+> **補足**: 現在は **`dotnet` CLI**（[dotnetコマンド](MS_DotNetCommand)）が\
 > 統一の入口になっており、`dotnet build` / `dotnet test` / `dotnet publish` が\
 > 内部で MSBuild を呼ぶ構造になっている。\
 > CI では IDE に依存せず CLI を使うのが基本である\
@@ -50,7 +50,7 @@
 
 ### 構成管理ツール
 
-構成管理ツール（`MS_ConfigurationManagementTools.md`）
+[構成管理ツール](MS_ConfigurationManagementTools)
 
 - Git（Global Information Tracker）
 - SVN（Subversion）
@@ -67,7 +67,7 @@
 
 - [CIツール](MS_CI)
 - [CIサービス](MS_CI)
-- .NET Aspire（`MS_DotNetAspire.md`）
+- [.NET Aspire](MS_DotNetAspire)
 
 > **補足**: **.NET Aspire** は CI ツールではなく、\
 > 「**クラウド ネイティブなアプリの構成・オーケストレーション**」を\
@@ -78,13 +78,13 @@
 
 ### デプロイ・ツール
 
-デプロイ・ツール（`MS_DeploymentTools.md`）
+> **移行メモ（リンク切れ）**: 原文はここから「デプロイ・ツール」ページを\n> 参照していたが、**元 Wiki 側に実体が存在しない**\n> （3 サイトのダンプいずれにも該当ページが無い）ため、リンクを外した。\n> デプロイの分類については [デプロイ](MS_Deploy) を参照。
 
 ### 開発支援ツール
 
-- 開発支援ツール（`MS_DevelopmentSupportTools.md`）
-- 開発支援ツールの種類（`MS_DevelopmentSupportToolTypes.md`）
-- 開発支援ツールの自動生成方式（`MS_DevSupportToolCodeGen.md`）
+- [開発支援ツール](MS_DevelopmentSupportTools)
+- [開発支援ツールの種類](MS_DevelopmentSupportToolTypes)
+- [開発支援ツールの自動生成方式](MS_DevSupportToolCodeGen)
 
 ### [End User Computing (EUC)](MS_EndUserComputing)
 

@@ -92,11 +92,11 @@ Visual Studio 製品群のうち、無償で提供されているエディショ
 
 | 分類 | ツール |
 | --- | --- |
-| CaaS | Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）/ Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`） |
-| モバイル | Visual Studio for Mac（`MS_VisualStudioForMac.md`）/ [Visual Studio App Center](MS_VisualStudioAppCenter) |
-| ハイブリッド・モバイル | Visual Studio＋Apache Cordova（`MS_VSApacheCordova.md`）/ Visual Studio＋Monaca（`MS_VSMonaca.md`） |
-| SPA | ASP.NET Core SPAテンプレート（`MS_ASPNETCoreSPATemplate.md`）（[ASP.NET SPA](MS_ASPNETSPA)） |
-| AI コーディング | GitHub Copilot（`MS_GitHubCopilot.md`）/ [Claude Code 拡張](https://github.com/dliedke/ClaudeCodeExtension) |
+| CaaS | [Visual Studio Tools for Docker](MS_VSToolsForDocker)/ [Visual Studio Kubernetes Tools](MS_VSKubernetesTools) |
+| モバイル | [Visual Studio for Mac](MS_VisualStudioForMac)/ [Visual Studio App Center](MS_VisualStudioAppCenter) |
+| ハイブリッド・モバイル | [Visual Studio＋Apache Cordova](MS_VSApacheCordova)/ [Visual Studio＋Monaca](MS_VSMonaca) |
+| SPA | [ASP.NET Core SPAテンプレート](MS_ASPNETCoreSPATemplate)（[ASP.NET SPA](MS_ASPNETSPA)） |
+| AI コーディング | [GitHub Copilot](MS_GitHubCopilot)/ [Claude Code 拡張](https://github.com/dliedke/ClaudeCodeExtension) |
 
 > **補足（最新化：終了したもの）**:
 >

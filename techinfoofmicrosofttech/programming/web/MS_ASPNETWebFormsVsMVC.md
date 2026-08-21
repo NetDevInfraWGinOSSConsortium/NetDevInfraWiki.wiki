@@ -216,7 +216,7 @@ DataAnnotations と、利用する HTML ヘルパーの関連を理解してお�
 モデルバインディングの仕組みを理解し、\
 `name` 属性の名称を決定する必要がある。
 
-- 単方向バインディング（ASP.NET MVCの用語（`MS_ASPNETMVCTerms.md`））
+- 単方向バインディング（[ASP.NET MVCの用語](MS_ASPNETMVCTerms)）
 - 双方向バインディング（同上）
 
 #### バリデーション
@@ -240,7 +240,7 @@ DataAnnotations を理解し、標準のバリデーションの機能範囲を�
   > Mega Step 規模のユーザ・プログラムを開発している。
 
 - このような案件では、多数の開発者の足並みを揃える事が重要になり、\
-  Excel 設計書からのフォワード生成（`MS_DevSupportToolCodeGen.md`）のような\
+  Excel 設計書からのフォワード生成（[開発支援ツールの自動生成方式](MS_DevSupportToolCodeGen)）のような\
   仕組が必要になるとされている。\
   （実際の所、開発要員を多数集めて開発するため、\
   そのような仕組みが必要になる）

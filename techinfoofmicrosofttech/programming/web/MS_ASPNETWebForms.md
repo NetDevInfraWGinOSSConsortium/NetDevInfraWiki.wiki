@@ -84,7 +84,7 @@ ASP に続く HTML 画面の生成技術だが、ASP と大きく異なり、\
 
 #### 参考
 
-- .NETコントロールのカスタマイズ方法（`MS_DotNetControlCustomization.md`）
+- [.NETコントロールのカスタマイズ方法](MS_DotNetControlCustomization)
 
 - HtmlControl クラス (System.Web.UI.HtmlControls)\
   https://learn.microsoft.com/dotnet/api/system.web.ui.htmlcontrols.htmlcontrol
@@ -124,8 +124,8 @@ ASP に続く HTML 画面の生成技術だが、ASP と大きく異なり、\
 
 ## 参考
 
-- ASP.NET Web Formsのイベント発生順（`MS_ASPNETWebFormsEventOrder.md`）
-- ASP.NET Web Formsの国際化対応（`MS_ASPNETWebFormsI18N.md`）
+- [ASP.NET Web Formsのイベント発生順](MS_ASPNETWebFormsEventOrder)
+- [ASP.NET Web Formsの国際化対応](MS_ASPNETWebFormsI18N)
 - [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
 
 ---

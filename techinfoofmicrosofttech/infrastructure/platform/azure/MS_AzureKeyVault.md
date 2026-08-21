@@ -2,7 +2,7 @@
 
 - 戻る（[Azure](MS_Azure)）
   - Azure Key Vault
-  - [Azure Managed Identity](MS_AzureManagedIdentity)
+  - [Azure Managed Identity](MS_AzureManagedID)
   - [Azure Service Principal](MS_AzureServicePrincipal)
 
 ## 概要
@@ -29,7 +29,7 @@ OneDrive でも使えるアレ。
 - Key Vault を構築
 - アクセス方法
   - [Azure サービス プリンシパル](MS_AzureServicePrincipal)でアクセス
-  - **[Managed ID](MS_AzureManagedIdentity)でアクセス**
+  - **[Managed ID](MS_AzureManagedID)でアクセス**
 
 > **補足（マネージド ID を使うべき理由）**: 2 つの方式には\
 > 決定的な差がある。

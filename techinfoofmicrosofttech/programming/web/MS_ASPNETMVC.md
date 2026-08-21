@@ -120,9 +120,9 @@ Java などの MVC アーキテクチャに慣れた開発者にとってはな�
 
 ### 内部リンク
 
-- ASP.NET MVCの用語（`MS_ASPNETMVCTerms.md`）
-- ASP.NET MVCの利用方法（`MS_ASPNETMVCUsage.md`）
-- ASP.NET MVCの国際化対応（`MS_ASPNETMVCI18N.md`）
+- [ASP.NET MVCの用語](MS_ASPNETMVCTerms)
+- [ASP.NET MVCの利用方法](MS_ASPNETMVCUsage)
+- [ASP.NET MVCの国際化対応](MS_ASPNETMVCI18N)
 - [ASP.NET Web Forms vs ASP.NET MVC](MS_ASPNETWebFormsVsMVC)
 - [ASP.NET Core MVC](MS_ASPNETCoreMVC)
 

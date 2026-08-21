@@ -27,16 +27,16 @@
 [WPF](MS_WPF) / [Silverlight](MS_Silverlight)は、XAML based UI とも呼ばれ、\
 [XAML](MS_XAML)というマークアップ言語によってデザインされる。
 
-- XAMLの書き方（１）（`MS_XAMLWriting1.md`）
-- XAMLの書き方（２）（`MS_XAMLWriting2.md`）
+- [XAMLの書き方（１）](MS_XAMLWriting1)
+- [XAMLの書き方（２）](MS_XAMLWriting2)
 
 ### [WPF](MS_WPF)
 
 Windows プラットフォームに限定される。
 
 - [WPFの機能](MS_WPFFeatures)
-- WPFのアーキテクチャ（`MS_WPFArchitecture.md`）
-- WPFのコントロール（`MS_WPFControls.md`）
+- [WPFのアーキテクチャ](MS_WPFArchitecture)
+- [WPFのコントロール](MS_WPFControls)
 
 ### [Silverlight](MS_Silverlight)
 

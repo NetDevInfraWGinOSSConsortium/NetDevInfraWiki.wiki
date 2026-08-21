@@ -47,7 +47,7 @@
 - Download .NET 10.0 (Linux, macOS, and Windows)\
   https://dotnet.microsoft.com/download/dotnet/10.0
 
-### .NET 10への移行（`MS_MigrationToDotNet10.md`）
+### [.NET 10への移行](MS_MigrationToDotNet10)
 
 > **補足（移行の目安）**: [.NET 8](MS_DotNet8) のサポートは 2026年11月に切れる。\
 > LTS で運用する方針であれば、

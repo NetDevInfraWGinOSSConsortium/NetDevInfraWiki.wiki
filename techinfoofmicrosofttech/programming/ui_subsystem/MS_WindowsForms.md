@@ -76,7 +76,7 @@ UIテクノロジと言える。
 
 ## 参考
 
-- Windows Formsの国際化対応（`MS_WindowsFormsGlobalization.md`）
+- [Windows Formsの国際化対応](MS_WindowsFormsGlobalization)
 
 - Windows Forms - Wikipedia\
   https://ja.wikipedia.org/wiki/Windows_Forms

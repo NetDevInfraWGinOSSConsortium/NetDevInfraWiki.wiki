@@ -1,6 +1,6 @@
 # コンテナ技術
 
-- 戻る（[Windows上で動くLinux](MS_LinuxOnWindows)、.NETアプリをコンテナにデプロイ（`MS_DeployDotNetAppToContainer.md`））
+- 戻る（[Windows上で動くLinux](MS_LinuxOnWindows)、[.NETアプリをコンテナにデプロイ](MS_DeployDotNetAppToContainer)）
   - コンテナ技術
   - [Windows Subsystem for Linux](MS_WSL)
   - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)

@@ -7,7 +7,7 @@
 
 ## 概要
 
-- ココ（開発支援ツールの種類: `MS_DevelopmentSupportToolTypes.md`）でもチョット触れた、
+- ココ（[開発支援ツールの種類](MS_DevelopmentSupportToolTypes)）でもチョット触れた、
   - End User Computing (EUC)
   - エンドユーザー・コンピューティング
 
@@ -47,7 +47,7 @@
 
 #### RPA (Robotic Process Automation)
 
-（`MS_RPA.md`）
+（[RPA (Robotic Process Automation)](MS_RPA)）
 
 > **補足（最新化）**: 昨今の EUC 領域では、以下も選択肢に加わっている。
 > - **Copilot Studio**（旧 Power Virtual Agents）— 自然言語でのエージェント／ボット構築

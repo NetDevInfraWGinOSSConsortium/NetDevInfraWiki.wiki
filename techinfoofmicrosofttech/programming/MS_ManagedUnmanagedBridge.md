@@ -7,13 +7,13 @@
 
 ## 概要
 
-- 先ずは「マーシャリング（`MS_Marshaling.md`）」を参照して下さい。
+- 先ずは「[マーシャリング](MS_Marshaling)」を参照して下さい。
 
 - [.NET Standard](MS_DotNetStandard)、[.NET Core](MS_DotNetCore)での\
   サポート状況について
   - P/Invoke（`DllImport`）はサポートされている模様。
   - しかし、[COM](MS_COM)は、現時点では、\
-    互換機能パック（Windows Desktop Packsへの移行：`MS_MigrationToWindowsDesktopPacks.md`）でも\
+    互換機能パック（[Windows Desktop Packsへの移行](MS_MigrationToWindowsDesktopPacks)）でも\
     サポートされていない模様。
 
 > **移行メモ（最新化：COM は後にサポートされた）**: 「COM は\
@@ -49,7 +49,7 @@
 
 | 対象 | 方法 |
 | --- | --- |
-| **DLL インターフェイス** | .NET のアンマネージド拡張（**C++/CLI**）でブリッジ DLL を作り、DLL/COMユーザ（`MS_DLLandCOMUser.md`）に公開する |
+| **DLL インターフェイス** | .NET のアンマネージド拡張（**C++/CLI**）でブリッジ DLL を作り、[DLL/COMユーザ](MS_DLLandCOMUser)に公開する |
 | **[COM](MS_COM)インターフェイス** | .NET アセンブリに `ComVisible` を付け、**CCW**（COM Callable Wrapper）として公開する |
 
 > **補足（4 象限で整理する）**: 上記 4 つを 1 表にすると全体像が掴みやすい。
@@ -63,7 +63,7 @@
 
 ### サンプルコード
 
-- DLL作成手順（`MS_DLLCreationSteps.md`）
+- [DLL作成手順](MS_DLLCreationSteps)
 - [OpenTouryoProject / SampleProgram](https://github.com/OpenTouryoProject/SampleProgram)
 
 #### .NET（manage）→ VC、VB6（unmanage）の相互運用
@@ -165,7 +165,7 @@
 
 ## クロスプラットフォーム化
 
-- アンマネージドコードのクロスプラットフォーム化（`MS_UnmanagedCodeCrossPlatform.md`）
+- [アンマネージドコードのクロスプラットフォーム化](MS_UnmanagedCodeCrossPlatform)
 - マネージドコード・インターフェイスを Linux アンマネージドコードに公開\
   （`DNET_DotNetCoreOnLinux.md`）
   - 現時点では、できない模様。.NET Core の C++/CLI が Linux で\

@@ -70,7 +70,7 @@ https://dotnet.microsoft.com/download/dotnet/8.0
 
 ※ [Visual Studio](MS_VisualStudio) 2022 に同梱されている。
 
-### .NET 8への移行（`MS_MigrationToDotNet8.md`）
+### [.NET 8への移行](MS_MigrationToDotNet8)
 
 > **補足（サポート期限）**: **.NET 8 のサポートは 2026 年 11 月 10 日まで**。\
 > 次の LTS は **.NET 10**（2025 年 11 月 GA、2028 年 11 月まで）である。\

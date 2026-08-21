@@ -70,10 +70,10 @@
 （[.NET開発](MS_DotNetDevelopment)）
 
 - [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)
-- .NETバージョンアップ（`MS_DotNetVersionUpgrade.md`）
-- ASP.NET の Modernization（`MS_ASPNETModernization.md`）
-  - ASP.NET MVC の Modernization（`MS_ASPNETMVCModernization.md`）
-  - ASP.NET Web Forms の Modernization（`MS_ASPNETWebFormsModernization.md`）
+- [.NETバージョンアップ](MS_DotNetVersionUpgrade)
+- [ASP.NET の Modernization](MS_ASPNETModernization)
+  - [ASP.NET MVC の Modernization](MS_ASPNETMVCModernization)
+  - [ASP.NET Web Forms の Modernization](MS_ASPNETWebFormsModernization)
 - [データプロバイダ](#adonetデータプロバイダ)
 
 ### .NET Core関連

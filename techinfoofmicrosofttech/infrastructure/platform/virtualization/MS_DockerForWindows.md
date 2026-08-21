@@ -73,8 +73,8 @@ Windows コンテナ や Linux コンテナ（Docker）を使うための**フ�
 
 ### 周辺ツール
 
-- Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
-- Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）
+- [Visual Studio Tools for Docker](MS_VSToolsForDocker)
+- [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 - Visual Studio Code Docker extension（[Visual Studio Code](MS_VisualStudioCode)）
 
 ### インストールと利用

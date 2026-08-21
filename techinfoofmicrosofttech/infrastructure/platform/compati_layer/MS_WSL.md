@@ -134,7 +134,7 @@ WSL が β 版だった頃。
 - WSL (Windows Subsystem for Linux) の基本メモ - Qiita\
   https://qiita.com/rubytomato@github/items/fdfc0a76e848442f374e
 
-#### WSL上での.NET Core開発（`MS_DotNetCoreOnWSL.md`）
+#### [WSL上での.NET Core開発](MS_DotNetCoreOnWSL)
 
 ### 相互運用
 

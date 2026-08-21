@@ -25,6 +25,7 @@
 - [高信頼性設計のポイント](MS_HighReliabilityDesignPoints)
 - [性能問題のポイント](MS_PerformanceProblemPoints)
 - [クラウド設計パターン](MS_CloudDesignPatterns)
+- [デザイン・パターン](MS_DesignPatterns)
 
 ### [トラブルシュート](MS_Troubleshooting)
 
@@ -55,12 +56,19 @@
 #### OS
 
 - [Windows](MS_Windows)
-  - [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)
+  - [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)（[IME](MS_IME)）
   - [Windows OSの機能とロール](MS_WindowsOSFeaturesAndRoles)
   - [シェル](MS_Shell)（[コマンド プロンプト](MS_CMD) / [PowerShell](MS_PowerShell) / [Windows Terminal](MS_WindowsTerminal)）
+    - [PowerShellをリモートコンピューターで実行](MS_PowerShellRemoting)
     - [スクリプティング](MS_Scripting)（[BAT](MS_BAT) / [VBS](MS_VBS) / [WSH](MS_WSH)）
+    - [自作CUI（CLI）の話](MS_BuildingYourOwnCLI)（[Sharprompt](MS_CLISharprompt) / [System.CommandLine](MS_CLISystemCommandLine)）
   - [メモリ管理](MS_MemoryManagement)
+  - [ウィンドウ メッセージ](MS_WindowMessage)（[SendMessage](MS_SendMessage) / [PostMessage](MS_PostMessage)）
+  - [GDI](MS_GDI)
   - [DFS](MS_DFS) / [robocopy](MS_Robocopy)
+  - [組み込み系のWindowsを調査](MS_EmbeddedWindows)
+    - [Windows 10 IoT Core](MS_Windows10IoTCore)
+    - [.NET Micro Framework](MS_DotNetMicroFramework) / [TinyCLR OS](MS_TinyCLROS)
 - [Linux](MS_Linux)
   - [Windows上のLinux](MS_LinuxOnWindows)
   - [Linuxサブシステム](MS_LinuxSubsystem)（[WSL](MS_WSL) > [WSL → WSL2](MS_WSLToWSL2) > [WSLg](MS_WSLg)）
@@ -125,6 +133,7 @@
   - [FIDO](MS_FIDO) / [生体認証](MS_BiometricAuthentication) / [ワンタイム・パスワード](MS_OneTimePassword)
     - [Microsoft Passport](MS_MicrosoftPassport)
 - [証明書](MS_Certificate) / [PKI](MS_PKI) / [SSL/TLS](MS_SSLTLS)
+  - [ASP.NET＋クライアント証明書](MS_ASPNETClientCert)
 - [ディレクトリ サービス](MS_DirectoryService)
   - [Active Directory](MS_ActiveDirectory) > [ドメイン サービス (AD DS)](MS_ADDS)
   - [グループ ポリシー](MS_GroupPolicy)
@@ -134,7 +143,7 @@
 
 - [プロダクト](MS_Products)
   - [SQL Server](MS_SQLServer)
-    - [SQL Server のバージョン](MS_SQLServerVersions) / [SQL Server のエディション](MS_SQLServerEditions) / [SQL Server のアップグレードと移行](MS_SQLServerUpgradeMigration)
+    - [SQL Server のバージョン](MS_SQLServerVersions) / [SQL Server のエディション](MS_SQLServerEditions)（[SQL Server Express](MS_SQLServerExpress)） / [SQL Server のアップグレードと移行](MS_SQLServerUpgradeMigration)
     - 構成・設定
       - [SQL Server の基本的な設定](MS_SQLServerBasicSettings) / [SQL Server での設定取得方法](MS_SQLServerSettingsRetrieval)
       - [SQL Server の認証](MS_SQLServerAuthentication) / [SQL Server の照合順序](MS_SQLServerCollation)
@@ -269,6 +278,7 @@
     - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
     - [Rancher Desktop for Windows](MS_RancherDesktop) / [Podman Desktop for Windows](MS_PodmanDesktop)
     - [Windows Serverコンテナ](MS_WindowsServerContainer) / [Hyper-V コンテナ](MS_HyperVContainer)
+    - [Visual Studio Tools for Docker](MS_VSToolsForDocker) / [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 - [冗長化アーキテクチャ](MS_RedundancyArchitecture)
   - [NLB](MS_NLB) / [MSCS/WSFC](MS_MSCSWSFC)
   - [NLB？MSCS/WSFC？](MS_NLBvsMSCSWSFC)
@@ -286,13 +296,21 @@
 
 #### .NETランタイム
 
+- [.NET Framework](MS_DotNetFramework)
 - [.NET Core](MS_DotNetCore)（[.NET 5](MS_DotNet5) / [.NET 6](MS_DotNet6) / [.NET 8](MS_DotNet8)）
+  - [.NET Coreの開発](MS_DotNetCoreDevelopment) / [.NET Coreのデプロイ](MS_DotNetCoreDeployment)
+    - [WSL上での.NET Core開発](MS_DotNetCoreOnWSL)
+  - [.NET CoreのDockerコンテナ化](MS_DotNetCoreDockerization) / [.NETアプリをコンテナにデプロイ](MS_DeployDotNetAppToContainer)
+  - [dotnetコマンド](MS_DotNetCommand)
 - [.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)
 - [.NET 10](MS_DotNet10)
 - [.NET Standard](MS_DotNetStandard)
 - 移行
   - [.NET Standardへの移行](MS_MigrationToDotNetStandard)
   - [.NET Coreへの移行](MS_MigrationToDotNetCore) / [.NET 5への移行](MS_MigrationToDotNet5)
+    - [Windows Desktop Packsへの移行](MS_MigrationToWindowsDesktopPacks)
+  - [.NET 6への移行](MS_MigrationToDotNet6) / [.NET 8への移行](MS_MigrationToDotNet8) / [.NET 10への移行](MS_MigrationToDotNet10)
+  - [.NETバージョンアップ](MS_DotNetVersionUpgrade)
   - [64bit対応](MS_Support64bit)
 - [Mono](MS_Mono)
 - [ReadyToRun + Tiered Compilation](MS_ReadyToRunAndTieredCompilation)
@@ -302,6 +320,7 @@
 - [C Sharp](MS_CSharp)
 - [VB.NET](MS_VBNET)（[VB 6.0](MS_VB6) / [VB ⇔ C Sharp 変換](MS_VBToCSharpConversion)）
   - [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)
+    - [VB6→VB.NET移行 FAQ](MS_VB6ToVBNETFAQ)
 - [F Sharp](MS_FSharp)
 - [VC++](MS_VCPlusPlus)
 
@@ -310,7 +329,38 @@
 - [開発ツール](MS_DevelopmentTools)
   - [Visual Studio](MS_VisualStudio)
   - [Visual Studio Code](MS_VisualStudioCode)
+    - [CSharp for Visual Studio Code](MS_CSharpForVSCode) / [Python for Visual Studio Code](MS_PythonForVSCode)
+    - [OmniSharp](MS_OmniSharp)
+  - [Windows App Development CLI（winapp CLI）](MS_WinAppCLI)
+    - [Dart・Flutter for Visual Studio Code](MS_DartFlutterForVSCode)
+  - [Sharp Develop](MS_SharpDevelop) / [Mono Develop](MS_MonoDevelop) / [Xamarin Studio](MS_XamarinStudio)
+  - [Visual Studio for Mac](MS_VisualStudioForMac) / [Express関連](MS_VisualStudioExpress)
+  - [Visual Studio＋Apache Cordova](MS_VSApacheCordova) / [Visual Studio＋Monaca](MS_VSMonaca)
+    - [Visual Studio Tools for Apache Cordova](MS_VSToolsForApacheCordova) / [Cordova Tools Extension](MS_CordovaToolsExtension)
+  - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
+  - [GitHub Copilot Coding Agent](MS_GitHubCopilotCodingAgent)
+  - [SVN vs Git vs TFS](MS_SVNvsGitvsTFS)
+- [開発支援ツール](MS_DevelopmentSupportTools)
+  - [開発支援ツールの種類](MS_DevelopmentSupportToolTypes) / [開発支援ツールの自動生成方式](MS_DevSupportToolCodeGen)
 - [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
+  - [ネイティブ vs SPA](MS_NativeVsSPA) / [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)
+- ビルドとパッケージ
+  - [.NETコンパイラ](MS_DotNetCompiler) / [MSBuild](MS_MSBuild)
+  - [NuGet](MS_NuGet)
+    - [NuGet を使用したパッケージ管理](MS_NuGetPackageManagement)（[依存関係が増えすぎる問題](MS_NuGetDependencyBloat)）
+    - [NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment) / [プライベート・リポジトリ](MS_NuGetPrivateRepository)
+    - [NuGetパッケージのデバッグ](MS_NuGetPackageDebugging) / [プレリリース版](MS_NuGetPrerelease)
+  - [VSソリューション プロジェクトの構成検討](MS_VSSolutionStructure)
+  - [パッケージ名と名前空間の違い](MS_PackageNameVsNamespace)
+  - [ビルド環境と開発環境のソースファイルパスを一致させる（PDB）。](MS_PDBSourcePath)
+  - [.NET Aspire](MS_DotNetAspire)
+  - ビルド エラー集
+    - NuGet 系: [MSB3086](MS_NuGetMSB3086) / [MSB4036](MS_NuGetMSB4036) / [MSB3247](MS_NuGetMSB3247) / [higher version](MS_NuGetHigherVersion) / [CS0246](MS_NuGetCS0246) / [NU1605](MS_NuGetNU1605)
+    - MSBuild 系: [CS0012](MS_MSBuildCS0012) / [CS1519](MS_MSBuildCS1519) / [MSB4019](MS_MSBuildMSB4019) / [DefineConstants](MS_MSBuildDefineConstants) / [mark of the web](MS_MSBuildMarkOfTheWeb)
+- [アセンブリ](MS_Assembly)（[.NETアセンブリ](MS_DotNetAssembly) / [バージョン情報](MS_DotNetAssemblyVersion)）
+  - [ターゲット フレームワークのバージョン](MS_TargetFrameworkVersion)（[targetFrameworkの確認方法](MS_DotNetAssemblyTargetFramework)）
+  - [アプリケーション ドメイン](MS_ApplicationDomain)
+- [デプロイ](MS_Deploy)（[プリコンパイル](MS_Precompile)）
 - [.NET config](MS_DotNetConfig)（[.NET Core config](MS_DotNetCoreConfig)）
 - [データアクセスのいろいろ](MS_DataAccessTopics)
   - 基本
@@ -327,15 +377,54 @@
     - [MS-DTC](MS_MSDTC) / [TransactionScope](MS_TransactionScope)
   - [大量データの処理方式](MS_LargeDataProcessing)
     - [(1) バイト・ストリーム](MS_LargeDataProcessing1) / [(2) メモリとステートメント性能](MS_LargeDataProcessing2) / [(3) データストア](MS_LargeDataProcessing3)
+    - [.NETでバッチは書けるか？](MS_DotNetBatch)
   - [データ連携](MS_DataIntegration) / [クロスDB対応](MS_CrossDBSupport)
   - 環境構築
     - [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET) / [PostgreSQL + NpgSql](MS_PostgreSQLNpgsql)
 - [クラウド系開発](MS_CloudDevelopment)
 - [IoT](MS_IoT)
+- .NETの言語機能・基盤ライブラリ
+  - [ラムダ式って](MS_LambdaExpression) / [式木（Expression Tree）](MS_ExpressionTree) / [拡張メソッド](MS_ExtensionMethods)
+  - [列挙型(Enum)の定義](MS_EnumDefinition)
+  - [.NET の Reflection](MS_DotNetReflection) / [System.Reflection.Emit](MS_SystemReflectionEmit) / [動的言語ランタイム (DLR)](MS_DLR)
+  - [.NET の Serialize](MS_DotNetSerialize)
+- [IoC、AOP → DI → 依存性反転原則](MS_IoCAOPDI)
+  - [IoC](MS_IoC) / [AOP](MS_AOP) / [依存性反転原則](MS_DependencyInversionPrinciple)
+  - [DI](MS_DI)（[.NET Core における DI](MS_DotNetCoreDI) / [ASP.NET Core における DI](MS_ASPNETCoreDI)）
+- [国際化対応項目](MS_InternationalizationItems)
+  - [カルチャ](MS_Culture) / [リソースファイル](MS_ResourceFiles) / [文字コード](MS_CharacterEncoding)
+    - [エンコーディング](MS_Encoding) / [文字のチェック方式](MS_CharacterValidation)
+    - [JIS文字･漢字コード](MS_JISCharacterCode)（[JIS2004関連](MS_JIS2004)） / [Windowsの外字](MS_WindowsGaiji)
+    - [アプリケーションのUnicode化](MS_ApplicationUnicodeMigration)
+  - [ASP.NET の 国際化対応](MS_ASPNETI18N)（[Web Forms](MS_ASPNETWebFormsI18N) / [MVC](MS_ASPNETMVCI18N)）
+  - [Windows Formsの国際化対応](MS_WindowsFormsGlobalization)
+- [各種パスを取得する方法](MS_GettingVariousPaths)
+  - [アプリケーションの様々なパスを取得する方法](MS_GettingApplicationPaths) / [Webサイトのパスを取得する方法](MS_GettingWebSitePaths)
+- [.NETのログ](MS_DotNetLogging)（[log4net](MS_ApacheLog4net) / [NLog](MS_NLog)）
+- [数値の計算方法](MS_NumericCalculation) / [帳票出力](MS_ReportOutput)
+- [アップロード・ダウンロード](MS_UploadAndDownload)（[アップロード](MS_UploadTopics) / [ダウンロード](MS_DownloadTopics)）
+- [プロセス間通信](MS_InterProcessCommunication) / [C10k problem](MS_C10kProblem)
+- [コンポーネント技術](MS_ComponentTechnology)
+  - [DLL](MS_DLL) / [COM](MS_COM) / [DLL/COMユーザ](MS_DLLandCOMUser)
+  - [マーシャリング](MS_Marshaling)（[STA](MS_STA) / [MTA](MS_MTA)）
+- [DLL作成手順](MS_DLLCreationSteps) / [アンマネージドコードのクロスプラットフォーム化](MS_UnmanagedCodeCrossPlatform)
+- [*.configの暗号化](MS_ConfigEncryption) / [FaaS config](MS_FaaSConfig)
+- [逆コンパイル・難読化](MS_DecompileAndObfuscation)
+- [JavaScript](MS_JavaScript)（[TypeScript](MS_TypeScript)）
 - [その他、開発の色々](MS_MiscDevelopmentTopics)
   - [非同期処理](MS_AsynchronousProcessing)
+    - [async/await](MS_AsyncAwait) / [Reactive Extensions（Rx）](MS_ReactiveExtensions)
+  - [正規表現](MS_RegularExpression)
+  - [Grid](MS_Grid)（[ヘッダ固定方法](MS_GridHeaderFix) / [GridViewとjQGrid](MS_GridViewAndjQGrid)）
+  - [IME制御](MS_IMEControl) / [CDN（Content Delivery Network）](MS_CDN)
   - [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
   - [技術文書中での Shall / Should / May](MS_ShallShouldMay)
+
+#### モバイル系開発
+
+- [モバイル系開発](MS_MobileDevelopment)
+  - [ネイティブ vs ハイブリッド](MS_NativeVsHybrid) / [ネイティブ vs SPA](MS_NativeVsSPA) / [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)
+  - [.NETとスマホ](MS_DotNetAndSmartphone) / [WebAssembly](MS_WebAssembly)
 
 #### [デスクトップ・アプリ](MS_DesktopApplications)（UIサブシステム）
 
@@ -343,21 +432,52 @@
 - [WPF/Silverlight](MS_WPFSilverlight)（XAML based UI）
   - [WPF](MS_WPF)（[WPFの機能](MS_WPFFeatures)） / [Silverlight](MS_Silverlight) / [XAML](MS_XAML)
   - [Windows Form vs WPF](MS_WindowsFormsVsWPF)
+  - [WPFのアーキテクチャ](MS_WPFArchitecture) / [WPFのコントロール](MS_WPFControls)
+  - [XAMLの書き方（１）](MS_XAMLWriting1) / [XAMLの書き方（２）](MS_XAMLWriting2)
 - [Windowsストアアプリ](MS_WindowsStoreApp) / [UWP](MS_UWP)
   - [Windows App SDK](MS_WindowsAppSDK)（WinUI 3） / [Desktop Bridge](MS_DesktopBridge)
 - [Xamarin](MS_Xamarin)（[Xamarin.Forms](MS_XamarinForms)） / [Uno Platform](MS_UnoPlatform) / [.NET MAUI](MS_DotNetMAUI)
+- [React Native for Windows](MS_ReactNativeForWindows)
+- [Gtk Sharp](MS_GtkSharp)
 - [COM](MS_COM)
+- コントロールのカスタマイズ
+  - [.NETコントロールのカスタマイズ方法](MS_DotNetControlCustomization)
+  - [VSデザイナの問題](MS_VSDesignerProblem)
+  - [コンストラクタで子コントロール追加すると二重追加される件](MS_DoubleAddedControls)
+  - [Control.Invoke、.BeginInvoke](MS_ControlInvoke)
 
 #### Webアプリ（UIサブシステム）
 
 - [ASP.NET](MS_ASPNET)
-  - [ASP.NET Web Forms](MS_ASPNETWebForms)
-  - [ASP.NET MVC](MS_ASPNETMVC)
+  - [ASP.NET Web Forms](MS_ASPNETWebForms)（[イベント発生順](MS_ASPNETWebFormsEventOrder)）
+  - [ASP.NET MVC](MS_ASPNETMVC)（[用語](MS_ASPNETMVCTerms) / [利用方法](MS_ASPNETMVCUsage)）
   - [ASP.NET Web Pages](MS_ASPNETWebPages)
+  - 構成・配置
+    - [ASP.NET config](MS_ASPNETConfig) / [ASP.NETの構成（Webサイト・Webアプリ）](MS_ASPNETSiteVsApp)
+    - [ASP.NETの配置（Web Deploy・Web Deployパッケージ）](MS_ASPNETDeployment)
+    - [ASP.NET でのアセンブリ DLL 読み込み](MS_ASPNETAssemblyLoading)
+  - パイプライン
+    - [HttpApplication（Global.asax）、HttpModule、HttpHandler](MS_HttpApplicationModuleHandler)
+    - [IIS、ASP.NETでのHTTPメソッドの制御](MS_HTTPMethodControl)
+    - [部分描画とJavaScript](MS_PartialRenderingAndJavaScript)
+  - [ASP.NET の RouteConfig](MS_ASPNETRouteConfig) / [BundleConfig](MS_ASPNETBundleConfig)
+  - [ASP.NET の Modernization](MS_ASPNETModernization)
+    - [Web Forms](MS_ASPNETWebFormsModernization) / [MVC](MS_ASPNETMVCModernization) / [OWIN化手順](MS_OWINMigrationSteps)
+    - [プロジェクト・テンプレートの変遷](MS_ASPNETTemplateHistory)
+  - [*.aspx.designer.cs(vb)を生成する方法](MS_ASPXDesignerGeneration)
+  - [ASP.NET MVCのWebGrid](MS_ASPNETMVCWebGrid) / [ASP.NET MVCでDataTableを使用する。](MS_ASPNETMVCDataTable)
+  - [ASP.NETとSSRSの連携と認証](MS_ASPNETAndSSRS)
 - [ASP.NET Core](MS_ASPNETCore)
   - [ASP.NET Core MVC](MS_ASPNETCoreMVC)
   - [ASP.NET Core Identity](MS_ASPNETCoreIdentity)
   - [ASP.NET Core における 認証](MS_ASPNETCoreAuthentication)
+  - [ASP.NET Coreの開発](MS_ASPNETCoreDevelopment) / [デプロイ](MS_ASPNETCoreDeployment) / [Webサーバ](MS_ASPNETCoreWebServer)
+  - [ASP.NET CoreのSession利用方法](MS_ASPNETCoreSession)（[分散キャッシュ](MS_ASPNETCoreDistributedCache) / [データ保護](MS_ASPNETCoreDataProtection)）
+  - [ASP.NET Core SPAテンプレート](MS_ASPNETCoreSPATemplate)
+    - [Angular](MS_ASPNETCoreAngularTemplate) / [React.js](MS_ASPNETCoreReactTemplate) / [React+Redux](MS_ASPNETCoreReactReduxTemplate)
+    - [JavaScript Services](MS_JavaScriptServices)（[Node Services](MS_NodeServices) / [Spa Services](MS_SpaServices)）
+    - [Visual Studio CodeによるSPA開発](MS_VSCodeSPADevelopment)
+    - [Web Essentials](MS_WebEssentials) / [.esproj](MS_ESProj)
 - [SPAとMPA](MS_SPAAndMPA)
   - [Single-page application](MS_SinglePageApplication)
   - [ASP.NET SPA](MS_ASPNETSPA)
@@ -410,8 +530,13 @@
   - [CI/CD パイプライン](MS_CICDPipeline)
   - [コンテナのチェーン](MS_ContainerChain)
   - [ビルド](MS_Build)
-  - [Jenkins](MS_Jenkins) / [GitLab](MS_GitLab)
-  - [SVN vs Git vs TFS](MS_SVNvsGitvsTFS)
+    - [ビルドスクリプト](MS_BuildScript)
+  - [Jenkins](MS_Jenkins)（[Jenkins構築手順](MS_JenkinsSetup)） / [GitLab](MS_GitLab)
+  - [構成管理ツール](MS_ConfigurationManagementTools)
+    - [SVN vs Git vs TFS](MS_SVNvsGitvsTFS)
+    - [Git](MS_Git) / [OSSホスティング・サービス](MS_OSSHostingService)
+    - [GitHub](MS_GitHub)（[GitHub Actions](MS_GitHubActions)）
+      - [GitHub Copilot](MS_GitHubCopilot) / [GitHub Copilot CLI](MS_GitHubCopilotCLI)
   - [Visual Studio App Center](MS_VisualStudioAppCenter)
   - [クラウド・インフラ自動化](MS_CloudInfraAutomation)
 - [DevOps](MS_DevOps)
@@ -444,8 +569,11 @@
 ### その他
 
 - [セキュリティ（インデックス）](MS_Security)
+  - [コード・アクセス・セキュリティ](MS_CodeAccessSecurity)
+  - [.NET4におけるサンドボックス化API](MS_DotNet4Sandbox)
 - [ツール類（インデックス）](MS_ToolsIndex)
 - [End User Computing (EUC)](MS_EndUserComputing)
+  - [RPA (Robotic Process Automation)](MS_RPA)
 - セルフ・サポート
   - [セルフ・サポートのすゝめ](MS_SelfSupportRecommendation)
   - [最小セット開発のすゝめ](MS_MinimalSetDevelopment)

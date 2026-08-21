@@ -2,7 +2,7 @@
 
 - 戻る
   - [Azure DevOps](MS_AzureDevOps)
-  - Visual Studio Kubernetes Tools（`MS_VSKubernetesTools.md`）
+  - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 
 ## 概要
 

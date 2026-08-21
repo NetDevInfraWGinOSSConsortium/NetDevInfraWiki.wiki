@@ -79,7 +79,7 @@ DBMS ごとの、CLR ストアド プロシージャ。
 | --- | --- | --- |
 | 1 | Structured | テーブル値パラメーターに含まれている構造化データを指定するための特別なデータ型。 |
 
-- 参考：テーブル値パラメタ（.NETでバッチは書けるか？（`MS_DotNetBatch.md`））
+- 参考：テーブル値パラメタ（[.NETでバッチは書けるか？](MS_DotNetBatch)）
 
 > **補足（`Output` / `ReturnValue` を読むタイミング）**: 出力パラメータと戻り値は、\
 > **`DataReader` を閉じるまで値が入らない**。\
@@ -244,7 +244,7 @@ DBMS ごとの、CLR ストアド プロシージャ。
 
 [大量データの処理方式3](MS_LargeDataProcessing3)
 
-- .NETでバッチは書けるか？（`MS_DotNetBatch.md`）
+- [.NETでバッチは書けるか？](MS_DotNetBatch)
 - [SQL Server 大量データ処理時の性能問題](MS_SQLServerBulkDataPerformance)
 
 ### CLR ストアド プロシージャ

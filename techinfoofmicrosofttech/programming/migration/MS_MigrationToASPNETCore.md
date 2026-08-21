@@ -100,7 +100,7 @@
 
 ### Properties / launchSettings.json
 
-- 起動設定、構成管理ツール（`MS_ConfigurationManagementTools.md`）には登録されない。
+- 起動設定、[構成管理ツール](MS_ConfigurationManagementTools)には登録されない。
 - [Visual Studio](MS_VisualStudio) の［デバッグ］タブには、ファイル編集の GUI がある。
 - 複数の起動設定を Command Line で切り替えることができる。
 
@@ -251,7 +251,7 @@ Web アプリケーションのエントリポイント
 
 ### DIによる構成
 
-- ASP.NET Core における DI（`MS_ASPNETCoreDI.md`）
+- [ASP.NET Core における DI](MS_ASPNETCoreDI)
 - ミドルウェアのインジェクション
 
 ## ライブラリ

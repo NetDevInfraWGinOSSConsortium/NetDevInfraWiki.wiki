@@ -121,7 +121,7 @@ Project ファイルをダブルクリックするか、空のソリューショ
 
 「[.NET Standard](MS_MigrationToDotNetStandard)」とホボ ≒。
 
-### Windows Desktop Packsへの移行（`MS_MigrationToWindowsDesktopPacks.md`）
+### [Windows Desktop Packsへの移行](MS_MigrationToWindowsDesktopPacks)
 
 ## その他
 
@@ -151,8 +151,8 @@ Project ファイルをダブルクリックするか、空のソリューショ
 
 ### 互換性、相互運用性
 
-- Reflection の互換性（.NET の Reflection：`MS_DotNetReflection.md`）
-- Serialize の相互運用性（.NET の Serialize：`MS_DotNetSerialize.md`）
+- Reflection の互換性（[.NET の Reflection](MS_DotNetReflection)）
+- Serialize の相互運用性（[.NET の Serialize](MS_DotNetSerialize)）
 
 > **補足（移行で最も詰まるのはシリアライズ）**: [.NET 5](MS_DotNet5)以降、\
 > **`BinaryFormatter` は既定で無効化**され、\

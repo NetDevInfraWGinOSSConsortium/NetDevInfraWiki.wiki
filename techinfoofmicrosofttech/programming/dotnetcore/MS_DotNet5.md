@@ -10,12 +10,12 @@
 
 - [.NET Core](MS_DotNetCore) 3.0 の後継\
   リリース番号を「4」ではなく「5」にした理由について、\
-  .NET Framework（`MS_DotNetFramework.md`）で以前から「4.x」の\
+  [.NET Framework](MS_DotNetFramework)で以前から「4.x」の\
   リリース番号が使われてきたため、\
   これに慣れたユーザを混乱させるのを避けたかったと説明した。
 
 - .NET 5 以降は以下を 1 つの .NET に集約する。
-  - .NET Framework（`MS_DotNetFramework.md`）
+  - [.NET Framework](MS_DotNetFramework)
   - [.NET Core](MS_DotNetCore)
   - [Xamarin](MS_Xamarin) / [Mono](MS_Mono)
 
@@ -62,7 +62,7 @@
 - 高機能なコマンドラインインタフェース（CLI）
 - IDE との統合
   - [Visual Studio](MS_VisualStudio)
-  - Visual Studio for Mac（`MS_VisualStudioForMac.md`）
+  - [Visual Studio for Mac](MS_VisualStudioForMac)
   - [Visual Studio Code](MS_VisualStudioCode)
 
 ### 新機能

@@ -332,7 +332,7 @@ VM 作成には上記では権限が足りないため、\
 ### サービスの場合
 
 - [Azure サービス プリンシパル](MS_AzureServicePrincipal)
-- [Azure Managed ID](MS_AzureManagedIdentity)
+- [Azure Managed ID](MS_AzureManagedID)
 
 > **補足**: 人ではなくアプリ／サービスに権限を与える場合、
 > **マネージド ID** を第一候補にすること。

@@ -86,7 +86,7 @@ HTTP リクエストの[サンプラーを追加](MS_JMeterTerminology)して使
   - Size:\
     同時並行コネクションプールのサイズ
   - URLs must match\
-    GET する埋め込みリソースの URL としてマッチさせたいものを正規表現（`MS_RegularExpression.md`）で指定。
+    GET する埋め込みリソースの URL としてマッチさせたいものを[正規表現](MS_RegularExpression)で指定。
 - Source address（HTTPClient 実装における HTTP リクエストのみ）
   - ソースアドレスの型\
     ソースアドレスの値を区別するために型を選択する。

@@ -50,8 +50,8 @@
 ### 機能 / アーキテクチャ / コントロール
 
 - [WPFの機能](MS_WPFFeatures)
-- WPFのアーキテクチャ（`MS_WPFArchitecture.md`）
-- WPFのコントロール（`MS_WPFControls.md`）
+- [WPFのアーキテクチャ](MS_WPFArchitecture)
+- [WPFのコントロール](MS_WPFControls)
 - [XAML](MS_XAML)
 
 ### SI、エンプラ系のドメインでの実績について

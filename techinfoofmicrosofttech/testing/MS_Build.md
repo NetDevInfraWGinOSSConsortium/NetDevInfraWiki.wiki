@@ -2,7 +2,7 @@
 
 - 戻る（[CI](MS_CI)）
   - ビルド
-  - ビルドスクリプト（`MS_BuildScript.md`） / [CI/CD](MS_CICD)
+  - [ビルドスクリプト](MS_BuildScript) / [CI/CD](MS_CICD)
 
 ## 概要
 
@@ -16,17 +16,17 @@
 
 #### プロジェクト・ソリューションの構成
 
-- VSソリューション プロジェクトの構成検討（`MS_VSSolutionStructure.md`）
-- ASP.NETの構成（Webサイト・Webアプリ）（`MS_ASPNETProjectTypes.md`）
+- [VSソリューション プロジェクトの構成検討](MS_VSSolutionStructure)
+- [ASP.NETの構成（Webサイト・Webアプリ）](MS_ASPNETSiteVsApp)
 
 #### フォルダ構成
 
 - 「プロジェクト・ソリューションの構成」の影響を受ける。
-- ビルド環境と開発環境のソースファイルパスを一致させる（PDB）。（`MS_PDBSourcePath.md`）
+- [ビルド環境と開発環境のソースファイルパスを一致させる（PDB）。](MS_PDBSourcePath)
 
 #### 構成管理ツール
 
-構成管理ツール（`MS_ConfigurationManagementTools.md`）
+[構成管理ツール](MS_ConfigurationManagementTools)
 
 管理された構成をビルドするので、構成管理は重要です。
 
@@ -52,12 +52,12 @@
 
 ### ビルドスクリプト
 
-ビルドスクリプト（`MS_BuildScript.md`）で自動化をすると、\
+[ビルドスクリプト](MS_BuildScript)で自動化をすると、\
 かなり生産性向上に寄与します。
 
-- Visual Studio（ビルドスクリプト（`MS_BuildScript.md`））
-- MSBuild（`MS_MSBuild.md`）
-- NuGet（`MS_NuGet.md`）
+- Visual Studio（[ビルドスクリプト](MS_BuildScript)）
+- [MSBuild](MS_MSBuild)
+- [NuGet](MS_NuGet)
 
 > **補足（最新化：現在のビルド コマンド）**: .NET Core 以降は、\
 > **`dotnet` CLI** がビルド・テスト・パッケージ化の入口になっている\

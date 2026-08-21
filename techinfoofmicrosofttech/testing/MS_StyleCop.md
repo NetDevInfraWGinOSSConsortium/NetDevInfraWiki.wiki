@@ -95,7 +95,7 @@
 
 ### Jenkins構築手順
 
-Jenkins構築手順（`MS_JenkinsSetup.md`）
+[Jenkins構築手順](MS_JenkinsSetup)
 
 ---
 

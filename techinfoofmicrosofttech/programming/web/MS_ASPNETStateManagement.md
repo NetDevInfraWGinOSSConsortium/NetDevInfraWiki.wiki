@@ -683,7 +683,7 @@ ASP.NET のホスト プロセスの使用する仮想メモリにデータを�
 > | 実行環境 | Session の格納先 |
 > | --- | --- |
 > | ASP.NET（Framework） | **Redis**（`Microsoft.Web.RedisSessionStateProvider`）/ SQL Server |
-> | **ASP.NET Core** | `IDistributedCache`（**Redis** / SQL Server）<br>（ASP.NET CoreのSession利用方法：`MS_ASPNETCoreSession.md`） |
+> | **ASP.NET Core** | `IDistributedCache`（**Redis** / SQL Server）<br>（[ASP.NET CoreのSession利用方法](MS_ASPNETCoreSession)） |
 > | Azure | **Azure Cache for Redis** |
 >
 > Redis はレプリケーション構成が組めるため、\
@@ -700,7 +700,7 @@ ASP.NET のホスト プロセスの使用する仮想メモリにデータを�
 Hidden タグに出力される「[ViewState](MS_ASPNETViewState)」データ、\
 Forms 認証の基盤機能を使用した場合に発行される「Cookie 認証チケット」は、\
 各ノードの .NET の設定にある **`machineKey` 要素**の情報で\
-暗号化・検証される（*.configの暗号化：`MS_ConfigEncryption.md`）。
+暗号化・検証される（[*.configの暗号化](MS_ConfigEncryption)）。
 
 このため、ネットワーク負荷分散（冗長化）構成を組み、\
 以下の条件に該当する場合は、\
@@ -723,7 +723,7 @@ Forms 認証の基盤機能を使用した場合に発行される「Cookie 認�
 
 > **補足（ASP.NET Core での相当機能）**: ASP.NET Core には\
 > `machineKey` は無く、**データ保護 API（Data Protection）** が\
-> 同じ役割を担う（ASP.NET Coreのデータ保護：`MS_ASPNETCoreDataProtection.md`）。
+> 同じ役割を担う（[ASP.NET Coreのデータ保護](MS_ASPNETCoreDataProtection)）。
 >
 > | | ASP.NET（Framework） | **ASP.NET Core** |
 > | --- | --- | --- |

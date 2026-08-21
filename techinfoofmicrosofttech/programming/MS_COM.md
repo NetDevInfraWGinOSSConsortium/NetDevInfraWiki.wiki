@@ -1,9 +1,9 @@
 # COM
 
-- 戻る（コンポーネント技術（`MS_ComponentTechnology.md`））
+- 戻る（[コンポーネント技術](MS_ComponentTechnology)）
   - COM
-  - STA（`MS_STA.md`） / MTA（`MS_MTA.md`）
-  - DLL/COMユーザ（`MS_DLLandCOMUser.md`）
+  - [STA](MS_STA) / [MTA](MS_MTA)
+  - [DLL/COMユーザ](MS_DLLandCOMUser)
 
 ## 概要
 
@@ -148,8 +148,8 @@ DCOM（Distributed COM）については、[RPC](MS_RPC)を参照。
 
 ### 内部リンク
 
-- STA（`MS_STA.md`）と MTA（`MS_MTA.md`）
-- DLL/COMユーザ（`MS_DLLandCOMUser.md`）
+- [STA](MS_STA) と [MTA](MS_MTA)
+- [DLL/COMユーザ](MS_DLLandCOMUser)
 - [COMのメモリ・リーク](MS_COMMemoryLeak)
 
 ### .NET からの利用

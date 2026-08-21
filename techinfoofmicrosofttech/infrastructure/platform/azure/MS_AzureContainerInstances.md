@@ -7,7 +7,7 @@
     - [Azure Web App for Containers](MS_AzureWebAppForContainers)
     - [Azure Functions](MS_AzureFunctions) on Docker
   - Tools
-    - Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
+    - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
     - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
   - Container Registry
     - [Azure Container Registry](MS_AzureContainerRegistry)

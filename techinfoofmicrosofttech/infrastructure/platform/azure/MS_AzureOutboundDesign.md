@@ -11,7 +11,7 @@
 |ユーザ管理|ユーザ<br>アプリ|ユーザ・コード|－|PaaS、SaaS への通信|任意の DC 外通信|任意の DC 外通信|
 |ユーザ管理|ユーザ<br>アプリ|ユーザ・コード用<br>ランタイム＆ライブラリ|－|・[Azure Monitor](MS_AzureMonitoring)<br>・内部パッケージ・リポジトリ<br>・Azure コンテナ・レジストリ（ACR）|ディストリビュータ提供の<br>・外部パッケージ・リポジトリ<br>・外部コンテナ・レジストリ|その他のリポジトリ・レジストリ<br>・githubusercontent<br>・Google Storage|
 |MS 管理|マネージド<br>サービス|CaaS<br>PaaS<br>SaaS<br>基盤|未公開の通信|XaaS 定義の通信<br>・[Azure Active Directory](MS_AzureActiveDirectory)<br>・[ARM API](MS_AzureResourceManager)<br>・Master API<br>・MS コンテナ・レジストリ（MCR）|AKS<br>パッケージ・リポジトリ<br>（Akamai CDN 上）|－|
-|MS 管理|マネージド<br>サービス|ゲスト VM<br>（IaaS）|・[仮想パブリック IP アドレス](#仮想パブリック-ip-アドレス)<br>・[Azure Managed ID](MS_AzureManagedIdentity)エンドポイント|－|ディストリビューションが<br>使用するパッチ、NTP 通信|－|
+|MS 管理|マネージド<br>サービス|ゲスト VM<br>（IaaS）|・[仮想パブリック IP アドレス](#仮想パブリック-ip-アドレス)<br>・[Azure Managed ID](MS_AzureManagedID)エンドポイント|－|ディストリビューションが<br>使用するパッチ、NTP 通信|－|
 |MS 管理|物理 DC<br>インフラ|ホスト OS<br>（物理 HW）|ブラック・ボックス（非公開）|ブラック・ボックス（非公開）|ブラック・ボックス（非公開）|ブラック・ボックス（非公開）|
 
 > **移行メモ（表の変換）**: 原典は PukiWiki のセル結合記法（`>` と\

@@ -162,7 +162,7 @@ CSP（Credential Service Provider）が行う\
 > RP 側は「AAL 2 以上でなければ再認証させる」といった判断を
 > このクレームで行う。
 > Microsoft Entra ID の**条件付きアクセス**
-> [Microsoft Entra ID の条件付きアクセス](MS_AzureADConditionalAccess) も、
+> [Microsoft Entra ID の条件付きアクセス](MS_AzureConditionalAccess) も、
 > 実質的にこの考え方（要求されるレベルに応じて認証を強める）である。
 
 ## 参考

@@ -7,7 +7,7 @@
 
 ## 概要
 
-- VSソリューション プロジェクトの構成検討（`MS_VSSolutionStructure.md`）\
+- [VSソリューション プロジェクトの構成検討](MS_VSSolutionStructure)\
   にも書いたように、プロジェクト分割したいケースがある。
 
 - ASP.NET アプリケーションの P 層部分のプロジェクトを分割すると、\

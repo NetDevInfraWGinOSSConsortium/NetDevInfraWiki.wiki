@@ -355,8 +355,8 @@ ViewComponent は、以下の 2 つのパーツで構成される。
 ### 内部リンク
 
 - [ASP.NET MVC](MS_ASPNETMVC)
-- ASP.NET MVCの用語（`MS_ASPNETMVCTerms.md`）
-- ASP.NET MVCの利用方法（`MS_ASPNETMVCUsage.md`）
+- [ASP.NET MVCの用語](MS_ASPNETMVCTerms)
+- [ASP.NET MVCの利用方法](MS_ASPNETMVCUsage)
 
 ---
 

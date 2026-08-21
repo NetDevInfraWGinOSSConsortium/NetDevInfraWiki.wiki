@@ -76,7 +76,7 @@
 #### 3. EAP (Control.Invoke、.BeginInvoke)
 
 - 概要
-  - 裏で、ウィンドウ メッセージ（`MS_WindowMessage.md`）を使用した\
+  - 裏で、[ウィンドウ メッセージ](MS_WindowMessage)を使用した\
     非同期処理方式。
   - Swing の `SwingWorker` などを見ても GUI の非同期は、\
     ほぼ同じ様な仕組みになるもよう。
@@ -135,7 +135,7 @@
 #### 5. TAP (async/await)
 
 - 概要
-  - async/await（`MS_AsyncAwait.md`）で、\
+  - [async/await](MS_AsyncAwait)で、\
     同期呼び出し的に非同期処理を記述可能になった。
   - 斬新な仕組みのため、無批判で浸透したが、\
     昨今、振り返りフェーズにある気がする。

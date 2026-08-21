@@ -58,9 +58,9 @@
 
 前述の[オワコン](MS_UWP)後の再統合。
 
-#### Windows App Development CLI（winapp CLI）（`MS_WinAppCLI.md`）
+#### [Windows App Development CLI（winapp CLI）](MS_WinAppCLI)
 
-コーディング・エージェント（`MS_GitHubCopilotCodingAgent.md`）対応の\
+コーディング・エージェント（[GitHub Copilot Coding Agent](MS_GitHubCopilotCodingAgent)）対応の\
 CLI バージョンと言われている。
 
 ### その他
@@ -68,9 +68,9 @@ CLI バージョンと言われている。
 新技術中（？）なら、[Windowsストアアプリ](MS_WindowsStoreApp)、[UWP](MS_UWP)と比べると、\
 コッチの方がメインストリームではないか？と言う気すらする。
 
-#### React Native for Windows（`MS_ReactNativeForWindows.md`）
+#### [React Native for Windows](MS_ReactNativeForWindows)
 
-#### ハイブリッド・アプリ（ネイティブ vs ハイブリッド：`MS_NativeVsHybrid.md`）
+#### ハイブリッド・アプリ（[ネイティブ vs ハイブリッド](MS_NativeVsHybrid)）
 
 - 最近、HTML5 の隆盛により、デスクトップ・アプリを\
   ハイブリッド・アプリとして開発するケースが増えてきている。

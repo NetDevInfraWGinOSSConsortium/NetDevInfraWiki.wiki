@@ -89,7 +89,7 @@ Modern UI、[UWP](MS_UWP)の開発のための、COM 拡張による高レベル
 - Microsoft C++ ドキュメント | Microsoft Learn\
   https://learn.microsoft.com/cpp/
 
-- DLL作成手順（`MS_DLLCreation.md`）
+- [DLL作成手順](MS_DLLCreationSteps)
 - VC++バージョンアップ（`MS_VCPlusPlusUpgrade.md`）
 - [VC++のメモリ・リーク](MS_VCPlusPlusMemoryLeak)
 - [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)

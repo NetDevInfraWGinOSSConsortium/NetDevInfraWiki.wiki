@@ -55,7 +55,7 @@
 #### web.config
 
 - [ASP.NET](MS_ASPNET) の Web サイトや Web アプリケーション\
-  （`MS_ASPNETSiteVsApp.md`）の config。
+  （[ASP.NETの構成（Webサイト・Webアプリ）](MS_ASPNETSiteVsApp)）の config。
 - 基本的には、`app.config` より多様なセクションが含まれる。
 
 > **補足（ASP.NET Core でも web.config は残る）**: [ASP.NET Core](MS_ASPNETCore)は\
@@ -73,7 +73,7 @@
 
 #### machine.config
 
-- ASP.NET 関連の machine.config（ASP.NET config（`MS_ASPNETConfig.md`）内）
+- ASP.NET 関連の machine.config（[ASP.NET config](MS_ASPNETConfig)内）
 - ASP.NET 以外の machine.config
 
 > **補足**: `machine.config` はマシン全体に効くため、\
@@ -82,7 +82,7 @@
 > **アプリごとに完結する**（サイド バイ サイド）。\
 > これも移行時に楽になる点の一つである。
 
-#### `*.config` の暗号化（`MS_ConfigEncryption.md`）
+#### [`*.config` の暗号化](MS_ConfigEncryption)
 
 ### その他 config関連
 
@@ -90,7 +90,7 @@
 
 [IIS](MS_IIS) 関連の config ファイルを纏めた。
 
-#### ASP.NET config（`MS_ASPNETConfig.md`）
+#### [ASP.NET config](MS_ASPNETConfig)
 
 [ASP.NET](MS_ASPNET) 関連の config ファイルを纏めた。
 
@@ -98,7 +98,7 @@
 
 [.NET Core](MS_DotNetCore)で変更された、`*.config` ファイル文化について。
 
-#### FaaS config（`MS_FaaSConfig.md`）
+#### [FaaS config](MS_FaaSConfig)
 
 FaaS では、どうやって config するのか？的なトピックを纏めた。
 
@@ -108,7 +108,7 @@ FaaS では、どうやって config するのか？的なトピックを纏め�
 > | 場面 | 手段 |
 > | --- | --- |
 > | ローカル開発 | **ユーザー シークレット**（`dotnet user-secrets`）。リポジトリ外に保存される |
-> | [Azure](MS_Azure) | **Key Vault**（[Key Vault](MS_AzureKeyVault)） + **マネージド ID**（[Azure Managed Identity](MS_AzureManagedIdentity)） |
+> | [Azure](MS_Azure) | **Key Vault**（[Key Vault](MS_AzureKeyVault)） + **マネージド ID**（[Azure Managed Identity](MS_AzureManagedID)） |
 > | コンテナ | 環境変数 / シークレット マウント |
 >
 > 特にマネージド ID を使うと\

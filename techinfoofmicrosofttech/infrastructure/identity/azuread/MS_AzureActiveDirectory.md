@@ -195,7 +195,7 @@ Azure AD 管理者ロールは、Azure AD と Office 365 の管理に使用さ�
 
 #### 条件付きアクセス
 
-[Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+[Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 
 #### マルチテナント
 

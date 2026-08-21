@@ -195,13 +195,13 @@ public IEnumerable<string> Read(string path, Func<string, string> fx)
 XXXX.Read("hoge.txt", s => s + ".txt");
 ```
 
-上記のように「`Action`、`Func` のデリゲートの型」（ラムダ式って: `MS_LambdaExpressions.md`）を使用する。
+上記のように「`Action`、`Func` のデリゲートの型」（[ラムダ式って](MS_LambdaExpression)）を使用する。
 
 #### 拡張メソッド
 
 - 継承せずにインスタンス・メソッドを追加定義。
 - 列挙型やインターフェイスにも適用可能。
-- 拡張メソッド（`MS_ExtensionMethods.md`）定義側の名前空間を\
+- [拡張メソッド](MS_ExtensionMethods)定義側の名前空間を\
   インポートしないと発見できないのがアレ
 
 ```csharp
@@ -444,8 +444,8 @@ int j = i ?? -1;
   https://learn.microsoft.com/dotnet/csharp/whats-new/
 
 - [LINQ](MS_LINQ)
-- ラムダ式って（`MS_LambdaExpressions.md`）
-- 拡張メソッド（`MS_ExtensionMethods.md`）
+- [ラムダ式って](MS_LambdaExpression)
+- [拡張メソッド](MS_ExtensionMethods)
 
 ---
 

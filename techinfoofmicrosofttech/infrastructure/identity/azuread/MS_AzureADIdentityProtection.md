@@ -2,7 +2,7 @@
 
 - 戻る（[Microsoft Azure Active Directory](MS_AzureActiveDirectory)、[Azureのアクセス制御と権限](MS_AzureAccessControl)）
   - Azure Active Directory Identity Protection
-  - [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+  - [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 
 ## 概要
 
@@ -54,7 +54,7 @@
 >
 > 「ブロックを避ける」という本ページの判断は妥当で、
 > 誤検知でユーザを締め出すと運用が回らなくなる
-> （[条件付きアクセス](MS_AzureADConditionalAccess) の lockout の注意も参照）。
+> （[条件付きアクセス](MS_AzureConditionalAccess) の lockout の注意も参照）。
 
 ### MFA登録ポリシー
 
@@ -64,7 +64,7 @@
 
 > **補足（最新化）**: 現在は
 > **リスク ベースのポリシーを Identity Protection 単体で設定するのではなく、
-> [条件付きアクセス](MS_AzureADConditionalAccess) の条件として
+> [条件付きアクセス](MS_AzureConditionalAccess) の条件として
 > リスクを参照する**構成が推奨されている
 > （Identity Protection 側の従来のポリシーはレガシー扱い）。
 >
@@ -78,7 +78,7 @@
 ## 参考
 
 - [Microsoft Azure Active Directory](MS_AzureActiveDirectory)
-- [Azure Active Directory 条件付きアクセス](MS_AzureADConditionalAccess)
+- [Azure Active Directory 条件付きアクセス](MS_AzureConditionalAccess)
 - [LoA(Level of Assurance)](MS_LoA)
 - [Microsoft Entra ID Protection とは - Microsoft Learn](https://learn.microsoft.com/ja-jp/entra/id-protection/overview-identity-protection)
 

@@ -11,7 +11,7 @@
     - [Azure Web App for Containers](MS_AzureWebAppForContainers)
     - Azure Functions on Docker
   - Tools
-    - Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
+    - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
     - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
   - Container Registry
     - [Azure Container Registry](MS_AzureContainerRegistry)
@@ -203,7 +203,7 @@
 > コンテナ前提の環境では有力である\
 > （[AzureのPaaS](MS_AzurePaaS)）。
 
-### FaaS config（`MS_FaaSConfig.md`）
+### [FaaS config](MS_FaaSConfig)
 
 ## 参考
 

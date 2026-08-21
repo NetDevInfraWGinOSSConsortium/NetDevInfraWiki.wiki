@@ -1,6 +1,6 @@
 # Blazor
 
-- 戻る（[ASP.NET](MS_ASPNET)、[Single-page application](MS_SinglePageApplication)、WebAssembly（`MS_WebAssembly.md`））
+- 戻る（[ASP.NET](MS_ASPNET)、[Single-page application](MS_SinglePageApplication)、[WebAssembly](MS_WebAssembly)）
   - Blazor
   - [ASP.NET SPA](MS_ASPNETSPA)
   - [ASP.NET Core](MS_ASPNETCore)
@@ -8,7 +8,7 @@
 ## 概要
 
 - 新しい [SPA](MS_SinglePageApplication) フレームワーク
-  - WebAssembly（`MS_WebAssembly.md`）で動作する
+  - [WebAssembly](MS_WebAssembly)で動作する
   - C#、Razor、および HTML に基づく
 
 - C# で開発するので、
@@ -74,7 +74,7 @@
 
 - **Blazor WASM**：[SPA](MS_SinglePageApplication) フレームワーク
   - レイアウト / ルーティング / フォーム / バリデーション
-  - DI（`MS_DI.md`）: Dependency Injection（依存性の注入）
+  - [DI](MS_DI): Dependency Injection（依存性の注入）
   - JavaScript interop
   - サーバーサイドレンダリング
 

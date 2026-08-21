@@ -1,6 +1,6 @@
 # コンテナのチェーン
 
-- 戻る（[CI/CD パイプライン](MS_CICDPipeline)、.NETアプリをコンテナにデプロイ（`MS_DeployDotNetAppToContainer.md`））
+- 戻る（[CI/CD パイプライン](MS_CICDPipeline)、[.NETアプリをコンテナにデプロイ](MS_DeployDotNetAppToContainer)）
   - コンテナのチェーン
 
 ## 概要
@@ -200,7 +200,7 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 
 - [コンテナ技術](MS_ContainerTechnology)
 - [Docker for Windows](MS_DockerForWindows)
-- Visual Studio Tools for Docker（`MS_VSToolsForDocker.md`）
+- [Visual Studio Tools for Docker](MS_VSToolsForDocker)
 - .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
 
 #### Open棟梁 Wiki

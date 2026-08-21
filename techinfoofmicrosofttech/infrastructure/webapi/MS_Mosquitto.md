@@ -919,7 +919,7 @@ $ dotnet new console
 - VS Code で msqt_pub フォルダを開く
 
 - 必要に応じてエクステンションをインストール
-  - CSharp for Visual Studio Code（`MS_CSharpForVSCode.md`）をインストール
+  - [CSharp for Visual Studio Code](MS_CSharpForVSCode)をインストール
   - NuGet Package Manager をインストール
   - NuGet で M2MqttDotnetCore をインストール
 

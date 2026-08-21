@@ -101,7 +101,7 @@ Facebook のようなサービスを
 
 - 画面項目の一括の単項目チェックや関連チェックを実装し難い。
   - 特に、コンポーネントなどで分割すると難しくなっていく。
-  - これがあったので、Update Panel（部分描画とJavaScript（`MS_PartialRenderingAndJavaScript.md`））も\
+  - これがあったので、Update Panel（[部分描画とJavaScript](MS_PartialRenderingAndJavaScript)）も\
     流行らなかった感がある。
 
 - イベントのチェーンなどは VB（[Windows Forms](MS_WindowsForms)）でも\

@@ -95,7 +95,7 @@ Microsoft Copilotは、いくつかの要素を含む総合的な名称
 
 ## 関連
 
-- GitHub Copilot（`MS_GitHubCopilot.md`）— 開発者向け（コード補完・エージェント）
+- [GitHub Copilot](MS_GitHubCopilot) — 開発者向け（コード補完・エージェント）
 - [ドキュメンテーション・ツール](MS_DocumentationTools) — 生成AI(LLM) によるドキュメント生成の可能性
 
 ---

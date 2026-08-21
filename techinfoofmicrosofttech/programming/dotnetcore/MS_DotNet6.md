@@ -71,7 +71,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 
 ※ [Visual Studio](MS_VisualStudio) 2022 に同梱されている。
 
-### .NET 6への移行（`MS_MigrationToDotNet6.md`）
+### [.NET 6への移行](MS_MigrationToDotNet6)
 
 > **補足（.NET 6 の主要な変更）**: 移行時に影響が大きいのは次である。
 >
