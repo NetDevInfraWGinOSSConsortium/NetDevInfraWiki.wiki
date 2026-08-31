@@ -140,7 +140,7 @@ SQL Server は Microsoft の RDBMS 製品である。\
 
 ### その他
 
-- SQL Server 自習書シリーズ（`MS_SelfStudyGuides.md`）
+- [SQL Server 自習書シリーズ](MS_SelfStudyGuides)
 
 ---
 

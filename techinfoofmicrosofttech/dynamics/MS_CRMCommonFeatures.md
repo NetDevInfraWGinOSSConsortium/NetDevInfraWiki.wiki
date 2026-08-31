@@ -177,7 +177,7 @@ https://technet.microsoft.com/ja-jp/library/dn531144.aspx
   - 見積を作成して顧客に提示
   - 取引の交渉を遂行……組織要件に従ってプロセスを継続
 
-→ CRM 業務プロセス フロー（`MS_CRMBusinessProcessFlow.md`）
+→ [CRM 業務プロセス フロー](MS_CRMBusinessProcessFlow)
 
 ## 分析ツール
 
@@ -256,7 +256,7 @@ SSRS を使用してカスタムレポートを作成できる。
 
 ### グラフ
 
-グラフ（`MS_CRMChartCustomization.md`）
+[CRM グラフのカスタマイズ](MS_CRMChartCustomization)
 
 > **移行メモ**: 元ページのリンク先「CRM グラフ・ダッシュボードの\
 > カスタマイズ」は元 Wiki 側に存在せず、リンク切れだった。\
@@ -266,7 +266,7 @@ SSRS を使用してカスタムレポートを作成できる。
 
 ### ビュー
 
-ビュー（`MS_CRMViewCustomization.md`）
+[CRM ビューのカスタマイズ](MS_CRMViewCustomization)
 
 ### ダッシュボード
 
@@ -275,7 +275,7 @@ SSRS を使用してカスタムレポートを作成できる。
 - ダッシュボードを作成する\
   http://www.microsoft.com/ja-jp/dynamics/crm-customer-center/create-a-dashboard.aspx
 
-→ CRM ダッシュボードのカスタマイズ（`MS_CRMDashboardCustomization.md`）
+→ [CRM ダッシュボードのカスタマイズ](MS_CRMDashboardCustomization)
 
 #### 要素
 

@@ -17,25 +17,25 @@
 
 ## 営業管理
 
-全体像である「営業管理（`MS_CRMSalesManagement.md`）」について説明。
+全体像である「[営業管理](MS_CRMSalesManagement)」について説明。
 
 ## 潜在顧客の管理
 
 マーケティングとの連携部分である\
-「潜在顧客の管理（`MS_CRMLeadManagement.md`）」について説明。
+「[潜在顧客の管理](MS_CRMLeadManagement)」について説明。
 
 引き渡し元は[マーケティング・モジュール](MS_CRMMarketingModule)。
 
 ## 営業案件の管理
 
-営業の見込である「営業案件の管理（`MS_CRMOpportunityManagement.md`）」について説明。
+営業の見込である「[営業案件の管理](MS_CRMOpportunityManagement)」について説明。
 
 ## 製品カタログ
 
 提案製品をカタログ化することで\
-種々の事務処理を自動化・効率化する「製品カタログ（`MS_CRMProductCatalog.md`）」について説明。
+種々の事務処理を自動化・効率化する「[製品カタログ](MS_CRMProductCatalog)」について説明。
 
-- 製品カタログ（`MS_CRMProductCatalog.md`）
+- [製品カタログ](MS_CRMProductCatalog)
   - 出荷単位
   - 製品設定
   - 価格表
@@ -43,11 +43,11 @@
 
 ## 受注処理
 
-営業案件の「受注処理（見積 → 受注 → 請求書 → 売上）（`MS_CRMOrderProcessing.md`）」について説明。
+営業案件の「[受注処理（見積 → 受注 → 請求書 → 売上）](MS_CRMOrderProcessing)」について説明。
 
 ## 営業の指標と目標
 
-営業の指標と目標（`MS_CRMSalesGoals.md`）について説明。
+[営業の指標と目標](MS_CRMSalesGoals)について説明。
 
 - 目標指標
 - 目標
@@ -58,7 +58,7 @@
 
 ## 営業分析
 
-営業の「分析（`MS_CRMSalesAnalytics.md`）」について説明。
+営業の「[分析](MS_CRMSalesAnalytics)」について説明。
 
 ## 参考
 

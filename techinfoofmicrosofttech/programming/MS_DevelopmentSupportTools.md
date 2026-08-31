@@ -202,7 +202,7 @@ IDE を中心とした言語・ライブラリ・開発ツールのエコシス�
 以下のように構成される。
 
 - 下位スタック：ランタイム・フレームワーク（`OTR_RuntimeFramework.md`）\
-  （フレームワークの機能について。（`MS_FrameworkFeatures.md`）も参照）
+  （[フレームワークの機能について。](MS_FrameworkFeatures)も参照）
 - 上位スタック：開発支援ツール、開発基盤とは（`OTR_WhatIsDevelopmentInfrastructure.md`）など。
 
 ## 導入時の考慮点

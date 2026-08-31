@@ -21,22 +21,22 @@
 
 ## 顧客サービス
 
-サービス・モジュールの顧客サービス（`MS_CRMCustomerService.md`）の全容。
+サービス・モジュールの[顧客サービス](MS_CRMCustomerService)の全容。
 
 ## サポート案件
 
-サポート案件（`MS_CRMCase.md`）について。
+[サポート案件](MS_CRMCase)について。
 
 ## サポート情報
 
-サポート情報（`MS_CRMKnowledgeBase.md`）について。
+[サポート情報](MS_CRMKnowledgeBase)について。
 
 - サポート情報
 - サポート情報記事
 
 ## キューの管理
 
-サポート情報をキューで管理（`MS_CRMQueueManagement.md`）する。
+サポート情報を[キューで管理](MS_CRMQueueManagement)する。
 
 > **移行メモ（正誤）**: 元ページは「[サポート情報]をキューで管理する」と\
 > しているが、キューで管理する対象は**サポート情報（ナレッジ記事）ではなく\
@@ -47,22 +47,22 @@
 
 ## 契約
 
-サポート案件でサービス活動をするためのサポート契約（`MS_CRMContract.md`）。
+サポート案件でサービス活動をするためのサポート[契約](MS_CRMContract)。
 
 ## サービスの指標と目標
 
-サービスの指標と目標（`MS_CRMServiceGoals.md`）について。
+[サービスの指標と目標](MS_CRMServiceGoals)について。
 
 目標管理の仕組み自体は\
 [共通的な機能](MS_CRMCommonFeatures)（目標管理機能）で説明されている。
 
 ## サービス分析
 
-サービス分析（`MS_CRMServiceAnalytics.md`）について。
+[サービス分析](MS_CRMServiceAnalytics)について。
 
 ## サービス・スケジュール設定
 
-- サービスを作成するためのサービス・スケジュール設定（`MS_CRMServiceScheduling.md`）
+- サービスを作成するための[サービス・スケジュール設定](MS_CRMServiceScheduling)
 - サービス活動を作成するためのサービス作成
 
 ## 参考

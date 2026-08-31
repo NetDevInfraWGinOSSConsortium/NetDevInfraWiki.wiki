@@ -42,7 +42,7 @@ Office 365 (O365) → Microsoft 365 に名称が変更されている。
 
 #### クライアント
 
-- クイック実行形式（C2R）（`MS_ClickToRun.md`）
+- [クイック実行形式（C2R）](MS_ClickToRun)
   - Office 365 ProPlus（現：**Microsoft 365 Apps for enterprise**）
   - Visio Pro for Office 365
 - Office Online（ブラウザベースのバージョン。現：**Microsoft 365 for the web**）

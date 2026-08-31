@@ -38,7 +38,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| アプリケーションプール | `MS_ApplicationPool.md` |
 
 ### バックアップ
 
@@ -54,13 +53,11 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 自習書シリーズとテップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
 
 ### プログラミング（.NET 系）
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| フレームワークの機能について。 | `MS_FrameworkFeatures.md` |
 
 #### .NET言語・VB系
 
@@ -71,6 +68,7 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| マルチプル・イベントとマルチキャスト・イベント | `MS_MultipleAndMulticastEvents.md` |
 
 #### UI サブシステム
 
@@ -223,37 +221,10 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| クイック実行形式（C2R） | `MS_ClickToRun.md` |
 | Excel数式と関数 | `MS_ExcelFormulasAndFunctions.md` |
 | Excel ピボット・テーブル、ピボット・グラフ | `MS_ExcelPivotTable.md` |
 | PowerToys | `MS_PowerToys.md` |
 | Azure OpenAI Service | `MS_AzureOpenAIService.md` |
-| 営業管理 | `MS_CRMSalesManagement.md` |
-| 潜在顧客の管理 | `MS_CRMLeadManagement.md` |
-| 営業案件の管理 | `MS_CRMOpportunityManagement.md` |
-| 製品カタログ | `MS_CRMProductCatalog.md` |
-| 受注処理 | `MS_CRMOrderProcessing.md` |
-| 営業の指標と目標 | `MS_CRMSalesGoals.md` |
-| 営業分析 | `MS_CRMSalesAnalytics.md` |
-| 顧客サービス | `MS_CRMCustomerService.md` |
-| サポート案件 | `MS_CRMCase.md` |
-| サポート情報 | `MS_CRMKnowledgeBase.md` |
-| キューの管理 | `MS_CRMQueueManagement.md` |
-| 契約 | `MS_CRMContract.md` |
-| サービスの指標と目標 | `MS_CRMServiceGoals.md` |
-| サービス分析 | `MS_CRMServiceAnalytics.md` |
-| サービス・スケジュール設定 | `MS_CRMServiceScheduling.md` |
-| 主キー フィールド | `MS_CRMPrimaryKeyField.md` |
-| 顧客エンティティ | `MS_CRMCustomerEntity.md` |
-| 活動エンティティ | `MS_CRMActivityEntity.md` |
-| CRM エンティティのカスタマイズ | `MS_CRMEntityCustomization.md` |
-| CRM フィールドのカスタマイズ | `MS_CRMFieldCustomization.md` |
-| CRM 関連付けの管理 | `MS_CRMRelationshipManagement.md` |
-| CRM フォームのカスタマイズ | `MS_CRMFormCustomization.md` |
-| CRM ビューのカスタマイズ | `MS_CRMViewCustomization.md` |
-| CRM グラフのカスタマイズ | `MS_CRMChartCustomization.md` |
-| CRM ダッシュボードのカスタマイズ | `MS_CRMDashboardCustomization.md` |
-| CRM 業務プロセス フロー | `MS_CRMBusinessProcessFlow.md` |
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
 
@@ -435,4 +406,5 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | Xcode | `DNET_Xcode.md` | フェーズ94 |
 | GTK+ | `DNET_GTKPlus.md` | フェーズ94 |
 | Glade Interface Designer | `DNET_GladeInterfaceDesigner.md` | フェーズ94 |
+| Dry (Don't repeat yourself) | `DNET_DRY.md` | フェーズ106 |
 

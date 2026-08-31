@@ -95,6 +95,7 @@
   - [サービス・タスク系のアカウント問題](MS_ServiceAndTaskAccountIssues)
 - [IIS](MS_IIS)
   - [IISの動作モデル](MS_IISOperationModel) / [IIS config](MS_IISConfig)
+  - [アプリケーションプール](MS_ApplicationPool)
   - [ホストヘッダー](MS_HostHeader) / [ISAPI、HttpPlatformHandler](MS_ISAPIandHttpPlatformHandler)
   - [Web/APの分離](MS_WebAPSeparation)
   - [IIS Express](MS_IISExpress)
@@ -362,6 +363,7 @@
   - [SVN vs Git vs TFS](MS_SVNvsGitvsTFS)
 - [開発支援ツール](MS_DevelopmentSupportTools)
   - [開発支援ツールの種類](MS_DevelopmentSupportToolTypes) / [開発支援ツールの自動生成方式](MS_DevSupportToolCodeGen)
+  - [フレームワークの機能について。](MS_FrameworkFeatures)
 - [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
   - [ネイティブ vs SPA](MS_NativeVsSPA) / [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)
 - ビルドとパッケージ
@@ -518,6 +520,7 @@
   - [BouncyCastle](MS_BouncyCastle)
 - [プログラムの配付技術](MS_SoftwareDeploymentTechnology)
   - [ClickOnce](MS_ClickOnce) / [XBAP](MS_XBAP)
+  - [クイック実行形式（C2R）](MS_ClickToRun)
   - [Microsoft Windows Installer](MS_WindowsInstaller)
 
 ### （ソフトウェアの）[テスト](MS_Testing)
@@ -567,6 +570,7 @@
 
 - [設計書作成と作業形骸化](MS_DesignDocumentsAndFormalism)
 - [リエンジ用途でリバース・ツールを利用](MS_ReverseEngineeringToolsForReengineering)
+- [自習書シリーズとステップ バイ ステップ評価ガイド](MS_SelfStudyGuides)
 - [ドキュメンテーション・ツール](MS_DocumentationTools)
   - [Doxygen](MS_Doxygen)
 
@@ -628,11 +632,26 @@
     - [Dynamics CRM](MS_DynamicsCRM) / [Dynamics AX](MS_DynamicsAX)
     - [Dynamicsのカスタマイズ](MS_DynamicsCustomization)
       - [CRMのカスタマイズ](MS_CRMCustomization) / [Dynamics AX開発（AOT）](MS_DynamicsAXAOT)
+        - [CRM エンティティのカスタマイズ](MS_CRMEntityCustomization) / [CRM フィールドのカスタマイズ](MS_CRMFieldCustomization)
+        - [CRM 関連付けの管理](MS_CRMRelationshipManagement) / [CRM フォームのカスタマイズ](MS_CRMFormCustomization)
+        - [CRM ビューのカスタマイズ](MS_CRMViewCustomization) / [CRM グラフのカスタマイズ](MS_CRMChartCustomization)
+        - [CRM ダッシュボードのカスタマイズ](MS_CRMDashboardCustomization) / [CRM 業務プロセス フロー](MS_CRMBusinessProcessFlow)
       - [CRM セキュリティモデルの作成](MS_CRMSecurityModel) / [CRM 追加のセキュリティ オプション](MS_CRMAdditionalSecurityOptions)
       - [CRM 業務ルールの構成](MS_CRMBusinessRules)
     - Dynamics CRM の構成
-      - [マーケティング・モジュール](MS_CRMMarketingModule) / [営業モジュール](MS_CRMSalesModule) / [サービス・モジュール](MS_CRMServiceModule)
+      - [マーケティング・モジュール](MS_CRMMarketingModule)
+      - [営業モジュール](MS_CRMSalesModule)
+        - [営業管理](MS_CRMSalesManagement) / [潜在顧客の管理](MS_CRMLeadManagement)
+        - [営業案件の管理](MS_CRMOpportunityManagement) / [製品カタログ](MS_CRMProductCatalog)
+        - [受注処理](MS_CRMOrderProcessing)
+        - [営業の指標と目標](MS_CRMSalesGoals) / [営業分析](MS_CRMSalesAnalytics)
+      - [サービス・モジュール](MS_CRMServiceModule)
+        - [顧客サービス](MS_CRMCustomerService) / [サポート案件](MS_CRMCase)
+        - [サポート情報](MS_CRMKnowledgeBase) / [キューの管理](MS_CRMQueueManagement)
+        - [契約](MS_CRMContract) / [サービス・スケジュール設定](MS_CRMServiceScheduling)
+        - [サービスの指標と目標](MS_CRMServiceGoals) / [サービス分析](MS_CRMServiceAnalytics)
       - [共通的なレコード](MS_CRMCommonRecords) / [共通的な機能](MS_CRMCommonFeatures)
+        - [主キー フィールド](MS_CRMPrimaryKeyField) / [顧客エンティティ](MS_CRMCustomerEntity) / [活動エンティティ](MS_CRMActivityEntity)
     - Dynamics CRM の導入
       - [Dynamics CRM Online](MS_DynamicsCRMOnline)
       - [CRMのシステム要件と必須テクノロジ](MS_CRMSystemRequirements)

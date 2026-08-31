@@ -12,7 +12,7 @@
 ## インストーラー
 
 - [Microsoft Windows Installer](MS_WindowsInstaller)
-- クイック実行形式（C2R）（`MS_ClickToRun.md`）
+- [クイック実行形式（C2R）](MS_ClickToRun)
 
 ## パッケージ・マネージャ
 

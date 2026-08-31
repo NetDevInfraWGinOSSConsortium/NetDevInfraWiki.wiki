@@ -6,13 +6,13 @@
 ## 概要
 
 - [Dynamics CRM](MS_DynamicsCRM) の Web アプリケーション・サーバーである\
-  [IIS](MS_IIS) のアプリケーションプール（`MS_ApplicationPool.md`）と呼ばれるプロセス。
+  [IIS](MS_IIS) の[アプリケーションプール](MS_ApplicationPool)と呼ばれるプロセス。
 
 - アカウント指定の件は、[こちら](MS_CRMDeploymentManagement)を参照。
 
 > **補足（元ページが短いため、要点を補う）**: `CRMAppPool` は\
 > [IIS](MS_IIS) 上で Dynamics CRM の Web アプリケーションを実行する\
-> アプリケーションプール（`MS_ApplicationPool.md`）の名前である。\
+> [アプリケーションプール](MS_ApplicationPool)の名前である。\
 > ここで指定した ID（実行アカウント）が、
 >
 > - [CRMのインストールと構成](MS_CRMInstallation)で作成される\
@@ -49,7 +49,7 @@
   - [CRMの展開の管理とトラブルシューティング](MS_CRMDeploymentManagement)
   - [CRMのインストールと構成](MS_CRMInstallation)
   - [IIS](MS_IIS)
-  - アプリケーションプール（`MS_ApplicationPool.md`）
+  - [アプリケーションプール](MS_ApplicationPool)
 
 ---
 

@@ -95,7 +95,7 @@
 
 - [テスト・ツール](MS_Testing)
 - [ドキュメンテーション・ツール](MS_DocumentationTools)
-- フレームワークの機能について。（`MS_FrameworkFeatures.md`）
+- [フレームワークの機能について。](MS_FrameworkFeatures)
 
 > **補足（AI コーディング支援）**: 元ページ作成後に定着した分類として、\
 > **AI コーディング支援ツール**がある。

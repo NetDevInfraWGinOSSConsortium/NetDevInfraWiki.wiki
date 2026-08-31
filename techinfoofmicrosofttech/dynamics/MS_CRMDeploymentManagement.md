@@ -35,7 +35,7 @@
 >
 > たとえば「Web アプリケーション サーバー」という役割は\
 > Windows サービスとしては登録されず、\
-> [IIS](MS_IIS) のアプリケーションプール（`MS_ApplicationPool.md`）\
+> [IIS](MS_IIS) の[アプリケーションプール](MS_ApplicationPool)\
 > （[CRMAppPool](MS_CRMAppPool)）として動く。\
 > 次節の対応表がまさにその橋渡しになっている。
 
@@ -46,8 +46,8 @@
 
 | セットアップ中に表示されるサービス | 使用される場所 |
 | --- | --- |
-| アプリケーションサービス | [IIS](MS_IIS) のアプリケーションプール（`MS_ApplicationPool.md`）<br>・ [CRMAppPool](MS_CRMAppPool)<br>・ CRM 解凍サービス |
-| 展開 Web サービス | [IIS](MS_IIS) のアプリケーションプール（`MS_ApplicationPool.md`）<br>・ `CRMDeploymentServiceAppPool` |
+| アプリケーションサービス | [IIS](MS_IIS) の[アプリケーションプール](MS_ApplicationPool)<br>・ [CRMAppPool](MS_CRMAppPool)<br>・ CRM 解凍サービス |
+| 展開 Web サービス | [IIS](MS_IIS) の[アプリケーションプール](MS_ApplicationPool)<br>・ `CRMDeploymentServiceAppPool` |
 | サンドボックス処理サービス | CRM サンドボックス処理サービス |
 | VSS ライターサービス | CRM VSS ライターサービス |
 | 非同期処理サービス | ・ CRM 非同期処理サービス<br>・ CRM 非同期処理サービス（メンテナンス） |
@@ -56,7 +56,7 @@
 > **移行メモ**: 元ページの `CRMDeploymentServiceAppPool` へのリンクは、\
 > **3 サイトのダンプいずれにも実体が無い**（元 Wiki 側でリンクのみ存在）ため、\
 > 注記に変更した。[CRMAppPool](MS_CRMAppPool) と同様に、\
-> [IIS](MS_IIS) のアプリケーションプール（`MS_ApplicationPool.md`）の名前である。
+> [IIS](MS_IIS) の[アプリケーションプール](MS_ApplicationPool)の名前である。
 
 ### サービス アカウントの指定
 

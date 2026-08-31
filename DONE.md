@@ -5057,6 +5057,281 @@ PowerShell 系（7 ページ）と、Windows OS の管理系（3 ページ）を
 | CRM 業務プロセス フロー | `MS_CRMBusinessProcessFlow.md` | `MS_CRMCustomization.md` |
 | アプリケーションプール | `MS_ApplicationPool.md` | `MS_CRMAppPool.md` |
 
+### フェーズ104（10ページ）
+
+配置先: `techinfoofmicrosofttech/dynamics/`
+
+[CRMのカスタマイズ](MS_CRMCustomization)の配下（エンティティ／フィールド／関連付け／\
+フォーム／ビュー／グラフ／ダッシュボード／業務プロセス フロー）と、\
+[共通的なレコード](MS_CRMCommonRecords)の配下 2 ページを移行した。\
+これによりフェーズ103で `MS_CRMCustomization.md` に置いたプレースホルダは全て解消した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| CRM エンティティのカスタマイズ | [`MS_CRMEntityCustomization.md`](MS_CRMEntityCustomization) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM フィールドのカスタマイズ | [`MS_CRMFieldCustomization.md`](MS_CRMFieldCustomization) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM 関連付けの管理 | [`MS_CRMRelationshipManagement.md`](MS_CRMRelationshipManagement) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM フォームのカスタマイズ | [`MS_CRMFormCustomization.md`](MS_CRMFormCustomization) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM ビューのカスタマイズ | [`MS_CRMViewCustomization.md`](MS_CRMViewCustomization) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM グラフのカスタマイズ | [`MS_CRMChartCustomization.md`](MS_CRMChartCustomization) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM ダッシュボードのカスタマイズ | [`MS_CRMDashboardCustomization.md`](MS_CRMDashboardCustomization) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| CRM 業務プロセス フロー | [`MS_CRMBusinessProcessFlow.md`](MS_CRMBusinessProcessFlow) | `techinfoofmicrosofttech/dynamics/` | 2017-02-27 |
+| 主キー フィールド | [`MS_CRMPrimaryKeyField.md`](MS_CRMPrimaryKeyField) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+| 顧客エンティティ | [`MS_CRMCustomerEntity.md`](MS_CRMCustomerEntity) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_CRMEntityCustomization.md`: 活動エンティティのプライマリ フィールドの\
+　 「名前」が「情報カテゴリ」となっていたが、これはスキーマ名 `subject` を\
+　 Subject エンティティの訳語と取り違えたものと判断し `subject` に改めた。\
+　 「企業形態」は現在の UI では「所有権」（Ownership）と表示される旨を注記。\
+　 所有権が作成後に変更できない理由（セキュリティ モデルの適用範囲そのものを\
+　 決めるため）、重複データ検出が非同期ジョブであり\
+　 保存をブロックする一意キーには**代替キー**を使う点を補足。
+　 `MS_CRMFieldCustomization.md`: 整数の上限「2,147,483,648」→\
+　 「2,147,483,647」、整数の容量「1バイト」→「4バイト」（SQL の `int`。\
+　 同じ `int` のオプション セットの行が 4バイトになっており、そちらが正しい）、\
+　 2つのオプションのラベル既定値「ははい」→「はい」を修正。\
+　 変更可能プロパティの表で通貨と日付と時間の番号が入れ替わっていたため連番に整理し、\
+　 「2つのオプション セット」→「2つのオプション」に統一。\
+　 その後追加されたデータ型（BigInt・顧客・ファイル・複数選択・数式列）を補足。
+　 `MS_CRMRelationshipManagement.md`: 親子関係の説明が\
+　 「**親**の外部キーが**子**のプライマリー キーを指している」となっていたが\
+　 外部キーを持つのは子側なので修正。\
+　 「**１対多の多側**を表現するエンティティには交差エンティティという用語を使用する」も、\
+　 交差エンティティは**多対多**の中間テーブルを指す用語であり\
+　 直前の記述と矛盾していたため修正。\
+　 テンプレートの表「削除：関連付けの**削除**」→「関連付けの**解除**」、\
+　 「気密性」→「機密性」を修正。\
+　 「削除」の節が同じ趣旨の 2 文で重複していたため 1 文に整理。\
+　 オプション セットのマッピングで値が無い場合の挙動が疑問形のままだったため、\
+　 コピーされず未設定になる旨に書き改めた。\
+　 共有が `PrincipalObjectAccess` に積まれるためパフォーマンスに響く点を補足。
+　 `MS_CRMFormCustomization.md`: 「クラッシック フォーム」→「クラシック フォーム」、\
+　 「天安製品」→「提案製品」、「標示される」→「表示される」を修正。\
+　 フィールドのプロパティの節に「目的の**セクション**を…」と\
+　 セクションからの写しが残っていたため「フィールド」に改めた。\
+　 元ページで「・・・」のみだったメモ コントロールのプロパティを補完。\
+　 簡易表示フォームの「親から子」の例に付いていた「？」について、\
+　 検索フィールド（多対１）をたどる仕組みのため親→子には使えず\
+　 サブグリッドを使う旨を明記。\
+　 Silverlight の Web リソースが廃止され PCF に置き換わった点を補足。
+　 `MS_CRMViewCustomization.md`: 「FetchXML **をして**保存される」の脱字、\
+　 「他のユーザチーム」→「他のユーザ・チーム」、\
+　 「マスタ レコードに表示されている**と**トランザクション レコードの列」の\
+　 衍字を修正。\
+　 高度な検索ビューのクエリの説明が「**自由 SQL** を使用してビューを提供」と\
+　 なっていたが、生成されるのは FetchXML であり任意の SQL を書ける仕組みでは\
+　 ないため書き改めた（フェーズ103 の `MS_CRMCommonFeatures.md` と同じ趣旨）。\
+　 簡易検索のインデックスが作られなくなる条件「900 を超えるテキスト フィールド」は、\
+　 SQL Server の非クラスタ化インデックスのキー サイズ上限（900 バイト）に\
+　 由来するため「テキスト フィールドの合計が 900 バイトを超えた場合」に改めた。\
+　 元ページで見出しのみだった「既存のビューの編集」を補完。
+　 `MS_CRMChartCustomization.md`: 「個人用**ブラフ**」（3 箇所）→「個人用グラフ」、\
+　 要約メソッド「Count:A」→「Count:All」を修正。\
+　 インポート手順にエクスポート手順からの写し（「エクスポートするグラフを選択し、」）が\
+　 残っていたため削除。\
+　 元ページで見出しのみだったグラフの種類（Area／折線／複数系列／比較／面）を補完。\
+　 日付カテゴリで折れ線グラフを避ける理由（`GROUP BY` の結果なので\
+　 0 件の日付が行として現れず、両隣が直線で結ばれてしまう）を補足。
+　 `MS_CRMDashboardCustomization.md`: 「別の組織に展開可能**されて**いる必要がある」の\
+　 誤り、システム ダッシュボードのコピー手順に残っていた「？」を修正。\
+　 元ページで空だったリスト／グラフの「削除」手順と、\
+　 「・・・？」で終わっていたコンポーネントのプロパティを補完。\
+　 サイトマップは CRM 2016 以降 GUI で編集できる旨を注記。
+　 `MS_CRMBusinessProcessFlow.md`: 「業務プロセス フロー**にって**」→「によって」、\
+　 「可能なった」→「可能になった」、「**を**各ステージで」の衍字、\
+　 「[アプティブ化]」（2 箇所）→「[アクティブ化]」、\
+　 「作成されたれコード」→「作成されたレコード」を修正。\
+　 「ココ と ココ の仕様によって」の 2 つのリンクはリンク先が空だったため、\
+　 文脈から本ページの「必須」の節とフィールド セキュリティを指すと判断し\
+　 それぞれへのリンクにした。\
+　 元ページで見出しのみだった「用途」「ステージ（手順）」と、\
+　 「・・・」で終わっていた「[プロセス サイクルのクローズ]」を補完。\
+　 「分岐ロジックを含めることはできない」は CRM 2013 当時の制限で、\
+　 CRM 2016 以降は条件分岐がサポートされている旨を注記。\
+　 ダイアログが廃止され Power Automate に置き換わった旨も追記。
+　 `MS_CRMPrimaryKeyField.md`: 「これにより、・・・。」で途切れていたため、\
+　 GUID を主キーにしたことの帰結（環境をまたいでも衝突しない、\
+　 クライアント側で採番できる、URL や API で一意に指せる）を補った。\
+　 予約ファイル名の接頭辞が付くのはカスタム エンティティのみで、\
+　 システム エンティティは `accountid` のように接頭辞なしである点、\
+　 主キー フィールドとプライマリ フィールドは別物である点を補足。
+　 `MS_CRMCustomerEntity.md`: 「顧客」という実体のテーブルは無く、\
+　 取引先企業と取引先担当者のどちらかを指せる**顧客型の検索**である点、\
+　 潜在顧客が未精査データを本番マスタから隔離する入れ物である点を補足。
+
+### フェーズ105（10ページ）
+
+配置先: `techinfoofmicrosofttech/dynamics/`
+
+[営業モジュール](MS_CRMSalesModule)の配下 7 ページと、\
+[共通的なレコード](MS_CRMCommonRecords)の[活動エンティティ](MS_CRMActivityEntity)、\
+[サービス・モジュール](MS_CRMServiceModule)の配下 2 ページを移行した。\
+これにより `MS_CRMSalesModule.md` と `MS_CRMCommonRecords.md` の\
+プレースホルダは全て解消した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 活動エンティティ | [`MS_CRMActivityEntity.md`](MS_CRMActivityEntity) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 営業管理 | [`MS_CRMSalesManagement.md`](MS_CRMSalesManagement) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 潜在顧客の管理 | [`MS_CRMLeadManagement.md`](MS_CRMLeadManagement) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 営業案件の管理 | [`MS_CRMOpportunityManagement.md`](MS_CRMOpportunityManagement) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 製品カタログ | [`MS_CRMProductCatalog.md`](MS_CRMProductCatalog) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 受注処理 | [`MS_CRMOrderProcessing.md`](MS_CRMOrderProcessing) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 営業の指標と目標 | [`MS_CRMSalesGoals.md`](MS_CRMSalesGoals) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 営業分析 | [`MS_CRMSalesAnalytics.md`](MS_CRMSalesAnalytics) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| 顧客サービス | [`MS_CRMCustomerService.md`](MS_CRMCustomerService) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| サポート案件 | [`MS_CRMCase.md`](MS_CRMCase) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_CRMActivityEntity.md`: 「示する」→「示す」を修正。\
+　 各活動が専用テーブルを持ちながら同じ GUID で `ActivityPointer` にも\
+　 行を持つため、種類を問わず時系列で並べられる——という構造を補足。
+　 `MS_CRMSalesManagement.md`: 「サビス」→「サービス」、\
+　 「取引のクロース」→「クローズ」、「教育期間」→「教育機関」を修正。\
+　 通貨型が取引通貨と基本通貨の 2 列で保持され、\
+　 集計は基本通貨側で行う点を補足。
+　 `MS_CRMLeadManagement.md`: 「性（必須）」（2 箇所）→「姓（必須）」を修正。\
+　 見出し「プロセスリポン」はフォーム上部の**プロセス バー**を指すと判断し改めた。\
+　 評価は削除ではなく非アクティブ化であり、\
+　 元の潜在顧客が残るため評価率を集計できる点を補足。
+　 `MS_CRMOpportunityManagement.md`: 「公表上場高」→「公表売上高」\
+　 （競合企業エンティティの `reportedrevenue`）を修正。\
+　 内容の無い箇条書き（「-割当」の次の空行）を整理。\
+　 受注／失注のクローズが「営業案件のクローズ」活動を生成し、\
+　 失注理由と競合企業を残せば失注分析ができる点を補足。
+　 `MS_CRMProductCatalog.md`: 「インストール**自**に設定した通貨」→「インストール時」、\
+　 「公開を効率できる」→「効率化できる」を修正。\
+　 元ページで見出しのみだった「再分類」を補完。\
+　 CRM の在庫数量は受注しても自動では減らない参考値である点、\
+　 値上げ率（Markup）と利益率（Margin）は同じ数値でも結果が異なる点、\
+　 基本通貨は後から変更できない点を補足。
+　 `MS_CRMOrderProcessing.md`: 品目の追加の一覧で\
+　 「請求書：請求書**レコード**」となっていたが、\
+　 他の 3 つと同様に明細を表すエンティティの列挙なので「請求書製品」に改めた。\
+　 受注・請求書のフィールド一覧で分類名が「？」だったグループを\
+　 「配送・支払条件」「管理」に整理し、「？受注」「？顧客」の疑問符を外した。\
+　 リスト外（Write-in）製品は製品別集計に現れない点、\
+　 見積をアクティブにすると読み取り専用になる理由、\
+　 受注の「価格のロック」の意味を補足。
+　 `MS_CRMSalesGoals.md` / `MS_CRMServiceGoals.md`: 元ページはいずれも\
+　 「営業の指標目標：営業案件数**の**」のように文が途切れていたため、\
+　 直後の行が「対象値」の列挙であることを踏まえて整理した。\
+　 指標が金額型か数量型かを作成時に決める点を補足。
+　 `MS_CRMSalesAnalytics.md`: 冒頭の列挙（営業履歴／営業の生産性／売上予測）と\
+　 詳述されている見出し（営業履歴／営業パイプライン）が対応していないため、\
+　 元の記述を残したうえで対応関係を注記した。\
+　 元ページで見出しのみだった「個人用グラフ」を補完。
+　 `MS_CRMCustomerService.md`: 「価格設定・請求書に製品を使うサポートには\
+　 取引が存在しないためオプション。」は係り受けが崩れていたため書き改めた。\
+　 契約の説明にあった「チケット」「サービス要求」は、\
+　 同ページ前半のサポート案件の別称と重複しており\
+　 契約の種類ではないため、写し誤りの可能性を注記した（記述自体は残置）。
+　 `MS_CRMCase.md`: 「バックグランドプロセス」→「バックグラウンドプロセス」、\
+　 見出し「プロセスリポン」→「プロセス バー」を修正\
+　 （同ページ後半では「プロセスリボン」と書かれていた）。\
+　 誤登録でも削除ではなく取消を使うべき理由（削除すると分析対象からも消える）を補足。
+
+### フェーズ106（10ページ）
+
+配置先: `techinfoofmicrosofttech/dynamics/`、`.../infrastructure/windowsos/`、\
+`.../programming/`、`.../documentation/`
+
+[サービス・モジュール](MS_CRMServiceModule)の配下 6 ページを移行し、\
+Dynamics CRM のクラスタは**全ページ移行済み**になった。\
+残り 4 ページは、CRM 以外で移行済みページからリンクされていた\
+[アプリケーションプール](MS_ApplicationPool)・\
+[クイック実行形式（C2R）](MS_ClickToRun)・\
+[フレームワークの機能について。](MS_FrameworkFeatures)・\
+[自習書シリーズとステップ バイ ステップ評価ガイド](MS_SelfStudyGuides)である。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| サポート情報 | [`MS_CRMKnowledgeBase.md`](MS_CRMKnowledgeBase) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+| キューの管理 | [`MS_CRMQueueManagement.md`](MS_CRMQueueManagement) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+| 契約 | [`MS_CRMContract.md`](MS_CRMContract) | `techinfoofmicrosofttech/dynamics/` | 2017-04-22 |
+| サービスの指標と目標 | [`MS_CRMServiceGoals.md`](MS_CRMServiceGoals) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+| サービス分析 | [`MS_CRMServiceAnalytics.md`](MS_CRMServiceAnalytics) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+| サービス・スケジュール設定 | [`MS_CRMServiceScheduling.md`](MS_CRMServiceScheduling) | `techinfoofmicrosofttech/dynamics/` | 2017-03-27 |
+| アプリケーションプール | [`MS_ApplicationPool.md`](MS_ApplicationPool) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2017-03-27 |
+| クイック実行形式（C2R） | [`MS_ClickToRun.md`](MS_ClickToRun) | `techinfoofmicrosofttech/programming/` | 2020-02-27 |
+| フレームワークの機能について。 | [`MS_FrameworkFeatures.md`](MS_FrameworkFeatures) | `techinfoofmicrosofttech/programming/` | 2020-01-15 |
+| 自習書シリーズとテップ バイ ステップ評価ガイド | [`MS_SelfStudyGuides.md`](MS_SelfStudyGuides) | `techinfoofmicrosofttech/documentation/` | 2018-05-09 |
+
+※ 添付ファイルなし。
+
+※ 「自習書シリーズとテップ バイ ステップ評価ガイド」は元ページ名の\
+　 「ス」が抜けていたため、移行先ページの見出しは\
+　 「自習書シリーズと**ス**テップ バイ ステップ評価ガイド」とした\
+　 （本表の「元ページ名」は更新チェックのため元の表記のまま）。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_CRMKnowledgeBase.md`: 元ページで見出しのみだった検索のアクセス方法\
+　 （ワークプレース／サービス領域／高度な検索／サポート案件）を 1 節にまとめて補完。\
+　 検索・関連付け・送信の対象になるのは公開済みの記事だけである点、\
+　 現在は `KbArticle` ではなくナレッジ記事（`KnowledgeArticle`）が標準である点を補足。
+　 `MS_CRMQueueManagement.md`: 手順の「別のキューを選択し[降順？]」は\
+　 [ルーティング] ダイアログの確定操作なので [OK] と判断した。\
+　 キューアイテムの「作業対象者」により二重対応を防ぐ仕組みを補足。
+　 `MS_CRMContract.md`: 「サポート案件へのリンク**した**状態」→\
+　 「リンクが**可能な**状態」を修正。\
+　 契約品目の「製品カタログとは無関係？」は、製品・出荷単位は製品カタログを\
+　 参照する検索フィールドであること、ただし価格は契約品目側で決めるため\
+　 価格表による自動計算は行われないことを補って解消した。\
+　 「数量」の「？？」も、組織側で意味を決める欄である旨に沿って用例を補った。\
+　 サービス単位はテンプレート側の属性なので後から変えられない点、\
+　 契約が編集できるのは下書きの間だけである点、\
+　 残量が減るのは解決でクローズしたときだけである点を補足。\
+　 現在は権利（Entitlement）と SLA が役割を引き継いでいる旨も注記。
+　 `MS_CRMServiceAnalytics.md`: 「サービス案件の概要テーブル・レポート」\
+　 「放置されたサービス案件レポート」は、いずれも対象が\
+　 サポート案件（Case）なので「サポート案件」に統一した。
+　 `MS_CRMServiceScheduling.md`: 「個人**差**業者」→「個人事業者」、\
+　 「１つ以上のリソースを**称して**」→「通して」、\
+　 「**ソース** グループに追加するメンバ」→「リソース グループ」を修正。\
+　 サービス制限の説明に付いていた「？」を整理。\
+　 元ページで見出しのみだった「サービス活動の作成」を補完。\
+　 作業時間（そもそも稼働している時間）とサービス制限（このサービスには\
+　 使わない時間）の違い、出張サービス相当の用途は現在\
+　 Dynamics 365 Field Service が担っている旨を補足。
+　 `MS_ApplicationPool.md`: アプリケーションプールが\
+　 ワーカー プロセスを束ねる**分離の単位**であること、\
+　 実行アカウント・リサイクル・アイドル タイムアウト・Web ガーデンなど\
+　 運用でよく触る設定を補足した。
+　 `MS_ClickToRun.md`: 元ページは「詳細」が「...。」のみで書かれていなかったため、\
+　 参考にある解説記事の範囲で MSI 形式との違いと更新チャネルを補った。\
+　 Office 2019 以降はボリューム ライセンス版も C2R である旨を注記。
+　 `MS_FrameworkFeatures.md`: 「IDE」のリンクが**同一ページ内に存在しない\
+　 アンカー**を指していたため、リンクを外してプレーン テキストにした。\
+　 「フレームワークのライフサイクルが短い」という著者の見立てについて、\
+　 その後 React / Vue / Angular に淘汰が進んで入れ替わりは落ち着いた一方、\
+　 「UI サブシステムとしての HTML/CSS/JavaScript」という位置づけは\
+　 Blazor や Electron の普及でむしろ既定路線になった旨を補足。
+　 `MS_SelfStudyGuides.md`: Active Directory 自習書シリーズの 2 番目の項目に\
+　 番号が振られていなかったため「2.」を補い、\
+　 「Rights Managemen **t**サービス」（`t` の位置）、\
+　 「Office **Share Point** Server 2007」（不要な空白）を修正した。\
+　 リンク先の TechNet / MSDN は閉鎖済みで、現在は Microsoft Learn に\
+　 統合されている旨を注記（索引としての価値のため URL は残置）。
+
+※ 台帳の整理（フェーズ104〜106 に付随して実施）
+
+- TODO.md から**移行済みの 30 行を削除**した。
+
+- **新たに 2 件を予約**した。いずれも `MS_FrameworkFeatures.md` からの参照。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| マルチプル・イベントとマルチキャスト・イベント | `MS_MultipleAndMulticastEvents.md` | `MS_FrameworkFeatures.md` |
+| Dry (Don't repeat yourself) | `DNET_DRY.md` | `MS_FrameworkFeatures.md` |
+
 ## opentouryo
 
 （未着手）
