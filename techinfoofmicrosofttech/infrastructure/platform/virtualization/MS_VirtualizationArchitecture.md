@@ -115,18 +115,18 @@ Windows NT は [Hyper-V](MS_HyperV)上でサポートしないので、2003 と 
 
 ## Hyper-V、SCVMM
 
-[Hyper-V](MS_HyperV)、SCVMM（System Center: `MS_SystemCenter.md`）
+[Hyper-V](MS_HyperV)、SCVMM（[System Center](MS_SystemCenter)）
 
 ### 機能一覧
 
 - [Hyper-V 機能一覧](MS_HyperVFeatures)
-- SCVMM 機能一覧（`MS_SCVMMFeatures.md`）
+- [SCVMM 機能一覧](MS_SCVMMFeatures)
 
 ### サーバ管理
 
 #### System Center
 
-Hyper-V は、System Center（`MS_SystemCenter.md`）シリーズと連携した運用管理が可能。
+Hyper-V は、[System Center](MS_SystemCenter)シリーズと連携した運用管理が可能。
 
 #### PowerShell
 
@@ -134,11 +134,11 @@ Hyper-V は、System Center（`MS_SystemCenter.md`）シリーズと連携した
 
 ### ライブ・マイグレーション
 
-- Hyper-V ライブ・マイグレーション（`MS_HyperVLiveMigration.md`）
+- [Hyper-V ライブ・マイグレーション](MS_HyperVLiveMigration)
 
 ### 高可用性オプション
 
-（Hyper-V 高可用性オプション: `MS_HyperVHighAvailability.md`）
+（[Hyper-V 高可用性オプション](MS_HyperVHighAvailability)）
 
 - ゲスト・レベル
 - ホスト・レベル

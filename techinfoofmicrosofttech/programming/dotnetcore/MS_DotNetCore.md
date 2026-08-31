@@ -113,7 +113,7 @@ Target Platform Moniker (TPM) : `netcoreapp` 1.0 〜 3.0 の実装になる。
   — プラットフォームに合わせてビルド・配置する方法。
 - [dotnetコマンド](MS_DotNetCommand)
 - コンテナ化
-  - .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
+  - [.NET CoreのDockerfile](MS_DotNetCoreDockerfile)
   - コンテナ化前後の差異（[.NET CoreのDockerコンテナ化](MS_DotNetCoreDockerization)）
 
 ### 移行

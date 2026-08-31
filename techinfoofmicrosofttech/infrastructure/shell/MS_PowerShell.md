@@ -8,7 +8,7 @@
   - [スクリプティング](MS_Scripting)
     - [BAT](MS_BAT)
     - [VBScript](MS_VBS)
-    - Python（Python on Windows: `MS_PythonOnWindows.md`）
+    - Python（[Python on Windows](MS_PythonOnWindows)）
 
 ## 概要
 
@@ -18,7 +18,7 @@ PowerShell のトピックを纏めています。
 
 ### オブジェクトベースのシェル
 
-（`MS_PowerShellObjectBasedShell.md`）\
+（[PowerShell オブジェクトベースのシェル](MS_PowerShellObjectBasedShell)）\
 パイプで流れるのがテキストではなく **.NET オブジェクト**である点が、
 UNIX 系シェルとの最大の違い。
 
@@ -169,7 +169,7 @@ PowerShellの変数は、変数を使用する場所がスコープの範囲に�
 
 - function の中
 - PowerShell モジュールの中
-- `.ps1` スクリプトの中（`MS_PowerShellPS1File.md`）
+- `.ps1` スクリプトの中（[PowerShellのPS1ファイルの作成と実行](MS_PowerShellPS1File)）
 
 などがスコープの境界になります。
 
@@ -229,10 +229,10 @@ $var2 = $array2[-1]  # 上の $array2 から 3 を取り出す
 
 ### 拡張
 
-- PSSnapin と Module（`MS_PowerShellModuleVsSnapin.md`）
-- PowerShellのPS1ファイルの作成と実行（`MS_PowerShellPS1File.md`）
-- PowerShell Cmdletの作り方（`MS_PowerShellCmdlet.md`）
-- PowerShell プロバイダとドライブ（`MS_PowerShellProvider.md`）
+- [PSSnapin と Module](MS_PowerShellModuleVsSnapin)
+- [PowerShellのPS1ファイルの作成と実行](MS_PowerShellPS1File)
+- [PowerShell Cmdletの作り方](MS_PowerShellCmdlet)
+- [PowerShell プロバイダとドライブ](MS_PowerShellProvider)
 
 ### 情報の探し方
 
@@ -444,10 +444,10 @@ PowerShellの御蔭で、昨今、CUIだけで結構イケる説。
 
 ### その他
 
-- PowerShell ISE（`MS_PowerShellISE.md`）
+- [PowerShell ISE](MS_PowerShellISE)
 - [Azure PowerShell](MS_AzurePowerShell)
 - [Azure Cloud Shell](MS_AzureCloudShell)
-- PowerShell Core（`MS_PowerShellCore.md`）
+- [PowerShell Core](MS_PowerShellCore)
 
 ---
 

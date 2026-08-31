@@ -52,9 +52,9 @@ Office 365 (O365) → Microsoft 365 に名称が変更されている。
 
 - Microsoft Teams（`MS_MicrosoftTeams.md`）
 - Microsoft Forms（`MS_MicrosoftForms.md`）
-- Microsoft Exchange Online（`MS_ExchangeOnline.md`）
-- Microsoft SharePoint Online（`MS_SharePointOnline.md`）
-- Microsoft Power Automate（`MS_PowerAutomate.md`）
+- [Microsoft Exchange Online](MS_ExchangeOnline)
+- [Microsoft SharePoint Online](MS_SharePointOnline)
+- [Microsoft Power Automate](MS_PowerAutomate)
 
 > **補足（開発者から見た Microsoft 365）**: 業務システムから\
 > Microsoft 365 を扱う場合、入口は**[Microsoft Graph API](MS_GraphAPI)**に\

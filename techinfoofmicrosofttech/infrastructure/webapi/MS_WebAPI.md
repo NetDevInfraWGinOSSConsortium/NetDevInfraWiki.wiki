@@ -54,7 +54,7 @@ WebAPIに関する情報リンクを纏めています。
 [OData](MS_OData)
 
 - XML、[XML-RPC](MS_RPC)版の GraphQL 的な位置付け。
-- Dynamics（`MS_Dynamics.md`）系で採用されている（[Graph API](MS_GraphAPI)）。
+- [Dynamics](MS_Dynamics)系で採用されている（[Graph API](MS_GraphAPI)）。
 
 #### 何を選択するか？
 

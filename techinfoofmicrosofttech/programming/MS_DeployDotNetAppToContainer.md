@@ -75,7 +75,7 @@
 
 #### [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 
-#### Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+#### [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
 
 ### Microsoft Learn
 

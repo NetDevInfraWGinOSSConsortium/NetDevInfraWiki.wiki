@@ -4,7 +4,7 @@
   - BAT
   - [VBScript](MS_VBS)
   - [PowerShell](MS_PowerShell)
-  - Python（Python on Windows: `MS_PythonOnWindows.md`）
+  - Python（[Python on Windows](MS_PythonOnWindows)）
 
 ## 概要
 

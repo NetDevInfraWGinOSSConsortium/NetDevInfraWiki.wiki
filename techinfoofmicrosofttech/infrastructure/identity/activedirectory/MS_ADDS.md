@@ -99,7 +99,7 @@ Active Directory ドメイン サービス（AD DS）。\
 #### さまざまなセキュリティ対策への取り組み
 
 - LAN接続認証
-- WSUS連携（`MS_WSUS.md`）
+- [WSUS連携](MS_WSUS)
   - 更新プログラム入手の完全管理
   - ネットワーク内のPCに更新プログラムを配布
   - GPOと連携

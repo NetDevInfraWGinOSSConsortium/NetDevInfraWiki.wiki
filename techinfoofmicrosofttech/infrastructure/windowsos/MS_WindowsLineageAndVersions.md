@@ -263,7 +263,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
   - 世間一般では（？）「音声アシスタント（Cortana）を実装したOS」と認識されている模様。
 - 参考：
   - [バージョン情報](https://ja.wikipedia.org/wiki/Microsoft_Windows_10)
-  - Windows 10 IoT（`MS_Windows10IoT.md`）
+  - [Windows 10 IoT](MS_Windows10IoT)
 
 #### Windows 11
 
@@ -275,7 +275,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
   Windows 10 から継続しているWSL2等の技術を使用して実現するものと思われる（WSLg: [WSLg](MS_WSLg)）。
 - NTバージョンは11.0ではなく10.1と予想されている\
   （≒ Server OS のサービス チャネルに変更なし？）。
-- 余談だが、IE 11は実装されなくなる（EdgeのIEモードは利用可能）（IEバージョンアップ情報: `MS_IEUpgradeInfo.md`）。
+- 余談だが、IE 11は実装されなくなる（EdgeのIEモードは利用可能）（[IEバージョンアップ情報](MS_IEUpgradeInfo)）。
 - 参考
   - [Microsoft Windows 11 - Wikipedia](https://ja.wikipedia.org/wiki/Microsoft_Windows_11)
   - [Windows 11の最も便利な機能はLinuxだとの指摘 - ソフトアンテナブログ](https://softantenna.com/wp/windows/windows-11-revamped-wsl/)

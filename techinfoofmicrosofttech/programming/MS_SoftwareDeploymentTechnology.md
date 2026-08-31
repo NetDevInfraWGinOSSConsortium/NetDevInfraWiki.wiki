@@ -27,7 +27,7 @@
 
 ### OneGet、Chocolatey
 
-Windows 10のパッケージ・マネージャ（`MS_WindowsPackageManager.md`）
+[Windows 10のパッケージ・マネージャ](MS_WindowsPackageManager)
 
 > **補足（最新化）**: 現在の Windows 標準は
 > **winget**（Windows Package Manager、Windows 11 に標準搭載）である。

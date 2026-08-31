@@ -78,7 +78,7 @@ IMEバージョンによって入力変換状態からマウスで\
 
 ## 参考情報
 
-- Windows, IE移行（`MS_WindowsAndIEMigration.md`）
+- [Windows, IE移行](MS_WindowsAndIEMigration)
 - [64bit対応](MS_Support64bit)
 
 ---

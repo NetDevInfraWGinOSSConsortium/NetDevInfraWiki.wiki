@@ -11,7 +11,7 @@
 ## 概要
 
 - [XML](MS_XML)、[XML-RPC](MS_RPC) 版の [GraphQL](MS_GraphQL)
-- Dynamics（`MS_Dynamics.md`）系で採用されている（[Graph API](MS_GraphAPI)）。
+- [Dynamics](MS_Dynamics)系で採用されている（[Graph API](MS_GraphAPI)）。
 
 ## 詳細
 

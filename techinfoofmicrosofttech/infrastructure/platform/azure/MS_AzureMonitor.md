@@ -251,9 +251,9 @@ log4net で吐く様なログで Metrics より上位レイヤ。
   - [ARM テンプレート](MS_ARMTemplate)
 
 - オンプレミス
-  - SCOM（System Center（`MS_SystemCenter.md`））
-  - SCCM（System Center（`MS_SystemCenter.md`））
-  - WSUS（`MS_WSUS.md`）
+  - SCOM（[System Center](MS_SystemCenter)）
+  - SCCM（[System Center](MS_SystemCenter)）
+  - [WSUS](MS_WSUS)
   - [Active Directory](MS_ActiveDirectory)
   - SIEM（[Azure Sentinel](MS_AzureSentinel) など）ソリューション
 
@@ -266,9 +266,9 @@ log4net で吐く様なログで Metrics より上位レイヤ。
 - ITSM 接続
 
 - オンプレミス
-  - SCOM（System Center（`MS_SystemCenter.md`））
-  - SCCM（System Center（`MS_SystemCenter.md`））
-  - WSUS（`MS_WSUS.md`）
+  - SCOM（[System Center](MS_SystemCenter)）
+  - SCCM（[System Center](MS_SystemCenter)）
+  - [WSUS](MS_WSUS)
   - [Active Directory](MS_ActiveDirectory)
 
 ## 参考

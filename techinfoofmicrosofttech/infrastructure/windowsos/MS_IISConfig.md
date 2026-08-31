@@ -185,7 +185,7 @@ WebAdministration → IISAdministration cmdlets を使用できる。
 
 #### 帯域制御
 
-Windowsの帯域制御（`MS_WindowsBandwidthControl.md`）を参照。
+[Windowsの帯域制御](MS_WindowsBandwidthControl)を参照。
 
 #### HTTPメソッドの制御
 

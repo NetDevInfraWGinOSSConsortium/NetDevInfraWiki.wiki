@@ -33,18 +33,17 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| CRMの電子メールの管理 | `MS_CRMEmailManagement.md` |
 
 ### インフラストラクチャ
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
+| アプリケーションプール | `MS_ApplicationPool.md` |
 
 ### バックアップ
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| CRMの展開の管理とトラブルシューティング | `MS_CRMDeploymentManagement.md` |
 
 ### クラウド
 
@@ -55,9 +54,7 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| CRM セキュリティモデルの作成 | `MS_DynamicsSecurityModel.md` |
-| CRM 追加のセキュリティ オプション | `MS_DynamicsSecurityOptions.md` |
-| 自習書シリーズとステップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
+| 自習書シリーズとテップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
 
 ### プログラミング（.NET 系）
 
@@ -79,7 +76,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Win32 | `MS_Win32.md` |
 
 #### DX系
 
@@ -112,21 +108,17 @@
 | --- | --- |
 | AKSをセキュアに利用する構築デモ | `MS_AKSSecureDemo.md` |
 | AKSをセキュアに利用する構築デモ（コピペ用） | `MS_AKSSecureDemoCopy.md` |
-| Docker for Windowsのネットワーク設定 | `MS_DockerForWindowsNetwork.md` |
-| .NET CoreのDockerfile | `MS_DotNetCoreDockerfile.md` |
 | GitBucket | `MS_GitBucket.md` |
 | Test Studio | `MS_TestStudio.md` |
 | CodePush | `MS_CodePush.md` |
-| XSS対策 | `MS_XSSCountermeasures.md` |
-| SQLインジェクション対策 | `MS_SQLInjectionCountermeasures.md` |
-| Visual Studio Code Docker extension | `MS_VSCodeDockerExtension.md` |
+| XSS対策の実装方針 | `MS_XSSCountermeasures.md` |
+| SQLインジェクション対策の実装方針 | `MS_SQLInjectionCountermeasures.md` |
 
 #### JMeter 関連
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | Windowを前面に出す | `MS_BringWindowToFront.md` |
-| Windows, IE移行 | `MS_WindowsAndIEMigration.md` |
 
 ### ドキュメンテーション
 
@@ -137,20 +129,6 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| 移行性評価作業の作業内容 | `MS_MigratabilityAssessmentTasks.md` |
-| 移行時のテスト工程の工数 | `MS_MigrationTestEffort.md` |
-| VC++バージョンアップ | `MS_VCPlusPlusUpgrade.md` |
-| VB6の保守 | `MS_VB6Maintenance.md` |
-| VBA移行 | `MS_VBAMigration.md` |
-| Accessバージョンアップ | `MS_AccessUpgrade.md` |
-| IEバージョンアップ情報 | `MS_IEUpgradeInfo.md` |
-| シェル（スクリプト）の移行 | `MS_ShellScriptMigration.md` |
-| サーバ更改（バージョン・アップ移行） | `MS_ServerReplacement.md` |
-| .NET Coreバージョンアップ | `MS_DotNetCoreUpgrade.md` |
-| P2V | `MS_P2V.md` |
-| ターミナルサービス系への移行 | `MS_MigrationToTerminalServices.md` |
-| OSバージョンアップ時のプロダクトの対応 | `MS_OSUpgradeProductSupport.md` |
-| サポート切れOSの延命処置 | `MS_EOLOSWorkaround.md` |
 | MySQL + Connector/NET | `MS_MySQLConnectorNET.md` |
 
 ### 事務・Office・その他
@@ -159,12 +137,6 @@
 | --- | --- |
 | Microsoft Teams | `MS_MicrosoftTeams.md` |
 | Microsoft Forms | `MS_MicrosoftForms.md` |
-| Microsoft Exchange Online | `MS_ExchangeOnline.md` |
-| Microsoft SharePoint Online | `MS_SharePointOnline.md` |
-| Microsoft Power Automate | `MS_PowerAutomate.md` |
-| Exchange | `MS_Exchange.md` |
-| SharePoint | `MS_SharePoint.md` |
-| Excel ピボット・テーブル、ピボット・グラフ | `MS_ExcelPivot.md` |
 
 ### 図以外の添付ファイルを持つ未移行ページ
 
@@ -184,36 +156,19 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Windows 10のパッケージ・マネージャ | `MS_WindowsPackageManager.md` |
-| WSUS | `MS_WSUS.md` |
-| System Center | `MS_SystemCenter.md` |
-| Windowsの帯域制御 | `MS_WindowsBandwidthControl.md` |
-| セーフモードで起動 | `MS_SafeMode.md` |
-| Windows 自動パラメタとチューニング | `MS_WindowsAutoTuning.md` |
-| マイクロソフト管理コンソール（MMC） | `MS_MMC.md` |
 | Microsoft Web Platform Installer | `MS_WebPlatformInstaller.md` |
+| PuTTY | `MS_PuTTY.md` |
 | リモート・デスクトップ接続を許可する。 | `MS_AllowRemoteDesktop.md` |
 | リモート操作におけるキーストローク | `MS_RemoteKeystrokes.md` |
 | タスクスケジューラで「shutdown」する。 | `MS_TaskSchedulerShutdown.md` |
-| PowerShell オブジェクトベースのシェル | `MS_PowerShellObjectBasedShell.md` |
-| PowerShell Module vs Snapin | `MS_PowerShellModuleVsSnapin.md` |
-| PowerShellのPS1ファイルの作成と実行 | `MS_PowerShellPS1File.md` |
-| PowerShell Cmdletの作り方 | `MS_PowerShellCmdlet.md` |
-| PowerShell プロバイダとドライブ | `MS_PowerShellProvider.md` |
-| PowerShell ISE | `MS_PowerShellISE.md` |
-| PowerShell Core | `MS_PowerShellCore.md` |
-| Python on Windows | `MS_PythonOnWindows.md` |
 | ファイル・サイズとディスク使用領域の不一致 | `MS_FileSizeVsDiskUsage.md` |
 | ファイルやパスの文字列長と文字コードの問題 | `MS_PathLengthAndEncoding.md` |
-| クライアント・アクセス・ライセンス（CAL） | `MS_CAL.md` |
+| CAL | `MS_CAL.md` |
 | サーバ・ライセンス | `MS_ServerLicense.md` |
 | ライセンス・プログラム | `MS_LicensingProgram.md` |
 | Windowsクライアントのサーバー機能 | `MS_WindowsClientServerFeatures.md` |
 | Windows shell | `MS_WindowsShell.md` |
 | Windows Explorer | `MS_WindowsExplorer.md` |
-| Bash（Bourne-Again Shell） | `MS_Bash.md` |
-| Nano Server | `MS_NanoServer.md` |
-| Server Core | `MS_ServerCore.md` |
 
 ### Windows 認証・AD 系
 
@@ -235,8 +190,6 @@
 | Resource Indicators for OAuth 2.0 | `MS_ResourceIndicators.md` |
 | UserAgentでOAuth2のTokenを取得するベスト・プラクティス | `MS_UserAgentOAuthBestPractice.md` |
 | JWT bearer token authorizationグラント種別 | `MS_JWTBearerGrant.md` |
-| OAuth 2.0 Pushed Authorization Requests (PAR) | `MS_PAR.md` |
-| OAuth 2.0 Rich Authorization Requests (RAR) | `MS_RAR.md` |
 | Transactional Authorization(XYZ) | `MS_TransactionalAuthorization.md` |
 | jose-jwt | `MS_JoseJwt.md` |
 | Web Authentication API（旧） | `MS_WebAuthenticationAPIOld.md` |
@@ -244,7 +197,6 @@
 | fido2-net-lib | `MS_Fido2NetLib.md` |
 | OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
 | OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
-| ローリング・アップグレード | `MS_RollingUpgrade.md` |
 | Windows Hello for Business | `MS_WindowsHelloForBusiness.md` |
 | Windows.Security.Credentials | `MS_WindowsSecurityCredentials.md` |
 | OpenID Connect - Discovery | `MS_OIDCDiscovery.md` |
@@ -254,22 +206,13 @@
 
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
-| Hyper-V NICの推奨構成 | `MS_HyperVNICConfig.md` |
 | WSLでのWindowsとLinuxの相互運用 | `MS_WSLInterop.md` |
 | WindowsとWSL間の接続 | `MS_WindowsWSLConnection.md` |
-| SCVMM 機能一覧 | `MS_SCVMMFeatures.md` |
-| Hyper-V ライブ・マイグレーション | `MS_HyperVLiveMigration.md` |
-| Hyper-V 高可用性オプション | `MS_HyperVHighAvailability.md` |
 | Azure Sphere | `MS_AzureSphere.md` |
-| .NET On Raspbian | `MS_DotNetOnRaspbian.md` |
-| .NET Core On Raspbian | `MS_DotNetCoreOnRaspbian.md` |
-| Mono On Raspbian | `MS_MonoOnRaspbian.md` |
 | Windows CE | `MS_WindowsCE.md` |
 | Windows Embedded | `MS_WindowsEmbedded.md` |
 | Windows Mobile | `MS_WindowsMobile.md` |
 | Windows Phone | `MS_WindowsPhone.md` |
-| Windows 10 IoT | `MS_Windows10IoT.md` |
-| .NET Core On Rasbian | `MS_DotNetCoreOnRaspbian.md` |
 
 ### コンポーネント技術・UI
 
@@ -281,24 +224,36 @@
 | 元ページ名 | 予約ファイル名 |
 | --- | --- |
 | クイック実行形式（C2R） | `MS_ClickToRun.md` |
-| Office Script | `MS_OfficeScript.md` |
 | Excel数式と関数 | `MS_ExcelFormulasAndFunctions.md` |
-| Excel VBA | `MS_ExcelVBA.md` |
-| Excelアドイン | `MS_ExcelAddIn.md` |
-| Excelをフロントエンドとして使う | `MS_ExcelAsFrontend.md` |
 | Excel ピボット・テーブル、ピボット・グラフ | `MS_ExcelPivotTable.md` |
-| VBAは何故、最強EUCツールなのか？ | `MS_WhyVBAIsTheBestEUCTool.md` |
-| Microsoft Power Platform | `MS_PowerPlatform.md` |
-| Power Apps | `MS_PowerApps.md` |
-| Dynamics | `MS_Dynamics.md` |
-| Dynamics CRM | `MS_DynamicsCRM.md` |
-| Dynamics AX | `MS_DynamicsAX.md` |
-| 便利ツール | `MS_UtilityTools.md` |
 | PowerToys | `MS_PowerToys.md` |
 | Azure OpenAI Service | `MS_AzureOpenAIService.md` |
-| CRMのカスタマイズ | `MS_CRMCustomization.md` |
-| Dynamicsのカスタマイズ | `MS_DynamicsCustomization.md` |
-| Dynamics AX開発 (AOT) | `MS_DynamicsAXAOT.md` |
+| 営業管理 | `MS_CRMSalesManagement.md` |
+| 潜在顧客の管理 | `MS_CRMLeadManagement.md` |
+| 営業案件の管理 | `MS_CRMOpportunityManagement.md` |
+| 製品カタログ | `MS_CRMProductCatalog.md` |
+| 受注処理 | `MS_CRMOrderProcessing.md` |
+| 営業の指標と目標 | `MS_CRMSalesGoals.md` |
+| 営業分析 | `MS_CRMSalesAnalytics.md` |
+| 顧客サービス | `MS_CRMCustomerService.md` |
+| サポート案件 | `MS_CRMCase.md` |
+| サポート情報 | `MS_CRMKnowledgeBase.md` |
+| キューの管理 | `MS_CRMQueueManagement.md` |
+| 契約 | `MS_CRMContract.md` |
+| サービスの指標と目標 | `MS_CRMServiceGoals.md` |
+| サービス分析 | `MS_CRMServiceAnalytics.md` |
+| サービス・スケジュール設定 | `MS_CRMServiceScheduling.md` |
+| 主キー フィールド | `MS_CRMPrimaryKeyField.md` |
+| 顧客エンティティ | `MS_CRMCustomerEntity.md` |
+| 活動エンティティ | `MS_CRMActivityEntity.md` |
+| CRM エンティティのカスタマイズ | `MS_CRMEntityCustomization.md` |
+| CRM フィールドのカスタマイズ | `MS_CRMFieldCustomization.md` |
+| CRM 関連付けの管理 | `MS_CRMRelationshipManagement.md` |
+| CRM フォームのカスタマイズ | `MS_CRMFormCustomization.md` |
+| CRM ビューのカスタマイズ | `MS_CRMViewCustomization.md` |
+| CRM グラフのカスタマイズ | `MS_CRMChartCustomization.md` |
+| CRM ダッシュボードのカスタマイズ | `MS_CRMDashboardCustomization.md` |
+| CRM 業務プロセス フロー | `MS_CRMBusinessProcessFlow.md` |
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
 
@@ -311,6 +266,10 @@
 | NuGet対応（Open棟梁 Wiki） | opentouryo のダンプに実体なし。移行済みの「NuGet」からのリンクは注記に変更した。 |
 | ASP.NETのプロジェクトの種類 | 3サイトのダンプいずれにも実体なし。移行済みの「ビルド」からのリンクは、実際の参照先である「ASP.NETの構成（Webサイト・Webアプリ）」に張り替えた。 |
 | Content Security Policy (CSP) | この名称のページは3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「HTTPセキュリティ・ヘッダ」からのリンクは注記に変更した。なお、別名の `Content-Security-Policy`（ハイフン区切り）は実体があるため、上記の各サイトの表に予約済み。 |
+| OAuth 2.0 Pushed Authorization Requests (PAR) | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「FAPI」「FAPI Part 2」「JWT、OAuth 2.0の拡張仕様」からのリンクは注記に変更し、RFC 9126 を補った。 |
+| OAuth 2.0 Rich Authorization Requests (RAR) | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「JWT、OAuth 2.0の拡張仕様」からのリンクは注記に変更し、RFC 9396 を補った。 |
+| Win32 | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「UIオートメーション」からのリンクは注記に変更した。 |
+| 便利ツール | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「ツール類（インデックス）」からのリンクは注記に変更した。 |
 
 ## opentouryo
 

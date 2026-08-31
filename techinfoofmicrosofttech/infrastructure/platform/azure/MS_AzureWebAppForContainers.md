@@ -13,7 +13,7 @@
     - [Azure Functions](MS_AzureFunctions) on Docker
   - Tools
     - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
-    - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+    - [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
   - Container Registry
     - [Azure Container Registry](MS_AzureContainerRegistry)
     - [Microsoft Container Registry](MS_MicrosoftContainerRegistry)

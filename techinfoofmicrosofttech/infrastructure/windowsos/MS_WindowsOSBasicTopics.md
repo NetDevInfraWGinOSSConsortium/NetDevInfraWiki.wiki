@@ -54,12 +54,12 @@ Advanced Windowsでも読んだ方が良いと思います。
 - [Sysprep](MS_Sysprep), [SID](MS_SID)
 - [環境変数の設定方法](MS_EnvironmentVariables)
 - [プロキシの設定方法](MS_ProxySettings)
-- Windows 10のパッケージ・マネージャ（`MS_WindowsPackageManager.md`）
+- [Windows 10のパッケージ・マネージャ](MS_WindowsPackageManager)
 
 ## 運用
 
-- WSUS（`MS_WSUS.md`）
-- System Center（`MS_SystemCenter.md`）
+- [WSUS](MS_WSUS)
+- [System Center](MS_SystemCenter)
 
 ### ログ収集いろいろ
 
@@ -70,13 +70,13 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 ### コンフィグ
 
-- Windowsの帯域制御（`MS_WindowsBandwidthControl.md`）
+- [Windowsの帯域制御](MS_WindowsBandwidthControl)
 - [資格情報マネージャー](MS_CredentialManager)
 
 ### 障害対応
 
 - [STOPエラー](MS_StopError)
-- セーフモードで起動（`MS_SafeMode.md`）
+- [セーフモードで起動](MS_SafeMode)
 
 ## 開発
 

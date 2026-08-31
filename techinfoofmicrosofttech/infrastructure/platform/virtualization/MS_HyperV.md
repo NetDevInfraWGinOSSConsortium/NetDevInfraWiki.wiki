@@ -41,8 +41,8 @@ Hyper-V は Windows 標準の**ハイパーバイザー型仮想化**基盤で�
 ## 高可用性
 
 - [Hyper-V バックアップ](MS_HyperVBackup)
-- Hyper-V 高可用性オプション（`MS_HyperVHighAvailability.md`）
-  - Hyper-V ライブ・マイグレーション（`MS_HyperVLiveMigration.md`）
+- [Hyper-V 高可用性オプション](MS_HyperVHighAvailability)
+  - [Hyper-V ライブ・マイグレーション](MS_HyperVLiveMigration)
 
 > **補足（[MSCS/WSFC](MS_MSCSWSFC)との関係）**: Hyper-V の高可用性は、\
 > **[フェールオーバー クラスタリング (WSFC)](MS_MSCSWSFC)の上に構築される**。
@@ -59,7 +59,7 @@ Hyper-V は Windows 標準の**ハイパーバイザー型仮想化**基盤で�
 
 ## ネットワーク
 
-- Hyper-V NICの推奨構成（`MS_HyperVNICConfig.md`）
+- [Hyper-V NICの推奨構成](MS_HyperVNICConfig)
 - [Hyper-V ネットワークの仮想化](MS_HyperVNetworkVirtualization)
 
 > **補足（仮想スイッチの 3 種類）**: 設定で最初に選ぶ箇所なので\

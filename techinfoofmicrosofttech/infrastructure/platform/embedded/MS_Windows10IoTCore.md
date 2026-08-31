@@ -55,7 +55,7 @@
 >          dotnet add package Iot.Device.Bindings
 >      → 本ページの Lチカ／センサー読み取りは、
 >        この組み合わせで【ほぼ同じことができる】
->      → 詳細は .NET Core On Rasbian（`MS_DotNetCoreOnRaspbian.md`） を参照
+>      → 詳細は [.NET Core On Rasbian](MS_DotNetCoreOnRaspbian) を参照
 > ```
 
 ## 基本
@@ -2259,15 +2259,16 @@ using CoreTweet;
 
 ## On Rasbian
 
-### .NET Core On Rasbian（`MS_DotNetCoreOnRaspbian.md`）
+### [.NET Core On Rasbian](MS_DotNetCoreOnRaspbian)
 
-### Mono On Rasbian（`MS_MonoOnRaspbian.md`）
+### [Mono On Rasbian](MS_MonoOnRaspbian)
 
 > **移行メモ（表記）**: 移行元のページ名は「Ras**bian**」だが、\
 > 正しくは「Ras**pbian**」（Raspberry + Debian）である。\
 > 見出しは移行元のページ名に合わせたが、\
 > 移行先ファイル名は正しい綴り\
-> （`MS_DotNetCoreOnRaspbian.md` / `MS_MonoOnRaspbian.md`）で予約した。
+> （[.NET Core On Rasbian](MS_DotNetCoreOnRaspbian) /
+> [Mono On Rasbian](MS_MonoOnRaspbian)）で作成した。
 
 ## 参考
 

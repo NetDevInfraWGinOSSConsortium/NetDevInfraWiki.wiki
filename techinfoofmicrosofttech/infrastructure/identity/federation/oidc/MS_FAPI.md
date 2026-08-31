@@ -235,7 +235,7 @@ Financial API ---> **Financial-grade API** と名称が変わった。
 >
 > | 埋めるもの | 使う仕様 |
 > | --- | --- |
-> | 認可リクエストの署名 | **[JAR](MS_JAR)**/ **PAR**（`MS_PAR.md`） |
+> | 認可リクエストの署名 | **[JAR](MS_JAR)** / **PAR**（RFC 9126） |
 > | 認可レスポンスの署名 | **[JARM](MS_JARM)**/ `id_token` の `s_hash` |
 > | クライアント認証の強化 | `private_key_jwt` / **mTLS** |
 > | トークンの記名式化 | **mTLS**（RFC 8705）/ **DPoP** |
@@ -258,7 +258,7 @@ Financial API ---> **Financial-grade API** と名称が変わった。
 > | --- | --- | --- |
 > | 構成 | Part 1（Read Only）/ Part 2（Read & Write） | **Security Profile 1 本**に統合 |
 > | フロー | `code id_token`（Hybrid）等 | **`code` + PKCE のみ**（シンプル化） |
-> | 認可リクエスト | JAR | **PAR**（`MS_PAR.md`）必須 |
+> | 認可リクエスト | JAR | **PAR**（RFC 9126）必須 |
 > | 認可レスポンス | `s_hash` or JARM | **不要**（PAR + PKCE で担保） |
 > | トークン | mTLS or OAUTB | **mTLS or DPoP** |
 >

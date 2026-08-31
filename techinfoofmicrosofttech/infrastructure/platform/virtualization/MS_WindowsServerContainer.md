@@ -20,8 +20,8 @@
 
 | ベース イメージ | 用途・サイズ |
 | --- | --- |
-| **Nano Server**（`MS_NanoServer.md`） | **最小**。[.NET Core](MS_DotNetCore)アプリ向け（数百 MB） |
-| **Server Core**（`MS_ServerCore.md`） | .NET Framework / [IIS](MS_IIS)向け（**数 GB**） |
+| **[Nano Server](MS_NanoServer)** | **最小**。[.NET Core](MS_DotNetCore)アプリ向け（数百 MB） |
+| **[Server Core](MS_ServerCore)** | .NET Framework / [IIS](MS_IIS)向け（**数 GB**） |
 | **Windows** | フル API が必要な場合（さらに大きい） |
 
 Docker（ココでは Linux コンテナの意味）と同様に、\

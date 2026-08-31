@@ -1,7 +1,7 @@
 # SharePoint のバックアップ
 
 - 戻る
-  - SharePoint（`MS_SharePoint.md`）
+  - [SharePoint](MS_SharePoint)
   - [バックアップのいろいろ](MS_BackupVariations)
 
 ## 概要

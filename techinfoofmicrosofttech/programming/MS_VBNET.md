@@ -13,7 +13,7 @@
 - [VB 6.0](MS_VB6) 以前との互換性はなく、
 - また .NET Framework（or [.NET Core](MS_DotNetCore)）上で動作する。
 - 言語仕様にオブジェクト指向が本格的に取り入れられるなど、\
-  VB6 系の EUC ツールとしての側面（VBAは何故、最強EUCツールなのか？: `MS_WhyVBAIsTheBestEUCTool.md`）は\
+  VB6 系の EUC ツールとしての側面（[VBAは何故、最強EUCツールなのか？](MS_WhyVBAIsTheBestEUCTool)）は\
   薄くなってきている。
 - Visual Basic .NET と呼ばれていたが、昨今、単に [Visual Basic](MS_VisualBasic) と呼ばれる。
 - [.NET 5](MS_DotNet5)以降はメンテナンス・フェーズに。

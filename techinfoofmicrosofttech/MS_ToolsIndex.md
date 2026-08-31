@@ -24,9 +24,9 @@
 - [Visual Basic for Applications (VBA)](MS_VBA)
   - [Access、Access VBA](MS_AccessAndAccessVBA)
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
-  - VBAは何故、最強EUCツールなのか？（`MS_WhyVBAIsTheBestEUCTool.md`）
-- Microsoft Power Platform（`MS_PowerPlatform.md`）
-  - Power Apps（`MS_PowerApps.md`）
+  - [VBAは何故、最強EUCツールなのか？](MS_WhyVBAIsTheBestEUCTool)
+- [Microsoft Power Platform](MS_PowerPlatform)
+  - [Power Apps](MS_PowerApps)
   - [Power BI](MS_PowerBI)
 - [RPA (Robotic Process Automation)](MS_RPA)
 
@@ -64,7 +64,10 @@
 
 ### 便利ツール
 
-（`MS_UtilityTools.md`）
+> **移行メモ（元 Wiki 側のリンク切れ）**: 元ページは「便利ツール」への\
+> リンクを張っていたが、**3 サイトのダンプいずれにも実体が無い**\
+> （元 Wiki 側でリンクのみ存在していた）ため、注記に変更した。\
+> 本節の内容は以下のとおり。
 
 - PowerToys（`MS_PowerToys.md`）
 

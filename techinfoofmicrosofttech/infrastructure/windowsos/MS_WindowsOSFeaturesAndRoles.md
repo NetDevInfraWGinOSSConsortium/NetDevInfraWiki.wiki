@@ -20,7 +20,7 @@ Windowsの「機能と役割」系の機能と役割について纏めました�
 ### その他
 
 - [MS-DTC](MS_MSDTC)
-- マイクロソフト管理コンソール（MMC）（`MS_MMC.md`）
+- [マイクロソフト管理コンソール（MMC）](MS_MMC)
 - Microsoft Web Platform Installer（`MS_WebPlatformInstaller.md`）
 
 ※ Microsoft Web Platform Installer（Web PI）は 2022年に提供終了。

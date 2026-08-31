@@ -68,7 +68,7 @@
 Windows Server が自動パラメータであるように、SQL Server も CBO に基づいたチューニングを行う。\
 ＃Sybase SQL Server は CBO をサポートした初めて商用で成功した RDBMS でもある。
 
-- Windows 自動パラメタとチューニング（`MS_WindowsAutoTuning.md`）
+- [Windows 自動パラメタとチューニング](MS_WindowsAutoTuning)
 
 ### クエリのチューニング
 

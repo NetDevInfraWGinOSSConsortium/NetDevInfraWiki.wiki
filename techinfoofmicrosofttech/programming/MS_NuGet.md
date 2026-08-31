@@ -2,7 +2,7 @@
 
 - 戻る（[開発ツール](MS_DevelopmentTools)、[ビルドスクリプト](MS_BuildScript)、\
   [プログラムの配付技術](MS_SoftwareDeploymentTechnology)、\
-  Windows 10のパッケージ・マネージャ（`MS_WindowsPackageManager.md`）、\
+  [Windows 10のパッケージ・マネージャ](MS_WindowsPackageManager)、\
   [ASP.NET の Modernization](MS_ASPNETModernization)）
   - [NuGet を使用したパッケージ管理](MS_NuGetPackageManagement)
   - [NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment)

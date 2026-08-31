@@ -168,12 +168,12 @@
 
 - On Linux
   - [WSL上での.NET Core開発](MS_DotNetCoreOnWSL)
-  - .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
+  - [.NET CoreのDockerfile](MS_DotNetCoreDockerfile)
   - [.NET CoreのDockerコンテナ化](MS_DotNetCoreDockerization)
 
 - [Windows Desktop Packsへの移行](MS_MigrationToWindowsDesktopPacks)
 
-- .NET Coreバージョンアップ（`MS_DotNetCoreUpgrade.md`）
+- [.NET Coreバージョンアップ](MS_DotNetCoreUpgrade)
 
 #### 開発基盤部会 Wiki
 

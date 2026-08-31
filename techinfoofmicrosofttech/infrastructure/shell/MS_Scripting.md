@@ -5,7 +5,7 @@
   - [BAT](MS_BAT)
   - [VBScript](MS_VBS)
   - [PowerShell](MS_PowerShell)
-  - Python on Windows（`MS_PythonOnWindows.md`）
+  - [Python on Windows](MS_PythonOnWindows)
 
 ## 概要
 
@@ -91,7 +91,7 @@
 - [BAT](MS_BAT) / [CMD](MS_CMD)
 - [VBScript](MS_VBS)
 - [PowerShell](MS_PowerShell)
-- Python on Windows（`MS_PythonOnWindows.md`）
+- [Python on Windows](MS_PythonOnWindows)
 
 ### 規格
 

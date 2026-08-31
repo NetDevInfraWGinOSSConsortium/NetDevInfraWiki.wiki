@@ -72,7 +72,7 @@ Windows 10 でサポート切れの [Visual Studio](MS_VisualStudio) 6.0 を使�
 
 ### [各種、技術毎の移行性](MS_MigratabilityByTechnology)
 
-- VB6の保守（`MS_VB6Maintenance.md`）
+- [VB6の保守](MS_VB6Maintenance)
 - [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)
 
 > **補足（移行の選択肢）**: VB6 資産の扱いは、大きく 3 択になる。

@@ -8,7 +8,7 @@
     - [Azure Functions](MS_AzureFunctions) on Docker
   - Tools
     - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
-    - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+    - [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
   - Container Registry
     - [Azure Container Registry](MS_AzureContainerRegistry)
     - [Microsoft Container Registry](MS_MicrosoftContainerRegistry)
@@ -18,7 +18,7 @@
 以下の連携を強化することで、
 
 - [Docker Desktop for Windows](MS_DockerDesktopForWindows)
-- [Visual Studio Code](MS_VisualStudioCode)（Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`））
+- [Visual Studio Code](MS_VisualStudioCode)（[Visual Studio Code Docker extension](MS_VSCodeDockerExtension)）
 - Azure Container Instances（ACI）
 
 ACI では、「Docker Compose」仕様に基づき、開発者は Docker と完全互換の\

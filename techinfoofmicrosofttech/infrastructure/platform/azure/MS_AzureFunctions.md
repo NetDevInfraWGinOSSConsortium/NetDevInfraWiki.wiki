@@ -12,7 +12,7 @@
     - Azure Functions on Docker
   - Tools
     - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
-    - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+    - [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
   - Container Registry
     - [Azure Container Registry](MS_AzureContainerRegistry)
     - [Microsoft Container Registry](MS_MicrosoftContainerRegistry)
@@ -29,7 +29,7 @@
   - HTTP API のエンドポイントとして公開可能
   - 様々なプログラミング言語に対応\
     C#, Node.js/JavaScript, F#, Python,\
-    PHP, Batch, Bash（`MS_Bash.md`）, PowerShell
+    PHP, Batch, [Bash](MS_Bash), PowerShell
 - コールドスタートが非常に遅いと言う話は、\
   ホスティング オプションで対応するのが一般的らしい。
 - [Linux](#azure-function-on-linux) や [Docker](#azure-function-on-docker) にも対応。

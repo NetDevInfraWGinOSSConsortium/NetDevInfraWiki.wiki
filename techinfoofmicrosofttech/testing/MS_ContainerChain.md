@@ -118,7 +118,7 @@
 
 - ① のプログラムだけDocker化。
 - ローカルのサービス群に対しては、\
-  10.0.75.1でブリッジ（最新の環境では変更されている）（Docker for Windowsのネットワーク設定: `MS_DockerForWindowsNetwork.md`）。
+  10.0.75.1でブリッジ（最新の環境では変更されている）（[Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork)）。
 - 参考
   - [Docker→Docker Compose→K8sと、チェーン＆リフトして行く開発のサポート方式 - OSSコンソーシアム](https://www.osscons.jp/joerypz9u-537/)
 
@@ -201,7 +201,7 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 - [コンテナ技術](MS_ContainerTechnology)
 - [Docker for Windows](MS_DockerForWindows)
 - [Visual Studio Tools for Docker](MS_VSToolsForDocker)
-- .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
+- [.NET CoreのDockerfile](MS_DotNetCoreDockerfile)
 
 #### Open棟梁 Wiki
 

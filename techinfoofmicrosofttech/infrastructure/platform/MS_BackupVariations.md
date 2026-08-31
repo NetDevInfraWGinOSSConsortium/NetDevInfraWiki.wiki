@@ -30,7 +30,7 @@
 - [Active Directory（バックアップ）](MS_ActiveDirectoryBackup)
 - [SQL Server のバックアップ](MS_SQLServerBackup)
 - [SharePoint のバックアップ](MS_SharePointBackup)
-- Dynamics CRM のバックアップ（CRMの展開の管理とトラブルシューティング: `MS_CRMDeploymentManagement.md`）
+- Dynamics CRM のバックアップ（→ [CRMの展開の管理とトラブルシューティング](MS_CRMDeploymentManagement)）
 
 ### 高度なトピック
 

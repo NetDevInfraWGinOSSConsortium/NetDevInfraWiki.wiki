@@ -17,7 +17,7 @@
 - Windows Embedded（`MS_WindowsEmbedded.md`）
 - Windows Mobile（`MS_WindowsMobile.md`）
 - Windows Phone（`MS_WindowsPhone.md`）
-- Windows 10 IoT（`MS_Windows10IoT.md`）
+- [Windows 10 IoT](MS_Windows10IoT)
 
 ### 動向
 

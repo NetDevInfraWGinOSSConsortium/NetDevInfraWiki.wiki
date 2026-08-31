@@ -179,7 +179,7 @@ Project ファイルをダブルクリックするか、空のソリューショ
 
 - [.NET Standardへの移行](MS_MigrationToDotNetStandard)
 - [ASP.NET Coreへの移行](MS_MigrationToASPNETCore)
-- .NET Coreバージョンアップ（`MS_DotNetCoreUpgrade.md`）
+- [.NET Coreバージョンアップ](MS_DotNetCoreUpgrade)
 - [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
 
 ### microsoft.com

@@ -7,7 +7,7 @@
 ## 概要
 
 - [Hyper-V](MS_HyperV)の Hypervisor で Windows や Linux を動かす。
-- その中で、Windows ネイティブ（Nano Server（`MS_NanoServer.md`））&\
+- その中で、Windows ネイティブ（[Nano Server](MS_NanoServer)）&\
   Linux ネイティブな**軽量な仮想マシンをコンテナとして動かす**。
 - ホストとゲストの OS イメージの分離によって安全性が高まり、\
   **マルチテナント環境ではメリットが得られる**。
@@ -24,8 +24,8 @@
 - コンテナはコンテナ用 OS 環境を疑似的に提供する。
   - **ホスト OS とカーネルを共有しない。**
   - コンテナ用 OS とカーネルを共有する。
-    - Server Core（`MS_ServerCore.md`）
-    - Nano Server（`MS_NanoServer.md`）
+    - [Server Core](MS_ServerCore)
+    - [Nano Server](MS_NanoServer)
 
 > **補足（分離レベルの比較）**: [Windows Serverコンテナ](MS_WindowsServerContainer)との\
 > 違いは「**カーネルを共有するか**」の一点である。

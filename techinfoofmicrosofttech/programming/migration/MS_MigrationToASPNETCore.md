@@ -367,7 +367,7 @@ Web アプリケーションのエントリポイント
   [ASP.NET Core](MS_ASPNETCore)ではソコまでの機能拡充がされる気配が\
   今の所無いと思う。
 - Linux も必須の要件ではないし、ビジネス・アプリケーションの、\
-  Dynamics CRM（`MS_Dynamics.md`）では\
+  [Dynamics CRM](MS_Dynamics)では\
   [Web Forms (ASPX)](MS_ASPNETWebForms)が現役だったりする。
 
   と、個人的には（現段階では、まだ、）結構微妙と考えている。

@@ -73,7 +73,7 @@
 
 #### VSTO
 
-Excelアドイン（`MS_ExcelAddIn.md`）を参照。
+[Excelアドイン](MS_ExcelAddIn)を参照。
 
 #### Office for Mac
 
@@ -84,10 +84,10 @@ Excelアドイン（`MS_ExcelAddIn.md`）を参照。
 #### VBA7
 
 - Office 2010 で導入。
-- 移行の際に注意が必要（VBA移行: `MS_VBAMigration.md`）。
+- 移行の際に注意が必要（[VBA移行](MS_VBAMigration)）。
 
 - なんとなく、
-  - Node.js へ移行されつつある（Excelアドイン（`MS_ExcelAddIn.md`））ように見える。
+  - Node.js へ移行されつつある（[Excelアドイン](MS_ExcelAddIn)）ように見える。
   - …が、過去資産もあるので廃止予定も無い。
   - …が、新規投資も無さそうではある（VBA8 は無いかなと）。
 
@@ -135,8 +135,8 @@ Excelアドイン（`MS_ExcelAddIn.md`）を参照。
 
 - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
 - [Access、Access VBA](MS_AccessAndAccessVBA)
-- VBA移行（`MS_VBAMigration.md`）
-- VBAは何故、最強EUCツールなのか？（`MS_WhyVBAIsTheBestEUCTool.md`）
+- [VBA移行](MS_VBAMigration)
+- [VBAは何故、最強EUCツールなのか？](MS_WhyVBAIsTheBestEUCTool)
 - [End User Computing (EUC)](MS_EndUserComputing)
 
 ---

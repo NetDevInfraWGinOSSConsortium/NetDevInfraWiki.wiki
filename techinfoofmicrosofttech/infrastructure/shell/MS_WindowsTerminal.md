@@ -12,7 +12,7 @@
 - Windows 10の新機能として発表されたソフトウェア
 - Windows 10上でのすべてのCUIシェルを統合可能
   - [CMD](MS_CMD)
-  - [PowerShell](MS_PowerShell)（PowerShell Core: `MS_PowerShellCore.md`）
+  - [PowerShell](MS_PowerShell)（[PowerShell Core](MS_PowerShellCore)）
   - Windows Subsystem for Linux (WSL)（[Windows Subsystem for Linux](MS_WSL)）
   - [SSH](MS_SSH)（上記のシェルから利用可能）
   - [Azure Cloud Shell](MS_AzureCloudShell)

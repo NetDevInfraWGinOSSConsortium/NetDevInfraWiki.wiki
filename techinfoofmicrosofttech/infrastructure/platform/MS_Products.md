@@ -13,8 +13,8 @@
 
 ## Office
 
-- Exchange（`MS_Exchange.md`）
-- SharePoint（`MS_SharePoint.md`）
+- [Exchange](MS_Exchange)
+- [SharePoint](MS_SharePoint)
 - [Office 365](MS_Office365)
 - [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)
 

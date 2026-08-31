@@ -72,10 +72,10 @@
 - [サーバ信頼セキュリティ モデル](MS_ServerTrustSecurityModel)
 - [ベース クライアント セキュリティ モデル](MS_BaseClientSecurityModel)
 
-### Dynamics CRM（`MS_Dynamics.md`）
+### [Dynamics CRM](MS_Dynamics)
 
-- CRM セキュリティモデルの作成（`MS_DynamicsSecurityModel.md`）
-- CRM 追加のセキュリティ オプション（`MS_DynamicsSecurityOptions.md`）
+- [CRM セキュリティモデルの作成](MS_CRMSecurityModel)
+- [CRM 追加のセキュリティ オプション](MS_CRMAdditionalSecurityOptions)
 
 ## Webアプリケーションの脆弱性対策
 

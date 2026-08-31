@@ -57,17 +57,27 @@
 
 - [Windows](MS_Windows)
   - [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)（[IME](MS_IME)）
+    - [WSUS](MS_WSUS)
+    - [Windows 10のパッケージ・マネージャ](MS_WindowsPackageManager)
   - [Windows OSの機能とロール](MS_WindowsOSFeaturesAndRoles)
+    - [マイクロソフト管理コンソール（MMC）](MS_MMC)
+  - [Windows 自動パラメタとチューニング](MS_WindowsAutoTuning) / [Windowsの帯域制御](MS_WindowsBandwidthControl)
+  - [セーフモードで起動](MS_SafeMode)
   - [シェル](MS_Shell)（[コマンド プロンプト](MS_CMD) / [PowerShell](MS_PowerShell) / [Windows Terminal](MS_WindowsTerminal)）
+    - [PowerShell オブジェクトベースのシェル](MS_PowerShellObjectBasedShell)
+    - [PowerShell プロバイダとドライブ](MS_PowerShellProvider)
+    - [PowerShell Module vs Snapin](MS_PowerShellModuleVsSnapin) / [PowerShell Cmdletの作り方](MS_PowerShellCmdlet)
+    - [PowerShellのPS1ファイルの作成と実行](MS_PowerShellPS1File)
+    - [PowerShell Core](MS_PowerShellCore) / [PowerShell ISE](MS_PowerShellISE)
     - [PowerShellをリモートコンピューターで実行](MS_PowerShellRemoting)
-    - [スクリプティング](MS_Scripting)（[BAT](MS_BAT) / [VBS](MS_VBS) / [WSH](MS_WSH)）
+    - [スクリプティング](MS_Scripting)（[BAT](MS_BAT) / [VBS](MS_VBS) / [WSH](MS_WSH) / [Bash](MS_Bash) / [Python on Windows](MS_PythonOnWindows)）
     - [自作CUI（CLI）の話](MS_BuildingYourOwnCLI)（[Sharprompt](MS_CLISharprompt) / [System.CommandLine](MS_CLISystemCommandLine)）
   - [メモリ管理](MS_MemoryManagement)
   - [ウィンドウ メッセージ](MS_WindowMessage)（[SendMessage](MS_SendMessage) / [PostMessage](MS_PostMessage)）
   - [GDI](MS_GDI)
   - [DFS](MS_DFS) / [robocopy](MS_Robocopy)
   - [組み込み系のWindowsを調査](MS_EmbeddedWindows)
-    - [Windows 10 IoT Core](MS_Windows10IoTCore)
+    - [Windows 10 IoT](MS_Windows10IoT) > [Windows 10 IoT Core](MS_Windows10IoTCore)
     - [.NET Micro Framework](MS_DotNetMicroFramework) / [TinyCLR OS](MS_TinyCLROS)
 - [Linux](MS_Linux)
   - [Windows上のLinux](MS_LinuxOnWindows)
@@ -142,6 +152,7 @@
 #### その他
 
 - [プロダクト](MS_Products)
+  - [SharePoint](MS_SharePoint) / [Exchange](MS_Exchange)
   - [SQL Server](MS_SQLServer)
     - [SQL Server のバージョン](MS_SQLServerVersions) / [SQL Server のエディション](MS_SQLServerEditions)（[SQL Server Express](MS_SQLServerExpress)） / [SQL Server のアップグレードと移行](MS_SQLServerUpgradeMigration)
     - 構成・設定
@@ -273,16 +284,25 @@
   - [Hyper-V](MS_HyperV)（[ネットワークの仮想化](MS_HyperVNetworkVirtualization)）
     - [Hyper-V 機能一覧](MS_HyperVFeatures)
     - [Hyper-V バックアップ](MS_HyperVBackup)
+    - [Hyper-V 高可用性オプション](MS_HyperVHighAvailability)
+      - [Hyper-V ライブ・マイグレーション](MS_HyperVLiveMigration)
+    - [Hyper-V NICの推奨構成](MS_HyperVNICConfig)
     - [VHD](MS_VHD)
+  - [System Center](MS_SystemCenter)（[SCVMM 機能一覧](MS_SCVMMFeatures)）
   - [コンテナ技術](MS_ContainerTechnology)
     - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
     - [Rancher Desktop for Windows](MS_RancherDesktop) / [Podman Desktop for Windows](MS_PodmanDesktop)
     - [Windows Serverコンテナ](MS_WindowsServerContainer) / [Hyper-V コンテナ](MS_HyperVContainer)
+    - [Nano Server](MS_NanoServer) / [Server Core](MS_ServerCore)
+    - [Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork)
     - [Visual Studio Tools for Docker](MS_VSToolsForDocker) / [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
+    - [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
+    - [.NET CoreのDockerfile](MS_DotNetCoreDockerfile)
 - [冗長化アーキテクチャ](MS_RedundancyArchitecture)
   - [NLB](MS_NLB) / [MSCS/WSFC](MS_MSCSWSFC)
   - [NLB？MSCS/WSFC？](MS_NLBvsMSCSWSFC)
   - [Application Request Routing (ARR)](MS_ARR)（L7 負荷分散）
+  - [ローリング・アップグレード](MS_RollingUpgrade)
 - [バックアップのいろいろ](MS_BackupVariations)
   - [Windows Server のバックアップ](MS_WindowsServerBackup)
   - [SharePoint のバックアップ](MS_SharePointBackup)
@@ -383,6 +403,8 @@
     - [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET) / [PostgreSQL + NpgSql](MS_PostgreSQLNpgsql)
 - [クラウド系開発](MS_CloudDevelopment)
 - [IoT](MS_IoT)
+  - [.NET On Rasbian](MS_DotNetOnRaspbian)
+    - [Mono On Rasbian](MS_MonoOnRaspbian) / [.NET Core On Rasbian](MS_DotNetCoreOnRaspbian)
 - .NETの言語機能・基盤ライブラリ
   - [ラムダ式って](MS_LambdaExpression) / [式木（Expression Tree）](MS_ExpressionTree) / [拡張メソッド](MS_ExtensionMethods)
   - [列挙型(Enum)の定義](MS_EnumDefinition)
@@ -553,16 +575,36 @@
 - [移行・コンバージョン方式](MS_MigrationAndConversionMethods)
 - [各種、技術毎の移行性](MS_MigratabilityByTechnology)
 - [移行見積もりの概要](MS_MigrationEstimationOverview)
+  - [移行性評価作業の作業内容](MS_MigratabilityAssessmentTasks)
+  - [移行時のテスト工程の工数](MS_MigrationTestEffort)
+- プラットフォーム・サーバ
+  - [Windows, IE移行](MS_WindowsAndIEMigration)（[IEバージョンアップ情報](MS_IEUpgradeInfo)）
+  - [サーバ更改（バージョン・アップ移行）](MS_ServerReplacement)
+  - [OSバージョンアップ時のプロダクトの対応](MS_OSUpgradeProductSupport)
+  - [サポート切れOSの延命処置](MS_EOLOSWorkaround)
+  - [シェル（スクリプト）の移行](MS_ShellScriptMigration)
+- 仮想化・ターミナルサービス
+  - [P2V](MS_P2V) / [ターミナルサービス系への移行](MS_MigrationToTerminalServices)
+- プロダクト別
+  - [VB6の保守](MS_VB6Maintenance) / [VC++バージョンアップ](MS_VCPlusPlusUpgrade)
+  - [VBA移行](MS_VBAMigration)（[Accessバージョンアップ](MS_AccessUpgrade)）
+  - [.NET Coreバージョンアップ](MS_DotNetCoreUpgrade)
 
 ### [事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)
 
 - [事務作業系](MS_ClericalWork)
 - [Microsoft Office](MS_MicrosoftOffice)
   - [Office 365（Microsoft 365）](MS_Office365)
+    - [Microsoft Exchange Online](MS_ExchangeOnline) / [Microsoft SharePoint Online](MS_SharePointOnline)
+    - [Microsoft Power Automate](MS_PowerAutomate)
   - [Visual Basic for Applications (VBA)](MS_VBA)
   - [Office サーバー サイド オートメーション](MS_OfficeServerSideAutomation)
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
+    - [Excel VBA](MS_ExcelVBA) / [Excelアドイン](MS_ExcelAddIn)
+    - [Excelをフロントエンドとして使う](MS_ExcelAsFrontend)
   - [Access、Access VBA](MS_AccessAndAccessVBA)
+  - [Office Script](MS_OfficeScript)
+  - [VBAは何故、最強EUCツールなのか？](MS_WhyVBAIsTheBestEUCTool)
 - [Copilot](MS_Copilot)
 - リモワ・動画関連（[事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics) 内）
 
@@ -574,12 +616,38 @@
 - [ツール類（インデックス）](MS_ToolsIndex)
 - [End User Computing (EUC)](MS_EndUserComputing)
   - [RPA (Robotic Process Automation)](MS_RPA)
+  - [Microsoft Power Platform](MS_PowerPlatform)
+    - [Power Apps](MS_PowerApps) / [Power BI](MS_PowerBI) / [Microsoft Power Automate](MS_PowerAutomate)
 - セルフ・サポート
   - [セルフ・サポートのすゝめ](MS_SelfSupportRecommendation)
   - [最小セット開発のすゝめ](MS_MinimalSetDevelopment)
   - [検索サイトで効率的に情報を得る方法](MS_EfficientWebSearch)
   - [問合せ時、入力頂きたい情報](MS_SupportInquiryChecklist)
 - [ビジネス・アプリケーション](MS_BusinessApplications)
+  - [Dynamics](MS_Dynamics)
+    - [Dynamics CRM](MS_DynamicsCRM) / [Dynamics AX](MS_DynamicsAX)
+    - [Dynamicsのカスタマイズ](MS_DynamicsCustomization)
+      - [CRMのカスタマイズ](MS_CRMCustomization) / [Dynamics AX開発（AOT）](MS_DynamicsAXAOT)
+      - [CRM セキュリティモデルの作成](MS_CRMSecurityModel) / [CRM 追加のセキュリティ オプション](MS_CRMAdditionalSecurityOptions)
+      - [CRM 業務ルールの構成](MS_CRMBusinessRules)
+    - Dynamics CRM の構成
+      - [マーケティング・モジュール](MS_CRMMarketingModule) / [営業モジュール](MS_CRMSalesModule) / [サービス・モジュール](MS_CRMServiceModule)
+      - [共通的なレコード](MS_CRMCommonRecords) / [共通的な機能](MS_CRMCommonFeatures)
+    - Dynamics CRM の導入
+      - [Dynamics CRM Online](MS_DynamicsCRMOnline)
+      - [CRMのシステム要件と必須テクノロジ](MS_CRMSystemRequirements)
+        - [CRMのサーバ要件](MS_CRMServerRequirements) / [CRMのクライアント要件](MS_CRMClientRequirements)
+        - [CRMのサポート・テクノロジ](MS_CRMSupportingTechnologies) / [CRMのエディションとライセンス](MS_CRMEditionsAndLicensing)
+      - [CRMのインストールと構成](MS_CRMInstallation)
+        - [CRMのサーバ機能](MS_CRMServerRoles) / [CRMAppPool](MS_CRMAppPool)
+        - [CRMレポート拡張機能のインストール](MS_CRMReportingExtensions) / [CRMの高可用性オプション](MS_CRMHighAvailability)
+        - [CRMインターネット展開用の構成（IFD）](MS_CRMIFD)
+      - [CRMのアップグレード（2011→2013）](MS_CRMUpgrade2011To2013)
+    - Dynamics CRM の運用
+      - [CRMの展開マネージャを使用した管理](MS_CRMDeploymentManager) / [CRMの展開の管理とトラブルシューティング](MS_CRMDeploymentManagement)
+      - [CRMの電子メールの管理](MS_CRMEmailManagement)
+        - [CRM E-mail Router](MS_CRMEmailRouter) / [CRM サーバー側同期](MS_CRMServerSideSync)
+        - [Outlook用Microsoft Dynamics CRM](MS_OutlookForDynamicsCRM)
 
 ### [カテゴリ一覧](MS_CategoryList)
 

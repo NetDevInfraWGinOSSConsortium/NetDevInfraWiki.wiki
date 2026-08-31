@@ -22,17 +22,17 @@ Excel系のトピック纏め。
 
 #### Excel VBA
 
-（`MS_ExcelVBA.md`）
+- [Excel VBA](MS_ExcelVBA)
 
 #### Excelアドイン
 
-（`MS_ExcelAddIn.md`）
+- [Excelアドイン](MS_ExcelAddIn)
 
 ### その他の機能
 
 #### Excelをフロントエンドとして使う
 
-（`MS_ExcelAsFrontend.md`）
+- [Excelをフロントエンドとして使う](MS_ExcelAsFrontend)
 
 #### Excel ピボット・テーブル、ピボット・グラフ
 

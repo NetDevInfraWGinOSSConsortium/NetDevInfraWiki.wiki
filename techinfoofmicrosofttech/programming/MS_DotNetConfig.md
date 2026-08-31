@@ -119,7 +119,7 @@ FaaS では、どうやって config するのか？的なトピックを纏め�
 
 ## 参考
 
-- Windows 自動パラメタとチューニング（`MS_WindowsAutoTuning.md`）
+- [Windows 自動パラメタとチューニング](MS_WindowsAutoTuning)
 
 - .NET の構成 | Microsoft Learn\
   https://learn.microsoft.com/dotnet/core/extensions/configuration

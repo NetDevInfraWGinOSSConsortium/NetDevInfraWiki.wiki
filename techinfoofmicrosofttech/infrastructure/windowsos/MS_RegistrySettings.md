@@ -106,7 +106,7 @@ New-ItemProperty  'HKCU:\Software\Example' -Name 'Flag' -Value 1 -PropertyType D
   レジストリを直接編集する必要が無い場合は、直接編集の操作を控えること。
 - レジストリ値を変更する場合は、最初に[レジストリをバックアップ](#バックアップ)すること。
 - 参考
-  - Windows 自動パラメタとチューニング（`MS_WindowsAutoTuning.md`）
+  - [Windows 自動パラメタとチューニング](MS_WindowsAutoTuning)
 
 ## その他
 

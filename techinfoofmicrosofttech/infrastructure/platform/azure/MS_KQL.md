@@ -3,7 +3,7 @@
 - 戻る
   - [Azure Data Explorer](MS_AzureDataExplorer)
   - [Log Analytics](MS_LogAnalytics)
-  - SharePoint（`MS_SharePoint.md`）
+  - [SharePoint](MS_SharePoint)
 
 ## 概要
 
@@ -43,7 +43,7 @@
   - ビュー
   - エクスポート
 
-#### SharePoint（`MS_SharePoint.md`）
+#### [SharePoint](MS_SharePoint)
 
 ### 構文
 
@@ -130,7 +130,7 @@ https://tech-blog.cloud-config.jp/
 - Azure Monitor ログ クエリの概要\
   https://learn.microsoft.com/ja-jp/azure/azure-monitor/logs/log-query-overview
 
-#### SharePoint（`MS_SharePoint.md`）
+#### [SharePoint](MS_SharePoint)
 
 - キーワード クエリ言語 (KQL) 構文のリファレンス\
   https://learn.microsoft.com/ja-jp/sharepoint/dev/general-development/keyword-query-language-kql-syntax-reference

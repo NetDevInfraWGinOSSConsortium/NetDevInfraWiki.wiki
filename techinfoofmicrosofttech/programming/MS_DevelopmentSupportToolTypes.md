@@ -365,8 +365,8 @@ BRMS ツールには、以下の２つのタイプが存在する。
 
 - 古くからパッケージ・アドオン開発用の言語や開発ツールが提供されている。
   - SAP：[ABAP](http://ja.wikipedia.org/wiki/ABAP)
-  - Dynamics AX（`MS_DynamicsAX.md`）：X++、AOT（Dynamics AX開発 (AOT)（`MS_DynamicsAXAOT.md`））
-  - Dynamics CRM（`MS_DynamicsCRM.md`）：CRMのカスタマイズ（`MS_CRMCustomization.md`）
+  - [Dynamics AX](MS_DynamicsAX)：X++、AOT（[Dynamics AX開発（AOT）](MS_DynamicsAXAOT)）
+  - [Dynamics CRM](MS_DynamicsCRM)：[CRMのカスタマイズ](MS_CRMCustomization)
     - ソリューションを使用した拡張機能のパッケージ化および配布\
       https://msdn.microsoft.com/ja-jp/library/gg334530.aspx
 
@@ -386,18 +386,18 @@ BRMS ツールには、以下の２つのタイプが存在する。
 
 ### Dynamics
 
-- 参考：Dynamicsのカスタマイズ（`MS_DynamicsCustomization.md`）
+- 参考：[Dynamicsのカスタマイズ](MS_DynamicsCustomization)
 
 #### CRM
 
-- 参考：CRMのカスタマイズ（`MS_CRMCustomization.md`）
+- 参考：[CRMのカスタマイズ](MS_CRMCustomization)
 
 #### AX
 
 リッチクライアントであり、\
 Dynamics CRM とアーキテクチャが異なる。
 
-- 参考：Dynamics AX開発 (AOT)（`MS_DynamicsAXAOT.md`）
+- 参考：[Dynamics AX開発（AOT）](MS_DynamicsAXAOT)
 
 > **補足（Dynamics 製品群の改称）**: 本節の製品名は\
 > **2016 年以降の再編で大きく変わっている**。

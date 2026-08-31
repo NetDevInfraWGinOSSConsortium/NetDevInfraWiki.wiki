@@ -29,11 +29,11 @@
 
 ### Microsoft Power Platform
 
-（`MS_PowerPlatform.md`）
+- [Microsoft Power Platform](MS_PowerPlatform)
 
-- Power Apps（Microsoft Power Platform: `MS_PowerPlatform.md`）
-- Power BI（Microsoft Power Platform: `MS_PowerPlatform.md`）
-- Power Automate（Microsoft Power Platform: `MS_PowerPlatform.md`）
+- Power Apps（[Microsoft Power Platform](MS_PowerPlatform)）
+- Power BI（[Microsoft Power Platform](MS_PowerPlatform)）
+- Power Automate（[Microsoft Power Platform](MS_PowerPlatform)）
 
 ### その他
 

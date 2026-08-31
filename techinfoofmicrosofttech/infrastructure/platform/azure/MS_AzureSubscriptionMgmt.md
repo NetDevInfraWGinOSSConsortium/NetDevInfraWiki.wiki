@@ -52,7 +52,7 @@
 #### [Azure Cloud Shell](MS_AzureCloudShell)
 
 - Azure リソースを管理するための、ブラウザーでアクセスできるシェル。
-- Linux ユーザーは Bash（`MS_Bash.md`）を、Windows ユーザーは PowerShell を選ぶことができる。
+- Linux ユーザーは [Bash](MS_Bash)を、Windows ユーザーは PowerShell を選ぶことができる。
 
 #### [Azure PowerShell](MS_AzurePowerShell)
 

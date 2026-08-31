@@ -180,8 +180,8 @@ VHD（仮想ディスクファイル）だけではなく、VM 設定なども�
 | **ゲスト・レベル** | ゲスト・クラスタ / ゲスト NLB / レプリカ（2012 から）/ 仮想マシン・モニタリング |
 | **ホスト・レベル** | フェイル・オーバー / ライブ・マイグレーション / クイック・マイグレーション |
 
-- Hyper-V 高可用性オプション（`MS_HyperVHighAvailability.md`）
-- Hyper-V ライブ・マイグレーション（`MS_HyperVLiveMigration.md`）\
+- [Hyper-V 高可用性オプション](MS_HyperVHighAvailability)
+- [Hyper-V ライブ・マイグレーション](MS_HyperVLiveMigration)\
   （スタンドアロン ホスト / ホスト クラスタ / SMB ファイル共有）
 
 いずれも [MSCS/WSFC](MS_MSCSWSFC)の上に構築される。

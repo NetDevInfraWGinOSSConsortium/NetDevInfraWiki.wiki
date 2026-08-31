@@ -962,7 +962,7 @@ mssql-deployment  LoadBalancer  10.0.100.250  52.156.45.201  1433:30117/TCP  4h1
 - 最後の `type: LoadBalancer` を削除して再適用\
   （＝ **DB をクラスタ外に公開しない**ようにする）
   - ローカルでは `10.0.75.1` でブリッジ\
-    → Docker for Windowsのネットワーク設定（`MS_DockerForWindowsNetwork.md`）のとおり、\
+    → [Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork)のとおり、\
     **Docker Desktop 2.2.0 から `10.0.75.1` は使用できなくなっている**。
   - Docker Compose では **links 名**を使用する\
     （links は古いので **networks** を使用する）。

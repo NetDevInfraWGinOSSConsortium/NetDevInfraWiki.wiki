@@ -108,7 +108,7 @@ Azure IoT device SDK を使用して開発（利用者にとっては提供さ�
 
 #### Rule
 
-メール、Microsoft Power Automate（`MS_PowerAutomate.md`）、Azure Logic Apps
+メール、[Microsoft Power Automate](MS_PowerAutomate)、Azure Logic Apps
 
 #### Data Export
 

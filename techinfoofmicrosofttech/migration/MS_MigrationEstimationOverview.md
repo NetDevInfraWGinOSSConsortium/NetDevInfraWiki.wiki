@@ -30,7 +30,7 @@
 
 ### 移行性評価作業の作業内容
 
-（`MS_MigratabilityAssessmentTasks.md`）
+- [移行性評価作業の作業内容](MS_MigratabilityAssessmentTasks)
 
 - プログラムの移行性評価作業
 - 環境の移行性評価作業
@@ -50,13 +50,13 @@
 
 ### テスト工数
 
-- 移行時のテスト工程の工数（`MS_MigrationTestEffort.md`）
+- [移行時のテスト工程の工数](MS_MigrationTestEffort)
 - [異種環境への移行時のテスト・ポリシー](MS_CrossPlatformMigrationTestPolicy)
 
 ### ポイント
 
 - 移行見積もりの際は、上記の工数を忘れずに積み上げてください。
-- これらの作業工数を事前に算出するためには、移行性評価作業（`MS_MigratabilityAssessmentTasks.md`）が重要になります。
+- これらの作業工数を事前に算出するためには、[移行性評価作業](MS_MigratabilityAssessmentTasks)が重要になります。
 - また、手修正作業の際、[母体理解（リバースエンジニアリング）](MS_ReverseEngineeringToolsForReengineering)的な作業工数が追加で必要になることもあります。
 
 ---

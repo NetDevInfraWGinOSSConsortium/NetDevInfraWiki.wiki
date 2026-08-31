@@ -276,7 +276,7 @@
 
 #### 移行の考慮点
 
-- ターミナルサービス系への移行（`MS_MigrationToTerminalServices.md`）
+- [ターミナルサービス系への移行](MS_MigrationToTerminalServices)
 
 #### XenApp
 

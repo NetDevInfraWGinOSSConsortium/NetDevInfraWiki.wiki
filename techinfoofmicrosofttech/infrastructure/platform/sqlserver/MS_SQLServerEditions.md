@@ -83,7 +83,7 @@
 - Windows サービスからのみアクセスできるように設計されている。
 
 > **補足**: **Windows Internal Database (WID)** として、\
-> WSUS（`MS_WSUS.md`）や AD FS、\
+> [WSUS](MS_WSUS)や AD FS、\
 > Windows Server Essentials などが内部的に使用している。\
 > 汎用の DB として利用することは想定されていない。
 

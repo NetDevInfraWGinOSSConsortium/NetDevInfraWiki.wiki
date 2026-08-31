@@ -173,7 +173,7 @@ NTT グループが開発した国産 RPA ツール
 
 - SoftBank は Automation Anywhere に 3 億ドル以上を投資した。
 
-#### Power Automate（`MS_PowerAutomate.md`）
+#### [Power Automate](MS_PowerAutomate)
 
 > **補足（Power Automate による「淘汰」はどうなったか）**: 本ページが\
 > 予測した淘汰は、**部分的に起きた**。
@@ -236,7 +236,7 @@ https://valuepartner.ntt-ba.co.jp/solution/winactor/
 
 https://www.it-ex.com/promo/automationanywhere/
 
-#### Power Automate（`MS_PowerAutomate.md`）
+#### [Power Automate](MS_PowerAutomate)
 
 ### サイト
 

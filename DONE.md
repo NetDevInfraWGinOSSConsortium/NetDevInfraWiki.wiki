@@ -1433,16 +1433,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
-| ビルド | [`MS_Build.md`](MS_Build) | `testing/` | 2020-02-27 |
-| Jenkins | [`MS_Jenkins.md`](MS_Jenkins) | `testing/` | 2021-05-24 |
-| GitLab | [`MS_GitLab.md`](MS_GitLab) | `testing/` | 2021-05-24 |
-| SVN vs Git vs TFS | [`MS_SVNvsGitvsTFS.md`](MS_SVNvsGitvsTFS) | `testing/` | 2019-05-30 |
-| Visual Studio App Center | [`MS_VisualStudioAppCenter.md`](MS_VisualStudioAppCenter) | `testing/` | 2019-12-19 |
-| NUnit | [`MS_NUnit.md`](MS_NUnit) | `testing/` | 2018-01-16 |
-| OpenCover | [`MS_OpenCover.md`](MS_OpenCover) | `testing/` | 2018-01-16 |
-| StyelCop | [`MS_StyleCop.md`](MS_StyleCop) | `testing/` | 2018-01-16 |
-| FxCop | [`MS_FxCop.md`](MS_FxCop) | `testing/` | 2018-01-16 |
-| クラウド・インフラ自動化 | [`MS_CloudInfraAutomation.md`](MS_CloudInfraAutomation) | `testing/` | 2021-05-24 |
+| ビルド | [`MS_Build.md`](MS_Build) | `testing/` | 2019-09-05 |
+| Jenkins | [`MS_Jenkins.md`](MS_Jenkins) | `testing/` | 2018-07-31 |
+| GitLab | [`MS_GitLab.md`](MS_GitLab) | `testing/` | 2024-06-04 |
+| SVN vs Git vs TFS | [`MS_SVNvsGitvsTFS.md`](MS_SVNvsGitvsTFS) | `testing/` | 2018-07-31 |
+| Visual Studio App Center | [`MS_VisualStudioAppCenter.md`](MS_VisualStudioAppCenter) | `testing/` | 2026-06-10 |
+| NUnit | [`MS_NUnit.md`](MS_NUnit) | `testing/` | 2020-02-12 |
+| OpenCover | [`MS_OpenCover.md`](MS_OpenCover) | `testing/` | 2020-02-12 |
+| StyelCop | [`MS_StyleCop.md`](MS_StyleCop) | `testing/` | 2018-03-15 |
+| FxCop | [`MS_FxCop.md`](MS_FxCop) | `testing/` | 2018-03-15 |
+| クラウド・インフラ自動化 | [`MS_CloudInfraAutomation.md`](MS_CloudInfraAutomation) | `testing/` | 2020-06-30 |
 
 ※ 正誤・最新化の主なもの。
 　 `StyelCop`: 元ページ名は **StyleCop の誤字**であるため、
@@ -1458,15 +1458,15 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
-| Jmeterのインストール | [`MS_JMeterInstallation.md`](MS_JMeterInstallation) | `testing/` | 2020-05-15 |
+| Jmeterのインストール | [`MS_JMeterInstallation.md`](MS_JMeterInstallation) | `testing/` | 2020-02-21 |
 | Jmeter用語 | [`MS_JMeterTerminology.md`](MS_JMeterTerminology) | `testing/` | 2020-04-19 |
 | JmeterによるWebアプリの負荷テスト | [`MS_JMeterWebAppLoadTest.md`](MS_JMeterWebAppLoadTest) | `testing/` | 2020-05-15 |
-| Jmeterによる3層C/Sの負荷テスト | [`MS_JMeter3TierLoadTest.md`](MS_JMeter3TierLoadTest) | `testing/` | 2020-05-15 |
-| Jmeterによる可変値の追跡 | [`MS_JMeterVariableTracking.md`](MS_JMeterVariableTracking) | `testing/` | 2020-04-19 |
-| Jmeterの正規表現 | [`MS_JMeterRegex.md`](MS_JMeterRegex) | `testing/` | 2020-04-19 |
+| Jmeterによる3層C/Sの負荷テスト | [`MS_JMeter3TierLoadTest.md`](MS_JMeter3TierLoadTest) | `testing/` | 2021-03-16 |
+| Jmeterによる可変値の追跡 | [`MS_JMeterVariableTracking.md`](MS_JMeterVariableTracking) | `testing/` | 2018-04-03 |
+| Jmeterの正規表現 | [`MS_JMeterRegex.md`](MS_JMeterRegex) | `testing/` | 2018-07-10 |
 | Jmeterの結果のレポーティング | [`MS_JMeterReporting.md`](MS_JMeterReporting) | `testing/` | 2018-01-16 |
-| ネットワーク脆弱性対策 | [`MS_NetworkVulnerabilityCountermeasures.md`](MS_NetworkVulnerabilityCountermeasures) | `testing/` | 2020-06-10 |
-| Webアプリケーション脆弱性対策 | [`MS_WebAppVulnerabilityCountermeasures.md`](MS_WebAppVulnerabilityCountermeasures) | `testing/` | 2021-01-19 |
+| ネットワーク脆弱性対策 | [`MS_NetworkVulnerabilityCountermeasures.md`](MS_NetworkVulnerabilityCountermeasures) | `testing/` | 2021-02-11 |
+| Webアプリケーション脆弱性対策 | [`MS_WebAppVulnerabilityCountermeasures.md`](MS_WebAppVulnerabilityCountermeasures) | `testing/` | 2021-02-11 |
 | 因果関係の分析例 | [`MS_CausalAnalysisExamples.md`](MS_CausalAnalysisExamples) | `troubleshooting/` | 2020-04-13 |
 
 添付ファイル:
@@ -3041,15 +3041,15 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
-| ASP.NET の RouteConfig | [`MS_ASPNETRouteConfig.md`](MS_ASPNETRouteConfig) | `web/` | 2018-04-25 |
-| ASP.NET の BundleConfig | [`MS_ASPNETBundleConfig.md`](MS_ASPNETBundleConfig) | `web/` | 2018-04-25 |
-| ASP.NET のプロジェクト・テンプレートの変遷 | [`MS_ASPNETTemplateHistory.md`](MS_ASPNETTemplateHistory) | `web/` | 2018-04-26 |
-| *.aspx.designer.cs(vb)を生成する方法 | [`MS_ASPXDesignerGeneration.md`](MS_ASPXDesignerGeneration) | `web/` | 2021-06-15 |
-| ASP.NET MVCのWebGrid | [`MS_ASPNETMVCWebGrid.md`](MS_ASPNETMVCWebGrid) | `web/` | 2017-03-27 |
-| ASP.NET MVCでDataTableを使用する。 | [`MS_ASPNETMVCDataTable.md`](MS_ASPNETMVCDataTable) | `web/` | 2018-01-16 |
-| ASP.NET Web Forms の Modernization | [`MS_ASPNETWebFormsModernization.md`](MS_ASPNETWebFormsModernization) | `web/` | 2018-04-25 |
-| ASP.NET MVC の Modernization | [`MS_ASPNETMVCModernization.md`](MS_ASPNETMVCModernization) | `web/` | 2018-04-25 |
-| OWIN化手順 | [`MS_OWINMigrationSteps.md`](MS_OWINMigrationSteps) | `web/` | 2018-04-26 |
+| ASP.NET の RouteConfig | [`MS_ASPNETRouteConfig.md`](MS_ASPNETRouteConfig) | `web/` | 2020-02-10 |
+| ASP.NET の BundleConfig | [`MS_ASPNETBundleConfig.md`](MS_ASPNETBundleConfig) | `web/` | 2021-03-31 |
+| ASP.NET のプロジェクト・テンプレートの変遷 | [`MS_ASPNETTemplateHistory.md`](MS_ASPNETTemplateHistory) | `web/` | 2018-12-07 |
+| *.aspx.designer.cs(vb)を生成する方法 | [`MS_ASPXDesignerGeneration.md`](MS_ASPXDesignerGeneration) | `web/` | 2021-11-17 |
+| ASP.NET MVCのWebGrid | [`MS_ASPNETMVCWebGrid.md`](MS_ASPNETMVCWebGrid) | `web/` | 2017-02-27 |
+| ASP.NET MVCでDataTableを使用する。 | [`MS_ASPNETMVCDataTable.md`](MS_ASPNETMVCDataTable) | `web/` | 2018-07-20 |
+| ASP.NET Web Forms の Modernization | [`MS_ASPNETWebFormsModernization.md`](MS_ASPNETWebFormsModernization) | `web/` | 2021-03-31 |
+| ASP.NET MVC の Modernization | [`MS_ASPNETMVCModernization.md`](MS_ASPNETMVCModernization) | `web/` | 2021-03-31 |
+| OWIN化手順 | [`MS_OWINMigrationSteps.md`](MS_OWINMigrationSteps) | `web/` | 2021-07-08 |
 | ASP.NETとSSRSの連携と認証 | [`MS_ASPNETAndSSRS.md`](MS_ASPNETAndSSRS) | `web/` | 2020-05-15 |
 
 ※ 正誤・最新化の主なもの。
@@ -3129,16 +3129,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
-| ASP.NET Core Angularテンプレート | [`MS_ASPNETCoreAngularTemplate.md`](MS_ASPNETCoreAngularTemplate) | `web/` | 2026-06-10 |
-| ASP.NET Core React.jsテンプレート | [`MS_ASPNETCoreReactTemplate.md`](MS_ASPNETCoreReactTemplate) | `web/` | 2026-06-10 |
-| ASP.NET Core React+Reduxテンプレート | [`MS_ASPNETCoreReactReduxTemplate.md`](MS_ASPNETCoreReactReduxTemplate) | `web/` | 2026-06-10 |
-| Node Services | [`MS_NodeServices.md`](MS_NodeServices) | `web/` | 2019-09-04 |
-| Spa Services | [`MS_SpaServices.md`](MS_SpaServices) | `web/` | 2019-09-04 |
-| Visual Studio CodeによるSPA開発 | [`MS_VSCodeSPADevelopment.md`](MS_VSCodeSPADevelopment) | `web/` | 2019-08-08 |
+| ASP.NET Core Angularテンプレート | [`MS_ASPNETCoreAngularTemplate.md`](MS_ASPNETCoreAngularTemplate) | `web/` | 2021-05-27 |
+| ASP.NET Core React.jsテンプレート | [`MS_ASPNETCoreReactTemplate.md`](MS_ASPNETCoreReactTemplate) | `web/` | 2021-05-27 |
+| ASP.NET Core React+Reduxテンプレート | [`MS_ASPNETCoreReactReduxTemplate.md`](MS_ASPNETCoreReactReduxTemplate) | `web/` | 2021-05-27 |
+| Node Services | [`MS_NodeServices.md`](MS_NodeServices) | `web/` | 2019-11-08 |
+| Spa Services | [`MS_SpaServices.md`](MS_SpaServices) | `web/` | 2018-08-29 |
+| Visual Studio CodeによるSPA開発 | [`MS_VSCodeSPADevelopment.md`](MS_VSCodeSPADevelopment) | `web/` | 2026-06-10 |
 | Web Essentials | [`MS_WebEssentials.md`](MS_WebEssentials) | `web/` | 2026-06-10 |
 | .esproj（JavaScript・TypeScriptプロジェクトシステム） | [`MS_ESProj.md`](MS_ESProj) | `web/` | 2026-06-10 |
-| TypeScript | [`MS_TypeScript.md`](MS_TypeScript) | `web/` | 2019-01-05 |
-| JavaScript | [`MS_JavaScript.md`](MS_JavaScript) | `web/` | 2018-11-27 |
+| TypeScript | [`MS_TypeScript.md`](MS_TypeScript) | `web/` | 2019-12-13 |
+| JavaScript | [`MS_JavaScript.md`](MS_JavaScript) | `web/` | 2020-11-16 |
 
 添付ファイル（図）:
 
@@ -3475,12 +3475,12 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
-| WPFのコントロール | [`MS_WPFControls.md`](MS_WPFControls) | `ui_subsystem/` | 2020-04-20 |
+| WPFのコントロール | [`MS_WPFControls.md`](MS_WPFControls) | `ui_subsystem/` | 2017-03-12 |
 | VSデザイナの問題 | [`MS_VSDesignerProblem.md`](MS_VSDesignerProblem) | `ui_subsystem/` | 2021-03-26 |
 | Control.Invoke、.BeginInvoke | [`MS_ControlInvoke.md`](MS_ControlInvoke) | `programming/` | 2018-09-14 |
-| WPFのアーキテクチャ | [`MS_WPFArchitecture.md`](MS_WPFArchitecture) | `ui_subsystem/` | 2020-04-20 |
-| XAMLの書き方（１） | [`MS_XAMLWriting1.md`](MS_XAMLWriting1) | `ui_subsystem/` | 2020-04-20 |
-| XAMLの書き方（２） | [`MS_XAMLWriting2.md`](MS_XAMLWriting2) | `ui_subsystem/` | 2020-04-20 |
+| WPFのアーキテクチャ | [`MS_WPFArchitecture.md`](MS_WPFArchitecture) | `ui_subsystem/` | 2017-03-12 |
+| XAMLの書き方（１） | [`MS_XAMLWriting1.md`](MS_XAMLWriting1) | `ui_subsystem/` | 2017-05-28 |
+| XAMLの書き方（２） | [`MS_XAMLWriting2.md`](MS_XAMLWriting2) | `ui_subsystem/` | 2021-06-11 |
 
 ※ 添付ファイル（図）。
 
@@ -3537,18 +3537,18 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
-| .NETコントロールのカスタマイズ方法 | [`MS_DotNetControlCustomization.md`](MS_DotNetControlCustomization) | `programming/` | 2019-04-04 |
-| Gridのヘッダ固定方法 | [`MS_GridHeaderFix.md`](MS_GridHeaderFix) | `programming/` | 2017-03-27 |
-| GridViewとjQGrid | [`MS_GridViewAndjQGrid.md`](MS_GridViewAndjQGrid) | `programming/` | 2017-03-27 |
+| .NETコントロールのカスタマイズ方法 | [`MS_DotNetControlCustomization.md`](MS_DotNetControlCustomization) | `programming/` | 2019-05-07 |
+| Gridのヘッダ固定方法 | [`MS_GridHeaderFix.md`](MS_GridHeaderFix) | `programming/` | 2020-01-07 |
+| GridViewとjQGrid | [`MS_GridViewAndjQGrid.md`](MS_GridViewAndjQGrid) | `programming/` | 2020-01-07 |
 | Sharp Develop | [`MS_SharpDevelop.md`](MS_SharpDevelop) | `programming/` | 2020-09-02 |
-| Mono Develop | [`MS_MonoDevelop.md`](MS_MonoDevelop) | `programming/` | 2021-04-14 |
-| Xamarin Studio | [`MS_XamarinStudio.md`](MS_XamarinStudio) | `programming/` | 2021-05-19 |
-| Express関連 | [`MS_VisualStudioExpress.md`](MS_VisualStudioExpress) | `programming/` | 2025-06-09 |
-| Visual Studio for Mac | [`MS_VisualStudioForMac.md`](MS_VisualStudioForMac) | `programming/` | 2021-06-15 |
-| Visual Studio＋Apache Cordova | [`MS_VSApacheCordova.md`](MS_VSApacheCordova) | `programming/` | 2020-02-21 |
-| Visual Studio＋Monaca | [`MS_VSMonaca.md`](MS_VSMonaca) | `programming/` | 2017-08-07 |
+| Mono Develop | [`MS_MonoDevelop.md`](MS_MonoDevelop) | `programming/` | 2020-09-02 |
+| Xamarin Studio | [`MS_XamarinStudio.md`](MS_XamarinStudio) | `programming/` | 2020-09-04 |
+| Express関連 | [`MS_VisualStudioExpress.md`](MS_VisualStudioExpress) | `programming/` | 2025-08-21 |
+| Visual Studio for Mac | [`MS_VisualStudioForMac.md`](MS_VisualStudioForMac) | `programming/` | 2020-09-02 |
+| Visual Studio＋Apache Cordova | [`MS_VSApacheCordova.md`](MS_VSApacheCordova) | `programming/` | 2022-01-14 |
+| Visual Studio＋Monaca | [`MS_VSMonaca.md`](MS_VSMonaca) | `programming/` | 2020-02-21 |
 | OSSホスティング・サービス | [`MS_OSSHostingService.md`](MS_OSSHostingService) | `testing/` | 2023-12-13 |
-| Dart・Flutter for Visual Studio Code | [`MS_DartFlutterForVSCode.md`](MS_DartFlutterForVSCode) | `programming/` | 2026-01-13 |
+| Dart・Flutter for Visual Studio Code | [`MS_DartFlutterForVSCode.md`](MS_DartFlutterForVSCode) | `programming/` | 2026-06-10 |
 
 ※ 添付ファイルなし。
 
@@ -3628,16 +3628,16 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
 | --- | --- | --- | --- |
 | Windows 10 IoT Core | [`MS_Windows10IoTCore.md`](MS_Windows10IoTCore) | `platform/` | 2021-05-01 |
-| Visual Studio Kubernetes Tools | [`MS_VSKubernetesTools.md`](MS_VSKubernetesTools) | `virtualization/` | 2026-07-09 |
-| GitHub Copilot Coding Agent | [`MS_GitHubCopilotCodingAgent.md`](MS_GitHubCopilotCodingAgent) | `programming/` | 2026-07-13 |
-| Windows Desktop Packsへの移行 | [`MS_MigrationToWindowsDesktopPacks.md`](MS_MigrationToWindowsDesktopPacks) | `dotnetcore/` | 2020-12-08 |
-| VB6→VB.NET移行 FAQ | [`MS_VB6ToVBNETFAQ.md`](MS_VB6ToVBNETFAQ) | `migration/` | 2017-03-27 |
-| ASP.NET＋クライアント証明書 | [`MS_ASPNETClientCert.md`](MS_ASPNETClientCert) | `certificate/` | 2021-08-25 |
-| .NET Micro Framework | [`MS_DotNetMicroFramework.md`](MS_DotNetMicroFramework) | `platform/` | 2017-08-07 |
-| RPA (Robotic Process Automation) | [`MS_RPA.md`](MS_RPA) | ルート | 2021-05-19 |
-| React Native for Windows | [`MS_ReactNativeForWindows.md`](MS_ReactNativeForWindows) | `desktop/` | 2020-12-08 |
-| .NET4におけるサンドボックス化API | [`MS_DotNet4Sandbox.md`](MS_DotNet4Sandbox) | `programming/` | 2017-03-27 |
-| TinyCLR OS | [`MS_TinyCLROS.md`](MS_TinyCLROS) | `platform/` | 2017-08-07 |
+| Visual Studio Kubernetes Tools | [`MS_VSKubernetesTools.md`](MS_VSKubernetesTools) | `virtualization/` | 2026-07-12 |
+| GitHub Copilot Coding Agent | [`MS_GitHubCopilotCodingAgent.md`](MS_GitHubCopilotCodingAgent) | `programming/` | 2026-07-14 |
+| Windows Desktop Packsへの移行 | [`MS_MigrationToWindowsDesktopPacks.md`](MS_MigrationToWindowsDesktopPacks) | `dotnetcore/` | 2026-01-15 |
+| VB6→VB.NET移行 FAQ | [`MS_VB6ToVBNETFAQ.md`](MS_VB6ToVBNETFAQ) | `migration/` | 2026-01-15 |
+| ASP.NET＋クライアント証明書 | [`MS_ASPNETClientCert.md`](MS_ASPNETClientCert) | `certificate/` | 2021-05-10 |
+| .NET Micro Framework | [`MS_DotNetMicroFramework.md`](MS_DotNetMicroFramework) | `platform/` | 2021-06-23 |
+| RPA (Robotic Process Automation) | [`MS_RPA.md`](MS_RPA) | ルート | 2022-06-15 |
+| React Native for Windows | [`MS_ReactNativeForWindows.md`](MS_ReactNativeForWindows) | `desktop/` | 2021-05-24 |
+| .NET4におけるサンドボックス化API | [`MS_DotNet4Sandbox.md`](MS_DotNet4Sandbox) | `programming/` | 2017-02-27 |
+| TinyCLR OS | [`MS_TinyCLROS.md`](MS_TinyCLROS) | `platform/` | 2019-10-29 |
 | コンストラクタで子コントロール追加すると二重追加される件 | [`MS_DoubleAddedControls.md`](MS_DoubleAddedControls) | `ui_subsystem/` | 2017-10-17 |
 
 ※ 添付ファイル（図）。
@@ -4076,6 +4076,986 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 　 **IMDS に対する SSRF 対策の具体策**（`Metadata: true` 必須・リダイレクト不可、\
 　 外部入力 URL を取得しない設計、[RBAC](MS_RBAC) は最小限）、\
 　 および本 Wiki 内の関連ページへのリンク。
+
+### フェーズ95（10ページ）
+
+配置先: `techinfoofmicrosofttech/migration/`
+
+「移行・マイグレーション」配下の見積もり・方式系と、\
+「各種、技術毎の移行性」からリンクされるプラットフォーム移行系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 移行性評価作業の作業内容 | [`MS_MigratabilityAssessmentTasks.md`](MS_MigratabilityAssessmentTasks) | `migration/` | 2026-01-16 |
+| 移行時のテスト工程の工数 | [`MS_MigrationTestEffort.md`](MS_MigrationTestEffort) | `migration/` | 2026-01-15 |
+| サーバ更改（バージョン・アップ移行） | [`MS_ServerReplacement.md`](MS_ServerReplacement) | `migration/` | 2026-01-15 |
+| OSバージョンアップ時のプロダクトの対応 | [`MS_OSUpgradeProductSupport.md`](MS_OSUpgradeProductSupport) | `migration/` | 2026-01-15 |
+| ターミナルサービス系への移行 | [`MS_MigrationToTerminalServices.md`](MS_MigrationToTerminalServices) | `migration/` | 2026-01-15 |
+| シェル（スクリプト）の移行 | [`MS_ShellScriptMigration.md`](MS_ShellScriptMigration) | `migration/` | 2026-01-15 |
+| P2V | [`MS_P2V.md`](MS_P2V) | `migration/` | 2026-01-15 |
+| サポート切れOSの延命処置 | [`MS_EOLOSWorkaround.md`](MS_EOLOSWorkaround) | `migration/` | 2026-01-15 |
+| Windows, IE移行 | [`MS_WindowsAndIEMigration.md`](MS_WindowsAndIEMigration) | `migration/` | 2026-01-15 |
+| IEバージョンアップ情報 | [`MS_IEUpgradeInfo.md`](MS_IEUpgradeInfo) | `migration/` | 2025-12-10 |
+
+※ 添付ファイル（図以外）
+
+| 移行先ファイル | 添付ファイル |
+| --- | --- |
+| `MS_ServerReplacement.md` | `MS_ServerReplacement_機能・役割（2003→2008R2）.xlsx`（42,574 B） |
+
+※ 正誤・補足の主なもの。
+
+　 `MS_MigratabilityAssessmentTasks.md`: 「ビルト」→「ビルド」を修正。\
+　 段階的に進める 4 段階が**見積もりの確度が上がっていく順**でもあること、\
+　 **3RD パーティ製コンポーネントの棚卸しを最優先で行う**べき理由を補足。
+　 `MS_MigrationTestEffort.md`: 「前提条件下」のリンク先が\
+　 **工数比率を定義している[移行見積もりの概要](MS_MigrationEstimationOverview)**であるため張り替え。\
+　 本文中の「CL」が**チェック リスト**の略であることを明記し、\
+　 移行案件では**入出力が変わらない**性質から回帰テスト（差分比較）が効く点を補足。
+　 `MS_ServerReplacement.md`: 「エスクポート」→「エクスポート」を修正。\
+　 「ストコン」が**ストレート・コンバージョン**の略であることを明記。\
+　 元ページが「ウォッチできてません」としていた **2008 以降の変更点**\
+　 （Server Core、Nano Server、**TLS 1.0/1.1 の既定無効化による接続断**、SMB 署名）と、\
+　 **インプレースは 2 世代先まで**という制約、\
+　 `netsh advfirewall` → **NetSecurity モジュール**、\
+　 `Get-WmiObject` → **`Get-CimInstance`**（PowerShell 7 で前者は削除）を補足。
+　 `MS_OSUpgradeProductSupport.md`: **Microsoft 365 Apps はサポート対象 Windows が動的に定義される**ため、\
+　 永続ライセンス版と対応関係が逆向きになる点、\
+　 DB クライアントの動作保証が **3 次元の組み合わせ**になるため探し難い構造を補足。
+　 `MS_MigrationToTerminalServices.md`: **リモート デスクトップ サービス（RDS）**への改称を追記。\
+　 **固定パスの作業ファイルが全ユーザで衝突する**という定番の罠、\
+　 `Global\` は**サーバ全体で 1 インスタンスに制限したい場合のみ**であること\
+　 （一律に付けると 1 人しか起動できなくなる）、\
+　 画面転送では帯域だけでなく**遅延**が効く点を補足。
+　 `MS_ShellScriptMigration.md`: 「同じ用に」→「同じ様に」を修正。\
+　 **Windows PowerShell 5.1 と PowerShell 7 は別物**であること、\
+　 一括変換ツールが無いため**外側から段階的に置き換える**方針が採れることを補足。
+　 `MS_P2V.md`: **SCVMM の P2V 機能は System Center 2016 以降で削除**されており、\
+　 現在は Disk2VHD または **Azure Migrate** になることを明記。\
+　 P2V が[リホスト](MS_MigrationAndConversionMethods)に相当し\
+　 **サポート切れ OS の問題は解決しない**こと、\
+　 起動時の `INACCESSIBLE_BOOT_DEVICE` などの後始末を補足。
+　 `MS_EOLOSWorkaround.md`: 「最近」が **XP / Server 2003 の EOL 時点**であることを明記。\
+　 カスタムサポートがその後 **ESU として制度化**されたこと（年ごとに価格が上がる、最長 3 年）、\
+　 ネットワーク分離では**持ち込み媒体経由の感染**を防げないことを補足。
+　 `MS_WindowsAndIEMigration.md`: リンクの `www.atmark-it.co.jp` → `www.atmarkit.co.jp` を修正。\
+　 OS ごとに 4 本あった Windows ヘルプの URL はフラグメント違いの同一ページのため 1 本に集約。\
+　 **.NET Framework 4.8 / 4.8.1 が最終**で確認軸が「OS が対応しているか」から\
+　 「**ランタイム自体がサポート期間内か**」へ移ったこと、\
+　 **VB6 ランタイムは現在もサポートされる**（詰まるのは 3RD パーティ製 OCX）ことを補足。
+　 `MS_IEUpgradeInfo.md`: **IE11 デスクトップ アプリは 2022 年 6 月 15 日に提供終了**という\
+　 現在地を冒頭に明記したうえで、当時の互換性問題の事例集として保持した。\
+　 「2022 年 6 月 16 日」は米国時間 6 月 15 日である旨、「使用た場合」→「使用した場合」を修正。\
+　 **互換モード / ドキュメント・モード / ブラウザ・モードの違い**を表で整理。\
+　 著者が「案外、IE が discon にならないかも」と述べた予想は外れたが、\
+　 **LTS なブラウザの需要は IE モードとして残った**という読み方を追記。\
+　 ASP.NET が IE10 を認識しなかった件は\
+　 **バージョン番号を正規表現で判定していた**ことに起因し、\
+　 後年の Chrome / Firefox のバージョン 100 問題と同型であることを補足。\
+　 `showModalDialog` の代替（`<dialog>` + `showModal()`）、\
+　 **WebBrowser コントロール（MSHTML）は IE 提供終了後も動作する**が\
+　 WebView2 への置き換えが推奨されること、\
+　 完全移行時に grep で拾える IE 依存の一覧を追記。
+
+### フェーズ96（10ページ）
+
+配置先: `techinfoofmicrosofttech/migration/`、\
+`techinfoofmicrosofttech/officeandclericaltopics/`
+
+プロダクト別のバージョンアップ／移行系と、そこから連なる Office / EUC 系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| VB6の保守 | [`MS_VB6Maintenance.md`](MS_VB6Maintenance) | `migration/` | 2026-01-15 |
+| VBA移行 | [`MS_VBAMigration.md`](MS_VBAMigration) | `migration/` | 2026-01-15 |
+| VC++バージョンアップ | [`MS_VCPlusPlusUpgrade.md`](MS_VCPlusPlusUpgrade) | `migration/` | 2026-01-15 |
+| .NET Coreバージョンアップ | [`MS_DotNetCoreUpgrade.md`](MS_DotNetCoreUpgrade) | `migration/` | 2026-01-15 |
+| Accessバージョンアップ | [`MS_AccessUpgrade.md`](MS_AccessUpgrade) | `migration/` | 2021-09-22 |
+| VBAは何故、最強EUCツールなのか？ | [`MS_WhyVBAIsTheBestEUCTool.md`](MS_WhyVBAIsTheBestEUCTool) | `officeandclericaltopics/` | 2023-12-13 |
+| Excelアドイン | [`MS_ExcelAddIn.md`](MS_ExcelAddIn) | `officeandclericaltopics/` | 2025-04-22 |
+| Excel VBA | [`MS_ExcelVBA.md`](MS_ExcelVBA) | `officeandclericaltopics/` | 2020-02-28 |
+| Excelをフロントエンドとして使う | [`MS_ExcelAsFrontend.md`](MS_ExcelAsFrontend) | `officeandclericaltopics/` | 2020-02-28 |
+| Office Script | [`MS_OfficeScript.md`](MS_OfficeScript) | `officeandclericaltopics/` | 2025-04-18 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_VB6Maintenance.md`: 「サードパティ製ミドル」→「サードパーティ製ミドル」、\
+　 「VB6ラインタイム」→「VB6 ランタイム」、「合わせてた古いもの」→「合わせた古いもの」を修正。\
+　 **VB6 ランタイムは Windows 11 / Server 2022 でも動作・サポートされる**一方、\
+　 **VBScript は非推奨化され将来削除される**という別ライフサイクルであることを明記。\
+　 保守が行き詰まるのは**ほぼ 3RD パーティ製 OCX / ActiveX** である点、\
+　 `MSXML2.XMLHTTP` の HTTPS 通信は **OS の TLS 設定に依存する**ため\
+　 VB6 側を変更していなくても疎通が落ちること、\
+　 XP Mode / MED-V / App-V / ThinApp の現況と\
+　 現在の代替（VDI、RDS、P2V、MSIX）を補足。\
+　 IE 上でホストされる ActiveX の構成は、IE 提供終了により\
+　 **保守ではなく移行の対象**である旨も追記。
+　 `MS_VBAMigration.md`: 「64 ビット版fficeでも」→「64 ビット版 Office でも」を修正。\
+　 **Microsoft 365 の新規インストールは 64bit 版が既定**となったため\
+　 `PtrSafe` / `LongPtr` 対応が必須作業になること、\
+　 **インターネット由来の Office ファイルのマクロが既定でブロック**されるため\
+　 信頼できる場所またはデジタル署名が要ること、\
+　 **Access Services の廃止**、**VBA は Microsoft 365 でも現役**だが\
+　 Web 版では動かないことを補足。
+　 `MS_VCPlusPlusUpgrade.md`: `CRT_SECURE_NO_WARNINGS` → `_CRT_SECURE_NO_WARNINGS`、\
+　 ワトソン博士の実行ファイル名 `dtwtsn32` → `drwtsn32`、\
+　 「新バージョンのラインタイム」→「ランタイム」、「DDLなどのプロジェクト」→「DLL」を修正。\
+　 **VS 2015 で CRT が UCRT に再構成され、VS 2015〜2022 の再頒布は互換**であるため\
+　 「CRT バージョンアップ ≒ 開発環境のバージョンアップ」の関係が緩和されたこと、\
+　 ワトソン博士は **Windows Error Reporting に置き換わった**こと、\
+　 **MFC の MBCS 廃止は撤回され現在も提供されている**こと、\
+　 UNIX 移植の現在の選択肢（WSL、vcpkg）を補足。
+　 `MS_DotNetCoreUpgrade.md`: **LTS 3 年 / STS 18 か月**というサポート体系のため\
+　 .NET Framework と違い「動いているから触らない」が成立しないこと、\
+　 **.NET Standard は .NET 5 での基盤統合により役割を終えた**こと、\
+　 本ページが繰り返し指摘する `Startup.cs` の変更が\
+　 **.NET 6 の Minimal Hosting で `Program.cs` に集約された**ことを補足。\
+　 また、`IHostingEnvironment` の参考リンクが\
+　 別サイトを指していたため当該 Issue の URL に修正した。
+　 `MS_AccessUpgrade.md`: 本ページが前提とする\
+　 **「SQL Server 側の OLE DB 廃止決定」は 2017 年に撤回**され\
+　 MSOLEDBSQL として再提供されていること（ただし **ADP の廃止は撤回されていない**）、\
+　 **Access Services は 2018 年に提供終了**しており\
+　 「Access アプリへの変換」パスは現在選べないことを明記。\
+　 リンクテーブル方式では ADP と**データ アクセス方式が変わる**ため\
+　 ストアド プロシージャの扱いや性能面の作り直しが要る点を補足。
+　 `MS_WhyVBAIsTheBestEUCTool.md`: 著者の言う「サンドボックス化」が\
+　 **ビルドもデプロイも不要である**という意味であり、\
+　 現代の EUC ツールが同じ条件をクラウド側で満たしていることを補足。\
+　 一方でその手軽さが**マクロの既定ブロック**という統制につながった点も追記。
+　 `MS_ExcelAddIn.md`: **VSTO が普及しなかった理由**を EUC の条件と対比して整理。\
+　 「Node.js で開発するアドイン」は正しくは **Office アドイン（Office.js）**で、\
+　 Node.js は開発時のツールチェーンであり実行環境ではないことを明記。\
+　 **Office アドイン＝開発者向け、Office Script＝EUC 向け**という住み分けを補足。
+　 `MS_ExcelVBA.md`: 元ページの節が見出しのみだったため、\
+　 オートメーションの実務上の注意（`Select` を使わない、\
+　 `Range` を配列で一括処理、`ScreenUpdating`）、\
+　 ユーザー定義関数は**自セル以外を書き換えられない**こと、\
+　 **LAMBDA 関数**という代替を補足。
+　 `MS_ExcelAsFrontend.md`: **フォーム コントロールと ActiveX コントロールの違い**、\
+　 スライサーが**テーブルに対しても使える**こと、\
+　 現在は入力を Power Apps、出力を Power BI、取り込みを Power Query が\
+　 分担する形になっていることを補足。
+　 `MS_OfficeScript.md`: 元ページが「制限がある」とだけ述べていた点を、\
+　 **ユーザーフォームが無い / `MsgBox` が無い / Excel 以外を操作できない /\
+　 外部 API を直接叩けない / イベント駆動が弱い**と具体化。\
+　 **スクリプトがブックの外（OneDrive）に保存される**ため\
+　 VBA の「ファイル 1 つで完結する」性質とは配布の考え方が異なることを表で整理。
+
+### フェーズ97（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/platform/virtualization/`、\
+`techinfoofmicrosofttech/infrastructure/platform/`、\
+`techinfoofmicrosofttech/infrastructure/windowsos/`
+
+仮想化基盤（Hyper-V / System Center）と、Windows のシステム管理系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| System Center | [`MS_SystemCenter.md`](MS_SystemCenter) | `infrastructure/platform/virtualization/` | 2021-04-16 |
+| SCVMM 機能一覧 | [`MS_SCVMMFeatures.md`](MS_SCVMMFeatures) | `infrastructure/platform/virtualization/` | 2021-04-16 |
+| Hyper-V ライブ・マイグレーション | [`MS_HyperVLiveMigration.md`](MS_HyperVLiveMigration) | `infrastructure/platform/virtualization/` | 2018-02-08 |
+| Hyper-V 高可用性オプション | [`MS_HyperVHighAvailability.md`](MS_HyperVHighAvailability) | `infrastructure/platform/virtualization/` | 2020-10-20 |
+| Hyper-V NICの推奨構成 | [`MS_HyperVNICConfig.md`](MS_HyperVNICConfig) | `infrastructure/platform/virtualization/` | 2017-03-27 |
+| Nano Server | [`MS_NanoServer.md`](MS_NanoServer) | `infrastructure/platform/virtualization/` | 2020-04-12 |
+| ローリング・アップグレード | [`MS_RollingUpgrade.md`](MS_RollingUpgrade) | `infrastructure/platform/` | 2017-10-06 |
+| WSUS | [`MS_WSUS.md`](MS_WSUS) | `infrastructure/windowsos/` | 2020-03-11 |
+| Windows 10のパッケージ・マネージャ | [`MS_WindowsPackageManager.md`](MS_WindowsPackageManager) | `infrastructure/windowsos/` | 2020-07-03 |
+| Windows 自動パラメタとチューニング | [`MS_WindowsAutoTuning.md`](MS_WindowsAutoTuning) | `infrastructure/windowsos/` | 2019-02-19 |
+
+※ 添付ファイル（図）
+
+| 移行先ファイル | 図 |
+| --- | --- |
+| `MS_RollingUpgrade.md` | `MS_RollingUpgrade_1.png`（元: `RollingUpgrade.png`） |
+
+※ 正誤・補足の主なもの。
+
+　 `MS_SystemCenter.md`: 「バックアップなどのを行う」→「バックアップなどを行う」を修正。\
+　 各製品に**対応するクラウド側サービス**（Intune、Azure Monitor、Azure Arc）を対置。\
+　 **ネットワーク アクセス保護（NAP）は Windows Server 2016 で削除**済みである旨を追記。\
+　 なお、元ページには `Tags:` 行が無かったため、\
+　 同系ページに合わせて `インフラストラクチャ, Windows, 仮想化` を付与した。
+　 `MS_SCVMMFeatures.md`: 「PxEブート」→ **PXE**、\
+　 「VMMプロビジョニンング・ツール」→「プロビジョニング・ツール」、\
+　 「WindwosPEイメージ」→「Windows PE イメージ」を修正。\
+　 **セルフサービス ポータルは SCVMM 2012 R2 で廃止**済みである旨、\
+　 **PRO は SCOM 必須・動的最適化は SCVMM 単体で動く**という違い、\
+　 NVGRE の **Provider Address / Customer Address** がなぜ別プールなのか、\
+　 「物理スイッチも含めた SDN」という予想が **Windows Server 2016 の SDN** として\
+　 実現したことを補足。\
+　 サービス・テンプレートの発想が現在の **IaC / コンテナ**に受け継がれた点、\
+　 Azure Pack / App Controller の後継が **Azure Local / Azure Arc** である点も追記。\
+　 なお、元ページには `Tags:` 行が無かったため、\
+　 同系ページに合わせて `インフラストラクチャ, Windows, 仮想化` を付与した。
+　 `MS_HyperVLiveMigration.md`: 「やり取りさせること機能」→「やり取りさせる機能」、\
+　 「似て否なるもの」→「似て非なるもの」を修正。\
+　 参考リンクの 1 回目・3 回目がどちらも「構築手順」となっていたため、\
+　 1 回目を「仕組み」と補って区別した。\
+　 フェイル・オーバとの違いが**計画的（無停止）か非計画的（再起動）か**である点、\
+　 著者が指摘する **CSV の単一障害点は記憶域スペース ダイレクト（S2D）で解消**された点、\
+　 **プロセッサ互換性モードはベンダをまたげない**点を補足。
+　 `MS_HyperVHighAvailability.md`: 元ページのリンク `MIPO` は `MPIO` の誤記と思われるが、\
+　 **どちらの名前のページも 3 サイトのダンプに実体が無い**ためリンクを外し、用語表記とした。\
+　 著者が「？」を付けていた\
+　 「ゲスト・クラスタの全ノードを異なるホストに配置する必要があるか」に対し、\
+　 **非対応 VM（`AntiAffinityClassNames`）で自動制御できる**と回答を補足。\
+　 **レプリカは HA ではなく DR**（非同期・手動フェイル・オーバ）であること、\
+　 Exchange / SQL Server / AD DC がレプリカに向かない理由、\
+　 iSCSI がチーミングではなく MPIO である理由、\
+　 **`.BIN` ファイルは Windows Server 2016 以降では作られない**ことを補足。
+　 `MS_HyperVNICConfig.md`: NIC を物理的に分ける前提が 1GbE 時代のものであり、\
+　 現在は **SET で束ねて QoS で分ける Converged Network** が標準であることを補足。\
+　 ライブ・マイグレーション用 NIC が帯域を使い切る性質と、\
+　 転送方式（圧縮 / SMB Direct）についても追記。
+　 `MS_NanoServer.md`: **バージョン 1709 以降、Nano Server はコンテナのベース イメージ専用**\
+　 となり、インストール オプションとしては提供されなくなったことを明記。\
+　 `nanoserver` / `servercore` / `windows` の**ベース イメージの選び分け**を表で整理。
+　 `MS_RollingUpgrade.md`: 「"オン中"あっても」の脱字を「"オン中" であっても」と補った。\
+　 元ページが概要と図のみだったため、\
+　 **成立の条件**（N+1 では足りない場合がある）、\
+　 **混在期間の互換性**（DB スキーマは Expand and Contract で段階的に）、\
+　 Windows 環境での例（**クラスターの OS ローリング アップグレード**、\
+　 ライブ・マイグレーション、LB からの切り離し）を補足した。
+　 `MS_WSUS.md`: 「調べたでメモ」→「調べたのでメモ」を修正。\
+　 **2024 年 9 月に WSUS の非推奨が発表**され、後継が\
+　 Windows Autopatch / Intune / Azure Update Manager である旨を明記。\
+　 **配信の最適化（Delivery Optimization）** による負荷軽減、\
+　 **WID の肥大化とクリーンアップ運用**、\
+　 オフライン構成では**オンライン側と設定を揃える**必要がある点、\
+　 現在の自動化手段（PSWindowsUpdate、二重ホップの注意）を補足。
+　 `MS_WindowsPackageManager.md`: **winget が「アプリ インストーラー」として標準搭載**され\
+　 公式の主流になったこと（`winget configure` による宣言的な環境構築を含む）、\
+　 **PackageManagement（OneGet）は事実上メンテナンス モード**であること、\
+　 Scoop が**管理者権限不要でユーザー プロファイル配下に入れる**設計である理由、\
+　 システム／アプリ層と言語／ライブラリ層を混同しないことを補足。
+　 `MS_WindowsAutoTuning.md`: 「既定値のままでよい」という結論が\
+　 [Windows OSの設計思想](MS_WindowsOSDesignPhilosophy)から導かれること、\
+　 「古いガイドラインが害になる」実例（**TCP 受信ウィンドウの自動チューニング**、\
+　 ページ ファイルの経験則、**メタベースは IIS 7.0 で `applicationHost.config` に置換**）を補足。
+
+※ 台帳の整理（フェーズ95〜97 に付随して実施）
+
+- **TODO.md の重複予約を解消**した。\
+  「Excel ピボット・テーブル、ピボット・グラフ」に\
+  `MS_ExcelPivot.md` と `MS_ExcelPivotTable.md` の**2 つの予約が併存**していたため、\
+  参照箇所が多い `MS_ExcelPivotTable.md` に一本化し、\
+  `MS_SSAS.md` のプレースホルダを張り替えた（そのままでは 1 ページが 2 ファイルに分かれる状態だった）。
+
+- **TODO.md の「元ページ名」がダンプに存在しない予約 7 件を修正**した。\
+  いずれも実体はダンプに存在し、記録側の名前だけが違っていた\
+  （元 Wiki 側の表記ゆれ・誤記を含む）。
+
+| 記録されていた名前 | ダンプ上の実際の名前 | 予約ファイル名 |
+| --- | --- | --- |
+| Bash（Bourne-Again Shell） | Bash | `MS_Bash.md` |
+| XSS対策 | XSS対策の実装方針 | `MS_XSSCountermeasures.md` |
+| SQLインジェクション対策 | SQLインジェクション対策の実装方針 | `MS_SQLInjectionCountermeasures.md` |
+| クライアント・アクセス・ライセンス（CAL） | CAL | `MS_CAL.md` |
+| .NET On Raspbian | .NET On Rasbian | `MS_DotNetOnRaspbian.md` |
+| Mono On Raspbian | Mono On Rasbian | `MS_MonoOnRaspbian.md` |
+| 自習書シリーズとステップ バイ ステップ評価ガイド | 自習書シリーズとテップ バイ ステップ評価ガイド | `MS_SelfStudyGuides.md` |
+
+　 あわせて、「.NET Core On Raspbian」の予約行を削除した\
+　 （同一ファイル `MS_DotNetCoreOnRaspbian.md` に対して\
+　 正しい名前「.NET Core On Rasbian」の行が既に存在したため）。
+
+- **元 Wiki 側でリンクのみ存在していた 4 件**を、\
+  下の「元 Wiki 側のリンク切れ（移行対象外）」相当の扱いに変更した（TODO.md 側で管理）。\
+  いずれも 3 サイトのダンプいずれにも実体が無いことを確認済み。
+
+| 元ページ名 | 参照元での処理 |
+| --- | --- |
+| OAuth 2.0 Pushed Authorization Requests (PAR) | `MS_FAPI.md`（2 箇所）/ `MS_FAPIPart2.md` / `MS_JWTAndOAuth2.md` のリンクを注記に変更し、**RFC 9126** を補記 |
+| OAuth 2.0 Rich Authorization Requests (RAR) | `MS_JWTAndOAuth2.md` のリンクを注記に変更し、**RFC 9396** を補記 |
+| Win32 | `MS_UIAutomation.md` のリンクを注記に変更（[GDI](MS_GDI) で描画するネイティブ Win32 API ベースの UI の意） |
+| 便利ツール | `MS_ToolsIndex.md` のリンクを注記に変更 |
+
+### 「元の更新日」列の再導出（57 行）
+
+本表の「元の更新日」は、冒頭に定義したとおり\
+**PukiWiki ダンプ（`_dump/`）上のページ更新日時**であり、更新チェックの基準になる。\
+しかし、**日付付き 960 行のうち 57 行**がダンプの値と食い違っていたため、\
+**ダンプから再導出して置き換えた**（日付セルのみを書き換え、\
+元ページ名・移行先ファイル・配置先は変更していない）。
+
+食い違いは全体に散っておらず、**次の 7 フェーズに集中**していた。
+
+| フェーズ | 不一致 / 当該フェーズの行数 |
+| --- | --- |
+| 56 | 10 / 10 |
+| 57 | 6 / 10 |
+| 84 | 9 / 10 |
+| 85 | 8 / 10 |
+| 89 | 4 / 6 |
+| 90 | 10 / 12 |
+| 91 | 10 / 12 |
+
+他の約 90 フェーズ・約 900 行はすべて一致していた。\
+また、これらのフェーズ内では**複数ページに同一の日付が使い回されていた**\
+（例：フェーズ56 の「Jenkins」「GitLab」「クラウド・インフラ自動化」が\
+いずれも `2021-05-24` だが、ダンプ上は 2018-07-31 / 2024-06-04 / 2020-06-30 とすべて異なる）。
+
+記載値がページ本文中の日付や `backup/`（PukiWiki の旧版）の日付に\
+由来する可能性も確認したが、**いずれにも一致しなかった（0 / 57）**。\
+したがって、当該フェーズでは**ファイル単位でダンプの更新日時を読まず、\
+クラスタ単位で日付を推測して記録していた**と判断した。
+
+系統的なオフセットではないため一括補正はできず、\
+57 行を個別にダンプの値で再導出している。\
+再導出後、**日付付き 960 行の不一致は 0 件**（残る 2 行は\
+元ページ名の表記ゆれのため突合対象外。後述の「Intelligent Tracking Prevention (ITP)」と\
+MSB4019 の行）。
+
+**再導出した 57 行**（差の大きい順）
+
+| 元ページ名 | 移行先ファイル | 旧（記載） | 新（ダンプ） |
+| --- | --- | --- | --- |
+| VB6→VB.NET移行 FAQ | `MS_VB6ToVBNETFAQ.md` | 2017-03-27 | 2026-01-15 |
+| Visual Studio CodeによるSPA開発 | `MS_VSCodeSPADevelopment.md` | 2019-08-08 | 2026-06-10 |
+| Visual Studio App Center | `MS_VisualStudioAppCenter.md` | 2019-12-19 | 2026-06-10 |
+| Windows Desktop Packsへの移行 | `MS_MigrationToWindowsDesktopPacks.md` | 2020-12-08 | 2026-01-15 |
+| ASP.NET Core React.jsテンプレート | `MS_ASPNETCoreReactTemplate.md` | 2026-06-10 | 2021-05-27 |
+| ASP.NET Core React+Reduxテンプレート | `MS_ASPNETCoreReactReduxTemplate.md` | 2026-06-10 | 2021-05-27 |
+| ASP.NET Core Angularテンプレート | `MS_ASPNETCoreAngularTemplate.md` | 2026-06-10 | 2021-05-27 |
+| .NET Micro Framework | `MS_DotNetMicroFramework.md` | 2017-08-07 | 2021-06-23 |
+| OWIN化手順 | `MS_OWINMigrationSteps.md` | 2018-04-26 | 2021-07-08 |
+| WPFのコントロール | `MS_WPFControls.md` | 2020-04-20 | 2017-03-12 |
+| WPFのアーキテクチャ | `MS_WPFArchitecture.md` | 2020-04-20 | 2017-03-12 |
+| GitLab | `MS_GitLab.md` | 2021-05-24 | 2024-06-04 |
+| ASP.NET の BundleConfig | `MS_ASPNETBundleConfig.md` | 2018-04-25 | 2021-03-31 |
+| ASP.NET Web Forms の Modernization | `MS_ASPNETWebFormsModernization.md` | 2018-04-25 | 2021-03-31 |
+| ASP.NET MVC の Modernization | `MS_ASPNETMVCModernization.md` | 2018-04-25 | 2021-03-31 |
+| XAMLの書き方（１） | `MS_XAMLWriting1.md` | 2020-04-20 | 2017-05-28 |
+| Jenkins | `MS_Jenkins.md` | 2021-05-24 | 2018-07-31 |
+| Gridのヘッダ固定方法 | `MS_GridHeaderFix.md` | 2017-03-27 | 2020-01-07 |
+| GridViewとjQGrid | `MS_GridViewAndjQGrid.md` | 2017-03-27 | 2020-01-07 |
+| Visual Studio＋Monaca | `MS_VSMonaca.md` | 2017-08-07 | 2020-02-21 |
+| TinyCLR OS | `MS_TinyCLROS.md` | 2017-08-07 | 2019-10-29 |
+| OpenCover | `MS_OpenCover.md` | 2018-01-16 | 2020-02-12 |
+| NUnit | `MS_NUnit.md` | 2018-01-16 | 2020-02-12 |
+| Jmeterによる可変値の追跡 | `MS_JMeterVariableTracking.md` | 2020-04-19 | 2018-04-03 |
+| JavaScript | `MS_JavaScript.md` | 2018-11-27 | 2020-11-16 |
+| Visual Studio＋Apache Cordova | `MS_VSApacheCordova.md` | 2020-02-21 | 2022-01-14 |
+| ASP.NET の RouteConfig | `MS_ASPNETRouteConfig.md` | 2018-04-25 | 2020-02-10 |
+| Jmeterの正規表現 | `MS_JMeterRegex.md` | 2020-04-19 | 2018-07-10 |
+| XAMLの書き方（２） | `MS_XAMLWriting2.md` | 2020-04-20 | 2021-06-11 |
+| RPA (Robotic Process Automation) | `MS_RPA.md` | 2021-05-19 | 2022-06-15 |
+| Spa Services | `MS_SpaServices.md` | 2019-09-04 | 2018-08-29 |
+| TypeScript | `MS_TypeScript.md` | 2019-01-05 | 2019-12-13 |
+| クラウド・インフラ自動化 | `MS_CloudInfraAutomation.md` | 2021-05-24 | 2020-06-30 |
+| Jmeterによる3層C/Sの負荷テスト | `MS_JMeter3TierLoadTest.md` | 2020-05-15 | 2021-03-16 |
+| SVN vs Git vs TFS | `MS_SVNvsGitvsTFS.md` | 2019-05-30 | 2018-07-31 |
+| Visual Studio for Mac | `MS_VisualStudioForMac.md` | 2021-06-15 | 2020-09-02 |
+| Xamarin Studio | `MS_XamarinStudio.md` | 2021-05-19 | 2020-09-04 |
+| ネットワーク脆弱性対策 | `MS_NetworkVulnerabilityCountermeasures.md` | 2020-06-10 | 2021-02-11 |
+| ASP.NET のプロジェクト・テンプレートの変遷 | `MS_ASPNETTemplateHistory.md` | 2018-04-26 | 2018-12-07 |
+| Mono Develop | `MS_MonoDevelop.md` | 2021-04-14 | 2020-09-02 |
+| ASP.NET MVCでDataTableを使用する。 | `MS_ASPNETMVCDataTable.md` | 2018-01-16 | 2018-07-20 |
+| ビルド | `MS_Build.md` | 2020-02-27 | 2019-09-05 |
+| React Native for Windows | `MS_ReactNativeForWindows.md` | 2020-12-08 | 2021-05-24 |
+| *.aspx.designer.cs(vb)を生成する方法 | `MS_ASPXDesignerGeneration.md` | 2021-06-15 | 2021-11-17 |
+| Dart・Flutter for Visual Studio Code | `MS_DartFlutterForVSCode.md` | 2026-01-13 | 2026-06-10 |
+| ASP.NET＋クライアント証明書 | `MS_ASPNETClientCert.md` | 2021-08-25 | 2021-05-10 |
+| Jmeterのインストール | `MS_JMeterInstallation.md` | 2020-05-15 | 2020-02-21 |
+| Express関連 | `MS_VisualStudioExpress.md` | 2025-06-09 | 2025-08-21 |
+| Node Services | `MS_NodeServices.md` | 2019-09-04 | 2019-11-08 |
+| StyelCop | `MS_StyleCop.md` | 2018-01-16 | 2018-03-15 |
+| FxCop | `MS_FxCop.md` | 2018-01-16 | 2018-03-15 |
+| .NETコントロールのカスタマイズ方法 | `MS_DotNetControlCustomization.md` | 2019-04-04 | 2019-05-07 |
+| ASP.NET MVCのWebGrid | `MS_ASPNETMVCWebGrid.md` | 2017-03-27 | 2017-02-27 |
+| .NET4におけるサンドボックス化API | `MS_DotNet4Sandbox.md` | 2017-03-27 | 2017-02-27 |
+| Webアプリケーション脆弱性対策 | `MS_WebAppVulnerabilityCountermeasures.md` | 2021-01-19 | 2021-02-11 |
+| Visual Studio Kubernetes Tools | `MS_VSKubernetesTools.md` | 2026-07-09 | 2026-07-12 |
+| GitHub Copilot Coding Agent | `MS_GitHubCopilotCodingAgent.md` | 2026-07-13 | 2026-07-14 |
+
+### フェーズ98（10ページ）
+
+配置先: `techinfoofmicrosofttech/officeandclericaltopics/`、\
+`techinfoofmicrosofttech/`（ルート）、\
+`techinfoofmicrosofttech/infrastructure/platform/`
+
+Power Platform / Dynamics / Office サーバ製品（SharePoint・Exchange）を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Microsoft Power Platform | [`MS_PowerPlatform.md`](MS_PowerPlatform) | `officeandclericaltopics/` | 2025-03-21 |
+| Power Apps | [`MS_PowerApps.md`](MS_PowerApps) | `officeandclericaltopics/` | 2022-03-01 |
+| Microsoft Power Automate | [`MS_PowerAutomate.md`](MS_PowerAutomate) | `officeandclericaltopics/` | 2024-12-17 |
+| Dynamics | [`MS_Dynamics.md`](MS_Dynamics) | `techinfoofmicrosofttech/` | 2017-04-24 |
+| Dynamics CRM | [`MS_DynamicsCRM.md`](MS_DynamicsCRM) | `techinfoofmicrosofttech/` | 2017-03-27 |
+| Dynamics AX | [`MS_DynamicsAX.md`](MS_DynamicsAX) | `techinfoofmicrosofttech/` | 2017-03-01 |
+| SharePoint | [`MS_SharePoint.md`](MS_SharePoint) | `infrastructure/platform/` | 2021-04-16 |
+| Microsoft SharePoint Online | [`MS_SharePointOnline.md`](MS_SharePointOnline) | `officeandclericaltopics/` | 2024-12-17 |
+| Exchange | [`MS_Exchange.md`](MS_Exchange) | `infrastructure/platform/` | 2024-12-17 |
+| Microsoft Exchange Online | [`MS_ExchangeOnline.md`](MS_ExchangeOnline) | `officeandclericaltopics/` | 2024-12-17 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_PowerPlatform.md`: Microsoft Docs へのリンクが\
+　 `…/common-data-service/data-` と途中で切れていたため修正。\
+　 **Common Data Service は Dataverse に改称**、\
+　 **Power Virtual Agents は Copilot Studio に統合・改称**、\
+　 **Power Apps Community Plan は開発者プランに置き換わった**ことを補足。\
+　 著者の「入力 → 加工 → 出力」というパイプラインの見立てが、\
+　 [Excelをフロントエンドとして使う](MS_ExcelAsFrontend)の\
+　 「入力は Power Apps、出力は Power BI」という分担と同じ構図である点も追記。
+　 `MS_PowerApps.md`: 「キャンパス・アプリ」→**キャンバス アプリ**、\
+　 `Power Fx（ローコード言語` の閉じ括弧の欠落、`SharePoint on-line` の表記を修正。\
+　 **キャンバス アプリとモデル駆動型アプリの選び分け**を表で整理。\
+　 著者の「SI とは競合しない」という見立てはおおむね当たったが、\
+　 部門内製の増加により**野良アプリの統制**という新しい課題が生まれ、\
+　 Managed Environments などが追加された点を補足。\
+　 拡張ポイント（プラグイン / Web API / SDK / **PCF**）の現況も追記。
+　 `MS_PowerAutomate.md`: 見出し「フロー（トリガー、アクション、コネクタ」の\
+　 閉じ括弧の欠落、「デクストップ・フロー」→「デスクトップ・フロー」を修正。\
+　 `powerautomate.microsoft.com/` と `ja-jp/` が改行で分断されていた URL を結合。\
+　 **Microsoft Flow → Power Automate への改称**と\
+　 **UI フロー → Power Automate for desktop** の経緯、\
+　 実装上の注意（ポーリング トリガ、`Apply to each` の逐次実行、エラー時の分岐）、\
+　 **API があるならクラウド フロー**という使い分けを補足。\
+　 大量のテンプレート一覧は**当時のスナップショット**である旨を明記したうえで保持し、\
+　 実際に多いのが**通知・承認・転記**の 3 パターンであることを追記。
+　 `MS_Dynamics.md`: **Dynamics 365 への統合**に伴う製品名の対応表を追加。\
+　 なお、元ページには `Tags:` 行が無かったため、\
+　 元 Wiki のタグ語彙にある `ビジネス・アプリケーション` を付与した。
+　 `MS_DynamicsCRM.md`: **機能別アプリ（Sales / Customer Service 等）への分割**と\
+　 **エンティティ → テーブル**という用語変更を明記。\
+　 著者が挙げる「厳密なプロセスを規定しない」「ゆるいトランザクション」が\
+　 **ERP との性格の違い**を表しており、\
+　 整合性をアプリ側で担保しない前提であることを補足。\
+　 「フィード（Yammer）」の Yammer が **Viva Engage** に改称された旨も追記。
+　 `MS_DynamicsAX.md`: 元ページは概要が空だったため、\
+　 ERP としての位置づけ（旧称 Axapta、X++ と AOT、\
+　 **Dynamics 365 Finance / Supply Chain Management への分割**）を補い、\
+　 [Dynamics CRM](MS_DynamicsCRM) との設計思想の違いを表で整理した。\
+　 なお、元ページには `Tags:` 行が無かったため、`ビジネス・アプリケーション` を付与した。
+　 `MS_SharePoint.md`: **SharePoint Designer の提供終了**と\
+　 ワークフローの [Power Automate](MS_PowerAutomate) への移行、\
+　 **サブ サイト階層は非推奨となりフラット + ハブ サイトが推奨**であること、\
+　 「サイト コレクションは 1 つのコンテンツ DB に収まる」制約が\
+　 **容量設計の上限**を意味することを補足。
+　 `MS_SharePointOnline.md`: 元ページは概要の一文のみで詳細・参考が空だったため、\
+　 オンプレミス版との差分を表で整理し、\
+　 **Teams / OneDrive / Lists の実体が SharePoint である**という関係、\
+　 移行時にツールでは移せない範囲（**サーバ サイド コード、サブ サイト階層、\
+　 SharePoint Designer ワークフロー**）を補足した。
+　 `MS_Exchange.md`: **Exchange Server 2016 / 2019 は 2025 年 10 月にサポート終了**、\
+　 後継は Subscription Edition であること、\
+　 オンプレミス版は**インターネットに公開される認証入口**を持つため\
+　 更新適用が特に重要であること、ハイブリッド構成という中間形態を補足。\
+　 なお、元ページには `Tags:` 行が無かったため、\
+　 同じ「プロダクト」配下の [SharePoint](MS_SharePoint) に合わせて\
+　 `インフラストラクチャ` を付与した。
+　 `MS_ExchangeOnline.md`: 本ページが扱う **SMTP AUTH の Basic 認証廃止**について、\
+　 影響が出るのが**業務システムからの自動メール送信**（帳票配信、\
+　 バッチ通知、監視アラート）であり、\
+　 [サーバ更改（バージョン・アップ移行）](MS_ServerReplacement)の\
+　 「既定値の変更による障害」と同じ構図である点を補足。\
+　 洗い出しに **SMTP AUTH クライアント送信レポート**が使えること、\
+　 選択肢（MSAL で OAuth2 / Microsoft Graph / Azure Communication Services）の\
+　 使い分けを表で整理し、**SMTP AUTH 自体の廃止ではない**ことを明記した。
+
+### フェーズ99（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/platform/virtualization/`、\
+`techinfoofmicrosofttech/infrastructure/platform/embedded/`、\
+`techinfoofmicrosofttech/infrastructure/shell/`、\
+`techinfoofmicrosofttech/programming/dotnetcore/`
+
+コンテナ（Docker）と、クロスプラットフォームな実行環境（Raspbian / IoT / シェル）を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Visual Studio Code Docker extension | [`MS_VSCodeDockerExtension.md`](MS_VSCodeDockerExtension) | `infrastructure/platform/virtualization/` | 2020-06-04 |
+| .NET CoreのDockerfile | [`MS_DotNetCoreDockerfile.md`](MS_DotNetCoreDockerfile) | `programming/dotnetcore/` | 2026-05-26 |
+| Docker for Windowsのネットワーク設定 | [`MS_DockerForWindowsNetwork.md`](MS_DockerForWindowsNetwork) | `infrastructure/platform/virtualization/` | 2020-08-06 |
+| Server Core | [`MS_ServerCore.md`](MS_ServerCore) | `infrastructure/platform/virtualization/` | 2020-04-12 |
+| Bash | [`MS_Bash.md`](MS_Bash) | `infrastructure/shell/` | 2026-05-13 |
+| Python on Windows | [`MS_PythonOnWindows.md`](MS_PythonOnWindows) | `infrastructure/shell/` | 2025-07-20 |
+| .NET Core On Rasbian | [`MS_DotNetCoreOnRaspbian.md`](MS_DotNetCoreOnRaspbian) | `infrastructure/platform/embedded/` | 2021-05-17 |
+| .NET On Rasbian | [`MS_DotNetOnRaspbian.md`](MS_DotNetOnRaspbian) | `infrastructure/platform/embedded/` | 2021-04-15 |
+| Mono On Rasbian | [`MS_MonoOnRaspbian.md`](MS_MonoOnRaspbian) | `infrastructure/platform/embedded/` | 2021-04-14 |
+| Windows 10 IoT | [`MS_Windows10IoT.md`](MS_Windows10IoT) | `infrastructure/platform/embedded/` | 2021-06-30 |
+
+※ 添付ファイル（図）
+
+| 移行先ファイル | 図 |
+| --- | --- |
+| `MS_DotNetCoreDockerfile.md` | `MS_DotNetCoreDockerfile_1.png`（元: `hoge.png`） |
+
+※ ファイル名について。元 Wiki のページ名「Rasbian」は\
+　 「Raspbian」（Raspberry + Debian）の綴りが正しいため、\
+　 **ページ名・見出しは元表記のまま**とし、\
+　 移行先ファイル名のみ正しい綴りに合わせた\
+　 （`MS_DotNetOnRaspbian.md` / `MS_MonoOnRaspbian.md` / `MS_DotNetCoreOnRaspbian.md`）。\
+　 これはフェーズ86 の [Windows 10 IoT Core](MS_Windows10IoTCore) で予約した方針の踏襲である。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_VSCodeDockerExtension.md`: 著者が「何が何だか解らない」として\
+　 「恐らく Remote - Containers がソレ」と推測していた点について、\
+　 **実際には 2 つの別々の拡張機能である**ことを表で整理した\
+　 （`ms-azuretools.vscode-docker`（Docker を操作する。現 Container Tools）と\
+　 `ms-vscode-remote.remote-containers`（コンテナの中で開発する。現 Dev Containers））。\
+　 本ページの参考リンクはすべて前者を指す。\
+　 Dev Containers の要点（`devcontainer.json` により**開発環境をコードとして共有**）と、\
+　 著者の「Docker を素で触れるようにしておいたほうが良い」が現在も有効である旨を補足。
+　 `MS_DotNetCoreDockerfile.md`: 「各バーション」→「各バージョン」を修正。\
+　 GitHub の既定ブランチ変更（`master` → `main`）に伴いリンクを修正。\
+　 **.NET 5 以降イメージ名から `core` が外れた**こと、\
+　 `.csproj` を先に COPY する書き方が**レイヤー キャッシュのための定石**であることを補足。\
+　 著者が実験で突き止めた「開発用 Dockerfile の `build` / `publish` は\
+　 F5 実行では通らない」という結論は **Visual Studio の Fast Mode** の挙動として正しいが、\
+　 **Release 構成や Fast Mode 無効時には全ステージがビルドされる**ため、\
+　 削るなら開発専用と割り切るべき旨を注意として追記した。
+　 `MS_DockerForWindowsNetwork.md`: 本ページが **Hyper-V バックエンド**\
+　 （`MobyLinuxVM` / `DockerNAT`）を前提としていることを冒頭に明記し、\
+　 **現行の WSL 2 バックエンドでの構成**を末尾に表で追加した。\
+　 コンテナ間通信はホスト経由ではなく\
+　 **ユーザー定義ネットワーク（コンテナ名で名前解決）**を使うのが現在の方法であること、\
+　 著者が最後にたどり着いた `host.docker.internal` が現在の推奨だが\
+　 **Docker Desktop 限定**である点を補足。
+　 `MS_ServerCore.md`: 元ページはコンテナ用 OS としての側面のみだったため、\
+　 **Windows Server のインストール オプション**というもう 1 つの側面\
+　 （2012 以降は既定。更新の再起動が減り、攻撃対象領域が小さい）を補い、\
+　 [Nano Server](MS_NanoServer) との使い分け（**既存資産のコンテナ化には Server Core が必要**、\
+　 ただし数 GB あり、ホストと Windows バージョンを揃える必要がある）を追記。
+　 `MS_Bash.md`: macOS の既定シェルが **Catalina 以降 zsh に変更**された旨を修正。\
+　 Windows で Bash が動く 4 つの経路（[WSL](MS_WSL) / Git Bash / Cygwin・MSYS2 / コンテナ）を\
+　 区別する必要がある点と、WSL での躓きどころ\
+　 （パス、**CRLF による `bash: \r: command not found`**、パーミッション、性能）を補足。
+　 `MS_PythonOnWindows.md`: 「だたし」→「ただし」を修正。\
+　 **Anaconda は一定規模以上の組織で商用利用が有償**である点、\
+　 winget からのインストール、`py` ランチャーの具体的な使い方、\
+　 PowerShell での `Activate.ps1` が**実行ポリシーでブロックされる**こと\
+　 （`-Scope Process` で回避）、\
+　 `pip` が Windows のプロキシ設定を見ない理由を補足。
+　 `MS_DotNetOnRaspbian.md`: 「Mono が GUI、.NET Core が CUI」という役割分担が、\
+　 **Mono の .NET への統合**と `System.Device.Gpio` 等の整備により\
+　 **解消された**ことを明記（現在は .NET で統一してよい）。
+　 `MS_MonoOnRaspbian.md`: 著者が「ナンチャッテ」「本域」と評した 2 方式について、\
+　 前者（.NET Fx バイナリを Mono で実行）が\
+　 **Windows Forms の非互換・P/Invoke・レジストリ依存**で詰まりやすく、\
+　 後者（[Gtk Sharp](MS_GtkSharp)）は UI 書き直しになる代わりに安定する、\
+　 というトレードオフを表で整理。現在の代替として **Avalonia UI** を挙げた。\
+　 なお、参考リンクのうち「初級　後編」と「パーツサンプル集」は\
+　 元ページで同一 URL が記載されており、どちらが正しいか判断できないため元のまま残した。
+　 `MS_DotNetCoreOnRaspbian.md`: 「Raspberry Pi 4 に .NET 5 SDK を…」のリンクが\
+　 直前の Qiita 記事と同一 URL だったため、ブログのトップ URL に置き換えた。\
+　 **アーキテクチャ毎に Dockerfile を使い分ける**という試行錯誤は、\
+　 現在は **Docker Buildx のマルチ アーキテクチャ ビルド**で一括して扱える旨、\
+　 著者が「[OmniSharp](MS_OmniSharp) の ARM 対応待ち」としていた件は\
+　 **C# 拡張の Roslyn 化により linux-arm64 で解消**したが\
+　 **armv7 は依然対象外**であるため 64bit 版 OS が実質的な解決策である旨、\
+　 `--privileged` は最小権限に絞れる旨を補足。\
+　 また、**.NET 5 はサポート終了**しているため LTS を選ぶこと、\
+　 現在のインストールは `dotnet-install.sh` / APT が使えることも追記。
+　 `MS_Windows10IoT.md`: 3 つの OS のその後を表で整理した。\
+　 **IoT Core は新規開発が終息**（Windows 11 IoT Core は提供されない）しており、\
+　 残っているのは実質 **IoT Enterprise の系列のみ**である点を明記。\
+　 小型ボードで .NET を動かす用途は\
+　 現在 **Linux（Raspberry Pi OS）+ .NET** が現実的である旨を追記。
+
+### フェーズ100（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/shell/`、\
+`techinfoofmicrosofttech/infrastructure/windowsos/`
+
+PowerShell 系（7 ページ）と、Windows OS の管理系（3 ページ）を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PowerShell オブジェクトベースのシェル | [`MS_PowerShellObjectBasedShell.md`](MS_PowerShellObjectBasedShell) | `infrastructure/shell/` | 2022-02-21 |
+| PowerShellのPS1ファイルの作成と実行 | [`MS_PowerShellPS1File.md`](MS_PowerShellPS1File) | `infrastructure/shell/` | 2020-05-18 |
+| PowerShell プロバイダとドライブ | [`MS_PowerShellProvider.md`](MS_PowerShellProvider) | `infrastructure/shell/` | 2018-02-13 |
+| PowerShell Cmdletの作り方 | [`MS_PowerShellCmdlet.md`](MS_PowerShellCmdlet) | `infrastructure/shell/` | 2018-02-13 |
+| PowerShell Module vs Snapin | [`MS_PowerShellModuleVsSnapin.md`](MS_PowerShellModuleVsSnapin) | `infrastructure/shell/` | 2018-02-13 |
+| PowerShell Core | [`MS_PowerShellCore.md`](MS_PowerShellCore) | `infrastructure/shell/` | 2020-03-21 |
+| PowerShell ISE | [`MS_PowerShellISE.md`](MS_PowerShellISE) | `infrastructure/shell/` | 2018-01-29 |
+| Windowsの帯域制御 | [`MS_WindowsBandwidthControl.md`](MS_WindowsBandwidthControl) | `infrastructure/windowsos/` | 2020-11-06 |
+| セーフモードで起動 | [`MS_SafeMode.md`](MS_SafeMode) | `infrastructure/windowsos/` | 2020-04-13 |
+| マイクロソフト管理コンソール（MMC） | [`MS_MMC.md`](MS_MMC) | `infrastructure/windowsos/` | 2021-06-28 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_PowerShellObjectBasedShell.md`: 「Get-Memberコマンドレット調べる」の脱字、\
+　 `sort-obejct` → `sort-object` を修正。\
+　 テキストベースとオブジェクトベースの差が\
+　 **「書式への依存」対「プロパティ名への依存」**として現れることを補足。\
+　 **`Format-*` はパイプラインの終端に置く**（通した後のオブジェクトは別物になる）、\
+　 `$dirs += $ret` は要素数が増えると重い（`List<T>` を使う）という実装上の注意も追記。\
+　 著者の「Windows には強力なテキスト処理の CUI が無い」という指摘は、\
+　 [WSL](MS_WSL) と [winget](MS_WindowsPackageManager) により状況が変わった旨も補足。
+　 `MS_PowerShellProvider.md`: Microsoft Docs のリンクが移転していたため修正。\
+　 プロバイダの設計思想（**すべてを階層的な名前空間として扱う**）により\
+　 `Get-ChildItem` 等が対象を問わず使えること、\
+　 `AD:` / `SQLSERVER:` は**追加モジュールが必要**であること、\
+　 `New-PSDrive` はセッション内でのみ有効であることを補足。
+　 `MS_PowerShellModuleVsSnapin.md`: **PowerShell 3.0 以降はモジュールの自動読み込み**が\
+　 働くため明示的な `Import-Module` は必須ではないこと（それでも書く意味）、\
+　 **Snapin がレジストリ登録を要するため配布性で Module に劣り廃止された**という\
+　 経緯を表で整理。**5.1 では Snapin も動く**ため、\
+　 古い製品の管理スクリプトが PowerShell 7 移行の障壁になる点も追記。\
+　 PowerShell ギャラリーからの導入手順（`Install-Module -Scope CurrentUser`）も補足。
+　 `MS_PowerShellCmdlet.md`: **`[CmdletBinding()]` を付けて Advanced Function にする**と\
+　 `-Verbose` / `-WhatIf` 等の共通パラメーターが使えること、\
+　 **承認された動詞**（`Get-Verb`）に従う命名規約、\
+　 配布には `.psd1`（モジュール マニフェスト）を用意することを補足。\
+　 PowerShell 実装と C# 実装の使い分けを表で整理し、\
+　 C# 製 cmdlet は **.NET Standard 2.0 をターゲットにすると 5.1 と 7 の両方で動く**旨も追記。
+　 `MS_PowerShellPS1File.md`: `powersehll` → `powershell`、`testt.txt` → `test.txt`、\
+　 「スクリプトを終了しや後で」→「終了した後で」を修正。\
+　 **実行ポリシーはセキュリティ境界ではない**（本ページの回避方法が成立することが傍証）\
+　 という位置づけを明記し、実際の境界（署名、AppLocker、制約言語モード）を補足。\
+　 `-Scope Process` と `-ExecutionPolicy Bypass -File` という\
+　 影響の小さい方法、`RemoteSigned` が **Mark of the Web** で判定される仕組み\
+　 （`Unblock-File`）を追記。\
+　 変数スコープの要点が**「読み取りは親を辿るが、代入は常にローカルに新規作成される」**\
+　 ことである点、`param` はファイルの先頭に置く必要がある点も補足。
+　 `MS_PowerShellCore.md`: 元ページの詳細が空だったため、\
+　 **Windows PowerShell 5.1 / PowerShell Core 6.x / PowerShell 7.x** の\
+　 関係を表で整理した（7.0 で "Core" が外れたのは .NET と同じ流れ）。\
+　 移行時の非互換（`Get-WmiObject` の削除、Snapin の廃止、\
+　 **既定エンコーディングの UTF-8 化**、[PowerShell ISE](MS_PowerShellISE) が付属しない）と、\
+　 **5.1 のまま使い続ける判断も現実的**である旨を補足。\
+　 インストール手順の URL は製品名変更に伴い移転しているため修正した。
+　 `MS_PowerShellISE.md`: 「WindowsWindows PowerShell」の重複、\
+　 「Integrated Scripting Environmentnt」の誤記を修正。\
+　 **ISE は機能追加が終了し、[PowerShell Core](MS_PowerShellCore) には付属しない**ため\
+　 現在は [Visual Studio Code](MS_VisualStudioCode) が推奨である旨、\
+　 ISE 固有の挙動（`$Host.Name`、コンソール専用 API が動かない）により\
+　 **ISE で動いたのにタスク スケジューラで失敗する**事故が起こり得る点を補足。
+　 `MS_WindowsBandwidthControl.md`: 帯域制御を**どのレイヤで行うか**（アプリ / OS 送信 / ネットワーク機器）を\
+　 表で整理し、本ページの例が\
+　 [PowerShell プロバイダとドライブ](MS_PowerShellProvider)の\
+　 `IIS:` ドライブの実例になっている点を補足。\
+　 元ページが「？？」としていた **PowerShell からの QoS 操作**\
+　 （`Get-NetQosPolicy` / `New-NetQosPolicy`）を追記。\
+　 なお、「TCP Monitor Plus」と「Traffic Management Controller」の\
+　 アンカー（`#trafficcon` / `#tcpmon`）は入れ替わっている可能性があるが、\
+　 確認できないため元の記載のまま残した。
+　 `MS_SafeMode.md`: 著者の「セーフモードはあまり役に立たない」という評価が\
+　 **「再現しなかった場合に得られる情報が少ない」**という性質によることを補足し、\
+　 次に取るべき手段（**クリーン ブート**による二分探索、イベント ログ、\
+　 [クラッシュ・ダンプ](MS_CrashDump)、`verifier.exe`）を追記。\
+　 **Windows 8 以降［F8］は既定で無効**であるため、現在の起動方法も補足した。\
+　 なお、元ページの冒頭のフッタ表記が他ページと異なる旧い形式\
+　 （「Open棟梁Project - マイクロソフト系技術情報 Wiki」）だったが、\
+　 他ページと同様に当該行は除去している。
+　 `MS_MMC.md`: 著者の「Microsoft 純正品はクロス・プラットフォームを\
+　 意識していないので MMC で開発されている」という指摘はその後\
+　 **Windows Admin Center / Azure Portal / PowerShell** への移行という形で\
+　 裏付けられた旨を補足（**MMC 自体は廃止されていない**）。\
+　 元ページが見出しのみだった「証明書スナップイン」について、\
+　 **ローカル コンピューターと現在のユーザーは別ストア**であること、\
+　 **中間証明機関のチェーン欠落**が定番の障害であること、\
+　 **秘密鍵のアクセス許可**をサービスの実行アカウントに与える必要があることを補い、\
+　 主要な `.msc` の一覧と、リモート接続できる性質\
+　 （[Server Core](MS_ServerCore) の管理に使う）も追記した。
+
+※ 台帳の整理（フェーズ98〜100 に付随して実施）
+
+- **新たに 11 件を予約**した。移行した 3 ページからリンクされているが、\
+  まだ移行していないページ。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| Dynamics CRM Online | `MS_DynamicsCRMOnline.md` | `MS_DynamicsCRM.md` |
+| CRMのシステム要件と必須テクノロジ | `MS_CRMSystemRequirements.md` | `MS_DynamicsCRM.md` |
+| CRMのインストールと構成 | `MS_CRMInstallation.md` | `MS_DynamicsCRM.md` |
+| CRMの展開マネージャを使用した管理 | `MS_CRMDeploymentManager.md` | `MS_DynamicsCRM.md` |
+| CRMのアップグレード（2011→2013） | `MS_CRMUpgrade2011To2013.md` | `MS_DynamicsCRM.md` |
+| マーケティング・モジュール | `MS_CRMMarketingModule.md` | `MS_DynamicsCRM.md` |
+| 営業モジュール | `MS_CRMSalesModule.md` | `MS_DynamicsCRM.md` |
+| サービス・モジュール | `MS_CRMServiceModule.md` | `MS_DynamicsCRM.md` |
+| 共通的なレコード | `MS_CRMCommonRecords.md` | `MS_DynamicsCRM.md` |
+| 共通的な機能 | `MS_CRMCommonFeatures.md` | `MS_DynamicsCRM.md` |
+| PuTTY | `MS_PuTTY.md` | `MS_DotNetCoreOnRaspbian.md` |
+
+　 「マーケティング・モジュール」「営業モジュール」「サービス・モジュール」\
+　 「共通的なレコード」「共通的な機能」は元ページ名が汎用的だが、\
+　 いずれも [Dynamics CRM](MS_DynamicsCRM) の配下ページ\
+　 （ダンプ上の「戻る」が Dynamics CRM）であることを確認したうえで、\
+　 予約ファイル名に `CRM` を含めて識別できるようにした。
+
+### フェーズ101（10ページ）
+
+配置先: `techinfoofmicrosofttech/`（ルート）
+
+[Dynamics CRM](MS_DynamicsCRM) の導入（要件・インストール・構成）系を移行した。\
+フェーズ98で `MS_DynamicsCRM.md` に置いたプレースホルダのうち、導入関連を解消している。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| CRMのシステム要件と必須テクノロジ | [`MS_CRMSystemRequirements.md`](MS_CRMSystemRequirements) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのサーバ要件 | [`MS_CRMServerRequirements.md`](MS_CRMServerRequirements) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのクライアント要件 | [`MS_CRMClientRequirements.md`](MS_CRMClientRequirements) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのサポート・テクノロジ | [`MS_CRMSupportingTechnologies.md`](MS_CRMSupportingTechnologies) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのエディションとライセンス | [`MS_CRMEditionsAndLicensing.md`](MS_CRMEditionsAndLicensing) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのサーバ機能 | [`MS_CRMServerRoles.md`](MS_CRMServerRoles) | `techinfoofmicrosofttech/` | 2020-05-15 |
+| CRMAppPool | [`MS_CRMAppPool.md`](MS_CRMAppPool) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのインストールと構成 | [`MS_CRMInstallation.md`](MS_CRMInstallation) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMレポート拡張機能のインストール | [`MS_CRMReportingExtensions.md`](MS_CRMReportingExtensions) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMの高可用性オプション | [`MS_CRMHighAvailability.md`](MS_CRMHighAvailability) | `techinfoofmicrosofttech/` | 2021-03-15 |
+
+※ 添付ファイルなし。
+
+※ 元ページには `Tags:` 行が無かったため、元 Wiki のタグ語彙にある\
+　 `Dynamics CRM` を付与した（フェーズ101〜103の CRM 系ページに共通。\
+　 例外は `MS_CRMIFD.md` で、内容に即して `認証基盤, クレームベース認証` とした）。\
+　 この旨は `MS_CRMSystemRequirements.md` に移行メモとして記録している。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_CRMSystemRequirements.md`: 「ビジネス・プロセスヘのマッピング」の\
+　 「ヘ」（カタカナ）→「へ」（ひらがな）を修正。\
+　 本ページ群が **Dynamics CRM 2013/2015 世代**を対象にしていることを明記し、\
+　 導入方法論 **Sure Step** がその後 FastTrack に置き換わった旨を補足。
+　 `MS_CRMServerRequirements.md`: 「実行されてること」の脱字を修正。\
+　 [Server Core](MS_ServerCore) と [SQL Server Express](MS_SQLServerExpress) が\
+　 サポート外である理由（フル .NET と SSRS への依存、DB サイズ上限）と、\
+　 SQL Server への接続が **Windows 認証のみ**であることの意味を補足。
+　 `MS_CRMClientRequirements.md`: **IE11 デスクトップ アプリは提供終了**、\
+　 Mobile Express は 2015 以降非推奨である旨を明記。\
+　 ネイティブ アプリが [IFD](MS_CRMIFD) を要求する理由を補った。
+　 `MS_CRMSupportingTechnologies.md`: 「Dynamics CRM にアクセスにインターネットから」の\
+　 語順の乱れを修正。リンク先「CRMのサーバ機能とクライアント要件」は\
+　 実体が無く、[CRMのサーバ機能](MS_CRMServerRoles)と\
+　 [CRMのクライアント要件](MS_CRMClientRequirements)の 2 ページに分かれているため張り替えた。\
+　 Azure AD → **Microsoft Entra ID** の改称、\
+　 [Microsoft Exchange Online](MS_ExchangeOnline) の **Basic 認証廃止**も補足。
+　 `MS_CRMEditionsAndLicensing.md`: 元ページで「・・・」のみだった節を補い、\
+　 Essential / Basic / Professional という当時の体系が\
+　 現在の **Sales / Customer Service 等のアプリ別ライセンス**に\
+　 置き換わっている旨を明記。
+　 `MS_CRMServerRoles.md`: 「ワークフローブロセス」→「ワークフロープロセス」を修正。\
+　 サーバ機能の 3 分割（フロントエンド／バックエンド／展開管理）が\
+　 現在も有効な設計原則である点と、\
+　 **インストール後に基本言語を変更できない**ことの影響を補足。
+　 `MS_CRMAppPool.md`: 元ページが 722 バイトと短いため、\
+　 `CRMAppPool` が何であり、**IIS 側で直接変更してはいけない**\
+　 （展開マネージャ経由で変更する）ことを補った。
+　 `MS_CRMInstallation.md`: IE のゾーン設定が必要な理由、\
+　 インストール時に作成される AD グループと DB 権限の関係、\
+　 「完了後変更不可」の項目に注意すべき理由を補足。
+　 `MS_CRMReportingExtensions.md`: 「全て、既定のレポートは全て SQL ベースの…」の\
+　 重複を整理。フィルター ビューと FetchXML の使い分けを補足し、\
+　 著者が「？？」を付けた箇所に回答を補った。
+　 `MS_CRMHighAvailability.md`: 著者が予想していたとおり\
+　 **データベース ミラーリングは非推奨**となり、\
+　 Always On 可用性グループに置き換わったことを明記。\
+　 [NLB](MS_NLB) のアフィニティ「単一」の意味と、\
+　 両ノードで同じサービス アカウントを使う理由（[SPN](MS_SPN)）を補足。
+
+### フェーズ102（10ページ）
+
+配置先: `techinfoofmicrosofttech/`（ルート）
+
+[Dynamics CRM](MS_DynamicsCRM) の運用（展開管理・アップグレード・セキュリティ・\
+電子メール連携）系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| CRMの展開マネージャを使用した管理 | [`MS_CRMDeploymentManager.md`](MS_CRMDeploymentManager) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMの展開の管理とトラブルシューティング | [`MS_CRMDeploymentManagement.md`](MS_CRMDeploymentManagement) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMのアップグレード（2011→2013） | [`MS_CRMUpgrade2011To2013.md`](MS_CRMUpgrade2011To2013) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMインターネット展開用の構成（IFD） | [`MS_CRMIFD.md`](MS_CRMIFD) | `techinfoofmicrosofttech/` | 2020-05-15 |
+| CRM セキュリティモデルの作成 | [`MS_CRMSecurityModel.md`](MS_CRMSecurityModel) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRM 追加のセキュリティ オプション | [`MS_CRMAdditionalSecurityOptions.md`](MS_CRMAdditionalSecurityOptions) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRMの電子メールの管理 | [`MS_CRMEmailManagement.md`](MS_CRMEmailManagement) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRM E-mail Router | [`MS_CRMEmailRouter.md`](MS_CRMEmailRouter) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| CRM サーバー側同期 | [`MS_CRMServerSideSync.md`](MS_CRMServerSideSync) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| Outlook用Microsoft Dynamics CRM | [`MS_OutlookForDynamicsCRM.md`](MS_OutlookForDynamicsCRM) | `techinfoofmicrosofttech/` | 2017-03-03 |
+
+※ 添付ファイルなし。
+
+※ TODO.md では「CRM セキュリティモデルの作成」を `MS_DynamicsSecurityModel.md`、\
+　 「CRM 追加のセキュリティ オプション」を `MS_DynamicsSecurityOptions.md` として\
+　 予約していたが、他の CRM 系ページと接頭辞を揃えるため\
+　 `MS_CRMSecurityModel.md` / `MS_CRMAdditionalSecurityOptions.md` に改めた。\
+　 唯一のリンク元である `MS_Security.md` のプレースホルダも張り替え済み。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_CRMDeploymentManager.md`: 「SQL Serve」→「SQL Server」の脱字を修正。\
+　 展開マネージャが持つ「第 3 の権限体系（展開管理者）」が\
+　 セキュリティ ロールとは別物であること、\
+　 「削除しても DB は残る」という設計の意図を補足。
+　 `MS_CRMDeploymentManagement.md`: 「転送用メールボックスを関し」→「監視し」を修正。\
+　 リンク先「Windows サービス」の綴りを `MS_WindowsService` に修正。\
+　 **暗号化キーを控えていないと復旧できない**という点が本ページで最も重要である旨、\
+　 CRM Server は「捨てて作り直す」のが復旧手順である旨を強調。
+　 `MS_CRMUpgrade2011To2013.md`: 「設定/設定」の重複、「チェッック」、「構成セッテ」を修正。\
+　 3 つのアップグレード方法のトレードオフを表で整理し、\
+　 [サーバ更改（バージョン・アップ移行）](MS_ServerReplacement)や\
+　 [移行時のテスト工程の工数](MS_MigrationTestEffort)との対応を補足。
+　 `MS_CRMIFD.md`: 「もしくはは同等の語句」の重複を修正。\
+　 手順中の `$ClaimSettings` は前後と整合しない可能性がある旨を注記（元の表記は残置）。\
+　 IFD が「インターネット公開の設定」ではなく\
+　 **クレームベース認証への切り替え**である点を補足。\
+　 本ページのみ `Tags:` を `認証基盤, クレームベース認証` とした。
+　 `MS_CRMSecurityModel.md`: 「セキュリ モデル」「ユーザ個人にに」「アクセク許可」\
+　 「MicrosOft」「性能のが向上する」を修正。\
+　 アクセス レベルの表が 4 段階なのに本文が「5 つすべて」としている\
+　 食い違いを注記。\
+　 複数ロールが **OR で合成される**ことの含意、\
+　 共有による `PrincipalObjectAccess` の肥大化、\
+　 部署移動でレコードの権限が変わる運用上の落とし穴を補足。
+　 `MS_CRMAdditionalSecurityOptions.md`: 「レコードにレコードに対する共有特権」の\
+　 重複を修正。\
+　 ロール／レコード／フィールドの 3 層と、監査が **AND** で構成される点を補足。
+　 `MS_CRMEmailManagement.md`: 3 方式（Outlook クライアント／E-mail Router／\
+　 サーバー側同期）を並列に比較しているが、\
+　 **現在はサーバー側同期の一択**である旨を明記。
+　 `MS_CRMEmailRouter.md`: 見出し「プロファルの数と種類」→「プロファイルの数と種類」を修正。\
+　 E-mail Router が**提供終了**であること、\
+　 「代理送信（Send on Behalf）」と「代理人送信（Send As）」の違いを補足。
+　 `MS_CRMServerSideSync.md`: 「アクティでないメールボックスの無効化する」を修正。\
+　 元ページの表で Online 行の一部の列が空欄だった箇所を注記。\
+　 POP3 / SMTP では予定・取引先担当者・タスクが同期できない点を補足。
+　 `MS_OutlookForDynamicsCRM.md`: 見出し「オンラン」→「オンライン」を修正。\
+　 手順の「表示で［いいえ］」が前後と整合しないため注記。\
+　 この Outlook 用クライアント（アドイン）は**提供終了**しており、\
+　 現在は Web ベースの **Dynamics 365 App for Outlook** である旨を明記。\
+　 オフライン同期が**フィールド レベルで後勝ち**である仕様の含意を補足。
+
+### フェーズ103（10ページ）
+
+配置先: `techinfoofmicrosofttech/`（ルート）
+
+[Dynamics CRM](MS_DynamicsCRM) のモジュール構成・共通機能・カスタマイズ系と、\
+[Dynamics](MS_Dynamics) のカスタマイズ（[AX](MS_DynamicsAX) を含む）を移行した。\
+これによりフェーズ98で `MS_DynamicsCRM.md` に置いたプレースホルダは全て解消した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Dynamics CRM Online | [`MS_DynamicsCRMOnline.md`](MS_DynamicsCRMOnline) | `techinfoofmicrosofttech/` | 2017-03-01 |
+| Dynamicsのカスタマイズ | [`MS_DynamicsCustomization.md`](MS_DynamicsCustomization) | `techinfoofmicrosofttech/` | 2017-03-01 |
+| Dynamics AX開発 (AOT) | [`MS_DynamicsAXAOT.md`](MS_DynamicsAXAOT) | `techinfoofmicrosofttech/` | 2017-03-01 |
+| CRMのカスタマイズ | [`MS_CRMCustomization.md`](MS_CRMCustomization) | `techinfoofmicrosofttech/` | 2020-04-20 |
+| CRM 業務ルールの構成 | [`MS_CRMBusinessRules.md`](MS_CRMBusinessRules) | `techinfoofmicrosofttech/` | 2017-02-27 |
+| マーケティング・モジュール | [`MS_CRMMarketingModule.md`](MS_CRMMarketingModule) | `techinfoofmicrosofttech/` | 2017-04-05 |
+| 営業モジュール | [`MS_CRMSalesModule.md`](MS_CRMSalesModule) | `techinfoofmicrosofttech/` | 2017-04-22 |
+| サービス・モジュール | [`MS_CRMServiceModule.md`](MS_CRMServiceModule) | `techinfoofmicrosofttech/` | 2017-03-27 |
+| 共通的なレコード | [`MS_CRMCommonRecords.md`](MS_CRMCommonRecords) | `techinfoofmicrosofttech/` | 2017-03-27 |
+| 共通的な機能 | [`MS_CRMCommonFeatures.md`](MS_CRMCommonFeatures) | `techinfoofmicrosofttech/` | 2020-02-21 |
+
+※ 添付ファイルなし。
+
+※ 「マーケティング・モジュール」は、元ページが\
+　 「概要」の見出しのみで**本文が書かれていなかった**（398 バイト）。\
+　 見出しだけを移行しても意味がないため、\
+　 [Dynamics CRM](MS_DynamicsCRM) 本体ページの記述と、\
+　 姉妹ページである[営業モジュール](MS_CRMSalesModule)・\
+　 [サービス・モジュール](MS_CRMServiceModule)の構成から位置づけを補い、\
+　 その旨を移行メモとして明記した。\
+　 著者による本文が加筆された場合は、当該節を置き換えること。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_DynamicsCRMOnline.md`: 「ユーザビューの作成管・管理」の衍字を修正。\
+　 「サブスクリプションによって制限が異なる。」の直後にあった\
+　 対応の無い閉じ括弧「」」を除去。\
+　 「管理者が更新を承認するまで更新されない」というモデルが\
+　 現在の**年 2 回のリリース ウェーブ**方式に置き換わっている点、\
+　 Office 365 管理センター → **Microsoft 365 管理センター**、\
+　 記憶域が **データベース / ファイル / ログ**の 3 種に分かれた点を補足。
+　 `MS_DynamicsCustomization.md`: 「諸パケージ」→「諸パッケージ」を修正。\
+　 「パッケージ付属の開発ツールはその製品でしか通用しないスキルになる」という\
+　 著者の見立てが、現在の**ローコード / ノーコード全般**に当てはまること、\
+　 Dynamics 側がその後 [Power Platform](MS_PowerPlatform) へ統合した経緯を補足。\
+　 本ページと `MS_DynamicsAXAOT.md` は CRM 専用ではないため、\
+　 `Tags:` は [Dynamics](MS_Dynamics) と同じ `ビジネス・アプリケーション` とした。
+　 `MS_DynamicsAXAOT.md`: 「アセンプリ」→「アセンブリ」、\
+　 「基本列挙方」→「基本列挙型」を修正。\
+　 AOT が **AX 2012 までの開発環境**であり、\
+　 後継の Dynamics 365 Finance and Operations では\
+　 Visual Studio + ファイル化されたソース + [Azure DevOps](MS_AzureDevOps) に\
+　 変わっている旨を明記。\
+　 著者が「大規模開発向けではなさそう」と評した理由（AOT がモデル ストア（DB）で\
+　 管理されるためテキスト系 VCS と相性が悪い）と、\
+　 レイヤーが**継承ではなくコピー**であることが\
+　 「カスタマイズが案外面倒」の原因である点を補足。\
+　 **.NET Business Connector は廃止**されている旨も追記。
+　 `MS_CRMCustomization.md`: 「サイズが小さくて済管理も容易」の脱字、\
+　 「開発用用途の」の重複、「インポートフィアル」→「インポートファイル」、\
+　 「RetrieveMultipleMethod メソッド」の重複、\
+　 `WhoAml` → `WhoAmIRequest`（`I` を `l` と表記した綴り誤り）を修正。\
+　 「アンマネージド ソリューションを削除すると既定のソリューションから\
+　 カスタマイズも削除される」は直前の記述と矛盾しており、\
+　 **実際には実体は削除されない**旨を注記。\
+　 「インポート元の方がバージョン番号が大きい場合はインポート不可能」も\
+　 記述が逆である旨を注記。\
+　 リンク先だった `WF` は元 Wiki 側に実体が無かったため、\
+　 プレーン テキストとし正式名称（Windows Workflow Foundation）を補った。\
+　 [SOAP](MS_SOAP) エンドポイントと OData v2 が**Web API に一本化**された点、\
+　 「エンティティ／フィールド／関連付け」が現在の Dataverse では\
+　 「テーブル／列／リレーションシップ」である点も補足。
+　 `MS_CRMBusinessRules.md`: 「読み取り変更」→「読み取り専用」、\
+　 「するかどうを変更する」（3 箇所）の脱字を修正。\
+　 元ページで「・・・」のみだった「スコープ＞エンティティ」の節と、\
+　 「？」付きで列挙されていた画面名を整理して補った。\
+　 「AND のみ、OR は別ルールに分ける」という制約が\
+　 現在は **AND / OR の切り替えと Else 分岐**で解消されている旨を補足。
+　 `MS_CRMServiceModule.md`: 元ページの「サポート情報をキューで管理する」は、\
+　 キューの管理対象が**サポート情報（ナレッジ記事）ではなく作業アイテム**であるため、\
+　 リンクは残したうえで読み替えを注記。
+　 `MS_CRMCommonFeatures.md`: 概要が\
+　 「『Dynamics CRM』の共通的な**レコード**について説明します。」となっていたが、\
+　 これは[共通的なレコード](MS_CRMCommonRecords)からの転記時の写し誤りと判断し修正。\
+　 見出し「タクス」→「タスク」を修正。\
+　 「[FetchXML](MS_CRMCustomization) を使用して**自由 SQL** を実装できる」は\
+　 FetchXML が SQL そのものを書ける仕組みではないため注記。\
+　 リンク先「CRM グラフ・ダッシュボードのカスタマイズ」は元 Wiki 側に実体が無く、\
+　 実在するのは「CRM グラフのカスタマイズ」と「CRM ダッシュボードのカスタマイズ」の\
+　 2 ページであるため、グラフ／ダッシュボードの各節に割り当てた。\
+　 元ページで「・・・」または見出しのみだった「ダイアログ・ボックス」「操作」の\
+　 各節を整理・補完し、**ダイアログとクラシック ワークフローは非推奨／廃止**で\
+　 [Power Automate](MS_PowerAutomate) に置き換わっている旨を明記。
+
+※ 台帳の整理（フェーズ101〜103 に付随して実施）
+
+- TODO.md から**移行済みの 17 行を削除**した。
+
+- **新たに 27 件を予約**した。移行したページからリンクされているが、\
+  まだ移行していないページ。いずれもダンプに実体があることを確認済み。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| 営業管理 | `MS_CRMSalesManagement.md` | `MS_CRMSalesModule.md` |
+| 潜在顧客の管理 | `MS_CRMLeadManagement.md` | `MS_CRMSalesModule.md` |
+| 営業案件の管理 | `MS_CRMOpportunityManagement.md` | `MS_CRMSalesModule.md` |
+| 製品カタログ | `MS_CRMProductCatalog.md` | `MS_CRMSalesModule.md` |
+| 受注処理 | `MS_CRMOrderProcessing.md` | `MS_CRMSalesModule.md` |
+| 営業の指標と目標 | `MS_CRMSalesGoals.md` | `MS_CRMSalesModule.md` |
+| 営業分析 | `MS_CRMSalesAnalytics.md` | `MS_CRMSalesModule.md` |
+| 顧客サービス | `MS_CRMCustomerService.md` | `MS_CRMServiceModule.md` |
+| サポート案件 | `MS_CRMCase.md` | `MS_CRMServiceModule.md` |
+| サポート情報 | `MS_CRMKnowledgeBase.md` | `MS_CRMServiceModule.md` |
+| キューの管理 | `MS_CRMQueueManagement.md` | `MS_CRMServiceModule.md` |
+| 契約 | `MS_CRMContract.md` | `MS_CRMServiceModule.md` |
+| サービスの指標と目標 | `MS_CRMServiceGoals.md` | `MS_CRMServiceModule.md` |
+| サービス分析 | `MS_CRMServiceAnalytics.md` | `MS_CRMServiceModule.md` |
+| サービス・スケジュール設定 | `MS_CRMServiceScheduling.md` | `MS_CRMServiceModule.md` |
+| 主キー フィールド | `MS_CRMPrimaryKeyField.md` | `MS_CRMCommonRecords.md` |
+| 顧客エンティティ | `MS_CRMCustomerEntity.md` | `MS_CRMCommonRecords.md` |
+| 活動エンティティ | `MS_CRMActivityEntity.md` | `MS_CRMCommonRecords.md` |
+| CRM エンティティのカスタマイズ | `MS_CRMEntityCustomization.md` | `MS_CRMCustomization.md` |
+| CRM フィールドのカスタマイズ | `MS_CRMFieldCustomization.md` | `MS_CRMCustomization.md` |
+| CRM 関連付けの管理 | `MS_CRMRelationshipManagement.md` | `MS_CRMCustomization.md` |
+| CRM フォームのカスタマイズ | `MS_CRMFormCustomization.md` | `MS_CRMCustomization.md` |
+| CRM ビューのカスタマイズ | `MS_CRMViewCustomization.md` | `MS_CRMCustomization.md` |
+| CRM グラフのカスタマイズ | `MS_CRMChartCustomization.md` | `MS_CRMCustomization.md` |
+| CRM ダッシュボードのカスタマイズ | `MS_CRMDashboardCustomization.md` | `MS_CRMCustomization.md` |
+| CRM 業務プロセス フロー | `MS_CRMBusinessProcessFlow.md` | `MS_CRMCustomization.md` |
+| アプリケーションプール | `MS_ApplicationPool.md` | `MS_CRMAppPool.md` |
 
 ## opentouryo
 

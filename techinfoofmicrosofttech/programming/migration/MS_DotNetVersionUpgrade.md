@@ -9,7 +9,7 @@
 - 本ページでは、.NET Framework ランタイムや開発環境のバージョンアップ\
   に伴う .NET プログラムの環境移行、コンバージョン移行の作業範囲を扱います。
 - プラットフォーム移行に伴う環境移行については、\
-  Windows, IE移行（`MS_WindowsAndIEMigration.md`）、[64bit対応](MS_Support64bit)を参照下さい。
+  [Windows, IE移行](MS_WindowsAndIEMigration)、[64bit対応](MS_Support64bit)を参照下さい。
 
 - また、下記の内、コンバージョン移行に該当する移行見積もりに関しては、\
   プログラムの移行性評価作業として、\
@@ -634,7 +634,7 @@ OSS のメンテ状況や、以下の様な移行情報の有無を確認して�
 
 ### [Windows Desktop Packsへの移行](MS_MigrationToWindowsDesktopPacks)
 
-### .NET Coreバージョンアップ（`MS_DotNetCoreUpgrade.md`）
+### [.NET Coreバージョンアップ](MS_DotNetCoreUpgrade)
 
 ## 関連リンク
 

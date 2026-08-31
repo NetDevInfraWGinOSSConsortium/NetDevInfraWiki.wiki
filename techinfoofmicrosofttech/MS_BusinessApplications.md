@@ -11,10 +11,10 @@
 
 ## Dynamics
 
-（`MS_Dynamics.md`）
+- [Dynamics CRM](MS_Dynamics)
 
-- Dynamics CRM（`MS_DynamicsCRM.md`）
-- Dynamics AX（`MS_DynamicsAX.md`）
+- [Dynamics CRM](MS_DynamicsCRM)
+- [Dynamics AX](MS_DynamicsAX)
 
 > **補足（最新化）**: Dynamics CRM と Dynamics AX は、いずれも
 > **Dynamics 365** に統合・改称されている。

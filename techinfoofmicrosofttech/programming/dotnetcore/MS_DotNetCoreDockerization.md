@@ -1,7 +1,7 @@
 # .NET CoreのDockerコンテナ化
 
 - 戻る（[.NET Core](MS_DotNetCore)）
-  - .NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`）
+  - [.NET CoreのDockerfile](MS_DotNetCoreDockerfile)
   - .NET CoreのDockerコンテナ化
 
 ## 概要
@@ -73,11 +73,11 @@ COPY --from=build /app ./
 
 埋め込まれたリソースとして埋め込む。
 
-### Dockerfile（`MS_DotNetCoreDockerfile.md`）
+### [Dockerfile](MS_DotNetCoreDockerfile)
 
 #### 開発用から本番用に切り替える。
 
-コチラ（.NET CoreのDockerfile（`MS_DotNetCoreDockerfile.md`））でも言及した通り、別物なので。
+コチラ（[.NET CoreのDockerfile](MS_DotNetCoreDockerfile)）でも言及した通り、別物なので。
 
 - https://github.com/NetDevInfraWGinOSSConsortium/OAuth2OidcArchitOnDocker/blob/develop/programs/MultiPurposeAuthSiteCore/MultiPurposeAuthSiteCore/Dockerfile
 - https://github.com/NetDevInfraWGinOSSConsortium/OAuth2OidcArchitOnDocker/blob/develop/DockerHub/Push/MultiPurposeAuthSiteCore/Dockerfile

@@ -120,7 +120,7 @@ CUIのインターフェイス変更は比較的少なく安定しているよ�
 
 ### 自動パラメタ
 
-（Windows 自動パラメタとチューニング: `MS_WindowsAutoTuning.md`）
+（[Windows 自動パラメタとチューニング](MS_WindowsAutoTuning)）
 
 ## 設定方法の違いの影響
 

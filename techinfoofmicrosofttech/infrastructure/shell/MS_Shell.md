@@ -135,7 +135,7 @@ Windowsの様に特別、名称は付与されていない\
 #### CUIシェルを持つスクリプト言語
 
 - B系
-  - Bash（Bourne-Again Shell）（`MS_Bash.md`）
+  - [Bash（Bourne-Again Shell）](MS_Bash)
   - sh（Bourne Shell）
   - ksh（Korn Shell）
 - C系

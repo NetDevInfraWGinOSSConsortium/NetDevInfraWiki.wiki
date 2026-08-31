@@ -1,11 +1,11 @@
 # Power BI
 
 - 戻る
-  - Microsoft Power Platform（`MS_PowerPlatform.md`）
-    - Power Apps（`MS_PowerApps.md`）
+  - [Microsoft Power Platform](MS_PowerPlatform)
+    - [Power Apps](MS_PowerApps)
     - Power BI
-    - Power Automate（Microsoft Power Platform（`MS_PowerPlatform.md`））
-    - Power Virtual Agents（Microsoft Power Platform（`MS_PowerPlatform.md`））
+    - Power Automate（[Microsoft Power Platform](MS_PowerPlatform)）
+    - Power Virtual Agents（[Microsoft Power Platform](MS_PowerPlatform)）
   - [AzureのBI系サービス](MS_AzureBIServices)
     - Power BI
     - [Azure Analysis Services](MS_SSAS)
@@ -26,7 +26,7 @@
 >                        ・可視化                           ・スケジュール更新
 > ```
 >
-> 本ページが 2 つの文脈（Power Platform（`MS_PowerPlatform.md`） と\
+> 本ページが 2 つの文脈（[Power Platform](MS_PowerPlatform) と\
 > [AzureのBI系サービス](MS_AzureBIServices)）から参照されているのは、\
 > Power BI が**業務部門のツール**であると同時に\
 > **Azure のデータ基盤の出口**でもあるためである。

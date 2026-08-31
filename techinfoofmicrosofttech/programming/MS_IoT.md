@@ -13,7 +13,7 @@
 
 ### 組込系Windows（組み込み系のWindowsを調査：[組み込み系のWindowsを調査](MS_EmbeddedWindows)）
 
-- Windows 10 IoT（`MS_Windows10IoT.md`）
+- [Windows 10 IoT](MS_Windows10IoT)
 - [Windows 10 IoT Core](MS_Windows10IoTCore)
 
 ### 組込系Linux（組み込み系のLinuxを調査：[組み込み系のLinuxを調査](MS_EmbeddedLinux)）

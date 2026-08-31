@@ -11,7 +11,7 @@
 
 ### 基本的な考え方
 
-- SQL Server は、Windows Server（Windows 自動パラメタとチューニング（`MS_WindowsAutoTuning.md`））と同様に、\
+- SQL Server は、Windows Server（[Windows 自動パラメタとチューニング](MS_WindowsAutoTuning)）と同様に、\
   既定のパラメータ設定で利用しても、大部分のユーザの負荷に対して適切に実行される。
 - ただし、高い負荷が長時間変化しないような場合、\
   サーバの設定をチューニングすることにより、性能が向上する可能性がある。

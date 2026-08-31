@@ -9,7 +9,7 @@
 
 - [Azure](MS_Azure) Subscription の管理で、そろそろ必要になったので。
 - Azure リソースを管理するための、ブラウザーでアクセスできるシェル。
-- Linux ユーザーは Bash（`MS_Bash.md`）を、\
+- Linux ユーザーは [Bash](MS_Bash)を、\
   Windows ユーザーは [PowerShell](MS_PowerShell)を選ぶことができる。
   - 各ツールに Bash と PowerShell 両方のエクスペリエンスのサポートがあるもよう。
   - Bash サポートが先で PowerShell は後発（プレビュー）だったりした。
@@ -33,7 +33,7 @@ Azure Cloud Shell を起動して、以下を選択すれば、直ちにシェ�
 
 ### シェル言語
 
-- Bash（`MS_Bash.md`）
+- [Bash](MS_Bash)
 - [PowerShell](MS_PowerShell)
 
 ### セッション維持

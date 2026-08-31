@@ -4,7 +4,7 @@
   - [Visual Studio](MS_VisualStudio) 系
     - Visual Studio Tools for Docker
     - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
-    - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+    - [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
   - Desktop 系
     - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
 
@@ -257,7 +257,7 @@
 >      【ユーザー空間のネットワーク スタック】
 >    ・ファイアウォールの許可を求められるのはこのため
 >    → 詳細は
->      Docker for Windowsのネットワーク設定（`MS_DockerForWindowsNetwork.md`）
+>      [Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork)
 > ```
 
 ### ブレークポイントを設定してデバッグ実行する。
@@ -413,7 +413,7 @@ Docker（`DNET_Docker.md`）側でライブラリのデバッグをする場合�
 - ホストの IP アドレスは、10.0.75.1 になる。
 
   - Docker Desktop 2.2.0 から 10.0.75.1 は使用できなくなっている\
-    （Docker for Windowsのネットワーク設定（`MS_DockerForWindowsNetwork.md`）を参照）。
+    （[Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork)を参照）。
 
 - Windows 認証ではなく、SQL Server 認証の接続文字列を使用する。
 
@@ -2004,7 +2004,7 @@ docker-compose up -d
 
 ### [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 
-### Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+### [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
 
 ## サンプル
 
@@ -2112,7 +2112,7 @@ Dockerコンポーズ（`DNET_DockerCompose.md`）の該当節に移動。
 - マイクロソフト系技術情報 Wiki
   - [Docker for Windows](MS_DockerForWindows)
   - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
-  - Visual Studio Code Docker extension（`MS_VSCodeDockerExtension.md`）
+  - [Visual Studio Code Docker extension](MS_VSCodeDockerExtension)
   - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
 
 - 開発基盤部会 Wiki

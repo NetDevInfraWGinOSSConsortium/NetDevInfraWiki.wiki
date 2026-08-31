@@ -2,7 +2,7 @@
 
 - 戻る（[その他、開発の色々](MS_MiscDevelopmentTopics)）
   - IE、WWWブラウザのいろいろ
-  - IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）
+  - [IEバージョンアップ情報](MS_IEUpgradeInfo)
   - [WWWブラウザのメモリ・リーク](MS_BrowserMemoryLeak)
 
 > **補足（本ページ全体の位置付け）**: 本ページは\
@@ -32,7 +32,7 @@
 - バージョン間の動作の違い、
 - それに起因する問題
 
-については、「IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）」を参照下さい。
+については、「[IEバージョンアップ情報](MS_IEUpgradeInfo)」を参照下さい。
 
 ## HTMLの確認
 
@@ -647,7 +647,7 @@ https://github.com/OpenTouryoProject/OpenTouryo/blob/develop/root/programs/CS/Sa
 
 ### IE ｎ 互換モード
 
-IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
+[IEバージョンアップ情報](MS_IEUpgradeInfo)を参照。
 
 ## モーダルダイアログ全般
 
@@ -659,7 +659,7 @@ IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
 
 ### モーダルダイアログのサポート状況
 
-IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
+[IEバージョンアップ情報](MS_IEUpgradeInfo)を参照。
 
 ### モーダルダイアログでポストバック
 
@@ -722,7 +722,7 @@ IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
 #### 注意
 
 - IE9 から、上記方法ではダイアログサイズ指定が反映されなくなった\
-  （IEバージョンアップ情報（`MS_IEUpgradeInfo.md`））。\
+  （[IEバージョンアップ情報](MS_IEUpgradeInfo)）。\
   このため、互換モードを使用してこの問題を凌いでいた。
 - しかし、昨今、この互換モードが問題となるケースが増えてきた。\
   このため、互換モードを使用しないようにする場合、FRAMESET を IFRAME 化する必要がある。
@@ -867,7 +867,7 @@ IE のバージョンが変更され、
 
 ### Win7、IE9、VBCOMの問題
 
-IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
+[IEバージョンアップ情報](MS_IEUpgradeInfo)を参照。
 
 > **補足（ActiveX は終了した）**: **Edge (Chromium) は ActiveX を一切サポートしない**。\
 > ActiveX に依存する画面は、Edge の **IE モード**でのみ動作する。
@@ -891,15 +891,15 @@ IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
 
 [ダウンロードのいろいろ](MS_DownloadTopics)
 
-### IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）
+### [IEバージョンアップ情報](MS_IEUpgradeInfo)
 
 ### IE：タブのプロセス分割
 
-IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
+[IEバージョンアップ情報](MS_IEUpgradeInfo)を参照。
 
 ### IE10で"__doPostBack" 実行エラー
 
-IEバージョンアップ情報（`MS_IEUpgradeInfo.md`）を参照。
+[IEバージョンアップ情報](MS_IEUpgradeInfo)を参照。
 
 ### [WWWブラウザのメモリ・リーク](MS_BrowserMemoryLeak)
 

@@ -18,10 +18,10 @@
 
 ### .NET On Raspbian
 
-（`MS_DotNetOnRaspbian.md`）
+- [.NET On Raspbian](MS_DotNetOnRaspbian)
 
-- .NET Core On Raspbian（`MS_DotNetCoreOnRaspbian.md`）
-- Mono On Raspbian（`MS_MonoOnRaspbian.md`）
+- [.NET Core On Raspbian](MS_DotNetCoreOnRaspbian)
+- [Mono On Raspbian](MS_MonoOnRaspbian)
 
 ※ Raspberry Pi の OS は 2020年に「Raspbian」から「**Raspberry Pi OS**」へ改称。
 

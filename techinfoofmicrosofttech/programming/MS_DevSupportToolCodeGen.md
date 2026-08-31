@@ -258,7 +258,7 @@ Visual Studio デザイナ操作やスキーマ定義からの自動生成に特
 
 - [Entity Framework](MS_EntityFramework)
 
-### Dynamics（`MS_Dynamics.md`）
+### [Dynamics](MS_Dynamics)
 
 #### CRM
 

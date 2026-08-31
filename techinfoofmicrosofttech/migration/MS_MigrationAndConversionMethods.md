@@ -26,7 +26,7 @@
 プログラム / ソース コードの修正作業は発生しないが、\
 サーバなどの構築作業が発生するので、DBMSの移行（データ移行、再構築）などは比較的作業量が多くなる。
 
-- 例： XP → Vista、7（Windows, IE移行: `MS_WindowsAndIEMigration.md`）、IIS5.x、6.0 → IIS7.0（IISバージョンアップ(ASP移行): [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)）など。
+- 例： XP → Vista、7（[Windows, IE移行](MS_WindowsAndIEMigration)）、IIS5.x、6.0 → IIS7.0（IISバージョンアップ(ASP移行): [IISバージョンアップ(ASP移行)](MS_IISUpgradeASPMigration)）など。
 
 ### ポーティング移行
 
@@ -80,7 +80,7 @@
 
 などにより、若干のプログラム修正が必要になることもある。
 
-- 例： [.NETバージョンアップ](MS_DotNetVersionUpgrade)、VC++バージョンアップ（`MS_VCPlusPlusUpgrade.md`）など。
+- 例： [.NETバージョンアップ](MS_DotNetVersionUpgrade)、[VC++バージョンアップ](MS_VCPlusPlusUpgrade)など。
 
 #### 手修正有りのコンバージョン移行
 

@@ -26,7 +26,7 @@ Access系のトピック纏め。
 - ...なぜなら、
   - 競争が熾烈なオフィススイート製品ゆえ\
     下位互換打ち切りを含めた頻繁なプログラムの更新があるので
-    - ADPのdiscon（Accessバージョンアップ: `MS_AccessUpgrade.md`）
+    - ADPのdiscon（[Accessバージョンアップ](MS_AccessUpgrade)）
     - Access Servicesのdiscon
   - そして、VBAと異なりAccessの情報は、Web上に少ない。
 
@@ -110,7 +110,7 @@ Accessの機能で `*.accdb` ファイルを `*.accde` ファイルに変換で�
 
 SQL Serverに直接接続して使用する機能。
 
-- ADPは **既にdiscon** になっているので移行（Accessバージョンアップ: `MS_AccessUpgrade.md`）が必要。
+- ADPは **既にdiscon** になっているので移行（[Accessバージョンアップ](MS_AccessUpgrade)）が必要。
 - 本項は、この移行手順を理解するために作製した項で、新規作成のタメではないので注意。
 
 ※ ADP は Access 2013 で新規作成・設計がサポート外となり、Access 2016 で完全に削除された。
@@ -191,7 +191,7 @@ AccessをWeb化する機能。
 
 ### Accessバージョンアップ
 
-（`MS_AccessUpgrade.md`）
+- [Accessバージョンアップ](MS_AccessUpgrade)
 
 ### Microsoft
 
