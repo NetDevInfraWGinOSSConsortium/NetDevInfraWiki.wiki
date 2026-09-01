@@ -443,7 +443,7 @@ kubectl port-forward <Pod名> --namespace nmssample 8000:80
 
     - しかし、\
       ・[ノードプール](MS_AKS)を [VNET](MS_AzureVirtualNetwork) 内に配置するという話ではない。\
-      　（ただし、デモ（`MS_AKSSecureDemo.md`）では既存の [VNET](MS_AzureVirtualNetwork) に配置している）\
+      　（ただし、[デモ](MS_AKSSecureDemo)では既存の [VNET](MS_AzureVirtualNetwork) に配置している）\
       ・また、ARM API がパブリックなので、\
       　Master API だけプライベートではアンバランス。
 
@@ -591,7 +591,7 @@ az aks create ... --outbound-type userDefinedRouting
 
 > ※ 詳細は[コチラ](MS_AKS)
 
-### 構築デモ（`MS_AKSSecureDemo.md`）
+### [構築デモ](MS_AKSSecureDemo)
 
 - [構成のポイント](#構成のポイント)を再咀嚼しつつ、デモの内容を理解する感じ。
 - [構成のポイント](#構成のポイント)の理解が薄いと、何してるのか解らなくなるｗ。

@@ -105,7 +105,7 @@ Owner ロール ＋ [AzAD のアプリ ID 作成権限](#azure-active-directory-
   - [SPN](MS_AzureServicePrincipal) をラップするレイヤらしい。
 
 - 実行手順
-  - コチラのチュートリアル（AKSをセキュアに利用する構築デモ（コピペ用）（`MS_AKSSecureDemoCopy.md`））での方式
+  - コチラのチュートリアル（[AKSをセキュアに利用する構築デモ（コピペ用）](MS_AKSSecureDemoCopy)）での方式
   - `az aks create` に `--enable-managed-identity` オプションを追加して実行
   - Azure Kubernetes Service でマネージド ID を使用する\
     https://learn.microsoft.com/ja-jp/azure/aks/use-managed-identity
@@ -151,7 +151,7 @@ Owner ロール ＋ [AzAD のアプリ ID 作成権限](#azure-active-directory-
     - `<clustername>-agentpool`\
       [AcrPull ロールを明示的に付与する。](MS_AzureServicePrincipal)
   - 実行手順\
-    コチラのチュートリアル（AKSをセキュアに利用する構築デモ（コピペ用）（`MS_AKSSecureDemoCopy.md`））での方式
+    コチラのチュートリアル（[AKSをセキュアに利用する構築デモ（コピペ用）](MS_AKSSecureDemoCopy)）での方式
 
 > **補足（`--attach-acr` で済む）**: AcrPull の付与は、手作業で\
 > ロール割り当てを作らなくても、次のコマンドで自動化できる。
@@ -192,7 +192,7 @@ Owner ロール ＋ [AzAD のアプリ ID 作成権限](#azure-active-directory-
     ...
 
   - 実行手順\
-    コチラのチュートリアル（AKSをセキュアに利用する構築デモ（コピペ用）（`MS_AKSSecureDemoCopy.md`））での方式
+    コチラのチュートリアル（[AKSをセキュアに利用する構築デモ（コピペ用）](MS_AKSSecureDemoCopy)）での方式
 
 > **補足（なぜ「管理リソースグループ外」が問題になるか）**: AKS は\
 > クラスタ本体とは別に、**`MC_<RG名>_<クラスタ名>_<リージョン>`** という\

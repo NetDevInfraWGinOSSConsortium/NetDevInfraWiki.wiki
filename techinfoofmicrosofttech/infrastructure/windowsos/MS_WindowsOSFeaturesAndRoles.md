@@ -21,7 +21,7 @@ Windowsの「機能と役割」系の機能と役割について纏めました�
 
 - [MS-DTC](MS_MSDTC)
 - [マイクロソフト管理コンソール（MMC）](MS_MMC)
-- Microsoft Web Platform Installer（`MS_WebPlatformInstaller.md`）
+- [Microsoft Web Platform Installer](MS_WebPlatformInstaller)
 
 ※ Microsoft Web Platform Installer（Web PI）は 2022年に提供終了。
 現行は winget（Windows Package Manager）や各製品のインストーラを使う。

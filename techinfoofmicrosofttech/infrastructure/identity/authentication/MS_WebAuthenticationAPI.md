@@ -13,7 +13,7 @@
   - パスワードを用いない認証に加え、SMS を用いない二要素認証を実現する。
 
 - 昔のサンプルは、`makeCredential` & `getAssertion()` メソッド\
-  （Web Authentication API（旧）（`MS_WebAuthenticationAPIOld.md`））だったが、\
+  （[Web Authentication API（旧）](MS_WebAuthenticationAPIOld)）だったが、\
   最近のサンプルは、`navigator.credentials.create` & `get()` メソッドに変わっている。
 
 > **補足（最新化：現在の位置づけ）**: 元ページ執筆時点では\
@@ -86,7 +86,7 @@
     - FQDN 名: `login.example.com`
     - ドメイン接尾辞: `example.com`
 
-- RP の実装パターン（WebAuthnを実装する。（`MS_WebAuthnImplementation.md`））
+- RP の実装パターン（[WebAuthnを実装する。](MS_WebAuthnImplementation)）
 
 > **補足（RP ID の設計は後から変えられない）**: クレデンシャルは\
 > **RP ID に紐づけて認証器に保存される**。\
@@ -628,7 +628,7 @@ Credential Management API 中の `PublicKeyCredential` を拡張したもの。
 
 ### ライブラリ
 
-#### fido2-net-lib（`MS_Fido2NetLib.md`）
+#### [fido2-net-lib](MS_Fido2NetLib)
 
 .NET Standard の Web Authentication API 対応ライブラリ。
 
@@ -645,8 +645,8 @@ Java の Web Authentication API 対応ライブラリ。\
 
 ### 内部リンク
 
-- Web Authentication API（旧）（`MS_WebAuthenticationAPIOld.md`）
-- WebAuthnを実装する。（`MS_WebAuthnImplementation.md`）
+- [Web Authentication API（旧）](MS_WebAuthenticationAPIOld)
+- [WebAuthnを実装する。](MS_WebAuthnImplementation)
 
 ---
 

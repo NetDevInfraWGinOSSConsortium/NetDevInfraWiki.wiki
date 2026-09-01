@@ -3,7 +3,7 @@
 - 戻る（[OSSホスティング・サービス](MS_OSSHostingService)）
   - [GitLab](MS_GitLab)
   - GitHub
-  - GitBucket（`MS_GitBucket.md`）
+  - [GitBucket](MS_GitBucket)
 
 ## 概要
 
@@ -49,13 +49,13 @@
 
 ## 参考
 
-### GitHub CLI（`MS_GitHubCLI.md`）
+### [GitHub CLI](MS_GitHubCLI)
 
 ### [GitHub Actions](MS_GitHubActions)
 
 ### [GitHub Copilot](MS_GitHubCopilot)
 
-### GitHub 資格（`MS_GitHubCertification.md`）
+### [GitHub 資格](MS_GitHubCertification)
 
 ---
 

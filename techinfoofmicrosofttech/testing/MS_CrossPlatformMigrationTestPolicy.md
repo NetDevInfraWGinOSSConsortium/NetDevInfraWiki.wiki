@@ -44,7 +44,7 @@ OSバージョンの移行パスによっては、
 - 動いたり動かなかったり、
   - [Session 0 分離の仕様変更](MS_LogonSession)
 - Win32APIを変更したり、
-  - Windowを前面に出す（`MS_BringWindowToFront.md`）
+  - [Windowを前面に出す](MS_BringWindowToFront)
 
 するケースがありました。
 

@@ -34,7 +34,7 @@
   - [障害発生時の分析](MS_FailureAnalysis)
     - [因果関係の分析例](MS_CausalAnalysisExamples)
   - [ダンプの概要](MS_DumpOverview)
-  - [ログの収集](MS_LogCollection)
+  - [ログの収集](MS_LogCollection)（[LogParser](MS_LogParser)）
 - 性能関連
   - [初回が遅い！](MS_SlowFirstRequest)
   - [メモリ リーク](MS_MemoryLeak)
@@ -43,7 +43,7 @@
   - [Windowsネットワークの基礎知識、設定・トラブルシュート](MS_WindowsNetworkTroubleshooting)
   - [ネットワークの基礎編](MS_NetworkBasics)
   - [Windowsネットワーク編](MS_WindowsNetworking)
-  - [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis)
+  - [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis)（[Wiresharkの操作方法](MS_WiresharkUsage)）
 - ツール
   - [障害対応に使用するツールの一覧](MS_TroubleshootingToolsList)
   - [ダンプ取得に使用するツールの一覧](MS_DumpCollectionToolsList)
@@ -57,13 +57,21 @@
 
 - [Windows](MS_Windows)
   - [Windows OSの基礎的トピック](MS_WindowsOSBasicTopics)（[IME](MS_IME)）
+    - [ファイルシステム](MS_FileSystem)
+      - [ファイル・サイズとディスク使用領域の不一致](MS_FileSizeVsDiskUsage)
+      - [ファイルやパスの文字列長と文字コードの問題](MS_PathLengthAndEncoding)
+    - [Windowsのライセンス](MS_WindowsLicense)
+      - [CAL](MS_CAL) / [サーバ・ライセンス](MS_ServerLicense) / [ライセンス・プログラム](MS_LicensingProgram)
+      - [Windowsクライアントのサーバー機能](MS_WindowsClientServerFeatures)
     - [WSUS](MS_WSUS)
     - [Windows 10のパッケージ・マネージャ](MS_WindowsPackageManager)
-  - [Windows OSの機能とロール](MS_WindowsOSFeaturesAndRoles)
+  - [Windows OSの機能とロール](MS_WindowsOSFeaturesAndRoles)（[機能と役割](MS_FeaturesAndRoles)）
     - [マイクロソフト管理コンソール（MMC）](MS_MMC)
+    - [Microsoft Web Platform Installer](MS_WebPlatformInstaller)
   - [Windows 自動パラメタとチューニング](MS_WindowsAutoTuning) / [Windowsの帯域制御](MS_WindowsBandwidthControl)
   - [セーフモードで起動](MS_SafeMode)
   - [シェル](MS_Shell)（[コマンド プロンプト](MS_CMD) / [PowerShell](MS_PowerShell) / [Windows Terminal](MS_WindowsTerminal)）
+    - [Windows shell](MS_WindowsShell) / [Windows Explorer](MS_WindowsExplorer)
     - [PowerShell オブジェクトベースのシェル](MS_PowerShellObjectBasedShell)
     - [PowerShell プロバイダとドライブ](MS_PowerShellProvider)
     - [PowerShell Module vs Snapin](MS_PowerShellModuleVsSnapin) / [PowerShell Cmdletの作り方](MS_PowerShellCmdlet)
@@ -74,20 +82,26 @@
     - [自作CUI（CLI）の話](MS_BuildingYourOwnCLI)（[Sharprompt](MS_CLISharprompt) / [System.CommandLine](MS_CLISystemCommandLine)）
   - [メモリ管理](MS_MemoryManagement)
   - [ウィンドウ メッセージ](MS_WindowMessage)（[SendMessage](MS_SendMessage) / [PostMessage](MS_PostMessage)）
+    - [Windowを前面に出す](MS_BringWindowToFront)
   - [GDI](MS_GDI)
   - [DFS](MS_DFS) / [robocopy](MS_Robocopy)
   - [組み込み系のWindowsを調査](MS_EmbeddedWindows)
+    - [Windows CE](MS_WindowsCE) / [Windows Embedded](MS_WindowsEmbedded)
+    - [Windows Mobile](MS_WindowsMobile) / [Windows Phone](MS_WindowsPhone)
     - [Windows 10 IoT](MS_Windows10IoT) > [Windows 10 IoT Core](MS_Windows10IoTCore)
     - [.NET Micro Framework](MS_DotNetMicroFramework) / [TinyCLR OS](MS_TinyCLROS)
 - [Linux](MS_Linux)
   - [Windows上のLinux](MS_LinuxOnWindows)
   - [Linuxサブシステム](MS_LinuxSubsystem)（[WSL](MS_WSL) > [WSL → WSL2](MS_WSLToWSL2) > [WSLg](MS_WSLg)）
+    - [WSLでのWindowsとLinuxの相互運用](MS_WSLInterop) / [WindowsとWSL間の接続](MS_WindowsWSLConnection)
   - [SSH](MS_SSH)
     - [OpenSSH](MS_OpenSSH) / [Tera Term](MS_TeraTerm) / [RLogin](MS_RLogin) / [KiTTY(PuTTY)](MS_KiTTYPuTTY)
+    - [PuTTY](MS_PuTTY)
 - リモート デスクトップ
   - [リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)
     - [リモート デスクトップ ライセンス](MS_RDLicensing) / [リモート デスクトップ ゲートウェイ](MS_RDGateway)
     - [リモート デスクトップ Webアクセス](MS_RDWebAccess) / [リモート デスクトップ接続ブローカー](MS_RDConnectionBroker)
+    - [RemoteApp](MS_RemoteApp)
   - [RDP](MS_RDP)
 - サービス・タスク
   - [Windowsサービス](MS_WindowsService) / [SCM](MS_SCM)
@@ -113,8 +127,10 @@
 - [FTP](MS_FTP)（[クラウド環境にFTPサーバを構築する場合](MS_FTPServerOnCloud)）
 - データ形式
   - [JSON](MS_JSON)（[RESTサービス](MS_JSONRestService) / [JSON-RPCサービス](MS_JSONRPCService) / [parseの比較](MS_JSONParseExperiments)）
+    - [JSONを送受信するRESTサービスを作成する方法](MS_JSONSendReceiveRestService)（改称の案内）
   - [CBOR](MS_CBOR)（[PeterO.Cbor](MS_PeterOCbor) / [Dahomey.Cbor](MS_DahomeyCbor)）
 - [Cookie](MS_Cookie)（[Intelligent Tracking Prevention (ITP)](MS_IntelligentTrackingPrevention)）
+- [セキュリティ強化のHTTPヘッダ](MS_SecurityHTTPHeaders)（[Content-Security-Policy](MS_ContentSecurityPolicy)）
 - [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols)
 - [RabbitMQ](MS_RabbitMQ)（AMQP） / [Mosquitto](MS_Mosquitto)（MQTT）
 
@@ -123,32 +139,60 @@
 - [アカウント](MS_Account)（[ローカル](MS_LocalAccount) / [ドメイン](MS_DomainAccount) / [グループ](MS_Group) / [ACL・ACE](MS_ACLandACE)）
 - [認証基盤](MS_AuthenticationInfrastructure)
   - [ケルベロス認証](MS_KerberosAuthentication)
-  - [クレームベース認証](MS_ClaimsBasedAuthentication)
+  - [クレームベース認証](MS_ClaimsBasedAuthentication)（[パススルー認証](MS_PassThroughAuthentication)）
     - [SAML](MS_SAML)
     - [JWT](MS_JWT)（[JWS](MS_JWS) / [JWE](MS_JWE) / [JWK](MS_JWK) / [JWA](MS_JWA)）
       - [COSE](MS_COSE)（[CBOR](MS_CBOR)版） / [CWT](MS_CWT)
+      - [jose-jwt](MS_JoseJwt)（ライブラリ）
     - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)
+      - [OAuth / OpenID Connectによる課題解決](MS_OAuthOIDCProblemSolving)
       - [OAuth](MS_OAuth)（[1.0](MS_OAuth10) / [2.0](MS_OAuth20) / [2.1](MS_OAuth21)）
-      - [OAuth PKCE](MS_OAuthPKCE) / [OAuth 2.0 のトークン](MS_OAuth20Tokens) / [OAuth 2.0 拡張](MS_OAuth20Extensions)
+      - [OAuth PKCE](MS_OAuthPKCE)（[Authorization Code Grant Flow with PKCE](MS_AuthCodeGrantFlowWithPKCE)） / [OAuth 2.0 のトークン](MS_OAuth20Tokens) / [OAuth 2.0 拡張](MS_OAuth20Extensions)
+        - [OAuth2.0 Proof of Possession](MS_OAuthPoP)（[mTLS](MS_OAuthMTLS) / [Token Binding](MS_OAuthTokenBinding)）
+        - [Resource Indicators for OAuth 2.0](MS_ResourceIndicators)
+        - [JWT bearer token authorizationグラント種別](MS_JWTBearerGrant)
+        - [Transactional Authorization(XYZ)](MS_TransactionalAuthorization)
+        - [OAuth 2.0 Device Flow](MS_OAuthDeviceFlow)（→ [Device Authorization Grant](MS_DeviceAuthorizationGrant)）
+      - [OAuth 2.0 セキュリティ関連トピック](MS_OAuthSecurityTopics)
+        - [OAuth 2.0 Threat Model and Security Considerations](MS_OAuthThreatModel)
+          - 脅威モデル：[Role](MS_OAuthThreatModelRole) / [Flow](MS_OAuthThreatModelFlow) / [Access](MS_OAuthThreatModelAccess)
+            - Flow 毎：[Authorization code](MS_OAuthThreatModelAuthCodeFlow) / [Implicit](MS_OAuthThreatModelImplicitFlow) / [ROPC](MS_OAuthThreatModelROPCFlow)
+          - セキュリティ考慮事項：[General](MS_OAuthSecurityConsiderationsGeneral) / [Role](MS_OAuthSecurityConsiderationsRole)
+        - [OAuth 2.0 Security Best Current Practice](MS_OAuthSecurityBCP)
+        - [UserAgentでOAuth2のTokenを取得するベスト・プラクティス](MS_UserAgentOAuthBestPractice)
+        - [JWTのコンテキストで何故かSessionとかCookieとか](MS_JWTSessionCookie)
+        - [OAuthによる外部ログイン（認証）の研究](MS_OAuthExternalLoginResearch)
       - [OpenID](MS_OpenID) / [OpenID Connect](MS_OpenIDConnect)
         - [IDトークン](MS_OIDCIDToken) / [Requestオブジェクト](MS_OIDCRequestObject)
+        - [暗号関連](MS_OIDCCrypto) / [クライアント認証](MS_OIDCClientAuth)
+        - [ユーザー属性クレーム関連](MS_OIDCUserInfoClaims)
+        - [Discovery](MS_OIDCDiscovery) / [Dynamic Client Registration](MS_OIDCDynamicClientRegistration)
+        - [Self-Issued OP](MS_OIDCSelfIssuedOP)
+        - [Authentication Context Class Reference](MS_OIDCAuthenticationContextClassReference)
+        - [OpenID Connect for Identity Assurance](MS_OIDCIdentityAssurance)
       - 個別仕様
         - [OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)
         - [OAuth 2.0 Multiple Response Type Encoding Practices](MS_MultipleResponseType)
         - [OAuth 2.0 Token Introspection](MS_TokenIntrospection) / [Token Revocation](MS_TokenRevocation)
         - [OAuth 2.0 for Native Apps](MS_OAuthForNativeApps) / [Device Authorization Grant](MS_DeviceAuthorizationGrant)
+        - [OAuth 2.0 for Browser-Based Apps](MS_OAuthForBrowserBasedApps) / [AppAuth](MS_AppAuth)
         - [CIBA](MS_CIBA)
         - [JAR](MS_JAR)（認可リクエストの署名） / [JARM](MS_JARM)（認可レスポンスの署名）
         - [OAuth2.0 DPoP](MS_OAuthDPoP) / [Token Binding](MS_TokenBinding)
       - [Financial API (FAPI)](MS_FAPI)（[Part 1](MS_FAPIPart1) / [Part 2](MS_FAPIPart2)）
   - [FIDO](MS_FIDO) / [生体認証](MS_BiometricAuthentication) / [ワンタイム・パスワード](MS_OneTimePassword)
+    - [Web Authentication API](MS_WebAuthenticationAPI)（[旧](MS_WebAuthenticationAPIOld)）
+      - [WebAuthnを実装する。](MS_WebAuthnImplementation) / [fido2-net-lib](MS_Fido2NetLib)
+      - [2FAのUserExperience](MS_2FAUserExperience) / [PasswordlessのUserExperience](MS_PasswordlessUserExperience)
     - [Microsoft Passport](MS_MicrosoftPassport)
+      - [Windows Hello for Business](MS_WindowsHelloForBusiness)
+      - [Windows.Security.Credentials](MS_WindowsSecurityCredentials)
 - [証明書](MS_Certificate) / [PKI](MS_PKI) / [SSL/TLS](MS_SSLTLS)
   - [ASP.NET＋クライアント証明書](MS_ASPNETClientCert)
 - [ディレクトリ サービス](MS_DirectoryService)
   - [Active Directory](MS_ActiveDirectory) > [ドメイン サービス (AD DS)](MS_ADDS)
   - [グループ ポリシー](MS_GroupPolicy)
-- [Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)
+- [Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)（[Azure Active Directory](MS_AzureAD)）
 
 #### その他
 
@@ -170,7 +214,7 @@
       - [SQL Server のインデックス](MS_SQLServerIndex) / [SQL Server のオプティマイザ](MS_SQLServerOptimizer) / [実行プランのグラフィカル表示](MS_SQLExecutionPlan)
       - [SQL Server のトリガ](MS_SQLServerTrigger) / [SQL Server のコネクションとセッション](MS_SQLServerConnectionSession)
     - ツール
-      - [SSMS](MS_SSMS) / [SSIS](MS_SSIS) / [SSRS](MS_SSRS) / [SSAS](MS_SSAS)
+      - [SSMS](MS_SSMS) / [SSIS](MS_SSIS) / [SSRS](MS_SSRS)（[ReportViewer](MS_ReportViewer)） / [SSAS](MS_SSAS)
     - [SQL Server 問題の分析方法](MS_SQLServerProblemAnalysis)
       - [SQL Server のログ](MS_SQLServerLog)
       - [SQLプロファイラ（SQLトレース）](MS_SQLProfiler)
@@ -215,7 +259,7 @@
         - [Azure Front Door（AFD）](MS_AzureFrontDoor)（エッジ） / [Azure DDoS Protection](MS_AzureDDoSProtectionService)（DC）
       - [Azure上でのリトライ設計・実装](MS_AzureRetryDesign)
     - ネットワーク
-      - [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)
+      - [Azureの仮想ネットワーク](MS_AzureVirtualNetwork)（[VNETに接続する。](MS_ConnectToVNet)）
         - [Azureのサブネッティング](MS_AzureSubnetting) / [AzureのDNS](MS_AzureDNS)
         - [Azure Bastion](MS_AzureBastion)
       - VNET への接続
@@ -223,7 +267,7 @@
         - [仮想ネットワーク ピアリング](MS_AzureVNetPeering)
         - [Azure Private Link](MS_AzurePrivateLink) / [Azure Private Endpoint](MS_AzurePrivateEndpoint)
         - [OA-LANとAzureのVNETの分離](MS_OALANAndAzureVNet)
-          - [Azure Virtual Desktop（AVD）](MS_AzureVirtualDesktop)
+          - [Azure Virtual Desktop（AVD）](MS_AzureVirtualDesktop)（[Windows Virtual Desktop（WVD）](MS_WindowsVirtualDesktop)）
       - 経路の制御
         - [AzureのGW / LB的なモノ。](MS_AzureGatewayAndLB)（インバウンド）
           - [Azure Load Balancer](MS_AzureLoadBalancer)（L4） / [Azure Application Gateway](MS_AzureApplicationGateway)（L7・WAF）
@@ -246,6 +290,7 @@
           - [プライベートAKSクラスタを作成する。](MS_PrivateAKSCluster)
           - [ACR（コンテナ・レジストリ）をプライベート化する。](MS_AKSPrivateACR)
           - [AKSのアウトバウンドをAzure Firewallで制限する。](MS_AKSOutboundFirewall)
+          - [AKSをセキュアに利用する構築デモ](MS_AKSSecureDemo)（[コピペ用](MS_AKSSecureDemoCopy)）
         - [AKSクラスタ作成・操作に必要な権限](MS_AKSClusterPermissions)
         - [AKS Master APIにAzAD認証を統合する。](MS_AKSMasterAPIAzAD) / [AKSユーザ・アプリからのリソース・アクセス](MS_AKSResourceAccess)
         - [AKSのバージョン、サポート、基盤保守について。](MS_AKSVersionSupport)
@@ -258,23 +303,29 @@
       - [Azureのデータ・ストア](MS_AzureDataStore)
         - [Azure Data Lake](MS_AzureDataLake) / [Azure Cosmos DB](MS_AzureCosmosDB)
       - [Azureのストリーム処理テクノロジ](MS_AzureStreamProcessing) / [Azureのビッグデータ処理テクノロジ](MS_AzureBigDataProcessing)
-        - [Azure HDInsight](MS_AzureHDInsight) / [Azure Databricks](MS_AzureDatabricks)（[Notebook](MS_AzureDatabricksNotebook)）
+        - [Azure HDInsight](MS_AzureHDInsight) / [Azure Databricks](MS_AzureDatabricks)（[チュートリアル](MS_AzureDatabricksTutorial) / [Notebook](MS_AzureDatabricksNotebook)）
         - [Azure Data Factory](MS_AzureDataFactory) / [Azure Stream Analytics](MS_AzureStreamAnalytics) / [Elastic on Azure](MS_ElasticOnAzure)
-        - [.NET for Apache Spark](MS_DotNetForApacheSpark)
+        - [.NET for Apache Spark](MS_DotNetForApacheSpark)（[チュートリアル](MS_DotNetForApacheSparkTutorial) / [データ接続](MS_DotNetForApacheSparkDataAccess) / [SQL](MS_DotNetForApacheSparkSQL)）
       - [AzureのBI系サービス](MS_AzureBIServices)
         - [Azure Synapse](MS_AzureSynapse) / [Azure Data Explorer](MS_AzureDataExplorer)
         - [Power BI](MS_PowerBI)
       - [AzureのAI系サービス](MS_AzureAIServices)
-        - [Azure Machine Learning](MS_AzureMachineLearning) / [Azure Cognitive Services](MS_AzureCognitiveServices)
+        - [Azure Machine Learning](MS_AzureMachineLearning)（[チュートリアル](MS_AzureMachineLearningTutorial) / [アルゴリズム・モデル](MS_AzureMachineLearningAlgorithms) / [モデルのデプロイ](MS_AzureMachineLearningDeploy)）
+        - [Azure Cognitive Services](MS_AzureCognitiveServices)（[LUIS](MS_AzureLUIS)） / [Microsoft Cognitive Services](MS_MicrosoftCognitiveServices)
+        - [Azure Applied AI Services](MS_AzureAppliedAIServices) / [Azure AI インフラストラクチャ](MS_AzureAIInfrastructure)
+        - [Azure DSVM / DLVM](MS_AzureDSVM) / [AzureのNotebook](MS_AzureNotebook)
+        - [Azure OpenAI Service](MS_AzureOpenAIService)
         - [ML.NET](MS_MLNET) / [Microsoft Bot Framework](MS_BotFramework) / [Bing Search API](MS_BingSearchAPI)
+        - 資格：[Azure AI 資格（AI-900）](MS_AzureAI900) / [Azure AI 資格（AI-102）](MS_AzureAI102)（[対策](MS_AzureAI102Prep)）
     - [Azureのメッセージング・サービス](MS_AzureMessagingServices)
-      - [Azure Event Hubs](MS_AzureEventHubs)
+      - [Azure Event Hubs](MS_AzureEventHubs)（[チュートリアル](MS_AzureEventHubsTutorial) / [Kafka .NET クライアント](MS_KafkaDotNetClient)）
       - [Azure Event Grid](MS_AzureEventGrid) / [Azure Service Bus](MS_AzureServiceBus)
     - [Microsoft Azure IoT](MS_AzureIoT)
-      - [Azure IoT Hub](MS_AzureIoTHub) / [Azure IoT Edge](MS_AzureIoTEdge)
+      - [Azure IoT Hub](MS_AzureIoTHub)（[チュートリアル](MS_AzureIoTHubTutorial)） / [Azure IoT Edge](MS_AzureIoTEdge)（[チュートリアル](MS_AzureIoTEdgeTutorial)）
       - [Azure IoT Hub DPS](MS_AzureIoTHubDPS) / [Azure IoT Central](MS_AzureIoTCentral)（[チュートリアル](MS_AzureIoTCentralTutorial)）
       - [Azure Time Series Insights](MS_AzureTimeSeriesInsights)
       - [Azure Digital Twins](MS_AzureDigitalTwins)
+      - [Azure Sphere](MS_AzureSphere)
     - [Azure DevOps](MS_AzureDevOps)（[Azure Dev Spaces](MS_AzureDevSpaces)）
     - その他
       - [Azure Stack](MS_AzureStack)（オンプレミス / エッジ）
@@ -288,7 +339,7 @@
     - [Hyper-V 高可用性オプション](MS_HyperVHighAvailability)
       - [Hyper-V ライブ・マイグレーション](MS_HyperVLiveMigration)
     - [Hyper-V NICの推奨構成](MS_HyperVNICConfig)
-    - [VHD](MS_VHD)
+    - [VHD](MS_VHD)（[VHD boot](MS_VHDBoot)）
   - [System Center](MS_SystemCenter)（[SCVMM 機能一覧](MS_SCVMMFeatures)）
   - [コンテナ技術](MS_ContainerTechnology)
     - [Docker for Windows](MS_DockerForWindows) / [Docker Desktop for Windows](MS_DockerDesktopForWindows)
@@ -311,6 +362,8 @@
 - [ウィルススキャン](MS_VirusScanning)
 
 ### [プログラミング](MS_Programming)
+
+- [リーダブルコード](MS_ReadableCode)
 
 - [Visual Basic](MS_VisualBasic)
 - [.NET開発](MS_DotNetDevelopment)
@@ -338,7 +391,7 @@
 
 #### [.NET言語](MS_DotNetLanguages)
 
-- [C Sharp](MS_CSharp)
+- [C Sharp](MS_CSharp)（[C Sharpオンライン・エディター](MS_CSharpOnlineEditor)）
 - [VB.NET](MS_VBNET)（[VB 6.0](MS_VB6) / [VB ⇔ C Sharp 変換](MS_VBToCSharpConversion)）
   - [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)
     - [VB6→VB.NET移行 FAQ](MS_VB6ToVBNETFAQ)
@@ -364,10 +417,11 @@
 - [開発支援ツール](MS_DevelopmentSupportTools)
   - [開発支援ツールの種類](MS_DevelopmentSupportToolTypes) / [開発支援ツールの自動生成方式](MS_DevSupportToolCodeGen)
   - [フレームワークの機能について。](MS_FrameworkFeatures)
+    - [マルチプル・イベントとマルチキャスト・イベント](MS_MultipleAndMulticastEvents)
 - [VS系コンテンツ](MS_VisualStudioContents)（技術選定の比較）
   - [ネイティブ vs SPA](MS_NativeVsSPA) / [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)
 - ビルドとパッケージ
-  - [.NETコンパイラ](MS_DotNetCompiler) / [MSBuild](MS_MSBuild)
+  - [.NETコンパイラ](MS_DotNetCompiler) / [MSBuild](MS_MSBuild)（[error MSB4019](MS_MSBuildMSB4019)）
   - [NuGet](MS_NuGet)
     - [NuGet を使用したパッケージ管理](MS_NuGetPackageManagement)（[依存関係が増えすぎる問題](MS_NuGetDependencyBloat)）
     - [NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment) / [プライベート・リポジトリ](MS_NuGetPrivateRepository)
@@ -390,6 +444,7 @@
     - [ADO.NET](MS_ADONET)（[DataAdapter](MS_DataAdapter) / [TableAdapter](MS_TableAdapter)）
     - [データプロバイダ](MS_DataProvider)
       - [ADO.NETデータプロバイダ](MS_ADONETDataProvider)（[接続文字列](MS_ADONETConnectionString)） / [ADO.NET以外のデータプロバイダ](MS_NonADONETDataProvider)
+        - [MySQL + Connector/NET](MS_MySQLConnectorNET)
   - O/R マッピング
     - [LINQ](MS_LINQ)
     - [Entity Framework](MS_EntityFramework)（[EF Core](MS_EntityFrameworkCore) / [懸念](MS_EntityFrameworkConcerns) / [調査](MS_EntityFrameworkResearch)）
@@ -448,11 +503,11 @@
 
 - [モバイル系開発](MS_MobileDevelopment)
   - [ネイティブ vs ハイブリッド](MS_NativeVsHybrid) / [ネイティブ vs SPA](MS_NativeVsSPA) / [ネイティブ vs クロスプラットフォーム](MS_NativeVsCrossPlatform)
-  - [.NETとスマホ](MS_DotNetAndSmartphone) / [WebAssembly](MS_WebAssembly)
+  - [.NETとスマホ](MS_DotNetAndSmartphone)（[CodePush](MS_CodePush)） / [WebAssembly](MS_WebAssembly)
 
 #### [デスクトップ・アプリ](MS_DesktopApplications)（UIサブシステム）
 
-- [Windows Forms](MS_WindowsForms)
+- [Windows Forms](MS_WindowsForms)（[Chart コントロール](MS_ChartControl)）
 - [WPF/Silverlight](MS_WPFSilverlight)（XAML based UI）
   - [WPF](MS_WPF)（[WPFの機能](MS_WPFFeatures)） / [Silverlight](MS_Silverlight) / [XAML](MS_XAML)
   - [Windows Form vs WPF](MS_WindowsFormsVsWPF)
@@ -514,7 +569,9 @@
 
 #### 暗号・配付
 
+- [暗号化](MS_Encryption)
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
+  - [RFC4949 Internet Security Glossary, Version 2](MS_RFC4949)
   - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
   - [XML署名・暗号](MS_XMLSignatureEncryption)
   - [BouncyCastle](MS_BouncyCastle)
@@ -533,6 +590,7 @@
     - [ネットワーク脆弱性対策](MS_NetworkVulnerabilityCountermeasures)
     - [Webアプリケーション脆弱性対策](MS_WebAppVulnerabilityCountermeasures)
     - [CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)
+    - [XSS対策の実装方針](MS_XSSCountermeasures) / [SQLインジェクション対策の実装方針](MS_SQLInjectionCountermeasures)
   - [Azure上でのテスト](MS_TestingOnAzure)
 - 移行関係
   - [異種環境への移行時のテスト・ポリシー](MS_CrossPlatformMigrationTestPolicy)
@@ -559,9 +617,15 @@
   - [Jenkins](MS_Jenkins)（[Jenkins構築手順](MS_JenkinsSetup)） / [GitLab](MS_GitLab)
   - [構成管理ツール](MS_ConfigurationManagementTools)
     - [SVN vs Git vs TFS](MS_SVNvsGitvsTFS)
-    - [Git](MS_Git) / [OSSホスティング・サービス](MS_OSSHostingService)
-    - [GitHub](MS_GitHub)（[GitHub Actions](MS_GitHubActions)）
+    - [Git](MS_Git) / [OSSホスティング・サービス](MS_OSSHostingService)（[GitBucket](MS_GitBucket)）
+    - [GitHub](MS_GitHub)（[GitHub Actions](MS_GitHubActions) / [GitHub CLI](MS_GitHubCLI)）
       - [GitHub Copilot](MS_GitHubCopilot) / [GitHub Copilot CLI](MS_GitHubCopilotCLI)
+      - [GitHub 資格](MS_GitHubCertification)
+        - [GitHub Foundations](MS_GitHubFoundations)
+          - [学習ガイドPDF](MS_GitHubFoundationsStudyGuide) / [トレーニング](MS_GitHubFoundationsTraining) / [ハンズオン](MS_GitHubFoundationsHandsOn)
+          - [MS Learn Collections](MS_GitHubFoundationsMSLearn) / [LinkedIn](MS_GitHubFoundationsLinkedIn) / [模擬試験](MS_GitHubFoundationsPracticeExam)
+        - [GitHub資格Copilot](MS_GitHubCertCopilot)
+          - [学習ガイドPDF](MS_GitHubCopilotStudyGuide) / [MS Learn Collections](MS_GitHubCopilotMSLearn) / [模擬試験](MS_GitHubCopilotPracticeExam)
   - [Visual Studio App Center](MS_VisualStudioAppCenter)
   - [クラウド・インフラ自動化](MS_CloudInfraAutomation)
 - [DevOps](MS_DevOps)
@@ -597,8 +661,12 @@
 ### [事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)
 
 - [事務作業系](MS_ClericalWork)
+  - [リモート・デスクトップ接続を許可する。](MS_AllowRemoteDesktop)
+  - [リモート操作におけるキーストローク](MS_RemoteKeystrokes)
+  - [タスクスケジューラで「shutdown」する。](MS_TaskSchedulerShutdown)
 - [Microsoft Office](MS_MicrosoftOffice)
   - [Office 365（Microsoft 365）](MS_Office365)
+    - [Microsoft Teams](MS_MicrosoftTeams) / [Microsoft Forms](MS_MicrosoftForms)
     - [Microsoft Exchange Online](MS_ExchangeOnline) / [Microsoft SharePoint Online](MS_SharePointOnline)
     - [Microsoft Power Automate](MS_PowerAutomate)
   - [Visual Basic for Applications (VBA)](MS_VBA)
@@ -606,6 +674,7 @@
   - [Excel、Excel VBA](MS_ExcelAndExcelVBA)
     - [Excel VBA](MS_ExcelVBA) / [Excelアドイン](MS_ExcelAddIn)
     - [Excelをフロントエンドとして使う](MS_ExcelAsFrontend)
+    - [Excel数式と関数](MS_ExcelFormulasAndFunctions) / [Excel ピボット・テーブル、ピボット・グラフ](MS_ExcelPivotTable)
   - [Access、Access VBA](MS_AccessAndAccessVBA)
   - [Office Script](MS_OfficeScript)
   - [VBAは何故、最強EUCツールなのか？](MS_WhyVBAIsTheBestEUCTool)
@@ -617,7 +686,11 @@
 - [セキュリティ（インデックス）](MS_Security)
   - [コード・アクセス・セキュリティ](MS_CodeAccessSecurity)
   - [.NET4におけるサンドボックス化API](MS_DotNet4Sandbox)
-- [ツール類（インデックス）](MS_ToolsIndex)
+- [ツール類（インデックス）](MS_ToolsIndex)（[PowerToys](MS_PowerToys) / [Test Studio](MS_TestStudio)）
+- [書きかけのページ](MS_DraftPages)（元 Wiki の編集状況の記録）
+- [Microsoft Partner Network](MS_MicrosoftPartnerNetwork)
+  - [コンピテンシー](MS_MPNCompetency) / [アクション パック](MS_MPNActionPack)
+  - [マイクロソフト認定資格プログラム](MS_MicrosoftCertification)
 - [End User Computing (EUC)](MS_EndUserComputing)
   - [RPA (Robotic Process Automation)](MS_RPA)
   - [Microsoft Power Platform](MS_PowerPlatform)

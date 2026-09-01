@@ -345,12 +345,12 @@ The C# extension for Visual Studio Code (powered by OmniSharp) is incompatible o
   - キーを押下し、`Console.ReadKey` を通過させてブレークする。
 
   - [Visual Studio](MS_VisualStudio) では、以下は不要だった。
-    - PuTTY（`MS_PuTTY.md`）のインストールや設定
+    - [PuTTY](MS_PuTTY)のインストールや設定
     - `vsdbg` のインストールや設定
     - `launch.json` の作成
 
 - [Visual Studio Code](MS_VisualStudioCode) での手順\
-  未検証（PuTTY（`MS_PuTTY.md`）入れたりするのが大変なので...）
+  未検証（[PuTTY](MS_PuTTY)入れたりするのが大変なので...）
 
 - 参考
   - Raspberry Pi(Raspbian)上で動く .NET Core2.1アプリをリモートデバッグする - Qiita\

@@ -251,8 +251,8 @@ Client（RP）                                 IdP/STS（OP）
 ### ID トークン / 暗号関連 / ユーザー属性
 
 - [ID トークン](MS_OIDCIDToken)
-- 暗号関連（`MS_OIDCCrypto.md`）
-- ユーザー属性クレーム群 / ユーザー情報エンドポイント（`MS_OIDCUserInfoClaims.md`）
+- [暗号関連](MS_OIDCCrypto)
+- [ユーザー属性クレーム群 / ユーザー情報エンドポイント](MS_OIDCUserInfoClaims)
 
 > **補足（ID トークンの検証項目）**: RP が必ず検証すべき項目。
 >
@@ -273,10 +273,10 @@ Client（RP）                                 IdP/STS（OP）
 - 追加の応答モード（`response_mode`）（[OAuth 2.0 Form Post Response Mode](MS_OAuth20FormPostResponseMode)）
 - [認証コンテキスト クラス](MS_AuthenticationContext)
 - [Request オブジェクト](MS_OIDCRequestObject)
-- クライアント認証（`MS_OIDCClientAuth.md`）
-- Self-Issued OP（`MS_OIDCSelfIssuedOP.md`）
+- [クライアント認証](MS_OIDCClientAuth)
+- [Self-Issued OP](MS_OIDCSelfIssuedOP)
 - CIBA Flow（[CIBA](MS_CIBA)）
-- Identity Assurance（`MS_OIDCIdentityAssurance.md`）
+- [Identity Assurance](MS_OIDCIdentityAssurance)
 - Offline Access / Session Management / ログイン開始エンドポイント
 
 ## 考慮点
@@ -295,7 +295,7 @@ Client（RP）                                 IdP/STS（OP）
 
 ### セキュリティ
 
-- OAuth 2.0 Threat Model and Security Considerations（`MS_OAuthThreatModel.md`）
+- [OAuth 2.0 Threat Model and Security Considerations](MS_OAuthThreatModel)
 - サーバ認証 / トークン / 暗号化 / Request オブジェクト
 
 ## シーケンスとサンプル

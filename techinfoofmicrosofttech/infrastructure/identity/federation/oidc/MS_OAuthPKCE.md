@@ -216,7 +216,7 @@
   https://datatracker.ietf.org/doc/html/rfc7636
 - RFC 8252 - OAuth 2.0 for Native Apps\
   https://datatracker.ietf.org/doc/html/rfc8252
-- UserAgentでOAuth2のTokenを取得するベスト・プラクティス（`MS_UserAgentOAuthBestPractice.md`）
+- [UserAgentでOAuth2のTokenを取得するベスト・プラクティス](MS_UserAgentOAuthBestPractice)
 
 ---
 

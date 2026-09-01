@@ -8,223 +8,14 @@
 
 ## techinfoofmicrosofttech
 
-### 設計・アーキテクチャ
+**移行完了**（フェーズ121 時点）。未移行ページ・未取得の添付ファイルは無い。
 
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
+- ダンプ全 1,296 ページのうち、実コンテンツ 1,192 ページをすべて移行した。
+- 残る 104 ページは PukiWiki のカテゴリ ページ・設定ページ・システム ページで、
+  GitHub Wiki のページとしては移行対象外である
+  （内訳と理由は DONE.md の「techinfoofmicrosofttech の移行完了」を参照）。
 
-### トラブルシュート・障害対応
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| Wiresharkの操作方法 | `MS_WiresharkUsage.md` |
-
-#### ダンプ・デバッグ ツール
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### セルフ・サポート
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### ネットワーク・通信技術
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### インフラストラクチャ
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### バックアップ
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### クラウド
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### ミドルウェア（SQL Server）
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### プログラミング（.NET 系）
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-#### .NET言語・VB系
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-#### .NET 基礎・高度トピック
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| マルチプル・イベントとマルチキャスト・イベント | `MS_MultipleAndMulticastEvents.md` |
-
-#### UI サブシステム
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-#### DX系
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| Azure Databricksチュートリアル | `MS_AzureDatabricksTutorial.md` |
-| Azure IoT Hubチュートリアル | `MS_AzureIoTHubTutorial.md` |
-| .NET for Apache Sparkチュートリアル | `MS_DotNetForApacheSparkTutorial.md` |
-| .NET for Apache Sparkのデータ接続 | `MS_DotNetForApacheSparkDataAccess.md` |
-| AzureのNotebook | `MS_AzureNotebook.md` |
-| Azure Applied AI Services | `MS_AzureAppliedAIServices.md` |
-| Azure AI インフラストラクチャ | `MS_AzureAIInfrastructure.md` |
-| Microsoft Cognitive Services | `MS_MicrosoftCognitiveServices.md` |
-| Azure LUIS(Language Understanding Intelligent Service) | `MS_AzureLUIS.md` |
-| Azure DSVM / DLVM | `MS_AzureDSVM.md` |
-| Azure Machine Learningチュートリアル | `MS_AzureMachineLearningTutorial.md` |
-| Azure Machine Learningのアルゴリズム・モデル | `MS_AzureMachineLearningAlgorithms.md` |
-| Azure Machine Learningのモデルのデプロイ | `MS_AzureMachineLearningDeploy.md` |
-| Azure IoT Edgeチュートリアル | `MS_AzureIoTEdgeTutorial.md` |
-| Azure AI 資格（AI-900） | `MS_AzureAI900.md` |
-| Azure AI 資格（AI-102） | `MS_AzureAI102.md` |
-| Azure AI 資格（AI-102）対策 | `MS_AzureAI102Prep.md` |
-| Content-Security-Policy | `MS_ContentSecurityPolicy.md` |
-| GitHub CLI | `MS_GitHubCLI.md` |
-| GitHub 資格 | `MS_GitHubCertification.md` |
-
-### テスト
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| AKSをセキュアに利用する構築デモ | `MS_AKSSecureDemo.md` |
-| AKSをセキュアに利用する構築デモ（コピペ用） | `MS_AKSSecureDemoCopy.md` |
-| GitBucket | `MS_GitBucket.md` |
-| Test Studio | `MS_TestStudio.md` |
-| CodePush | `MS_CodePush.md` |
-| XSS対策の実装方針 | `MS_XSSCountermeasures.md` |
-| SQLインジェクション対策の実装方針 | `MS_SQLInjectionCountermeasures.md` |
-
-#### JMeter 関連
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| Windowを前面に出す | `MS_BringWindowToFront.md` |
-
-### ドキュメンテーション
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### 移行・マイグレーション
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| MySQL + Connector/NET | `MS_MySQLConnectorNET.md` |
-
-### 事務・Office・その他
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| Microsoft Teams | `MS_MicrosoftTeams.md` |
-| Microsoft Forms | `MS_MicrosoftForms.md` |
-
-### 図以外の添付ファイルを持つ未移行ページ
-
-該当ページの移行時は、DONE.md の「添付ファイルの命名規則」に従い
-`<移行先ファイル名>_<元の添付ファイル名>` で取り込むこと。
-
-| 元ページ名 | 添付ファイル | サイズ |
-| --- | --- | --- |
-| 大量データの処理方式2 | `ConsoleApplication.zip` | 945,898 B |
-| LINQ | `LINQtoObject.zip` | 36,413 B |
-| .NETにおいてAOPを実現する透過プロキシ | `RealProxy.zip` | 6,757 B |
-
-※ 「クラッシュ・ダンプ」（`net45_exception.zip`）と\
-「.NETのメモリ・リーク」（`Book1.xlsx`）はフェーズ17で移行済み。
-
-### Windows OS（基礎・機能）
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| Microsoft Web Platform Installer | `MS_WebPlatformInstaller.md` |
-| PuTTY | `MS_PuTTY.md` |
-| リモート・デスクトップ接続を許可する。 | `MS_AllowRemoteDesktop.md` |
-| リモート操作におけるキーストローク | `MS_RemoteKeystrokes.md` |
-| タスクスケジューラで「shutdown」する。 | `MS_TaskSchedulerShutdown.md` |
-| ファイル・サイズとディスク使用領域の不一致 | `MS_FileSizeVsDiskUsage.md` |
-| ファイルやパスの文字列長と文字コードの問題 | `MS_PathLengthAndEncoding.md` |
-| CAL | `MS_CAL.md` |
-| サーバ・ライセンス | `MS_ServerLicense.md` |
-| ライセンス・プログラム | `MS_LicensingProgram.md` |
-| Windowsクライアントのサーバー機能 | `MS_WindowsClientServerFeatures.md` |
-| Windows shell | `MS_WindowsShell.md` |
-| Windows Explorer | `MS_WindowsExplorer.md` |
-
-### Windows 認証・AD 系
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| 暗号化 | `MS_Encryption.md` |
-| OAuth 2.0 for Browser-Based Apps | `MS_OAuthForBrowserBasedApps.md` |
-| AppAuth | `MS_AppAuth.md` |
-| ビルトイン システム アカウント | `MS_BuiltInSystemAccount.md` |
-| OpenID Connect for Identity Assurance | `MS_OIDCIdentityAssurance.md` |
-| OpenID Connect - 暗号関連 | `MS_OIDCCrypto.md` |
-| OpenID Connect - ユーザー属性クレーム関連 | `MS_OIDCUserInfoClaims.md` |
-| OpenID Connect - クライアント認証 | `MS_OIDCClientAuth.md` |
-| OpenID Connect - Self-Issued OP | `MS_OIDCSelfIssuedOP.md` |
-| OAuth 2.0 セキュリティ関連トピック | `MS_OAuthSecurityTopics.md` |
-| OAuth 2.0 Threat Model and Security Considerations | `MS_OAuthThreatModel.md` |
-| OAuth2.0 Proof of Possession | `MS_OAuthPoP.md` |
-| OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens | `MS_OAuthMTLS.md` |
-| Resource Indicators for OAuth 2.0 | `MS_ResourceIndicators.md` |
-| UserAgentでOAuth2のTokenを取得するベスト・プラクティス | `MS_UserAgentOAuthBestPractice.md` |
-| JWT bearer token authorizationグラント種別 | `MS_JWTBearerGrant.md` |
-| Transactional Authorization(XYZ) | `MS_TransactionalAuthorization.md` |
-| jose-jwt | `MS_JoseJwt.md` |
-| Web Authentication API（旧） | `MS_WebAuthenticationAPIOld.md` |
-| WebAuthnを実装する。 | `MS_WebAuthnImplementation.md` |
-| fido2-net-lib | `MS_Fido2NetLib.md` |
-| OpenID Connect - Authentication Context Class Reference | `MS_OIDCAuthenticationContextClassReference.md` |
-| OAuthによる外部ログイン（認証）の研究 | `MS_OAuthExternalLoginResearch.md` |
-| Windows Hello for Business | `MS_WindowsHelloForBusiness.md` |
-| Windows.Security.Credentials | `MS_WindowsSecurityCredentials.md` |
-| OpenID Connect - Discovery | `MS_OIDCDiscovery.md` |
-| OpenID Connect - Dynamic Client Registration | `MS_OIDCDynamicClientRegistration.md` |
-
-### 仮想化・Hyper-V
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| WSLでのWindowsとLinuxの相互運用 | `MS_WSLInterop.md` |
-| WindowsとWSL間の接続 | `MS_WindowsWSLConnection.md` |
-| Azure Sphere | `MS_AzureSphere.md` |
-| Windows CE | `MS_WindowsCE.md` |
-| Windows Embedded | `MS_WindowsEmbedded.md` |
-| Windows Mobile | `MS_WindowsMobile.md` |
-| Windows Phone | `MS_WindowsPhone.md` |
-
-### コンポーネント技術・UI
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-
-### Office・EUC・ビジネス
-
-| 元ページ名 | 予約ファイル名 |
-| --- | --- |
-| Excel数式と関数 | `MS_ExcelFormulasAndFunctions.md` |
-| Excel ピボット・テーブル、ピボット・グラフ | `MS_ExcelPivotTable.md` |
-| PowerToys | `MS_PowerToys.md` |
-| Azure OpenAI Service | `MS_AzureOpenAIService.md` |
+以下は、移行の過程で判明した「元 Wiki 側にページの実体が無いリンク」の記録である。
 
 ### 元 Wiki 側のリンク切れ（移行対象外）
 
@@ -236,7 +27,7 @@
 | デプロイ・ツール | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「開発ツール」からのリンクは注記に変更した。 |
 | NuGet対応（Open棟梁 Wiki） | opentouryo のダンプに実体なし。移行済みの「NuGet」からのリンクは注記に変更した。 |
 | ASP.NETのプロジェクトの種類 | 3サイトのダンプいずれにも実体なし。移行済みの「ビルド」からのリンクは、実際の参照先である「ASP.NETの構成（Webサイト・Webアプリ）」に張り替えた。 |
-| Content Security Policy (CSP) | この名称のページは3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「HTTPセキュリティ・ヘッダ」からのリンクは注記に変更した。なお、別名の `Content-Security-Policy`（ハイフン区切り）は実体があるため、上記の各サイトの表に予約済み。 |
+| Content Security Policy (CSP) | この名称のページは3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「HTTPセキュリティ・ヘッダ」からのリンクは注記に変更した。なお、別名の `Content-Security-Policy`（ハイフン区切り）は実体があり、フェーズ112 で `MS_ContentSecurityPolicy.md` として移行済み。 |
 | OAuth 2.0 Pushed Authorization Requests (PAR) | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「FAPI」「FAPI Part 2」「JWT、OAuth 2.0の拡張仕様」からのリンクは注記に変更し、RFC 9126 を補った。 |
 | OAuth 2.0 Rich Authorization Requests (RAR) | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「JWT、OAuth 2.0の拡張仕様」からのリンクは注記に変更し、RFC 9396 を補った。 |
 | Win32 | 3サイトのダンプいずれにも実体なし（元 Wiki 側でリンクのみ存在）。移行済みの「UIオートメーション」からのリンクは注記に変更した。 |
@@ -407,4 +198,13 @@ techinfoofmicrosofttech 側の移行済みページからリンクされてい�
 | GTK+ | `DNET_GTKPlus.md` | フェーズ94 |
 | Glade Interface Designer | `DNET_GladeInterfaceDesigner.md` | フェーズ94 |
 | Dry (Don't repeat yourself) | `DNET_DRY.md` | フェーズ106 |
+| eKYC（electronic Know Your Customer） | `DNET_eKYC.md` | フェーズ109 |
+| JupyterLab | `DNET_JupyterLab.md` | フェーズ112 |
+| nc (netcat) コマンド | `DNET_NcCommand.md` | フェーズ112 |
+| ニューラルネットワーク | `DNET_NeuralNetwork.md` | フェーズ112 |
+| AIプロジェクトのマネジメント | `DNET_AIProjectManagement.md` | フェーズ112 |
+| データマイニング（DM）- DataSet | `DNET_DataMiningDataSet.md` | フェーズ112 |
+| Gitの基本 | `DNET_GitBasics.md` | フェーズ115 |
+| Github - フロー関連 | `DNET_GithubFlow.md` | フェーズ115 |
+| MCP（Model Context Protocol） | `DNET_MCP.md` | フェーズ120 |
 

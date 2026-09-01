@@ -278,7 +278,7 @@ PostgreSQL で主流の .NET データ・プロバイダ
 
 #### 参考
 
-MySQL + Connector/NET（`MS_MySQLConnectorNET.md`）
+[MySQL + Connector/NET](MS_MySQLConnectorNET)
 
 ### DB2
 

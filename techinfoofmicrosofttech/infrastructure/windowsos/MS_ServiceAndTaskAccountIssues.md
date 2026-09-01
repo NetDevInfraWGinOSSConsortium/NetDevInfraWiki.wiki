@@ -11,8 +11,7 @@
 トラブルシュートについて説明します。
 
 - 通常、Windows サービスの実行アカウントとして\
-  サービスで使用されるビルトイン システム アカウント\
-  （`MS_BuiltInSystemAccount.md`）が使用されます。
+  サービスで使用される[ビルトイン システム アカウント](MS_BuiltInSystemAccounts)が使用されます。
   - [IIS](MS_IIS)では、「Network Service」を使用します。
   - タスク スケジューラでは、「System」（LocalSystem）を使用します。
 

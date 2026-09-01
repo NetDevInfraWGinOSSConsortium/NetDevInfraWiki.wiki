@@ -40,7 +40,7 @@
 - [Authorization Code](MS_OAuth)を使用して、
 - ＋ Token エンドポイントにクライアント認証が必要（以下の何れかが必要）。
   - **JWT Client Assertion**（`client_secret_jwt` または `private_key_jwt`）
-  - OAuth 2.0 Mutual TLS（`MS_OAuthMTLS.md`）
+  - [OAuth 2.0 Mutual TLS](MS_OAuthMTLS)
 
 #### Publicクライアント
 
@@ -65,7 +65,7 @@
   - ID は公的な証明書を確認して作成する。
 - **クライアント**: 追加のクライアント認証の実装が必要（何れか）
   - JWT Client Assertion（`client_secret_jwt` または `private_key_jwt`）
-  - OAuth 2.0 Mutual TLS（`MS_OAuthMTLS.md`）
+  - [OAuth 2.0 Mutual TLS](MS_OAuthMTLS)
 
 #### トークン種類
 
@@ -210,7 +210,7 @@
 
 #### プロファイルの識別
 
-Dynamic Client Registration（`MS_OIDCDynamicClientRegistration.md`）の\
+[Dynamic Client Registration](MS_OIDCDynamicClientRegistration)の\
 メタデータを使用するのでは？と。
 
 - 公式には以下の様に識別するらしい。
@@ -250,8 +250,8 @@ OAuth2 / OIDC 標準の Flow は拒否しないといけない？
 ### 関連仕様
 
 - [FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)
-- JWT bearer token authorization グラント種別（`MS_JWTBearerGrant.md`）
-- OAuth 2.0 Mutual TLS（`MS_OAuthMTLS.md`）
+- [JWT bearer token authorization グラント種別](MS_JWTBearerGrant)
+- [OAuth 2.0 Mutual TLS](MS_OAuthMTLS)
 
 ---
 

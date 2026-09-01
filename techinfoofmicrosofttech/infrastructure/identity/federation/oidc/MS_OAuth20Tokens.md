@@ -32,9 +32,9 @@ FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)�
   - MAC キーは HTTP リクエストの一部分を署名するのに利用される。
 
 - [Financial API (FAPI)](MS_FAPI)によって要求された\
-  OAuth2.0 Proof of Possession（`MS_OAuthPoP.md`）
+  [OAuth2.0 Proof of Possession](MS_OAuthPoP)
   - [OAuth2.0 DPoP](MS_OAuthDPoP)
-  - OAuth2.0 mTLS（`MS_OAuthMTLS.md`）（最初）
+  - [OAuth2.0 mTLS](MS_OAuthMTLS)（最初）
   - [Token Binding](MS_TokenBinding)（廃止傾向）
 
 > **補足（最新化：現在の記名式トークン）**: 標準化の決着は次のとおり。
@@ -103,7 +103,7 @@ FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)�
   [OpenID Connect](MS_OpenIDConnect)では認証の意味合いが含まれるように成ったので、\
   認証済みであることを証明するために規定されたトークンとその仕様。
 
-- Resource Indicators for OAuth 2.0（`MS_ResourceIndicators.md`）\
+- [Resource Indicators for OAuth 2.0](MS_ResourceIndicators)\
   `aud` や `scope` を拡張する仕様。
 
 > **補足**: Resource Indicators は **RFC 8707（2020）**として標準化された。\

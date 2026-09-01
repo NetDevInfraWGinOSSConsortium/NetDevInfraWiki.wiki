@@ -67,7 +67,7 @@ LogParser "SELECT cs-uri-stem, COUNT(*) FROM ex*.log
 #### wlog
 
 Webサーバのログを一度 Access にインポートし、\
-そこから Excel のピボット・テーブル（`MS_ExcelPivotTable.md`）を生成する。\
+そこから [Excel のピボット・テーブル](MS_ExcelPivotTable)を生成する。\
 Access にインポートするので、そこから SQL による分析も可能。
 
 ## テキスト化

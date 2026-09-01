@@ -419,7 +419,7 @@
 
 ## Wiresharkの操作方法
 
-Wiresharkの操作方法（`MS_WiresharkUsage.md`）を参照。
+[Wiresharkの操作方法](MS_WiresharkUsage)を参照。
 
 - マクロな問題検出についての具体例（Wiresharkを使用してマクロな問題を検出する具体例）
 - ミクロな問題検出についての具体例（Wiresharkを使用してミクロな問題を検出する具体例）

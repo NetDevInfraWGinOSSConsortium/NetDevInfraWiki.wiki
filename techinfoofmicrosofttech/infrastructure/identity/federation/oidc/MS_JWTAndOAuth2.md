@@ -80,7 +80,7 @@
 
 ### クライアント認証
 
-- **JWT bearer token authorization グラント種別**（`MS_JWTBearerGrant.md`）
+- **[JWT bearer token authorization グラント種別](MS_JWTBearerGrant)**
   - Client Credentials グラント種別の代替フロー
   - 強化されたクライアント認証を使用して `access_token` を取得する。
 
@@ -122,7 +122,7 @@
 > **移行メモ（元 Wiki 側のリンク切れ）**: 元ページは PAR / RAR に\
 > 個別ページへのリンクを張っていたが、**3 サイトのダンプいずれにも実体が無い**\
 > （元 Wiki 側でリンクのみ存在していた）ため、注記に変更し RFC 番号を補った。
-- **OpenID Connect for Identity Assurance**（`MS_OIDCIdentityAssurance.md`）\
+- **[OpenID Connect for Identity Assurance](MS_OIDCIdentityAssurance)**\
   `claims` リクエストパラメタ値に、複雑な JSON 構造を持つ `verified_claims` を挿入。
 
 > **補足（JAR と PAR の違い）**: 名前が似ているが、目的が違う。

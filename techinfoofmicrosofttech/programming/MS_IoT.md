@@ -18,7 +18,7 @@
 
 ### 組込系Linux（組み込み系のLinuxを調査：[組み込み系のLinuxを調査](MS_EmbeddedLinux)）
 
-- Azure Sphere（`MS_AzureSphere.md`）
+- [Azure Sphere](MS_AzureSphere)
 - IoT向けLinux（`DNET_Electronics.md`）
 
 ### 組込系ファームウェア

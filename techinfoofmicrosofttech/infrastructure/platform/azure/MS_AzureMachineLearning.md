@@ -6,9 +6,9 @@
     - Azure Machine Learning
     - [Azure Databricks](MS_AzureDatabricks)
     - [Azure Cognitive Services](MS_AzureCognitiveServices)
-    - Azure OpenAI Service（`MS_AzureOpenAIService.md`）
-    - Azure Applied AI Services（`MS_AzureAppliedAIServices.md`）
-    - Azure AI インフラストラクチャ（`MS_AzureAIInfrastructure.md`）
+    - [Azure OpenAI Service](MS_AzureOpenAIService)
+    - [Azure Applied AI Services](MS_AzureAppliedAIServices)
+    - [Azure AI インフラストラクチャ](MS_AzureAIInfrastructure)
 
 ## 概要
 
@@ -421,11 +421,11 @@ ONNX（`DNET_DeepLearning.md`）、RevoScaleR でエッジなどへ展開でき�
 
 ## 補足
 
-### チュートリアル（`MS_AzureMachineLearningTutorial.md`）
+### [チュートリアル](MS_AzureMachineLearningTutorial)
 
-### アルゴリズム・モデル（`MS_AzureMachineLearningAlgorithms.md`）
+### [アルゴリズム・モデル](MS_AzureMachineLearningAlgorithms)
 
-### モデルのデプロイ（`MS_AzureMachineLearningDeploy.md`）
+### [モデルのデプロイ](MS_AzureMachineLearningDeploy)
 
 ## 参考
 

@@ -1,9 +1,9 @@
 # OAuth 2.0 for Native Apps
 
-- 戻る（UserAgentでOAuth2のTokenを取得するベスト・プラクティス（`MS_UserAgentOAuthBestPractice.md`））
+- 戻る（[UserAgentでOAuth2のTokenを取得するベスト・プラクティス](MS_UserAgentOAuthBestPractice)）
   - OAuth 2.0 for Native Apps
   - [OAuth PKCE](MS_OAuthPKCE)
-  - AppAuth（`MS_AppAuth.md`）
+  - [AppAuth](MS_AppAuth)
 
 ## 概要
 
@@ -219,8 +219,8 @@ OAuth2/OIDC の認証に WebView はダメっぽい。
 ### 関連
 
 - [OAuth PKCE](MS_OAuthPKCE)
-- OAuth 2.0 for Browser-Based Apps（`MS_OAuthForBrowserBasedApps.md`）
-- AppAuth（`MS_AppAuth.md`）\
+- [OAuth 2.0 for Browser-Based Apps](MS_OAuthForBrowserBasedApps)
+- [AppAuth](MS_AppAuth)\
   当該ベストプラクティスの採用を助ける OpenID Foundation が後援する一連のライブラリ。
 
 ---

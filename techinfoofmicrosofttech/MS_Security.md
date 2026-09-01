@@ -11,7 +11,7 @@
 
 ## 暗号
 
-- 暗号化（`MS_Encryption.md`）
+- [暗号化](MS_Encryption)
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
 - [証明書](MS_Certificate) / [PKI](MS_PKI) / [SSL/TLS](MS_SSLTLS)
 

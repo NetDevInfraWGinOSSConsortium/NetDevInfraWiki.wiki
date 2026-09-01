@@ -39,15 +39,15 @@
 
 視覚、音声、言語、意思決定のためのカスタマイズ可能な API
 
-#### Azure OpenAI Service（`MS_AzureOpenAIService.md`）
+#### [Azure OpenAI Service](MS_AzureOpenAIService)
 
 OpenAI の機械学習モデルを Azure プラットフォーム上で利用できるようにするもの。
 
-#### Azure Applied AI Services（`MS_AzureAppliedAIServices.md`）
+#### [Azure Applied AI Services](MS_AzureAppliedAIServices)
 
 特定のビジネス シナリオ向けの特殊な AI サービス
 
-#### Azure AI インフラストラクチャ（`MS_AzureAIInfrastructure.md`）
+#### [Azure AI インフラストラクチャ](MS_AzureAIInfrastructure)
 
 高度で大規模な AI インフラストラクチャと革新的なトレーニング ツール
 
@@ -56,7 +56,7 @@ OpenAI の機械学習モデルを Azure プラットフォーム上で利用で
 #### XaaS
 
 - SaaS
-  - Azure Applied AI Services（`MS_AzureAppliedAIServices.md`）
+  - [Azure Applied AI Services](MS_AzureAppliedAIServices)
   - [Azure Cognitive Services](MS_AzureCognitiveServices)
 
 - PaaS
@@ -64,7 +64,7 @@ OpenAI の機械学習モデルを Azure プラットフォーム上で利用で
   - [Azure Machine Learning](MS_AzureMachineLearning)
 
 - IaaS\
-  Azure DSVM / DLVM（`MS_AzureDSVM.md`）
+  [Azure DSVM / DLVM](MS_AzureDSVM)
 
 > **補足（この三層が選定の軸）**: 「AI を使う」と言っても、\
 > **どこまで自分でやるか**で選ぶものがまったく変わる。
@@ -94,13 +94,13 @@ ML（Machine Learning）＝マシン・ラーニング（機械学習）は、�
 
 - [Machine Learning Studio](MS_AzureMachineLearning)
 - [Azure Databricks](MS_AzureDatabricks)
-- Azure DSVM / DLVM（`MS_AzureDSVM.md`）
+- [Azure DSVM / DLVM](MS_AzureDSVM)
 
 ### 資格
 
-#### Azure AI 資格（AI-900）（`MS_AzureAI900.md`）
+#### [Azure AI 資格（AI-900）](MS_AzureAI900)
 
-#### Azure AI 資格（AI-102）（`MS_AzureAI102.md`）
+#### [Azure AI 資格（AI-102）](MS_AzureAI102)
 
 > **補足**: **AI-900**（Azure AI Fundamentals）は\
 > AI の基礎概念と Azure のサービス群を俯瞰する入門資格、\

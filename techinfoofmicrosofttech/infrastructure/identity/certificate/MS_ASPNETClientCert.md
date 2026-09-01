@@ -5,8 +5,7 @@
 ## 概要
 
 - 「Certificate Binding」\
-  （OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens\
-  （`MS_OAuthMTLS.md`））で必要になったため。
+  （[OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens](MS_OAuthMTLS)）で必要になったため。
 
 - 開発環境で設定する場合は、1 台の中で、
   - クライアント設定と
@@ -533,8 +532,7 @@ X509Certificate2 x509 = Request.HttpContext.Connection.ClientCertificate;
 
 ### 自己署名証明書の場合
 
-（OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens\
-（`MS_OAuthMTLS.md`）の該当節を参照）
+（[OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens](MS_OAuthMTLS)の該当節を参照）
 
 #### クライアント側
 

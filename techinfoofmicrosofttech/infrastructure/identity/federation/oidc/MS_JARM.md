@@ -44,10 +44,10 @@
 
 ### Discovery / Registration
 
-- **Discovery**（OpenID Connect - Discovery：`MS_OIDCDiscovery.md`）\
+- **[Discovery](MS_OIDCDiscovery)**\
   `response_modes_supported` パラメタで `response_mode` と\
   AuthZ metadata をアドバタイズ
-- **Registration**（OpenID Connect - Dynamic Client Registration：`MS_OIDCDynamicClientRegistration.md`）\
+- **[Registration](MS_OIDCDynamicClientRegistration)**\
   Client metadata を登録
 
 ### Metadata

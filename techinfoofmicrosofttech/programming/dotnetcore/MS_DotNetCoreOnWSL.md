@@ -898,7 +898,7 @@ dotnet /.../xxxx.dll
 ### ※ 1
 
 DrvFs の VFS ファイルシステムプラグイン。\
-（WSLでのWindowsとLinuxの相互運用（`MS_WSLInterop.md`）を参照）
+（[WSLでのWindowsとLinuxの相互運用](MS_WSLInterop)を参照）
 
 ### トレースによるデバッグ
 

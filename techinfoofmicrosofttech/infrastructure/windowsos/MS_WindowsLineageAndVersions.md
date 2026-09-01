@@ -242,7 +242,7 @@ IBM PCのためにIntelの16ビットプロセッサ8088用に作成された。
   - Windows VistaのWindows Aeroは、
     - Aero Glassが廃止
     - Windows Aeroそのものは仕様が大きく変更され継承。
-  - WinRT / Modern UIなどが騒がれたが、今は ≒ 無かった事になっている。（Windows Phone: `MS_WindowsPhone.md`）
+  - WinRT / Modern UIなどが騒がれたが、今は ≒ 無かった事になっている。（[Windows Phone](MS_WindowsPhone)）
 - 一方で、同じカーネルを使った Server OS の 2012 は評判が良い。
 - なお、8.1というバージョンもあるが、コレは、SP1扱い。
 

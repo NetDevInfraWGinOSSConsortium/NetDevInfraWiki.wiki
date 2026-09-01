@@ -139,7 +139,7 @@ Fiddler（[電文を確認する方法（パケット・キャプチャ）](MS_P
 
   できない。
 
-- Test Studio（`MS_TestStudio.md`）を使用すればできるようにも見えたが、\
+- [Test Studio](MS_TestStudio)を使用すればできるようにも見えたが、\
   ログをシーケンシャル実行する機能テストは可能だったが、\
   多重度を上げるような負荷テストができなかった。
 
@@ -246,7 +246,7 @@ echo 3 | PacketSendingUtility.exe
 
 > **補足**: pcap の取得・確認方法は\
 > [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis)、\
-> Wiresharkの操作方法（`MS_WiresharkUsage.md`）を参照。
+> [Wiresharkの操作方法](MS_WiresharkUsage)を参照。
 
 #### tcpreplay
 

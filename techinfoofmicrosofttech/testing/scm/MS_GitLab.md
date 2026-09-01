@@ -2,7 +2,7 @@
 
 - 戻る（[OSSホスティング・サービス](MS_OSSHostingService)）
   - GitLab
-  - [GitHub](MS_GitHub) / GitBucket（`MS_GitBucket.md`）
+  - [GitHub](MS_GitHub) / [GitBucket](MS_GitBucket)
 
 ## 概要
 

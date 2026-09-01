@@ -53,7 +53,7 @@
 
 ### Wireshark
 
-「Wiresharkの操作方法」（`MS_WiresharkUsage.md`）を参照。
+「[Wiresharkの操作方法](MS_WiresharkUsage)」を参照。
 
 ### Microsoft Network Monitor
 

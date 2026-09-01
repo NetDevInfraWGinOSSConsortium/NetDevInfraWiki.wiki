@@ -59,7 +59,7 @@ Microsoft の IoT サービス群。
 
 デバイス・エッジ（物理）
 
-- **Azure Sphere**（`MS_AzureSphere.md`）: Linux ベースのセキュリティ・ソリューション
+- **[Azure Sphere](MS_AzureSphere)**: Linux ベースのセキュリティ・ソリューション
 - **Azure RTOS**: IoT デバイスと Edge デバイスのための RTOS 開発スイート
 - **Raspberry Pi Simulator**: 簡単にテストできるシミュレータ
 

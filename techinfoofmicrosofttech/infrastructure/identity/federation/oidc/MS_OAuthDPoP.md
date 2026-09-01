@@ -1,7 +1,7 @@
 # OAuth2.0 DPoP
 
 - 戻る（[OAuth 2.0 拡張](MS_OAuth20Extensions)、[Financial API (FAPI)](MS_FAPI)、[OAuth 2.1](MS_OAuth21)）
-  - OAuth2.0 mTLS（`MS_OAuthMTLS.md`）（最初の派生）
+  - [OAuth2.0 mTLS](MS_OAuthMTLS)（最初の派生）
   - [Token Binding](MS_TokenBinding)（廃止の傾向）
   - OAuth2.0 DPoP
 
@@ -199,7 +199,7 @@ DPoP: eyJ0eXAiOiJkcG9wK2p3dCIs...  ← Proof JWT
 ### 関連
 
 - [Token Binding](MS_TokenBinding)（前身）
-- OAuth2.0 mTLS（`MS_OAuthMTLS.md`）
+- [OAuth2.0 mTLS](MS_OAuthMTLS)
 - [FAPI Part 2](MS_FAPIPart2)
 
 ---

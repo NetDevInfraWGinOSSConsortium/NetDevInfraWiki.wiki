@@ -57,7 +57,7 @@ Excel を（業務システムなどの）フロントエンドとして使う�
 
 #### ピボット・テーブル、ピボット・グラフ
 
-- Excel ピボット・テーブル、ピボット・グラフ（`MS_ExcelPivotTable.md`）
+- [Excel ピボット・テーブル、ピボット・グラフ](MS_ExcelPivotTable)
 
 ### 処理
 

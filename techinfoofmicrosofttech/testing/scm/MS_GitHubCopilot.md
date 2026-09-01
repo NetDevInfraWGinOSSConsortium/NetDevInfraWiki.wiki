@@ -1,7 +1,7 @@
 # GitHub Copilot
 
 - 戻る（[GitHub](MS_GitHub)）
-  - GitHub CLI（`MS_GitHubCLI.md`）
+  - [GitHub CLI](MS_GitHubCLI)
   - [GitHub Actions](MS_GitHubActions)
   - GitHub Copilot
     - [GitHub Copilot Coding Agent](MS_GitHubCopilotCodingAgent)

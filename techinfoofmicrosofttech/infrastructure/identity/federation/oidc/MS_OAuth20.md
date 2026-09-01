@@ -343,7 +343,7 @@ Host: ...
 - [OAuth 2.0 拡張](MS_OAuth20Extensions)
 - [OAuth 2.0 のトークン](MS_OAuth20Tokens)
 - [OAuth PKCE](MS_OAuthPKCE)
-- OAuth 2.0 セキュリティ関連トピック（`MS_OAuthSecurityTopics.md`）
+- [OAuth 2.0 セキュリティ関連トピック](MS_OAuthSecurityTopics)
 - [技術文書中での Shall / Should / May](MS_ShallShouldMay)
 - [Microsoft Entra ID（Azure Active Directory）](MS_AzureActiveDirectory)
 

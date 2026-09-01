@@ -365,7 +365,7 @@ Visual Studio 以外のツールでは、
 
 #### [GitLab](MS_GitLab)
 
-#### GitBucket（`MS_GitBucket.md`）
+#### [GitBucket](MS_GitBucket)
 
 > **補足（「Global Information Tracker」について）**: この展開は\
 > **公式の正式名称ではない**点を補っておく。

@@ -14,7 +14,7 @@ Final を参照して記述。
 - 仕様全体を通してメッセージ形式に [JWT](MS_JWT)（アサーション）を採用。
   - メッセージ形式：[JWT](MS_JWT)
   - クレーム暗号化：JWT の [JWS](MS_JWS) or [JWE](MS_JWE)を使用する\
-    （OpenID Connect - 暗号関連：`MS_OIDCCrypto.md`）。
+    （[OpenID Connect - 暗号関連](MS_OIDCCrypto)）。
 - 以下のクレームの値を含むクレームセット。
   - 発行元の IdP（OP）識別子
   - 発行先の RP 識別子（`client_id`）

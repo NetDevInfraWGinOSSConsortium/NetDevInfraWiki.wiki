@@ -50,8 +50,8 @@ Office 365 (O365) → Microsoft 365 に名称が変更されている。
 
 #### サーバー系
 
-- Microsoft Teams（`MS_MicrosoftTeams.md`）
-- Microsoft Forms（`MS_MicrosoftForms.md`）
+- [Microsoft Teams](MS_MicrosoftTeams)
+- [Microsoft Forms](MS_MicrosoftForms)
 - [Microsoft Exchange Online](MS_ExchangeOnline)
 - [Microsoft SharePoint Online](MS_SharePointOnline)
 - [Microsoft Power Automate](MS_PowerAutomate)

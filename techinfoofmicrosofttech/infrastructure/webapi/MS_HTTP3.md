@@ -68,7 +68,7 @@ QUIC は **UDP 上に独自のトランスポートを実装**することで、
 >   UDP が通らなければ自動的に TCP のままになる（フォールバック）。
 > - パケット キャプチャでの解析が難しい。
 >   ヘッダの大部分が暗号化されているため、
->   Wireshark（`MS_WiresharkUsage.md`）で中身を見るには鍵が要る。
+>   [Wireshark](MS_WiresharkUsage)で中身を見るには鍵が要る。
 
 ### IISでの有効化
 

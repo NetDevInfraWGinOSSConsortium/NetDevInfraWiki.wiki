@@ -1,9 +1,9 @@
 # Azure IoT Centralチュートリアル
 
 - 戻る（[Azure IoT Central](MS_AzureIoTCentral)）
-  - Azure IoT Hubチュートリアル（`MS_AzureIoTHubTutorial.md`）
+  - [Azure IoT Hubチュートリアル](MS_AzureIoTHubTutorial)
   - Azure IoT Centralチュートリアル
-  - Azure IoT Edgeチュートリアル（`MS_AzureIoTEdgeTutorial.md`）
+  - [Azure IoT Edgeチュートリアル](MS_AzureIoTEdgeTutorial)
 
 ## 概要
 

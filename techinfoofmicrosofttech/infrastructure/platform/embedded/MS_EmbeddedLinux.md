@@ -10,9 +10,7 @@
 
 ## 詳細
 
-### Azure Sphere
-
-（`MS_AzureSphere.md`）
+### [Azure Sphere](MS_AzureSphere)
 
 ※ Azure Sphere は 2027年9月にサービス終了が announced されている。
 

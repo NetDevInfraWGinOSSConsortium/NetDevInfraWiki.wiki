@@ -13,10 +13,10 @@
 
 ### 種類
 
-- Windows CE（`MS_WindowsCE.md`）
-- Windows Embedded（`MS_WindowsEmbedded.md`）
-- Windows Mobile（`MS_WindowsMobile.md`）
-- Windows Phone（`MS_WindowsPhone.md`）
+- [Windows CE](MS_WindowsCE)
+- [Windows Embedded](MS_WindowsEmbedded)
+- [Windows Mobile](MS_WindowsMobile)
+- [Windows Phone](MS_WindowsPhone)
 - [Windows 10 IoT](MS_Windows10IoT)
 
 ### 動向

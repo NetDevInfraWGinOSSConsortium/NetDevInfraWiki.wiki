@@ -30,8 +30,8 @@
 
 ### リモート環境
 
-- リモート・デスクトップ接続を許可する。（`MS_AllowRemoteDesktop.md`）
-- リモート操作におけるキーストローク（`MS_RemoteKeystrokes.md`）
+- [リモート・デスクトップ接続を許可する。](MS_AllowRemoteDesktop)
+- [リモート操作におけるキーストローク](MS_RemoteKeystrokes)
 
 #### クイックアシストを活用する。
 
@@ -80,13 +80,13 @@ Linux系のコマンド（シェル）を活用したいとき。（[WSL](MS_WSL
 
 ### タスク設定
 
-- タスクスケジューラで「shutdown」する。（`MS_TaskSchedulerShutdown.md`）
+- [タスクスケジューラで「shutdown」する。](MS_TaskSchedulerShutdown)
 
 ### オフィス事務サポート
 
 #### 生成AI言語モデル
 
-ChatGPT、Azure OpenAI Service（`MS_AzureOpenAIService.md`）など生成AI言語モデルがオフィス事務サポートにも活用できる。
+ChatGPT、[Azure OpenAI Service](MS_AzureOpenAIService)など生成AI言語モデルがオフィス事務サポートにも活用できる。
 
 #### ファイルの検索
 

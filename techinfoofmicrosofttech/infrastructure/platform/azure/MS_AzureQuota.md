@@ -7,7 +7,7 @@
 
 ## 概要
 
-クラスタを組んでたらエラーが出た（Azure Databricksチュートリアル（`MS_AzureDatabricksTutorial.md`））。
+クラスタを組んでたらエラーが出た（[Azure Databricksチュートリアル](MS_AzureDatabricksTutorial)）。
 
 ## 詳細
 
@@ -238,7 +238,7 @@ Get-AzVMUsage -Location "Japan East"
 
 #### VMのクォータ
 
-Azure Databricksチュートリアル（`MS_AzureDatabricksTutorial.md`）を参照。
+[Azure Databricksチュートリアル](MS_AzureDatabricksTutorial)を参照。
 
 #### ストレージのクォータ
 

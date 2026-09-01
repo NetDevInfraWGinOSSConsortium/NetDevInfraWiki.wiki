@@ -30,12 +30,12 @@ Final を参照して記述。
 ## 詳細
 
 （Client から [JWT](MS_JWT)を送信するという意味では、）\
-JWT bearer token authorization グラント種別（`MS_JWTBearerGrant.md`）の\
+[JWT bearer token authorization グラント種別](MS_JWTBearerGrant)の\
 亜種的仕様。
 
 ### サポート
 
-- Discovery（`MS_OIDCDiscovery.md`）のパラメタでサポート状況を確認できる。
+- [Discovery](MS_OIDCDiscovery)のパラメタでサポート状況を確認できる。
   - `request_parameter_supported`
   - `request_uri_parameter_supported`
 - 要求をサポートしていない場合、それぞれ\
@@ -182,7 +182,7 @@ https://server.example.com/authorize?
 
 ### 関連
 
-- JWT bearer token authorization グラント種別（`MS_JWTBearerGrant.md`）\
+- [JWT bearer token authorization グラント種別](MS_JWTBearerGrant)\
   Client から OP(IdP/STS) に [JWT](MS_JWT)を送るという意味では似ている。
 - [JWT Secured Authorization Request (JAR)](MS_JAR)\
   別途、仕様に書き起こしたもの（[FAPI2](MS_FAPIPart2)でも使用するので）。

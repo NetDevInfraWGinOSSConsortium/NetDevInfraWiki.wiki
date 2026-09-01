@@ -3,7 +3,7 @@
 - 戻る（[Git](MS_Git)）
   - [GitLab](MS_GitLab)
   - [GitHub](MS_GitHub)
-  - GitBucket（`MS_GitBucket.md`）
+  - [GitBucket](MS_GitBucket)
 
 ## 概要
 
@@ -18,7 +18,7 @@
 
 #### [GitHub](MS_GitHub)
 
-#### GitBucket（`MS_GitBucket.md`）
+#### [GitBucket](MS_GitBucket)
 
 > **補足（3 者の位置付け）**: 見出しのみのため、選定の観点を補っておく。
 >

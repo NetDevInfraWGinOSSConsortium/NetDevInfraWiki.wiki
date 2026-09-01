@@ -2199,7 +2199,7 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | 再帰クエリ | [`MS_RecursiveQuery.md`](MS_RecursiveQuery) | `programming/data_access/` | 2020-01-29 |
 | Azure IoT Centralチュートリアル | [`MS_AzureIoTCentralTutorial.md`](MS_AzureIoTCentralTutorial) | `azure/` | 2023-07-31 |
 | Mosquitto | [`MS_Mosquitto.md`](MS_Mosquitto) | `webapi/` | 2022-01-30 |
-| Intelligent Tracking Prevention (ITP) | [`MS_IntelligentTrackingPrevention.md`](MS_IntelligentTrackingPrevention) | `webapi/` | 2021-08-31 |
+| Intelligent Tracking Prevention（ITP） | [`MS_IntelligentTrackingPrevention.md`](MS_IntelligentTrackingPrevention) | `webapi/` | 2020-08-28 |
 
 ※ 正誤・最新化の主なもの。
 　 `Azure Resource Manager テンプレート`: **Bicep** が現在の推奨であり、\
@@ -2616,7 +2616,7 @@ GitHub Wiki はファイル名で解決するため、リンクの張り替え�
 | dotnetコマンドのビルドで、＃if-＃endifのDefineConstantsを認識しない | [`MS_MSBuildDefineConstants.md`](MS_MSBuildDefineConstants) | `programming/` | 2018-11-13 |
 | ビルド時に「error CS0012 The type 'xxxxx' is defined in an assembly that is not referenced.」が発生 | [`MS_MSBuildCS0012.md`](MS_MSBuildCS0012) | `programming/` | 2019-03-26 |
 | ビルド時に「error CS1519 Unexpected symbol 'xxxxx' in class, struct, or interface member declaration.」が発生 | [`MS_MSBuildCS1519.md`](MS_MSBuildCS1519) | `programming/` | 2018-11-08 |
-| ビルド時に「error MSB4019 ... Microsoft.WebApplication.targets was not found...」が発生 | [`MS_MSBuildMSB4019.md`](MS_MSBuildMSB4019) | `programming/` | 2019-09-02 |
+| ビルド時に「error MSB4019 ... `MSBuild\...\Microsoft.WebApplication.targets` was not found...」が発生 | [`MS_MSBuildMSB4019.md`](MS_MSBuildMSB4019) | `programming/` | 2019-09-02 |
 | ビルド時に「due to its being in the Internet or Restricted zone or having the mark of the web on the file.」が発生 | [`MS_MSBuildMarkOfTheWeb.md`](MS_MSBuildMarkOfTheWeb) | `programming/` | 2018-09-14 |
 
 ※ 正誤・最新化の主なもの。
@@ -5331,6 +5331,1253 @@ Dynamics CRM のクラスタは**全ページ移行済み**になった。\
 | --- | --- | --- |
 | マルチプル・イベントとマルチキャスト・イベント | `MS_MultipleAndMulticastEvents.md` | `MS_FrameworkFeatures.md` |
 | Dry (Don't repeat yourself) | `DNET_DRY.md` | `MS_FrameworkFeatures.md` |
+
+### フェーズ107（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/shell/`、\
+`.../infrastructure/windowsos/`、`.../officeandclericaltopics/`
+
+[Windows OS](MS_Windows)（基礎・機能）系のうち、\
+[シェル](MS_Shell)配下・[ファイルシステム](MS_FileSystem)配下と、\
+[事務作業系](MS_ClericalWork)配下のリモート／タスク関連を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Windows shell | [`MS_WindowsShell.md`](MS_WindowsShell) | `techinfoofmicrosofttech/infrastructure/shell/` | 2020-11-27 |
+| Windows Explorer | [`MS_WindowsExplorer.md`](MS_WindowsExplorer) | `techinfoofmicrosofttech/infrastructure/shell/` | 2020-11-27 |
+| PuTTY | [`MS_PuTTY.md`](MS_PuTTY) | `techinfoofmicrosofttech/infrastructure/shell/` | 2025-09-18 |
+| Microsoft Web Platform Installer | [`MS_WebPlatformInstaller.md`](MS_WebPlatformInstaller) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2021-06-28 |
+| ファイル・サイズとディスク使用領域の不一致 | [`MS_FileSizeVsDiskUsage.md`](MS_FileSizeVsDiskUsage) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2018-02-08 |
+| ファイルやパスの文字列長と文字コードの問題 | [`MS_PathLengthAndEncoding.md`](MS_PathLengthAndEncoding) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2019-09-18 |
+| Windowsクライアントのサーバー機能 | [`MS_WindowsClientServerFeatures.md`](MS_WindowsClientServerFeatures) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2026-04-22 |
+| リモート・デスクトップ接続を許可する。 | [`MS_AllowRemoteDesktop.md`](MS_AllowRemoteDesktop) | `techinfoofmicrosofttech/officeandclericaltopics/` | 2020-05-02 |
+| リモート操作におけるキーストローク | [`MS_RemoteKeystrokes.md`](MS_RemoteKeystrokes) | `techinfoofmicrosofttech/officeandclericaltopics/` | 2025-08-01 |
+| タスクスケジューラで「shutdown」する。 | [`MS_TaskSchedulerShutdown.md`](MS_TaskSchedulerShutdown) | `techinfoofmicrosofttech/officeandclericaltopics/` | 2020-04-02 |
+
+※ 添付ファイルなし。
+
+※ 「PuTTY」は、元ページの本文が\
+　 [KiTTY(PuTTY)](MS_KiTTYPuTTY) へのリンク 1 行だけの**転送用ページ**だった（17 バイト）。\
+　 名称で辿ってきた読者の入口として意味があるため、\
+　 転送先を明示したうえでページとして残した。
+
+※ 「事務作業系」（[`MS_ClericalWork.md`](MS_ClericalWork)）自身は\
+　 `techinfoofmicrosofttech/` 直下にあるが、その配下 3 ページは\
+　 主題の近い `officeandclericaltopics/` に配置した\
+　 （GitHub Wiki はファイル名で解決するため、リンクには影響しない）。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_WindowsExplorer.md`: 元ページの概要が\
+　 「Microsoft Windows の代表的な **Windows Explorer**」と\
+　 自ページへのリンクになっていた。\
+　 直前のページ（[Windows shell](MS_WindowsShell)）の位置づけから\
+　 **Windows shell** の代表例を述べたものと解して書き改めた。\
+　 Windows 8 で「ファイル エクスプローラー」に改称された旨も注記。
+　 `MS_WindowsShell.md`: Unix 系の「シェル」がコマンド インタプリタを指すのに対し、\
+　 Windows shell は **GUI のデスクトップ環境そのもの**（`explorer.exe`）である点、\
+　 シェル拡張が `explorer.exe` のプロセス内で動くため\
+　 不具合がエクスプローラー全体を巻き込む点を補足。
+　 `MS_WebPlatformInstaller.md`: Web PI は **2022 年 7 月にサービス終了**しており、\
+　 依存関係を解決してまとめて導入する役割は現在 **winget** が担っている旨を補足。
+　 `MS_FileSizeVsDiskUsage.md`: 「ゴミ場を空にする。」→「ごみ箱」を修正。\
+　 割り当ての単位は正確には**クラスタ**であり NTFS の既定が 4KB であること、\
+　 「スキャンディスク」が現在の `chkdsk` にあたること、\
+　 高速スタートアップが `hiberfil.sys` を使うため休止状態を無効にしても\
+　 ファイルが残ることを補足。
+　 `MS_PathLengthAndEncoding.md`: `MAX_PATH` は環境変数ではなく\
+　 **SDK のヘッダーで定義された定数**である旨を注記。\
+　 長いパスの有効化はレジストリ・マニフェスト・API 側の 3 つが揃って初めて効くこと、\
+　 全角文字の問題の原因が **ANSI 版 API とコードページ（CP932）**にあること、\
+　 予約デバイス名は拡張子を付けても予約名として扱われることを補足。\
+　 末尾の「後者は `#` → `S` で解決する」は、\
+　 直前の 2 項目のうち**前者**への対処である旨を注記した。
+　 `MS_RemoteKeystrokes.md`: 元ページで「...」のみだった 2 節を補完し、\
+　 RDP の標準のキーストローク・コンビネーションを表にした。\
+　 全画面表示かウィンドウ表示かでキーの送り先が変わる点も補足。
+　 `MS_TaskSchedulerShutdown.md`: 「ログオフはできないっぽい（調査中）」について、\
+　 `shutdown /l` が他のオプションと併用できずセッションも指定できないため、\
+　 「ログオンしているかどうかにかかわらず実行する」タスクからは\
+　 対話セッションをログオフできない旨と、その回避策を補足。
+　 `MS_WindowsClientServerFeatures.md`: 技術的制限（製品の実装上の上限）と\
+　 ライセンス的制限（条項が禁じる用途）は別物であり、\
+　 「技術的に動く＝ライセンス上も許される」ではない点を明示し、\
+　 クライアント OS の代表的な上限を表にした。
+
+### フェーズ108（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/windowsos/`、\
+`.../infrastructure/identity/account/`、`.../infrastructure/identity/authentication/`、\
+`.../programming/encryption/`
+
+[Windowsのライセンス](MS_WindowsLicense)配下 3 ページと、\
+Windows 認証・AD 系のうち [Windows Hello](MS_WindowsHello) /\
+[FIDO](MS_FIDO) / WebAuthn 実装系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| CAL | [`MS_CAL.md`](MS_CAL) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2023-11-01 |
+| サーバ・ライセンス | [`MS_ServerLicense.md`](MS_ServerLicense) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2026-04-21 |
+| ライセンス・プログラム | [`MS_LicensingProgram.md`](MS_LicensingProgram) | `techinfoofmicrosofttech/infrastructure/windowsos/` | 2020-02-14 |
+| 暗号化 | [`MS_Encryption.md`](MS_Encryption) | `techinfoofmicrosofttech/programming/encryption/` | 2018-11-07 |
+| OAuth 2.0 セキュリティ関連トピック | [`MS_OAuthSecurityTopics.md`](MS_OAuthSecurityTopics) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2021-10-03 |
+| Windows Hello for Business | [`MS_WindowsHelloForBusiness.md`](MS_WindowsHelloForBusiness) | `techinfoofmicrosofttech/infrastructure/identity/authentication/` | 2018-02-03 |
+| Windows.Security.Credentials | [`MS_WindowsSecurityCredentials.md`](MS_WindowsSecurityCredentials) | `techinfoofmicrosofttech/infrastructure/identity/authentication/` | 2021-05-08 |
+| Web Authentication API（旧） | [`MS_WebAuthenticationAPIOld.md`](MS_WebAuthenticationAPIOld) | `techinfoofmicrosofttech/infrastructure/identity/authentication/` | 2021-12-21 |
+| WebAuthnを実装する。 | [`MS_WebAuthnImplementation.md`](MS_WebAuthnImplementation) | `techinfoofmicrosofttech/infrastructure/identity/authentication/` | 2019-06-05 |
+| fido2-net-lib | [`MS_Fido2NetLib.md`](MS_Fido2NetLib) | `techinfoofmicrosofttech/infrastructure/identity/authentication/` | 2019-09-13 |
+
+※ 添付ファイルなし。
+
+※ 台帳の不整合を 1 件検出した。\
+　 TODO.md に「ビルトイン システム アカウント」が
+　 `MS_BuiltInSystemAccount.md`（単数形）で予約されたまま残っていたが、\
+　 当該ページは既に
+　 [`MS_BuiltInSystemAccounts.md`](MS_BuiltInSystemAccounts)（複数形）として
+　 移行済みだった。\
+　 既存ページの内容が十分であるため、
+　 本フェーズで作成しかけたページは破棄し、TODO.md の予約行のみを削除した。\
+　 併せて、`MS_ServiceAndTaskAccountIssues.md` からのプレースホルダは
+　 既存の `MS_BuiltInSystemAccounts.md` に張り替えた。\
+　 欠員となった 1 ページは「OAuth 2.0 セキュリティ関連トピック」で補充した。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_CAL.md`: 「エスクターナル・コネクト（EC）」→\
+　 「**エクスターナル コネクタ**（External Connector）」、\
+　 「CAL の代わりに適用可能**できる**」「RDS のサーバを**をを**使用する」の\
+　 衍字・重複を修正。\
+　 元ページで「例」が「...」のみだった\
+　 「CAL を必要としないサーバー ライセンス」を補完。\
+　 **同時使用ユーザー モードは Windows Server 2012 で廃止**されている旨、\
+　 デバイス CAL は RD ライセンス サーバーが発行数を管理して接続を拒否するのに対し\
+　 ユーザー CAL は追跡のみである（本文の「モラルライセンス」）非対称性を補足。
+　 `MS_ServerLicense.md`: 概要の箇条書きから\
+　 「クライアント」「サーバー」へのリンクが**それぞれ逆の節**を指していたため、\
+　 正しい節に対応付けた。\
+　 コア単位ライセンスの最低数（1 プロセッサ 8 コア／1 サーバー 16 コア）、\
+　 プロセッサ単位からコア単位へ移行した経緯、\
+　 Azure ハイブリッド特典を補足。
+　 `MS_LicensingProgram.md`: 「以下**の**貢献することを目的として設計」を修正。\
+　 本ページが 2020 年前後の体系であり、その後\
+　 **Open License は 2021 年末で新規販売終了**、\
+　 CSP と Enterprise Agreement への集約が進んでいる旨を冒頭に注記。\
+　 SPLA が必要になる境目、SA の特典がクラウド移行のコストに効く点も補足。
+　 `MS_Encryption.md`: 元ページの列挙（ハッシュ化・暗号化・デジタル署名）は\
+　 粒度が揃っていないため、**目的（秘匿／改ざん検知／否認防止）で並べ替えた表**を補い、\
+　 ハッシュ化は暗号化ではなく元に戻せない点を明示した。
+　 `MS_OAuthSecurityTopics.md`: Access Token には\
+　 「誰が・いつ認証されたか」が書かれていないため、\
+　 これをもってログインさせると Token Substitution を防げないこと、\
+　 [OpenID Connect](MS_OpenIDConnect) の ID トークンが\
+　 `aud` / `nonce` / `auth_time` でその穴を塞ぐ仕組みであることを補足。\
+　 「Implicit フロー非推奨の流れ」はその後\
+　 **Security BCP と [OAuth 2.1](MS_OAuth21) で正式に廃止**された旨も明記した。
+　 `MS_WindowsHelloForBusiness.md`: 元ページの `Tags:` 行が\
+　 「`Tags: Tags: ...`」と重複していたため 1 つにした。\
+　 Windows Hello（端末のサインイン）と Hello for Business（組織アカウント）の違い、\
+　 現在の 3 つの参加形態（登録／参加／ハイブリッド参加）、\
+　 Azure AD が **Microsoft Entra ID に改称**された点を補足。
+　 `MS_WindowsSecurityCredentials.md`: サンプル コードが\
+　 作成結果を `createRes` に受けながら分岐で `keyCreationResult` を参照しており\
+　 変数名が一致していない旨を注記（元コードは残置）。\
+　 `KeyCredentialManager` は **UWP 向けでブラウザからは使えず**、\
+　 Web からは WebAuthn を使う点、attestation の各状態の意味、\
+　 challenge はサーバが生成して保持する必要がある点を補足。
+　 `MS_WebAuthenticationAPIOld.md`: 本ページが**勧告前の Edge の ms- プレフィックス実装**を\
+　 扱っており、記載のメソッドはいずれも現存しない旨を明示し、\
+　 現在の標準 API との対応表を補った。\
+　 「CredentialID には認証器が生成した値を使う必要がある」という著者の指摘が\
+　 現在の WebAuthn でもそのまま通用する点も補足。
+　 `MS_WebAuthnImplementation.md`: `clientDataJSON` のフォーマットが\
+　 登録フローの表だけ「CBOR 形式」となっていたが、\
+　 **UTF-8 の JSON**であり認証フローの表（ArrayBuffer）が正しいため注記。\
+　 認証フローの `type` の例が `"webauthn.create"` になっていた\
+　 （正しくは `"webauthn.get"`）点も注記した。\
+　 PukiWiki のセル結合で階層を表していた 4 つの表を、\
+　 採番とインデントで表す形に組み直した。\
+　 UP（存在確認）と UV（本人確認）の違い、`user.id` に個人情報を入れない理由、\
+　 rpId の制約が実装パターンを縛る理由を補足。
+　 `MS_Fido2NetLib.md`: 見出し「HTPM + WebAPI」→「HTML + WebAPI」、\
+　 引用中の「the clientt」→「the client」を修正。\
+　 `SignatureCounter` が認証器のクローン検知に、\
+　 `AaGuid` が認証器モデルの特定に使われる点、\
+　 options の一時保存がリプレイ対策の要である点を補足。
+
+### フェーズ109（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/`
+
+[OpenID Connect](MS_OpenIDConnect) の各論（暗号関連・クライアント認証・\
+ユーザー属性クレーム・Discovery・Dynamic Client Registration・Self-Issued OP・\
+ACR・Identity Assurance）と、\
+[OAuth 2.0 for Native Apps](MS_OAuthForNativeApps) の姉妹ページ 2 件を移行した。\
+これにより [OpenID Connect](MS_OpenIDConnect) 本体のプレースホルダは全て解消した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OpenID Connect - 暗号関連 | [`MS_OIDCCrypto.md`](MS_OIDCCrypto) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2020-02-09 |
+| OpenID Connect - ユーザー属性クレーム関連 | [`MS_OIDCUserInfoClaims.md`](MS_OIDCUserInfoClaims) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2019-06-19 |
+| OpenID Connect - クライアント認証 | [`MS_OIDCClientAuth.md`](MS_OIDCClientAuth) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2020-02-23 |
+| OpenID Connect - Self-Issued OP | [`MS_OIDCSelfIssuedOP.md`](MS_OIDCSelfIssuedOP) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2019-06-05 |
+| OpenID Connect - Discovery | [`MS_OIDCDiscovery.md`](MS_OIDCDiscovery) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2019-09-04 |
+| OpenID Connect - Dynamic Client Registration | [`MS_OIDCDynamicClientRegistration.md`](MS_OIDCDynamicClientRegistration) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2019-07-04 |
+| OpenID Connect - Authentication Context Class Reference | [`MS_OIDCAuthenticationContextClassReference.md`](MS_OIDCAuthenticationContextClassReference) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2019-04-20 |
+| OpenID Connect for Identity Assurance | [`MS_OIDCIdentityAssurance.md`](MS_OIDCIdentityAssurance) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2021-02-10 |
+| OAuth 2.0 for Browser-Based Apps | [`MS_OAuthForBrowserBasedApps.md`](MS_OAuthForBrowserBasedApps) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2021-04-21 |
+| AppAuth | [`MS_AppAuth.md`](MS_AppAuth) | `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/` | 2021-04-21 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_OIDCCrypto.md`: 鍵のローテーションの節で\
+　 「`jwks_uri` で、**秘密鍵**のセットを JWK Set として公開する」と\
+　 書かれていたが、公開するのは公開鍵である旨を注記（元の記述は残置）。\
+　 OpenID Connect では**署名済みの JWS を JWE で包む**（Nested JWT）順序が\
+　 決まっている理由、署名と暗号化でローテーションの主体が入れ替わる理由を補足。
+　 `MS_OIDCClientAuth.md`: 5 つの認証方式を\
+　 「秘密の値が回線に乗るか」で対比した表を補い、\
+　 [FAPI](MS_FAPI) では `private_key_jwt`（または mTLS）が要求される旨を注記。\
+　 `iss` と `sub` がどちらも `client_id` になる理由、\
+　 `aud` を Token エンドポイントの URL にする理由も補足。\
+　 セル結合で書かれていたクレームの表は `〃` に置き換えた。
+　 `MS_OIDCUserInfoClaims.md`: `formatted` の説明が\
+　 「フォーマットされたフル**メールアドレス**」となっていたが、\
+　 `address` の下位項目なので「フル**住所**」に修正。\
+　 `value` の「用途不明確」については、\
+　 「この値であることを確認したい」ときに使う旨を補った。\
+　 `email_verified` を見ずに名寄せしてはならない理由、\
+　 ID トークンと UserInfo の `sub` を突き合わせる理由\
+　 （Token Substitution 対策）、\
+　 Normal / Aggregated / Distributed の違いを表で補足。
+　 `MS_OIDCDiscovery.md`: `jwk_url` は draft 段階の名前で、\
+　 実際の仕様およびページ内のサンプルでは **`jwks_uri`** である旨を注記。\
+　 「Client を**に**登録する人に向けて」（2 箇所）の衍字を修正。\
+　 Discovery が「OP ディスカバリ（WebFinger）」と\
+　 「OP 構成情報」の 2 段構えである点、`issuer` の一致確認が\
+　 IdP Mix-Up 攻撃の対策になる点、RFC 8414 との関係を補足。
+　 `MS_OIDCDynamicClientRegistration.md`: 元ページで\
+　 「構成の更新リクエスト・レスポンス」のレスポンスが「・・・」のみだったため補完し、\
+　 併せて **OIDC 本体が定義するのは GET だけ**で更新・削除は RFC 7592 側である旨を注記。\
+　 セル結合で書かれていた暗号関連パラメタの表は「対象」列を追加して組み直した。\
+　 Discovery の `*_supported` と Registration のパラメタが対になっている構造、\
+　 `sector_identifier_uri` が必要になる理由、\
+　 「標準的な解決策が期待される」とされていた課題が\
+　 PKCE と RFC 8252 で解決済みである旨を補足。
+　 `MS_OIDCSelfIssuedOP.md`: `registration` と `id_token_hint` に付いていた「★」が\
+　 **SIOP 固有のパラメタ**を示す印と読める旨を注記。\
+　 元ページで「・・・」のみだった応用の 2 つ目を、\
+　 **SIOP v2 と Verifiable Credentials（OID4VP）**への展開として補完。\
+　 `sub` が鍵の拇印であることの意味、\
+　 Public Client の弱点を補う使い方を補足。
+　 `MS_OIDCAuthenticationContextClassReference.md`: 「JSON を base64url？」という\
+　 疑問について、`claims` パラメタは JSON をそのまま URL エンコードする\
+　 （base64url は不要）旨を補った。\
+　 ACR の値が SAML 2.0 から借りたものである点、\
+　 `acr_values` は Voluntary にしかならず強制には `claims` の\
+　 `"essential": true` が必要な点を補足。
+　 `MS_OIDCIdentityAssurance.md`: `verified_claims` が\
+　 `verification`（どう確認したか）と `claims`（確認できた属性）に分かれる構造、\
+　 本仕様が 2022 年に Final になった旨を補足。
+　 `MS_OAuthForBrowserBasedApps.md`: 「バックエンド**コン・ポーネント**」（3 箇所）の\
+　 中黒の位置を修正。\
+　 本ページの「バックエンド・コンポーネント」が現在の **BFF** にあたり、\
+　 後継の草案では第一の選択肢として整理されている点、\
+　 Implicit Flow が [OAuth 2.1](MS_OAuth21) で正式に廃止された点、\
+　 「1 回限りの使用」が Refresh Token Rotation として定着した点を補足。
+　 `MS_AppAuth.md`: WebView を避ける理由\
+　 （ホスト アプリから覗ける・接続先を確認できない・SSO が効かない）を補足。\
+　 AppAuth-JS の更新頻度が落ちており、\
+　 ブラウザ アプリのトークン保管は Web Storage ではなく\
+　 BFF に置く方向へ整理されている旨も注記。
+
+※ 台帳の整理（フェーズ107〜109 に付随して実施）
+
+- TODO.md から**移行済みの 30 行を削除**した。
+
+- **新たに 6 件を予約**した。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| 2FAのUserExperience | `MS_2FAUserExperience.md` | `MS_WebAuthnImplementation.md` |
+| OAuth 2.0 Threat Model (Implicit Flow) | `MS_OAuthThreatModelImplicitFlow.md` | `MS_OAuthSecurityTopics.md` |
+| OAuth 2.0 Security Best Current Practice | `MS_OAuthSecurityBCP.md` | `MS_OAuthSecurityTopics.md` |
+| JWTのコンテキストで何故かSessionとかCookieとか | `MS_JWTSessionCookie.md` | `MS_OAuthSecurityTopics.md` |
+| PasswordlessのUserExperience | `MS_PasswordlessUserExperience.md` | `MS_WebAuthnImplementation.md` |
+| eKYC（electronic Know Your Customer） | `DNET_eKYC.md` | `MS_OIDCIdentityAssurance.md` |
+
+### フェーズ110（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/`、\
+`.../infrastructure/identity/authentication/`
+
+[OAuth 2.0 のセキュリティ関連トピック](MS_OAuthSecurityTopics)から辿れる\
+脅威モデル・ベストプラクティス系と、[WebAuthnの実装](MS_WebAuthnImplementation)から\
+辿れる UX 系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OAuth 2.0 Threat Model and Security Considerations | [`MS_OAuthThreatModel.md`](MS_OAuthThreatModel) | `.../identity/federation/oidc/` | 2018-11-22 |
+| OAuth 2.0 Threat Model (Implicit Flow) | [`MS_OAuthThreatModelImplicitFlow.md`](MS_OAuthThreatModelImplicitFlow) | `.../identity/federation/oidc/` | 2020-10-13 |
+| OAuth 2.0 Security Best Current Practice | [`MS_OAuthSecurityBCP.md`](MS_OAuthSecurityBCP) | `.../identity/federation/oidc/` | 2019-07-18 |
+| Resource Indicators for OAuth 2.0 | [`MS_ResourceIndicators.md`](MS_ResourceIndicators) | `.../identity/federation/oidc/` | 2021-07-14 |
+| UserAgentでOAuth2のTokenを取得するベスト・プラクティス | [`MS_UserAgentOAuthBestPractice.md`](MS_UserAgentOAuthBestPractice) | `.../identity/federation/oidc/` | 2026-06-04 |
+| Transactional Authorization(XYZ) | [`MS_TransactionalAuthorization.md`](MS_TransactionalAuthorization) | `.../identity/federation/oidc/` | 2026-06-04 |
+| JWTのコンテキストで何故かSessionとかCookieとか | [`MS_JWTSessionCookie.md`](MS_JWTSessionCookie) | `.../identity/federation/oidc/` | 2021-11-15 |
+| OAuthによる外部ログイン（認証）の研究 | [`MS_OAuthExternalLoginResearch.md`](MS_OAuthExternalLoginResearch) | `.../identity/federation/oidc/` | 2021-07-14 |
+| 2FAのUserExperience | [`MS_2FAUserExperience.md`](MS_2FAUserExperience) | `.../identity/authentication/` | 2019-03-01 |
+| PasswordlessのUserExperience | [`MS_PasswordlessUserExperience.md`](MS_PasswordlessUserExperience) | `.../identity/authentication/` | 2019-02-19 |
+
+※ 添付ファイル 1 件。
+
+| 元ページ名 | 添付ファイル | 出力先 |
+| --- | --- | --- |
+| UserAgentでOAuth2のTokenを取得するベスト・プラクティス | （図 1 点） | `MS_UserAgentOAuthBestPractice_1.jpg` |
+
+※ 正誤・補足の主なもの。
+
+　 `MS_OAuthThreatModel.md`: 「RFC 6819 が最新」という書き方だったが、\
+　 現在は **OAuth 2.0 Security BCP（RFC 9700）**が上位に来ている旨を補足。\
+　 元ページの「今後は〜」の記述が現在では逆転している点を移行メモで注記。
+
+　 `MS_OAuthSecurityBCP.md`: 衍字・正誤を 3 箇所修正。\
+　 2025 年に **RFC 9700** として発行された旨、\
+　 code 注入対策として `iss` パラメタ（RFC 9207）が標準化された旨、\
+　 PoP の主流が **DPoP と mTLS** に定まった旨を補足。
+
+　 `MS_ResourceIndicators.md`: **RFC 8707** として発行済みである旨と、\
+　 `resource` パラメタの具体的な使い方を補足。
+
+　 `MS_UserAgentOAuthBestPractice.md`: 元ページの「結論が出ていない」という\
+　 記述に対し、その後 **Authorization Code + PKCE に収束**した旨、\
+　 Token Binding が普及しなかった旨を補足。\
+　 SPA（BFF 前提）とスマホ（AppAuth 前提）で結論が異なる点も整理した。
+
+　 `MS_TransactionalAuthorization.md`: XYZ が **GNAP（RFC 9635）**として\
+　 2024 年に発行された旨と、OAuth 2.0 との設計思想の対比を補足。
+
+　 `MS_2FAUserExperience.md` / `MS_PasswordlessUserExperience.md`: \
+　 いずれも図中心の短いページで、本文の主張はそのまま維持した。
+
+### フェーズ111（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/`、\
+`.../infrastructure/platform/azure/`
+
+[OAuth 2.0 拡張](MS_OAuth20Extensions)配下の PoP 系仕様と、\
+[AzureのAI系サービス](MS_AzureAIServices)配下の未移行ページを移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OAuth2.0 Proof of Possession | [`MS_OAuthPoP.md`](MS_OAuthPoP) | `.../identity/federation/oidc/` | 2026-06-05 |
+| OAuth 2.0 Mutual TLS Client Authentication and Certificate Bound Access Tokens | [`MS_OAuthMTLS.md`](MS_OAuthMTLS) | `.../identity/federation/oidc/` | 2026-06-05 |
+| JWT bearer token authorizationグラント種別 | [`MS_JWTBearerGrant.md`](MS_JWTBearerGrant) | `.../identity/federation/oidc/` | 2026-05-20 |
+| jose-jwt | [`MS_JoseJwt.md`](MS_JoseJwt) | `.../identity/federation/oidc/` | 2019-01-17 |
+| Microsoft Cognitive Services | [`MS_MicrosoftCognitiveServices.md`](MS_MicrosoftCognitiveServices) | `.../platform/azure/` | 2020-11-17 |
+| Azure AI インフラストラクチャ | [`MS_AzureAIInfrastructure.md`](MS_AzureAIInfrastructure) | `.../platform/azure/` | 2022-03-10 |
+| Azure Applied AI Services | [`MS_AzureAppliedAIServices.md`](MS_AzureAppliedAIServices) | `.../platform/azure/` | 2024-11-26 |
+| Azure LUIS(Language Understanding Intelligent Service) | [`MS_AzureLUIS.md`](MS_AzureLUIS) | `.../platform/azure/` | 2021-10-18 |
+| Azure DSVM / DLVM | [`MS_AzureDSVM.md`](MS_AzureDSVM) | `.../platform/azure/` | 2021-10-18 |
+| AzureのNotebook | [`MS_AzureNotebook.md`](MS_AzureNotebook) | `.../platform/azure/` | 2022-03-11 |
+
+※ 添付ファイル 2 件。
+
+| 元ページ名 | 添付ファイル | 出力先 |
+| --- | --- | --- |
+| jose-jwt | （図 2 点） | `MS_JoseJwt_1.png`、`MS_JoseJwt_2.png` |
+
+※ 正誤・補足の主なもの。
+
+　 `MS_OAuthMTLS.md`: 誤字・助詞を 3 箇所修正。\
+　 本仕様が「**mTLS によるクライアント認証**」と\
+　 「**証明書に束縛されたアクセストークン**」という\
+　 2 つの機能を 1 本にまとめたものである旨、\
+　 実装上は **TLS 終端（リバース プロキシ）でクライアント証明書を\
+　 どうバックエンドに渡すか**が最大の課題になる旨を補足。\
+　 RFC 8705 として発行済みである点も明記した。
+
+　 `MS_JWTBearerGrant.md`: 衍字・正誤を 4 箇所修正。\
+　 元ページ中の疑問（アサーションの発行者と署名鍵の関係）に対する答えを補足。\
+　 **ADAL は廃止**され MSAL に移行済みである旨も注記。
+
+　 `MS_JoseJwt.md`: 検証結果の表で **Windows と Linux の差**が\
+　 何に起因するか（CNG が Windows 専用 API であること、\
+　 AES-GCM 系が .NET Core の Linux 実装で例外になること）を補足。\
+　 元ページのパス表記の不一致を移行メモで注記。
+
+　 `MS_AzureLUIS.md`: **LUIS は 2025 年 10 月に提供終了**し、\
+　 Conversational Language Understanding に統合された旨を補足。
+
+　 `MS_AzureDSVM.md`: **DLVM は DSVM に統合**され単独提供が終了した旨を補足。\
+　 元ページに同名の見出しが重複していた点を移行メモで注記。
+
+　 `MS_AzureNotebook.md`: **Azure Notebooks は 2021 年に終了**し、\
+　 Azure Machine Learning のノートブックへ移行した旨、\
+　 **Azure Data Studio も 2026 年 2 月に提供終了**である旨を補足。
+
+　 `MS_AzureAppliedAIServices.md`: Cognitive Services との違い（\
+　 「部品」ではなく「シナリオ単位の完成品」）と、\
+　 その後 **Azure AI Services へ再編**された旨を補足。
+
+### フェーズ112（10ページ）
+
+配置先: `techinfoofmicrosofttech/testing/scm/`、`.../infrastructure/webapi/`、\
+`.../infrastructure/platform/azure/`
+
+[GitHub](MS_GitHub)配下、[Web API](MS_WebAPI)配下の CSP、\
+および DX 系（[.NET for Apache Spark](MS_DotNetForApacheSpark)、\
+[Azure Machine Learning](MS_AzureMachineLearning)、\
+[Azure IoT Hub](MS_AzureIoTHub)）のチュートリアル系を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| GitHub 資格 | [`MS_GitHubCertification.md`](MS_GitHubCertification) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-16 |
+| GitHub CLI | [`MS_GitHubCLI.md`](MS_GitHubCLI) | `techinfoofmicrosofttech/testing/scm/` | 2026-07-20 |
+| Content-Security-Policy | [`MS_ContentSecurityPolicy.md`](MS_ContentSecurityPolicy) | `.../infrastructure/webapi/` | 2021-08-02 |
+| .NET for Apache Sparkのデータ接続 | [`MS_DotNetForApacheSparkDataAccess.md`](MS_DotNetForApacheSparkDataAccess) | `.../platform/azure/` | 2021-10-20 |
+| .NET for Apache Sparkチュートリアル | [`MS_DotNetForApacheSparkTutorial.md`](MS_DotNetForApacheSparkTutorial) | `.../platform/azure/` | 2021-09-29 |
+| Azure Machine Learningのモデルのデプロイ | [`MS_AzureMachineLearningDeploy.md`](MS_AzureMachineLearningDeploy) | `.../platform/azure/` | 2022-03-15 |
+| Azure Machine Learningのアルゴリズム・モデル | [`MS_AzureMachineLearningAlgorithms.md`](MS_AzureMachineLearningAlgorithms) | `.../platform/azure/` | 2022-09-05 |
+| Azure Machine Learningチュートリアル | [`MS_AzureMachineLearningTutorial.md`](MS_AzureMachineLearningTutorial) | `.../platform/azure/` | 2022-12-08 |
+| Azure IoT Hubチュートリアル | [`MS_AzureIoTHubTutorial.md`](MS_AzureIoTHubTutorial) | `.../platform/azure/` | 2023-07-31 |
+| Azure IoT Edgeチュートリアル | [`MS_AzureIoTEdgeTutorial.md`](MS_AzureIoTEdgeTutorial) | `.../platform/azure/` | 2023-09-19 |
+
+※ 添付ファイルなし。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_ContentSecurityPolicy.md`: 脱字を修正し、リンク切れ URL を移行メモで注記。\
+　 CSP は XSS 対策の「二の矢」であり出力エンコードの代替ではない旨、\
+　 `meta` タグでは `frame-ancestors` などが効かない旨、\
+　 現在の推奨が **nonce + `strict-dynamic`** である旨を補足。
+
+　 `MS_DotNetForApacheSparkTutorial.md`: 脱字を修正。\
+　 **.NET for Apache Spark は 2024 年 12 月にサポート終了**した旨、\
+　 `Could not load type` の原因（`microsoft-spark-*.jar` と\
+　 `Microsoft.Spark` パッケージのバージョン不一致）、\
+　 Spark の遅延評価が効く理由を補足。\
+　 元ページで参照されていた **Channel 9 は終了**している旨も注記。
+
+　 `MS_DotNetForApacheSparkDataAccess.md`: **WASB は非推奨**で\
+　 現在は ABFS（ADLS Gen2）を使う旨、\
+　 `WriteStream()` の戻り値が `DataFrame` ではない旨、\
+　 Event Hubs の Kafka エンドポイントで詰まりやすい 3 点を補足。
+
+　 `MS_AzureMachineLearningTutorial.md` / `MS_AzureMachineLearningAlgorithms.md` / \
+　 `MS_AzureMachineLearningDeploy.md`: 誤字・文字化け・空節・URL 欠落を\
+　 あわせて 8 箇所ほど移行メモで注記のうえ修正。\
+　 コンピューティング インスタンスとクラスタの違い、\
+　 SHAP と LIME の違い、CLI と SDK の版が「ややこしい」理由を補足。
+
+　 `MS_AzureIoTHubTutorial.md`: 誤字を修正。\
+　 Device / Service Endpoint の区別、DPS の位置づけ、\
+　 デバイス ツインの desired / reported の関係を補足。\
+　 **Time Series Insights は 2024 年 7 月に終了**している旨も注記。
+
+　 `MS_AzureIoTEdgeTutorial.md`: 脱字を修正。\
+　 **EFLOW は Windows 上の Linux VM** である旨、\
+　 `config.yaml` が現在は `config.toml` である旨を補足。
+
+　 `MS_GitHubCLI.md`: 衍字を修正。`git` と `gh` の違い、\
+　 複数アカウントの使い分け（`gh auth switch`）を補足。
+
+※ 台帳の整理（フェーズ110〜112 に付随して実施）
+
+- TODO.md から**移行済みの 30 行を削除**した。
+
+- 既存ページ中のプレースホルダ **79 箇所**を Markdown リンクに張り替えた\
+  （`MS_OAuthMTLS` 12 箇所、`MS_DotNetForApacheSparkTutorial` 13 箇所、\
+  `MS_JWTBearerGrant` 6 箇所ほか）。
+
+- **新たに 17 件を予約**した。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| OAuth 2.0 Threat Model (Role) | `MS_OAuthThreatModelRole.md` | `MS_OAuthThreatModel.md` |
+| OAuth 2.0 Threat Model (Flow) | `MS_OAuthThreatModelFlow.md` | `MS_OAuthThreatModel.md`、`MS_OAuthThreatModelImplicitFlow.md` |
+| OAuth 2.0 Threat Model (Access) | `MS_OAuthThreatModelAccess.md` | `MS_OAuthThreatModel.md` |
+| OAuth 2.0 Threat Model (Authorization code Flow) | `MS_OAuthThreatModelAuthCodeFlow.md` | `MS_OAuthThreatModelImplicitFlow.md` |
+| OAuth 2.0 Security Considerations (General) | `MS_OAuthSecurityConsiderationsGeneral.md` | `MS_OAuthThreatModel.md` |
+| OAuth 2.0 Security Considerations (Role) | `MS_OAuthSecurityConsiderationsRole.md` | `MS_OAuthThreatModel.md` |
+| OAuth 2.0 Token Binding | `MS_OAuthTokenBinding.md` | `MS_OAuthMTLS.md` |
+| Authorization Code Grant Flow with PKCE | `MS_AuthCodeGrantFlowWithPKCE.md` | `MS_UserAgentOAuthBestPractice.md` |
+| Azure Event Hubsチュートリアル | `MS_AzureEventHubsTutorial.md` | `MS_DotNetForApacheSparkDataAccess.md` |
+| .NET for Apache SparkのSQL | `MS_DotNetForApacheSparkSQL.md` | `MS_DotNetForApacheSparkDataAccess.md`、`MS_DotNetForApacheSparkTutorial.md` |
+| GitHub Foundations | `MS_GitHubFoundations.md` | `MS_GitHubCertification.md` |
+| GitHub資格Copilot | `MS_GitHubCertCopilot.md` | `MS_GitHubCertification.md` |
+| JupyterLab | `DNET_JupyterLab.md` | `MS_AzureMachineLearningTutorial.md` |
+| nc (netcat) コマンド | `DNET_NcCommand.md` | `MS_DotNetForApacheSparkTutorial.md` |
+| ニューラルネットワーク | `DNET_NeuralNetwork.md` | `MS_AzureMachineLearningAlgorithms.md` |
+| AIプロジェクトのマネジメント | `DNET_AIProjectManagement.md` | `MS_AzureMachineLearningAlgorithms.md` |
+| データマイニング（DM）- DataSet | `DNET_DataMiningDataSet.md` | `MS_AzureMachineLearningTutorial.md` |
+
+### フェーズ113（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/identity/federation/oidc/`
+
+[OAuth 2.0 Threat Model and Security Considerations](MS_OAuthThreatModel)（RFC 6819）の\
+配下にぶら下がる脅威モデル／セキュリティ考慮事項を一式移行し、\
+併せて [OAuth PKCE](MS_OAuthPKCE)配下と\
+[OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)配下の残りを片付けた。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OAuth 2.0 Threat Model (Role) | [`MS_OAuthThreatModelRole.md`](MS_OAuthThreatModelRole) | `.../identity/federation/oidc/` | 2018-10-26 |
+| OAuth 2.0 Threat Model (Flow) | [`MS_OAuthThreatModelFlow.md`](MS_OAuthThreatModelFlow) | `.../identity/federation/oidc/` | 2020-05-07 |
+| OAuth 2.0 Threat Model (Access) | [`MS_OAuthThreatModelAccess.md`](MS_OAuthThreatModelAccess) | `.../identity/federation/oidc/` | 2018-10-26 |
+| OAuth 2.0 Threat Model (Authorization code Flow) | [`MS_OAuthThreatModelAuthCodeFlow.md`](MS_OAuthThreatModelAuthCodeFlow) | `.../identity/federation/oidc/` | 2018-10-26 |
+| OAuth 2.0 Threat Model (Resource Owner Password Credentials Flow) | [`MS_OAuthThreatModelROPCFlow.md`](MS_OAuthThreatModelROPCFlow) | `.../identity/federation/oidc/` | 2018-10-26 |
+| OAuth 2.0 Security Considerations (General) | [`MS_OAuthSecurityConsiderationsGeneral.md`](MS_OAuthSecurityConsiderationsGeneral) | `.../identity/federation/oidc/` | 2018-10-26 |
+| OAuth 2.0 Security Considerations (Role) | [`MS_OAuthSecurityConsiderationsRole.md`](MS_OAuthSecurityConsiderationsRole) | `.../identity/federation/oidc/` | 2019-03-01 |
+| OAuth 2.0 Token Binding | [`MS_OAuthTokenBinding.md`](MS_OAuthTokenBinding) | `.../identity/federation/oidc/` | 2026-06-04 |
+| Authorization Code Grant Flow with PKCE | [`MS_AuthCodeGrantFlowWithPKCE.md`](MS_AuthCodeGrantFlowWithPKCE) | `.../identity/federation/oidc/` | 2020-11-27 |
+| OAuth / OpenID Connectによる課題解決 | [`MS_OAuthOIDCProblemSolving.md`](MS_OAuthOIDCProblemSolving) | `.../identity/federation/oidc/` | 2020-11-28 |
+
+※ 添付ファイル 1 件。
+
+| 元ページ名 | 添付ファイル | 出力先 |
+| --- | --- | --- |
+| OAuth / OpenID Connectによる課題解決 | （図 1 点） | `MS_OAuthOIDCProblemSolving_1.png` |
+
+※ 元ページは相互に**ページ内アンカー**（`#xxxxxxxx`）で参照し合う構成だったが、\
+　 GitHub Wiki では見出しテキストからアンカーが生成されるため、\
+　 元アンカーをそのまま持ち込めない。\
+　 このため、他ページの特定の節を指す参照は\
+　 **ページへのリンク＋節名の明示**に置き換えた\
+　 （例：「[OAuth 2.0 Threat Model (Role)](MS_OAuthThreatModelRole)の\
+　 「refresh_token の入手」と同じ」）。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_OAuthThreatModelFlow.md`: 4 グラント種別のうち\
+　 **Implicit と ROPC が [OAuth 2.1](MS_OAuth21) で廃止**され、\
+　 現在は Authorization Code + [PKCE](MS_OAuthPKCE) /\
+　 Client Credentials /\
+　 [Device Authorization Grant](MS_DeviceAuthorizationGrant)の\
+　 3 択に整理された旨を表で補足。\
+　 また、`state` パラメタでは code 注入を防げず、\
+　 PKCE と `iss` パラメタ（RFC 9207）が必要である旨を補った。
+
+　 `MS_OAuthThreatModelAuthCodeFlow.md`: 「code と client を紐付ける仕組みを\
+　 導入すれば対策は可能と思われる」という元ページの推測が、\
+　 その後 [PKCE](MS_OAuthPKCE)（RFC 7636）として標準化された旨を補足。\
+　 「些細ではない量のエントロピー」（"non-trivial amount of entropy" の直訳）を\
+　 意味の通る表現に改めた。
+
+　 `MS_OAuthThreatModelROPCFlow.md`: ROPC が\
+　 [Security BCP](MS_OAuthSecurityBCP)（RFC 9700）で禁止された旨、\
+　 廃止の決め手が **MFA・リスクベース認証・パスワードレスが\
+　 一切使えない**点である旨を補足。誤字「啓示」→「開示」を修正。
+
+　 `MS_OAuthSecurityConsiderationsGeneral.md`: 意味の取れなかった\
+　 「非対称暗号使用による**許可サーバ解放**」を、RFC 6819 原文\
+　 （"relieves the authorization server"）に照らして\
+　 「Authorization Server の負荷軽減」と解し注記。\
+　 「コンフェデンシャル」→「コンフィデンシャル」、\
+　 「アクセク可能」→「アクセス可能」を修正。
+
+　 `MS_OAuthSecurityConsiderationsRole.md`: 脅威に挙がる「リエンジ攻撃」を\
+　 「リバース・エンジニアリング攻撃」の脱字と解して補い、\
+　 「事実回復後のメカニズム」を「事後の回復メカニズム」と読み替えた。\
+　 「トークン内の暗号化セクションに `client_secret` を同梱」という案が\
+　 採用されず、現在は `cnf` クレーム（[mTLS](MS_OAuthMTLS) /\
+　 [DPoP](MS_OAuthDPoP)）に落ち着いた旨を補足。
+
+　 `MS_OAuthThreatModelRole.md`: 「token : 認可画面**が**表示しない」の助詞、\
+　 括弧の対応漏れを修正。\
+　 「ネイティブアプリにもインストール固有の `client_secret` を持たせる」という\
+　 前提が、現在は「Public Client に秘密を持たせず PKCE で守る」に\
+　 変わっている旨を補足。
+
+　 `MS_OAuthTokenBinding.md`: Token Binding が\
+　 **ブラウザ側の実装撤回により廃案**となった経緯と、\
+　 後継が [mTLS](MS_OAuthMTLS) / [DPoP](MS_OAuthDPoP) である旨を補足。
+
+　 `MS_AuthCodeGrantFlowWithPKCE.md`: SPA が Public Client であり\
+　 `client_secret` は「不要」ではなく「持てない」旨、\
+　 `code_verifier` は `sessionStorage` に置くのが一般的である旨、\
+　 現在の第一選択が **BFF** である旨を補足。
+
+　 `MS_OAuthOIDCProblemSolving.md`: 「Application **Programing** Interface」\
+　 「システム間連**系**」の誤字を修正。\
+　 IdP と STS を分けて捉える意味、Authorization Server / Client の\
+　 セッションと AccessToken の 3 つが独立している点を表で整理した。\
+　 「3 つの段階がある」としながら 2 つしか記述がない点を移行メモで注記。
+
+### フェーズ114（10ページ）
+
+配置先: `techinfoofmicrosofttech/testing/scm/`
+
+フェーズ112 で移行した[GitHub 資格](MS_GitHubCertification)の配下\
+（[GitHub Foundations](MS_GitHubFoundations) /\
+[GitHub資格Copilot](MS_GitHubCertCopilot)と、その学習コンテンツ）を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| GitHub Foundations | [`MS_GitHubFoundations.md`](MS_GitHubFoundations) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-25 |
+| GitHub資格Copilot | [`MS_GitHubCertCopilot.md`](MS_GitHubCertCopilot) | `techinfoofmicrosofttech/testing/scm/` | 2025-04-01 |
+| GitHub Foundations - 学習ガイドPDF | [`MS_GitHubFoundationsStudyGuide.md`](MS_GitHubFoundationsStudyGuide) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-16 |
+| GitHub Foundations トレーニング | [`MS_GitHubFoundationsTraining.md`](MS_GitHubFoundationsTraining) | `techinfoofmicrosofttech/testing/scm/` | 2026-07-19 |
+| GitHub Foundaitons ハンズオン | [`MS_GitHubFoundationsHandsOn.md`](MS_GitHubFoundationsHandsOn) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-16 |
+| GitHub Foundaitons MS Learn Collections | [`MS_GitHubFoundationsMSLearn.md`](MS_GitHubFoundationsMSLearn) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-26 |
+| LinkedIn Prepare for the GitHub Foundations Certification | [`MS_GitHubFoundationsLinkedIn.md`](MS_GitHubFoundationsLinkedIn) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-16 |
+| GitHub Foundations模擬試験 | [`MS_GitHubFoundationsPracticeExam.md`](MS_GitHubFoundationsPracticeExam) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-28 |
+| GitHub Copilot - 学習ガイドPDF | [`MS_GitHubCopilotStudyGuide.md`](MS_GitHubCopilotStudyGuide) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-18 |
+| GitHub Copilot模擬試験 | [`MS_GitHubCopilotPracticeExam.md`](MS_GitHubCopilotPracticeExam) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-31 |
+
+※ 添付ファイルなし。
+
+※ 元ページ名の綴りについて。\
+　 「ハンズオン」「MS Learn Collections」の 2 ページは、\
+　 元ページ名が「GitHub **Foundaitons**」（`Foundations` の綴り間違い）である。\
+　 ページ名（H1）は元ページ名のまま残し、\
+　 **ファイル名のみ正しい綴り**（`MS_GitHubFoundations*`）に統一した。
+
+※ 「GitHub Foundations - 学習ガイドPDF」「LinkedIn Prepare for the …」の 2 ページは\
+　 元ページに Tags 行が無かったため、同列のページに合わせて付与した。
+
+※ 「GitHub Copilot MS Learn Collections」（136KB）は分量が大きいため\
+　 本フェーズでは移行せず、`MS_GitHubCopilotMSLearn.md` として予約した。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_GitHubFoundationsStudyGuide.md`: Domain 3（30%）と Domain 1（22%）で\
+　 出題の過半を占める旨を配点表から補足。\
+　 PDF 転記由来の誤り（Domain 7 で 2 項目が 1 行に潰れていた箇所、\
+　 「how do to start」）を修正。
+
+　 `MS_GitHubCopilotStudyGuide.md`: PDF 由来の誤字\
+　 （`dept` → `depth`、`exlcusions` → `exclusions`、\
+　 `confiture` → `configure`、`promoting` → `prompting`、\
+　 `stores` → `stored`）を修正。\
+　 Individual / Business / Enterprise というプラン区分が\
+　 その後 Free / Pro / Pro+ / Business / Enterprise に再編された旨を補足。
+
+　 `MS_GitHubFoundationsPracticeExam.md`: 見出し「ブラン」→「プラン」、\
+　 「コード変更**二**関係ある」→「**に**関係ある」、括弧の欠落を修正。\
+　 「`.docs` ディレクトリ」が正しくは `docs` である旨、\
+　 `CODEOWNERS` / `LICENSE` の拡張子の扱い、\
+　 「展開保護ルール」が GitHub Actions の Environment に付く\
+　 **Deployment protection rules** である旨、\
+　 2FA が既に必須化されている旨、\
+　 SAML SSO と EMU の違いを表で補足。\
+　 なお参考リンクのうち「Dumps」を掲げるサイトは\
+　 受験規約（NDA）違反にあたる可能性がある旨を注記した。
+
+　 `MS_GitHubFoundationsHandsOn.md`: 「転送を確認**ご**削除」→「確認**後**削除」、\
+　 「Delete **brunch**」→「**branch**」、\
+　 「2FA（**2FA** Authentication）」→「Two-Factor Authentication」を修正。\
+　 github.dev vs Codespace の比較表は PukiWiki の横方向セル結合（`|>|`）を\
+　 使っていたため、GitHub Markdown 用に「〃」で表現し直した。\
+　 Organization / Team のロール表にヘッダ行を補った。
+
+　 `MS_GitHubFoundationsTraining.md`: 「GitHub Copilot とは何ですか?」の\
+　 行が二重になっていた箇所を 1 つにまとめ、\
+　 URL が `...` で欠落していた「GitHub Packages の概要」に\
+　 相当する公式ドキュメントの URL を補足として添えた。
+
+　 `MS_GitHubFoundationsLinkedIn.md`: 表のヘッダ「dryi」を\
+　 内容から「内容」の誤りと解して修正。
+
+　 `MS_GitHubFoundationsMSLearn.md`: `git checkout` が\
+　 Git 2.23 以降 `git restore` / `git switch` に分離された旨、\
+　 「らしい」と留保されていた **SSWS** が Okta の API トークン用\
+　 認証スキームである旨を補足。
+
+　 `MS_GitHubCopilotPracticeExam.md`: 「Aze Data Studio」→\
+　 「Azure Data Studio」、助詞・句点の誤りを修正。\
+　 `copilot-instructions.md` が現在の主流である旨、\
+　 重複検出フィルタ（duplication detector）の役割を補足。
+
+### フェーズ115（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/platform/embedded/`、\
+`.../platform/compati_layer/`、`.../platform/windows/`、\
+`.../platform/virtualization/`、`.../infrastructure/windowsos/`
+
+[組み込み系のWindowsを調査](MS_EmbeddedWindows)配下（CE / Embedded /\
+Mobile / Phone）と [Azure Sphere](MS_AzureSphere)、\
+[WSL](MS_WSL)配下の 2 ページ、\
+および [リモートデスクトップサービス](MS_RemoteDesktopServices)・\
+[VHD](MS_VHD)・[ウィンドウ・システム](MS_WindowSystem)配下の\
+未移行ページを移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Windows CE | [`MS_WindowsCE.md`](MS_WindowsCE) | `.../platform/embedded/` | 2021-06-28 |
+| Windows Embedded | [`MS_WindowsEmbedded.md`](MS_WindowsEmbedded) | `.../platform/embedded/` | 2021-06-28 |
+| Windows Mobile | [`MS_WindowsMobile.md`](MS_WindowsMobile) | `.../platform/embedded/` | 2021-06-28 |
+| Windows Phone | [`MS_WindowsPhone.md`](MS_WindowsPhone) | `.../platform/embedded/` | 2021-06-28 |
+| Azure Sphere | [`MS_AzureSphere.md`](MS_AzureSphere) | `.../platform/embedded/` | 2022-09-12 |
+| WSLでのWindowsとLinuxの相互運用 | [`MS_WSLInterop.md`](MS_WSLInterop) | `.../platform/compati_layer/` | 2021-01-28 |
+| WindowsとWSL間の接続 | [`MS_WindowsWSLConnection.md`](MS_WindowsWSLConnection) | `.../platform/compati_layer/` | 2021-01-28 |
+| RemoteApp | [`MS_RemoteApp.md`](MS_RemoteApp) | `.../platform/windows/` | 2018-02-08 |
+| VHD boot | [`MS_VHDBoot.md`](MS_VHDBoot) | `.../platform/virtualization/` | 2018-02-08 |
+| Windowを前面に出す | [`MS_BringWindowToFront.md`](MS_BringWindowToFront) | `.../infrastructure/windowsos/` | 2019-03-23 |
+
+※ 添付ファイルなし。
+
+※ 「Azure Sphere」は元ページの「戻る」が\
+　 [IoT](MS_IoT) > [Microsoft Azure IoT](MS_AzureIoT)と\
+　 [組み込み系のLinuxを調査](MS_EmbeddedLinux)の 2 系統だったため、\
+　 主題の近い `platform/embedded/` に配置した\
+　 （GitHub Wiki はファイル名で解決するため、リンクには影響しない）。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_WindowsCE.md`: 「コントロールパネル UI **は**サポートは削除」の\
+　 助詞を修正。\
+　 Windows Embedded Compact 2013 が 2023 年 10 月に\
+　 サポート終了しており、後継の [Windows 10 IoT](MS_Windows10IoT)とは\
+　 **カーネルが別系統で互換性がない**旨、\
+　 CE 6.0 でカーネルを再設計した意味を補足。
+
+　 `MS_WindowsEmbedded.md`: 「提供を**初めた**」→「**始めた**」、\
+　 文が途中で切れていた「車内案内表示装置などの」を修正。\
+　 Standard / Industry 系が現在の\
+　 **Windows 10/11 IoT Enterprise（LTSC）**に統合された旨、\
+　 車載系が Android Automotive / QNX に置き換わった旨を補足。
+
+　 `MS_WindowsMobile.md`: Windows Mobile 5.0 の「不揮発性メモリ」が\
+　 **バッテリー切れでデータが消える仕様の解消**を指す旨、\
+　 6.5 が iPhone に対する応急処置で間に合わなかった旨を補足。
+
+　 `MS_WindowsPhone.md`: 7 → 8 でカーネルを入れ替えた際に\
+　 7.x 端末がアップグレードできず、短期間に二度\
+　 資産を切り捨てた経緯を補足。\
+　 Windows 10 Mobile が 2019 年 12 月にサポート終了し、\
+　 現在は他社 OS 上で自社サービスを動かす方針である旨も注記。
+
+　 `MS_AzureSphere.md`: 認定 MCU / Azure Sphere OS /\
+　 Security Service の 3 要素構成を表で補足。\
+　 **2027 年 9 月にサービス終了**が告知されている旨と、\
+　 代替の検討先（[DPS](MS_AzureIoTHubDPS)＋証明書、\
+　 [Azure IoT Edge](MS_AzureIoTEdge)）を添えた。
+
+　 `MS_WSLInterop.md`: 本文が **WSL1 前提**である点を明示し、\
+　 WSL2 では `/mnt/c` が 9P 越しで遅いこと、\
+　 相互運用の制御が現在は `/etc/wsl.conf` である旨、\
+　 `WSLENV` のフラグ（`/p` `/l` `/u` `/w`）、\
+　 Windows バイナリの出力が CP932 で返るため\
+　 パイプ時に文字化けする旨を補足。
+
+　 `MS_WindowsWSLConnection.md`: 「Soket 通信」→「Socket 通信」を修正。\
+　 WSL1 と WSL2 で `localhost` の通り方が異なる点、\
+　 WSL2 で繋がらない原因の大半がファイアウォールである点、\
+　 Windows 11 のミラー化モードを表で補足。
+
+　 `MS_RemoteApp.md`: コードサイニング証明書による署名が\
+　 実務上ほぼ必須である旨、\
+　 RemoteApp マネージャが Server 2012 以降\
+　 サーバー マネージャーの「コレクション」に置き換わった旨、\
+　 現在は [Azure Virtual Desktop（AVD）](MS_AzureVirtualDesktop)が\
+　 同機能を提供している旨を補足。
+
+　 `MS_VHDBoot.md`: 「Virtual Hard **Disc**」→「Disk」、\
+　 「**OS**AHCI ドライバ」の衍字、コマンド例の「Winodws7」を修正。\
+　 AHCI ドライバを有効化する理由（実機ブート時の\
+　 `INACCESSIBLE_BOOT_DEVICE` 回避）と、\
+　 UEFI 環境では `winload.efi` を指定する必要がある旨を補足。
+
+　 `MS_BringWindowToFront.md`: 関数名が抜けていた\
+　 「（ 関数の `SPI_GETFOREGROUNDLOCKTIMEOUT` の説明を参照）」に\
+　 `SystemParametersInfo` を補い、引用中の\
+　 「現在アクティ**なブ**スレッド」を修正。\
+　 `SetForegroundWindow` が失敗せずタスクバー点滅で終わるため\
+　 戻り値で検知しにくい旨、`AttachThreadInput` の副作用\
+　 （相手スレッドのハングに巻き込まれる）、\
+　 IE / ActiveX が終了した旨、\
+　 現在はトースト通知や `FlashWindowEx` で代替すべき旨を補足。
+
+※ 台帳の整理（フェーズ113〜115 に付随して実施）
+
+- TODO.md から**移行済みの 18 行を削除**した\
+  （今回の 30 ページのうち、事前に予約済みだったのは 18 件）。
+
+- 既存ページ中のプレースホルダ **30 箇所**を Markdown リンクに張り替えた。
+
+- **新たに 3 件を予約**した。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| GitHub Copilot MS Learn Collections | `MS_GitHubCopilotMSLearn.md` | `MS_GitHubCertCopilot.md`、`MS_GitHubCopilotStudyGuide.md`、`MS_GitHubCopilotPracticeExam.md` |
+| Gitの基本 | `DNET_GitBasics.md` | `MS_GitHubFoundationsHandsOn.md` |
+| Github - フロー関連 | `DNET_GithubFlow.md` | `MS_GitHubFoundationsHandsOn.md` |
+
+### フェーズ116（10ページ）
+
+配置先: `techinfoofmicrosofttech/infrastructure/platform/azure/`、\
+`.../infrastructure/identity/azuread/`
+
+DX / Azure 系の未移行ページ（チュートリアル系・AI 系）と、\
+Azure 関連の転送用ページ 3 件を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure Databricksチュートリアル | [`MS_AzureDatabricksTutorial.md`](MS_AzureDatabricksTutorial) | `.../platform/azure/` | 2022-03-04 |
+| Azure AI 資格（AI-900） | [`MS_AzureAI900.md`](MS_AzureAI900) | `.../platform/azure/` | 2026-01-08 |
+| Azure Event Hubsチュートリアル | [`MS_AzureEventHubsTutorial.md`](MS_AzureEventHubsTutorial) | `.../platform/azure/` | 2022-08-08 |
+| Azure OpenAI Service | [`MS_AzureOpenAIService.md`](MS_AzureOpenAIService) | `.../platform/azure/` | 2026-06-10 |
+| .NET for Apache SparkのSQL | [`MS_DotNetForApacheSparkSQL.md`](MS_DotNetForApacheSparkSQL) | `.../platform/azure/` | 2021-07-30 |
+| Kafka .NET クライアント | [`MS_KafkaDotNetClient.md`](MS_KafkaDotNetClient) | `.../platform/azure/` | 2021-10-15 |
+| VNETに接続する。 | [`MS_ConnectToVNet.md`](MS_ConnectToVNet) | `.../platform/azure/` | 2021-02-25 |
+| Windows Virtual Desktop（WVD） | [`MS_WindowsVirtualDesktop.md`](MS_WindowsVirtualDesktop) | `.../platform/azure/` | 2021-06-24 |
+| Azure Active Directory | [`MS_AzureAD.md`](MS_AzureAD) | `.../identity/azuread/` | 2021-02-24 |
+| Azure Resource Manager | [`MS_AzureARM.md`](MS_AzureARM) | `.../identity/azuread/` | 2020-10-02 |
+
+※ 添付ファイル 3 件。
+
+| 元ページ名 | 添付ファイル | 出力先 |
+| --- | --- | --- |
+| Azure Databricksチュートリアル | （図 3 点） | `MS_AzureDatabricksTutorial_1.png`〜`_3.png` |
+
+※ 転送用ページ 3 件について。\
+　 「Azure Active Directory」「Azure Resource Manager」\
+　 「Windows Virtual Desktop（WVD）」の 3 ページは、いずれも\
+　 **転送先へのリンク 1 行だけの転送用ページ**（20〜113 バイト）だった。\
+　 通称・旧称で辿ってきた読者の入口として意味があるため、\
+　 フェーズ107 の「PuTTY」と同様、転送先を明示したうえで残した。\
+　 なお、移行先のファイル名と紛れないよう、\
+　 `MS_AzureAD.md` / `MS_AzureARM.md` /\
+　 `MS_WindowsVirtualDesktop.md` という名前にしている。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_AzureDatabricksTutorial.md`: 「データ・**パープライン**系」の誤字、\
+　 `curl` の行継続 `\` の欠落を修正。\
+　 元ページでは 3 つの節が同一アンカーを共有していたため、\
+　 参照を節名の明示に置き換えた。\
+　 `wasbs://` が非推奨で現在は `abfss://` である旨、\
+　 Databricks CLI（レガシー）が非推奨である旨、\
+　 `kafkashaded` プレフィックスが必要な理由（Runtime の shade）、\
+　 `format("console")` が Notebook のセルに出ない理由を補足。\
+　 エラー メッセージ中に**サブスクリプション ID を含む URL**が\
+　 あったため伏せ字にした。
+
+　 `MS_AzureAI900.md`: 助詞・誤字（「〜を事を目的とした」「しる場合」）、\
+　 括弧の対応漏れ 4 箇所を修正。リンク先が空のリンクを本文内参照に置換。\
+　 単一 / マルチ サービス リソースの違い、Face サービスが\
+　 制限付きアクセスになった件、QnA Maker の終了と\
+　 カスタム質問応答の中身、Azure AI Studio →\
+　 Azure AI Foundry の改称完了、\
+　 責任ある生成 AI の 4 段階（特定 → 測定 → 軽減 → 運用）を補足。\
+　 参考リンクのうち braindump 系サイトは NDA 違反の恐れがある旨を注記。
+
+　 `MS_AzureEventHubsTutorial.md`: 「データ・パープライン」の誤字、\
+　 `az eventhubs namespace network-rule add` の `--action` の値の脱字、\
+　 「③ メッセージ送受信編」の重複を修正。\
+　 Kafka エンドポイントの互換範囲（ログ圧縮・トランザクション不可）、\
+　 `RootManageSharedAccessKey` を配ってはならない旨を補足。
+
+　 `MS_AzureOpenAIService.md`: 「AzureOpneAI」の誤字を修正。\
+　 「デプロイ」がリソース デプロイとモデル デプロイの 2 つの意味で\
+　 使われている点、グローバル標準 / 標準（リージョン）の違い、\
+　 マネージド ID による接続を補足。
+
+　 `MS_ConnectToVNet.md`: 「[Azure Peering Service](MS_AzurePeeringService)\
+　 ≒ [Azure ExpressRoute](MS_AzureExpressRoute)」という元ページの整理に対し、\
+　 **Peering Service では VNET に接続できない**（対象がパブリック\
+　 エンドポイントのみ）点を表で補足。\
+　 [Azure Private Link](MS_AzurePrivateLink)がオンプレからも\
+　 到達できる旨も注記。
+
+　 `MS_KafkaDotNetClient.md`: `SslCaLocation` がサーバー証明書の検証用で\
+　 クライアント認証用ではない旨、現在は OAuth（マネージド ID）で\
+　 接続できる旨を補足。
+
+### フェーズ117（10ページ）
+
+配置先: `techinfoofmicrosofttech/testing/vulnerability/`、\
+`.../programming/encryption/`、`.../identity/federation/`、\
+`.../platform/azure/`、`.../testing/tools/`、`.../testing/scm/`、\
+`.../troubleshooting/log/`
+
+セキュリティ・認証・テスト系の未移行ページを移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| RFC4949 Internet Security Glossary, Version 2 | [`MS_RFC4949.md`](MS_RFC4949) | `.../programming/encryption/` | 2018-10-09 |
+| XSS対策の実装方針 | [`MS_XSSCountermeasures.md`](MS_XSSCountermeasures) | `.../testing/vulnerability/` | 2021-10-03 |
+| SQLインジェクション対策の実装方針 | [`MS_SQLInjectionCountermeasures.md`](MS_SQLInjectionCountermeasures) | `.../testing/vulnerability/` | 2018-12-21 |
+| OAuth 2.0 Device Flow | [`MS_OAuthDeviceFlow.md`](MS_OAuthDeviceFlow) | `.../identity/federation/oidc/` | 2020-12-17 |
+| パススルー認証 | [`MS_PassThroughAuthentication.md`](MS_PassThroughAuthentication) | `.../identity/federation/` | 2017-04-05 |
+| AKSをセキュアに利用する構築デモ | [`MS_AKSSecureDemo.md`](MS_AKSSecureDemo) | `.../platform/azure/` | 2021-09-30 |
+| AKSをセキュアに利用する構築デモ（コピペ用） | [`MS_AKSSecureDemoCopy.md`](MS_AKSSecureDemoCopy) | `.../platform/azure/` | 2021-09-30 |
+| Test Studio | [`MS_TestStudio.md`](MS_TestStudio) | `.../testing/tools/` | 2021-03-02 |
+| GitBucket | [`MS_GitBucket.md`](MS_GitBucket) | `.../testing/scm/` | 2024-06-04 |
+| LogParser | [`MS_LogParser.md`](MS_LogParser) | `.../troubleshooting/log/` | 2018-02-03 |
+
+※ 添付ファイル 1 件。
+
+| 元ページ名 | 添付ファイル | 出力先 |
+| --- | --- | --- |
+| AKSをセキュアに利用する構築デモ | （図 1 点） | `MS_AKSSecureDemo_1.png` |
+
+※ 大部のページの変換について。\
+　 `MS_RFC4949.md`（用語 1,657 件の一覧）、\
+　 `MS_AKSSecureDemo.md` / `MS_AKSSecureDemoCopy.md`\
+　 （シェル コマンドが大半を占める 43KB / 26KB）の 3 ページは、\
+　 定型部分をスクリプトで一次変換したうえで、\
+　 見出し・リンク・体裁と補足を人手で整えている。
+
+※ 重複ページ 1 件を検出した。\
+　 「Intelligent Tracking Prevention**（ITP）**」（全角括弧、2020-08-28）は、\
+　 フェーズ73 で移行済みの\
+　 「Intelligent Tracking Prevention **(ITP)**」（半角括弧、2021-08-31、\
+　 [`MS_IntelligentTrackingPrevention.md`](MS_IntelligentTrackingPrevention)）と\
+　 **本文が同一**の旧名ページだった。\
+　 移行先に統合し、ページは新規作成していない。\
+　 これに伴い、フェーズ117 の 10 件目は「LogParser」に振り替えた。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_RFC4949.md`: 「**FC** 2828」の脱字、IPA の英語版 URL の推定誤りを修正。\
+　 定義タイプ I / N / O / D を「使ってよいか」の 2 軸で整理し直し、\
+　 各エントリ先頭の `$` が grep 用の目印である旨を補足。
+
+　 `MS_XSSCountermeasures.md`: `<%@ Page ... %>` の開始タグの脱字、\
+　 「会員で**しない**と」の誤字を修正。\
+　 移行元サイトの絶対 URL で書かれていたリンクを本 Wiki 内リンクに置換。\
+　 Web Forms の `Label.Text` が危険な理由、Razor が既定でエンコードする点、\
+　 現在の多層防御（出力エスケープ →\
+　 [CSP](MS_ContentSecurityPolicy) → Cookie 属性）を表で補足。
+
+　 `MS_SQLInjectionCountermeasures.md`: パラメタライズド・クエリが\
+　 決定打である理由（構文木を先に確定させる）と、\
+　 **パラメタ化できない箇所**（テーブル名・列名・`ORDER BY`）は\
+　 エスケープではなく許可リストで対処する旨を補足。
+
+　 `MS_OAuthDeviceFlow.md`: ドラフト版「Device Flow」が\
+　 **RFC 8628「Device Authorization Grant」**として正式化された際の\
+　 変更点（`verification_code` → `device_code` ほか）を表で補足。\
+　 元ページの「Remote Phishing に注意」が、その後\
+　 **Device Code Phishing** として現実の攻撃になった旨も注記。
+
+　 `MS_PassThroughAuthentication.md`: 本ページの主眼である\
+　 「パススルー認証」と「要求規則のパススルー」の区別に加え、\
+　 その後登場した **Microsoft Entra ID のパススルー認証 (PTA)** を\
+　 含めた 3 者を表で整理した。
+
+　 `MS_AKSSecureDemo.md`: 自ページを指すリンクと\
+　 ページ内アンカー参照を節名の明示に置き換えた。\
+　 2020 年前後の AKS を前提としており、\
+　 プライベート クラスタの GA、マネージド ID の既定化など\
+　 現在との差異を表で補足。\
+　 「切り分け」の節が本ページの読みどころである旨も添えた。
+
+　 `MS_LogParser.md`: 抽出時間帯の 3 項目がすべて同一レベルの連番記法で\
+　 書かれていたため 1.〜3. に整理。\
+　 入力形式にレジストリや AD、ファイル システムが含まれる点、\
+　 `-resolveSIDs:ON` が遅くなる点、\
+　 3 つのコマンドの出力先がすべて `_1.log` で上書きされる点を補足。
+
+### フェーズ118（10ページ）
+
+配置先: `techinfoofmicrosofttech/officeandclericaltopics/`、\
+`.../infrastructure/windowsos/`
+
+Microsoft Partner Network / 資格系と、Office 系（Excel・Forms・Teams）、\
+および転送用ページ 2 件を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Microsoft Partner Network | [`MS_MicrosoftPartnerNetwork.md`](MS_MicrosoftPartnerNetwork) | `.../officeandclericaltopics/` | 2019-11-19 |
+| Microsoft Partner Network の コンピテンシーを調査した。 | [`MS_MPNCompetency.md`](MS_MPNCompetency) | `.../officeandclericaltopics/` | 2019-11-19 |
+| Microsoft Partner Network の アクション パックを調査した。 | [`MS_MPNActionPack.md`](MS_MPNActionPack) | `.../officeandclericaltopics/` | 2019-11-19 |
+| マイクロソフト認定資格プログラムについて調査した。 | [`MS_MicrosoftCertification.md`](MS_MicrosoftCertification) | `.../officeandclericaltopics/` | 2019-11-19 |
+| Excel数式と関数 | [`MS_ExcelFormulasAndFunctions.md`](MS_ExcelFormulasAndFunctions) | `.../officeandclericaltopics/` | 2020-02-27 |
+| Excel ピボット・テーブル、ピボット・グラフ | [`MS_ExcelPivotTable.md`](MS_ExcelPivotTable) | `.../officeandclericaltopics/` | 2020-02-28 |
+| Microsoft Forms | [`MS_MicrosoftForms.md`](MS_MicrosoftForms) | `.../officeandclericaltopics/` | 2024-12-17 |
+| Microsoft Teams | [`MS_MicrosoftTeams.md`](MS_MicrosoftTeams) | `.../officeandclericaltopics/` | 2024-12-17 |
+| PowerToys | [`MS_PowerToys.md`](MS_PowerToys) | `.../officeandclericaltopics/` | 2025-08-04 |
+| 機能と役割 | [`MS_FeaturesAndRoles.md`](MS_FeaturesAndRoles) | `.../infrastructure/windowsos/` | 2021-06-28 |
+
+※ 添付ファイルなし。
+
+※ Microsoft Partner Network 系 4 ページの配置先について。\
+　 専用のフォルダが無いため、業務・事務系のトピックを収めている\
+　 `officeandclericaltopics/` に配置した\
+　 （GitHub Wiki はファイル名で解決するため、リンクには影響しない）。
+
+※ 転送用ページ 2 件について。\
+　 「PowerToys」（20 バイト）と「機能と役割」（37 バイト）は、\
+　 いずれも転送先へのリンク 1 行だけのページだった。\
+　 フェーズ116 と同様、転送先を明示したうえで残している\
+　 （「機能と役割」は移行先の\
+　 [`MS_WindowsOSFeaturesAndRoles.md`](MS_WindowsOSFeaturesAndRoles) と\
+　 紛れないよう `MS_FeaturesAndRoles.md` とした）。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_MPNCompetency.md` ほか MPN 系 3 ページ: **MPN は 2022 年に\
+　 Microsoft Cloud Partner Program へ移行**し、現在は\
+　 Microsoft AI Cloud Partner Program である旨、\
+　 Silver / Gold コンピテンシーが **Solutions Partner 指定**\
+　 （Partner Capability Score）に置き換わった旨を表で補足。\
+　 Microsoft Action Pack も 2025 年に終了している。
+
+　 `MS_MicrosoftCertification.md`: 「5 つの専門分野」と実際の列挙数の\
+　 不一致、空の箇条書きを整理。\
+　 **MTA / MCSA / MCSE / MCSD の体系は 2021〜2022 年に廃止**され、\
+　 現在は Fundamentals / Associate / Expert の\
+　 **ロールベース認定**である旨を表で補足。\
+　 MCSM / MCA が 2016 年に廃止された経緯も添えた。
+
+　 `MS_ExcelFormulasAndFunctions.md`: `SUBTOTAL` が\
+　 「任意の集計」である理由（集計方法を番号で指定し、\
+　 フィルタで隠れた行を除く）、`VLOOKUP` の弱点と `XLOOKUP` /\
+　 `INDEX`＋`MATCH`、`CONCATENATE` が非推奨で\
+　 `CONCAT` / `TEXTJOIN` が後継である旨を補足。
+
+　 `MS_ExcelPivotTable.md`: 元ページの「単なる集計処理と解る」という\
+　 見立てを、BI / OLAP の用語（ピボット・ドリルダウン・\
+　 ドリルスルー・スライス）との対応表で裏付けた。\
+　 元データをテーブル（Ctrl + T）にしておくべき理由も補足。
+
+　 `MS_MicrosoftForms.md`: 「管理者データ・ポリシー違反」で弾かれる理由\
+　 （Power Automate の DLP がコネクタをビジネス / 非ビジネスに分ける）を\
+　 表で補足。フォームは個人ではなくグループで作成すべき旨も添えた。
+
+　 `MS_MicrosoftTeams.md`: チャットとチャネルの違い\
+　 （過去ログの可視性、ファイルの保存先、退職時の扱い）、\
+　 チームを 1 つ作ると Microsoft 365 グループ・SharePoint・Exchange・\
+　 OneNote が同時に作られる点を補足。
+
+※ 台帳の整理（フェーズ116〜118 に付随して実施）
+
+- TODO.md から**移行済みの 16 行を削除**した\
+  （今回の 30 ページのうち、事前に予約済みだったのは 16 件）。
+
+- 既存ページ中のプレースホルダ **65 箇所**を Markdown リンクに張り替えた\
+  （`MS_AzureOpenAIService` 9 箇所、`MS_AzureDatabricksTutorial` 9 箇所、\
+  `MS_MicrosoftForms` / `MS_MicrosoftTeams` 各 5 箇所ほか）。
+
+- **新規の予約は無し**（今回作成したページからの未移行リンクは発生しなかった）。
+
+### フェーズ119（9ページ）
+
+配置先: `techinfoofmicrosofttech/programming/`、`.../programming/ui_subsystem/`、\
+`.../programming/data_access/`、`.../infrastructure/webapi/`、\
+`.../infrastructure/platform/sqlserver/`、`techinfoofmicrosofttech/`
+
+残っていた小規模ページを一括で移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Chart コントロール | [`MS_ChartControl.md`](MS_ChartControl) | `.../programming/ui_subsystem/` | 2017-02-27 |
+| C Sharpオンライン・エディター | [`MS_CSharpOnlineEditor.md`](MS_CSharpOnlineEditor) | `.../programming/` | 2018-11-07 |
+| リーダブルコード | [`MS_ReadableCode.md`](MS_ReadableCode) | `.../programming/` | 2018-03-15 |
+| マルチプル・イベントとマルチキャスト・イベント | [`MS_MultipleAndMulticastEvents.md`](MS_MultipleAndMulticastEvents) | `.../programming/ui_subsystem/` | 2019-05-07 |
+| MySQL + Connector/NET | [`MS_MySQLConnectorNET.md`](MS_MySQLConnectorNET) | `.../programming/data_access/` | 2020-06-09 |
+| CodePush | [`MS_CodePush.md`](MS_CodePush) | `.../programming/` | 2020-02-25 |
+| JSONを送受信するRESTサービスを作成する方法 | [`MS_JSONSendReceiveRestService.md`](MS_JSONSendReceiveRestService) | `.../infrastructure/webapi/` | 2018-04-11 |
+| ReportViewer | [`MS_ReportViewer.md`](MS_ReportViewer) | `.../platform/sqlserver/` | 2018-02-03 |
+| 書きかけのページ | [`MS_DraftPages.md`](MS_DraftPages) | `techinfoofmicrosofttech/` | 2019-05-08 |
+
+※ 添付ファイルなし。
+
+※ 移行済みページの取りこぼしを 1 件検出した。\
+　 「ビルド時に「error MSB4019 ... 〜」が発生」は**フェーズ79 で移行済み**\
+　 （[`MS_MSBuildMSB4019.md`](MS_MSBuildMSB4019)）だったが、\
+　 DONE.md の元ページ名が**バックティック部分を省いた短縮形**で\
+　 記録されていたため、残作業の集計で未移行として拾われていた。\
+　 当該行の元ページ名をダンプの正確な名称に修正し、\
+　 本フェーズで作成しかけた重複ページは削除した。\
+　 このためフェーズ119 は 9 ページである。
+
+※ 同種の記録ゆれをもう 1 件修正した。\
+　 「Intelligent Tracking Prevention（ITP）」（全角括弧）が、\
+　 フェーズ73 の行では**半角括弧**で記録されていたため、\
+　 ダンプの名称に合わせた（元の更新日も 2021-08-31 と記録されていたが、\
+　 ダンプの 2020-08-28 に合わせた）。\
+　 （フェーズ117 に「重複ページを検出」と記載したが、正しくは\
+　 **同一ページの記録ゆれ**である。当該ページは移行済みのため、\
+　 フェーズ117 の 10 件目を「LogParser」に振り替えた判断自体は変わらない。）
+
+※ 「JSONを送受信するRESTサービスを作成する方法」「書きかけのページ」について。\
+　 前者は**ページ名変更の案内ページ**、\
+　 後者は**著者が「書きかけ」と自覚していたページの索引**であり、\
+　 いずれも実体のあるコンテンツではないが、\
+　 旧タイトルからの入口・編集状況の記録として意味があるため移行した。\
+　 「書きかけのページ」に挙がっている 7 ページは、\
+　 本移行時点ではすべて移行済みである。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_ChartControl.md`: Chart コントロールが\
+　 **.NET Core / .NET 5 以降に移植されていない**旨と、\
+　 移行先（ScottPlot、LiveCharts2、Chart.js ほか）を表で補足。
+
+　 `MS_MultipleAndMulticastEvents.md`: 「マルチプル・デリゲート」が\
+　 一般的な .NET 用語ではなく本ページ独自の対比である旨を整理し、\
+　 多対 1 / 1 対多の関係をコード例で示した。\
+　 マルチキャスト時の例外・戻り値・解除漏れの注意点も補足。
+
+　 `MS_ReadableCode.md`: 見出しのみで本文が無いため、\
+　 書籍の章立てに照らした要点を対応表で補った。
+
+　 `MS_MySQLConnectorNET.md`: `MySql.Data` と `MySqlConnector` の違い、\
+　 GUI の現在の選択肢（DBeaver ほか）を補足。
+
+　 `MS_CodePush.md`: **App Center ごと 2025 年 3 月に提供終了**した旨と\
+　 移行先（Expo Updates、code-push-server ほか）を補足。
+
+　 `MS_JSONSendReceiveRestService.md`: 元ページの「セルフ・ツッコミ」の中身\
+　 （REST は名詞＝リソース、JSON-RPC は動詞＝手続き）を表で整理した。
+
+　 `MS_ReportViewer.md`: ローカル / リモートの 2 モードの違いと、\
+　 .NET Core 以降に移植されていない旨・代替を補足。
+
+### フェーズ120（2ページ・計 189KB）
+
+配置先: `techinfoofmicrosofttech/infrastructure/platform/azure/`
+
+Azure AI 資格（AI-102）系の 2 ページを移行した。\
+**1 ページあたりが大きい**（144KB / 44KB）ため、本フェーズは 2 ページとした。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Azure AI 資格（AI-102） | [`MS_AzureAI102.md`](MS_AzureAI102) | `.../platform/azure/` | 2026-06-18 |
+| Azure AI 資格（AI-102）対策 | [`MS_AzureAI102Prep.md`](MS_AzureAI102Prep) | `.../platform/azure/` | 2026-01-10 |
+
+※ 添付ファイルなし。
+
+※ 変換方法について。\
+　 いずれも見出しと箇条書きが大半を占める大部のページであるため、\
+　 定型部分をスクリプトで一次変換したうえで、\
+　 見出し・リンク・表・体裁と補足を人手で整えている\
+　 （フェーズ117 の `MS_RFC4949.md` / AKS 構築デモと同じ進め方）。
+
+※ 正誤・補足の主なもの。
+
+　 `MS_AzureAI102.md`: [AI-900](MS_AzureAI900)との違い\
+　 （Fundamentals と Associate、概念と実装、更新の要否）を表で補足。\
+　 本文に **Azure AI Studio / Azure AI Foundry / Microsoft Foundry** が\
+　 混在するのは短期間の改称によるもので同一のものである旨、\
+　 ページ内アンカー参照はラベルのみを残した旨を注記。\
+　 表の縦方向セル結合（`|~|`）は「〃」で表現し直した。
+
+　 `MS_AzureAI102Prep.md`: 本ページが\
+　 **模擬試験を解いて詰まった点を潰す作業ノート**である旨を明示。\
+　 参考に挙がる ExamTopics は受験規約（NDA）に抵触する恐れがある旨を注記した\
+　 （[AI-900](MS_AzureAI900)、\
+　 [GitHub Foundations模擬試験](MS_GitHubFoundationsPracticeExam)と同様）。
+
+### フェーズ121（2ページ・計 209KB／添付 60 点）
+
+配置先: `techinfoofmicrosofttech/testing/scm/`、\
+`.../troubleshooting/network/`
+
+残る大部の 2 ページを移行し、**techinfoofmicrosofttech の実コンテンツを\
+すべて移行済みとした**。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| GitHub Copilot MS Learn Collections | [`MS_GitHubCopilotMSLearn.md`](MS_GitHubCopilotMSLearn) | `techinfoofmicrosofttech/testing/scm/` | 2025-03-30 |
+| Wiresharkの操作方法 | [`MS_WiresharkUsage.md`](MS_WiresharkUsage) | `.../troubleshooting/network/` | 2020-10-12 |
+
+※ 添付ファイル 60 件（本移行で最多）。
+
+| 元ページ名 | 添付ファイル | 出力先 |
+| --- | --- | --- |
+| Wiresharkの操作方法 | （図 60 点） | `MS_WiresharkUsage_1.png`〜`_60.png` |
+
+※ 正誤・補足の主なもの。
+
+　 `MS_GitHubCopilotMSLearn.md`: 元ページに Tags 行が無く、\
+　 末尾の「Exercise」節も空だったため、Tags を補い「参考」節を追加した。\
+　 2 つのラーニング パス（Fundamentals と Accelerate App Development）の\
+　 対応を表で整理し、機能名の鮮度に注意する旨を添えた。
+
+　 `MS_WiresharkUsage.md`: **画像参照の誤りを 1 件修正**した。\
+　 「インストール オプション」の図が、元ページでは\
+　 直前の図と同じファイル名（`ClassificationOfLanAnalyzer.png`）を\
+　 指していたため、キャプションと一致する\
+　 `InstallationOptionOfWireshark.png` を参照するよう改めた。\
+　 また、`[[[TCP]・[UDP]>TCP, UDP]]` のように\
+　 **リンク ラベルに角括弧を含む記述**が 2 箇所あり、\
+　 そのままでは Markdown のリンクが壊れるため全角括弧に置き換えた。\
+　 「区分ごとの特徴」の表は PukiWiki の横方向・縦方向セル結合を\
+　 使っていたため、空セルと「〃」で表現し直している。\
+　 本ページが **Wireshark 0.99.7（GTK2 UI）**前提である旨と、\
+　 現在の Qt UI との対応（WinPcap → Npcap を含む）を表で補足した。
+
+※ 台帳の整理（フェーズ119〜121 に付随して実施）
+
+- TODO.md から**移行済みの 7 行を削除**した。\
+  これにより **techinfoofmicrosofttech の予約行は 0 件**になった。
+
+- 既存ページ中のプレースホルダ **19 箇所**を Markdown リンクに張り替えた。
+
+- **新たに 1 件を予約**した。
+
+| 元ページ名 | 予約ファイル名 | リンク元 |
+| --- | --- | --- |
+| MCP（Model Context Protocol） | `DNET_MCP.md` | `MS_AzureAI102.md` |
+
+## techinfoofmicrosofttech の移行完了
+
+フェーズ121 をもって、**techinfoofmicrosofttech の実コンテンツ 1,192 ページを\
+すべて移行した**（ダンプ全 1,296 ページ）。
+
+残る 104 ページは、以下のとおり **PukiWiki のシステム ページ／カテゴリ ページ**で\
+あり、GitHub Wiki のページとしては移行対象外とする。
+
+### カテゴリ ページ（85 件）
+
+`:インフラストラクチャ` のように **`:` で始まるページ**で、本文は
+
+```text
+"インフラストラクチャ" にタグ付けされたページを一覧表示します。
+
+#related
+```
+
+の 2 行のみである（PukiWiki の `#related` プラグインによるタグ索引）。\
+本移行では、各ページ末尾の **`Tags:` 行**がこの役割を担っているため、\
+ページとしては作成しない。
+
+対象:\
+`:.NET Core`、`:.NET Standard`、`:.NET開発`、`:ADO.NET`、`:AKS`、`:ASP.NET`、
+`:ASP.NET Identity`、`:ASP.NET MVC`、`:ASP.NET SPA`、`:ASP.NET SignalR`、
+`:ASP.NET Web API`、`:ASP.NET Web Forms`、`:Access`、`:Active Directory`、`:Azure`、
+`:BI/AI`、`:CI`、`:Dynamics CRM`、`:EUC`、`:Entity Framework`、`:Excel`、`:FIDO`、
+`:Hyper-V`、`:IIS`、`:IT国際標準`、`:IaC`、`:IoT`、`:JavaScript`、`:Linux`、
+`:Linuxサブシステム`、`:Microsoft Office`、`:Microsoft Partner Network`、`:Mono`、
+`:NuGet`、`:OAuth`、`:OWIN`、`:SAML`、`:SQL Server`、`:SharePoint`、`:UIサブシステム`、
+`:Visual Basic`、`:WPF/Silverlight, XAML`、`:Windows`、`:Windows Forms`、`:あるある`、
+`:その他、開発の色々`、`:アカウント`、`:アーキテクチャ`、`:インフラストラクチャ`、
+`:ウィンドウ・システム`、`:クラウド`、`:クラウド系開発`、`:クレームベース認証`、
+`:コンテナ`、`:シェル`、`:セキュリティ`、`:ツール類`、`:テスト`、`:ディレクトリ サービス`、
+`:デバッグ`、`:デプロイ`、`:データアクセス`、`:ドキュメンテーション`、`:バックアップ`、
+`:ビジネス・アプリケーション`、`:ビッグデータ`、`:プログラミング`、`:メモリ管理`、
+`:モバイル系開発`、`:ライセンス`、`:事務作業系`、`:仮想化`、`:信頼性`、`:冗長化`、
+`:国際化対応`、`:性能`、`:文字コード`、`:暗号化`、`:構成管理ツール`、`:移行`、
+`:設計のポイント`、`:証明書`、`:認証基盤`、`:通信技術`、`:障害対応`
+
+### PukiWiki の設定ページ（12 件）
+
+PukiWiki 本体・プラグインの設定であり、コンテンツではない。
+
+`:RenameLog`、`:config`、`:config/PageReading`、`:config/PageReading/dict`、
+`:config/plugin`、`:config/plugin/attach/mime-type`、
+`:config/plugin/referer/config`、`:config/plugin/tracker`、
+`:config/plugin/tracker/default`、`:config/plugin/tracker/default/form`、
+`:config/plugin/tracker/default/list`、`:config/plugin/tracker/default/page`
+
+### その他のシステム ページ（7 件）
+
+| ページ | 内容 | 本リポジトリでの対応 |
+| --- | --- | --- |
+| `RecentChanges` | 更新履歴（プラグインが自動生成） | Git の履歴が代替 |
+| `RecentDeleted` | 削除履歴（同上） | 同上 |
+| `MenuBar` | `#recent(100)` のみ | `_Sidebar.md` が代替 |
+| `InterWikiName` | 0 バイト | — |
+| `テンプレ` | ページの雛形 | `_Template.md` が代替 |
+| `メモ` | 「バックログなし。」の 1 行 | — |
+| `添付用１` | 添付ファイル数の上限（10）を超えた分の置き場 | 添付は\
+[`MS_ASPNETStateManagement_11.png`](MS_ASPNETStateManagement) として取得済み |
 
 ## opentouryo
 

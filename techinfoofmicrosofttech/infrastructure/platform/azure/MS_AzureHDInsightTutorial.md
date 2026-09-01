@@ -5,7 +5,7 @@
 ## 概要
 
 - [Azure HDInsight](MS_AzureHDInsight) は、もう、やらない。
-- Azure Databricksチュートリアル（`MS_AzureDatabricksTutorial.md`）をやる。
+- [Azure Databricksチュートリアル](MS_AzureDatabricksTutorial)をやる。
 
 > **補足（この判断について）**: 本ページは「やらないことにした」という\
 > 記録だけが残されたページである。\
@@ -16,7 +16,7 @@
 > （HDInsight は縮小、Databricks / Fabric が主流になった）。
 >
 > したがって、Spark を学ぶ目的であれば\
-> Azure Databricksチュートリアル（`MS_AzureDatabricksTutorial.md`）から\
+> [Azure Databricksチュートリアル](MS_AzureDatabricksTutorial)から\
 > 入るのが現在も妥当である。
 
 ---

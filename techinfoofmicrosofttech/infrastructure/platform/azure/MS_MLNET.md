@@ -196,7 +196,7 @@ https://github.com/dotnet/machinelearning-samples/blob/main/README.md
 
 ## 参考
 
-- .NET for Apache Spark と ML.NET での感情分析のチュートリアル（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+- .NET for Apache Spark と ML.NET での感情分析のチュートリアル（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
 
 ### msdn.com
 

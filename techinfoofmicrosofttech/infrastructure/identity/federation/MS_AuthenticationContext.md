@@ -1,6 +1,6 @@
 # Authentication Context
 
-- 戻る（[SAMLの仕様を読む。](MS_SAMLSpecReading)、OpenID Connect - Authentication Context Class Reference（`MS_OIDCAuthenticationContextClassReference.md`））
+- 戻る（[SAMLの仕様を読む。](MS_SAMLSpecReading)、[OpenID Connect - Authentication Context Class Reference](MS_OIDCAuthenticationContextClassReference)）
   - Authentication Context
   - [SAML](MS_SAML)
   - [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)

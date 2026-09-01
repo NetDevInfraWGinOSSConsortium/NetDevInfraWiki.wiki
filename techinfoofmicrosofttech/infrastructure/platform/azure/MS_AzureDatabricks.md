@@ -15,9 +15,9 @@
     - [Azure Machine Learning](MS_AzureMachineLearning)
     - Azure Databricks
     - [Azure Cognitive Services](MS_AzureCognitiveServices)
-    - Azure OpenAI Service（`MS_AzureOpenAIService.md`）
-    - Azure Applied AI Services（`MS_AzureAppliedAIServices.md`）
-    - Azure AI インフラストラクチャ（`MS_AzureAIInfrastructure.md`）
+    - [Azure OpenAI Service](MS_AzureOpenAIService)
+    - [Azure Applied AI Services](MS_AzureAppliedAIServices)
+    - [Azure AI インフラストラクチャ](MS_AzureAIInfrastructure)
 
 ## 概要
 
@@ -366,7 +366,7 @@
 > MLflow 自体は OSS で、Databricks 以外でも使える\
 > （[Azure Machine Learning](MS_AzureMachineLearning) も MLflow 互換）。
 
-### チュートリアル（`MS_AzureDatabricksTutorial.md`）
+### [チュートリアル](MS_AzureDatabricksTutorial)
 
 ## 参考
 
@@ -451,12 +451,12 @@ https://learn.microsoft.com/ja-jp/azure/databricks/
 ...
 
 - 使い方ガイド
-  - データーへの接続（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+  - データーへの接続（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
   - リモート ジョブを送信する
     - Databricks にジョブを送信する\
       https://learn.microsoft.com/ja-jp/previous-versions/dotnet/spark/how-to-guides/databricks-deploy-methods
 
-- チュートリアル（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+- チュートリアル（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
   - .NET for Apache Spark アプリケーションをデプロイする
     - Azure Databricks\
       https://learn.microsoft.com/ja-jp/previous-versions/dotnet/spark/tutorials/databricks-deployment

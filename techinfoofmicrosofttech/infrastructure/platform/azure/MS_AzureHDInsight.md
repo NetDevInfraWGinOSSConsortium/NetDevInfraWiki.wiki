@@ -54,7 +54,7 @@
 
 取り敢えず、[.NET for Apache Spark ガイド](MS_DotNetForApacheSpark)のコンテンツをやってみる。
 
-### 開発（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+### 開発（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
 
 （Get started in 10 minutes）
 
@@ -139,7 +139,7 @@ wasbs://<container_name>@<storage_account_name>.blob.core.windows.net/publish.zi
 > - WASB（Windows Azure Storage Blob）を参照するための URI。
 > - 実際の `<container_name>@<storage_account_name>` に置き換える。
 
-> ※ 実行に必要となる引数（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））が\
+> ※ 実行に必要となる引数（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）が\
 > 存在する場合、Azure Databricks では[コチラ](MS_AzureDatabricks)の方法で指定可能だった。
 
 > **補足（最新化）**: `wasbs://`（WASB ドライバー）は\
@@ -160,7 +160,7 @@ wasbs://<container_name>@<storage_account_name>.blob.core.windows.net/publish.zi
 > [Azure Data Explorer](MS_AzureDataExplorer) と同様、\
 > [Azureの課金](MS_AzureBilling) の想定外課金の典型例になりやすい。
 
-#### Azure Databricks との比較（Azure Databricksチュートリアル（`MS_AzureDatabricksTutorial.md`））
+#### [Azure Databricks との比較](MS_AzureDatabricksTutorial)
 
 スクリプト アクション実行\
 ≒ Azure Databricks の[クラスタの作成中の db-init.sh 設定](MS_AzureDatabricks)＋[アプリの実行](MS_AzureDatabricks)
@@ -279,12 +279,12 @@ https://learn.microsoft.com/ja-jp/azure/hdinsight/
 ...
 
 - 使い方ガイド
-  - データーへの接続（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+  - データーへの接続（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
   - リモート ジョブを送信する
     - HDInsight にジョブを送信する\
       https://learn.microsoft.com/ja-jp/previous-versions/dotnet/spark/how-to-guides/hdinsight-deploy-methods
 
-- チュートリアル（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+- チュートリアル（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
   - .NET for Apache Spark アプリケーションをデプロイする
     - Azure HDInsight\
       https://learn.microsoft.com/ja-jp/previous-versions/dotnet/spark/tutorials/hdinsight-deployment

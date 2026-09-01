@@ -20,7 +20,7 @@ SQL Server の標準機能として搭載されている、"データ分析" の
 
   - データ マイニング機能（ビジネス インテリジェンス（BI）（`DNET_BusinessIntelligence.md`））
 
-- Excel のピボットテーブル（`MS_ExcelPivotTable.md`）のデータソースとして利用できる。
+- [Excel のピボットテーブル](MS_ExcelPivotTable)のデータソースとして利用できる。
 
 - Oracle や DB2 など、ほかのデータベース製品のデータをもとに\
   OLAP キューブを作成することもできる

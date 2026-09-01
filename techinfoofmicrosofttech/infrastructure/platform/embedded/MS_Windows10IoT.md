@@ -3,13 +3,13 @@
 - 戻る（[IoT](MS_IoT)、[組み込み系のWindowsを調査](MS_EmbeddedWindows)）
   - Windows 10 IoT
   - [Windows 10 IoT Core](MS_Windows10IoTCore)
-  - Windows Embedded（`MS_WindowsEmbedded.md`） → Windows Mobile（`MS_WindowsMobile.md`） → Windows Phone（`MS_WindowsPhone.md`）
+  - [Windows Embedded](MS_WindowsEmbedded) → [Windows Mobile](MS_WindowsMobile) → [Windows Phone](MS_WindowsPhone)
 
 ## 概要
 
 2015 年の Windows 10 のリリースに合わせて、\
 Windows 10 カーネルで動作する組込 OS 製品は\
-Windows Embedded（`MS_WindowsEmbedded.md`） → Windows 10 IoT と呼ばれることになった。
+[Windows Embedded](MS_WindowsEmbedded) → Windows 10 IoT と呼ばれることになった。
 
 ## 詳細
 

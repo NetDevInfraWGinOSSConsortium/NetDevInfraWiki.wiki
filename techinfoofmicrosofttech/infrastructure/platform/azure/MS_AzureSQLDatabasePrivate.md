@@ -4,7 +4,7 @@
   - [Azure SQL Database](MS_AzureSQLDatabase)
   - [Azure](MS_Azure) > [AKS](MS_AKS)
     - [AKSをセキュアに利用するためのテクニカルリファレンス](MS_AKSSecureReference)
-    - AKSをセキュアに利用する構築デモ（`MS_AKSSecureDemo.md`）
+    - [AKSをセキュアに利用する構築デモ](MS_AKSSecureDemo)
 
 ## 概要
 

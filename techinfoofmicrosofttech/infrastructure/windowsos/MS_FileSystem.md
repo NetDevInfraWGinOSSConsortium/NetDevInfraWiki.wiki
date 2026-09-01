@@ -117,11 +117,11 @@ CreateFile等のAPIを使用し、ドライブを直接Openできる。\
 
 ### ファイル・サイズとディスク使用領域の不一致
 
-（`MS_FileSizeVsDiskUsage.md`）
+詳しくは「[ファイル・サイズとディスク使用領域の不一致](MS_FileSizeVsDiskUsage)」を参照。
 
 ### ファイルやパスの文字列長と文字コードの問題
 
-（`MS_PathLengthAndEncoding.md`）
+詳しくは「[ファイルやパスの文字列長と文字コードの問題](MS_PathLengthAndEncoding)」を参照。
 
 ## 参考
 

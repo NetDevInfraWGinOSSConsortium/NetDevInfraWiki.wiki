@@ -95,7 +95,7 @@
 
 - 参考
   - [.NET for Apache Spark ガイド](#microsoft-learn--net-for-apache-spark-ガイド)
-  - .NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`）
+  - [.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)
 
 #### API 拡張フレームワーク
 
@@ -105,9 +105,9 @@
 
 ### 使用方法
 
-#### チュートリアル（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+#### [チュートリアル](MS_DotNetForApacheSparkTutorial)
 
-#### データへの接続（.NET for Apache Sparkのデータ接続（`MS_DotNetForApacheSparkDataAccess.md`））
+#### [データへの接続](MS_DotNetForApacheSparkDataAccess)
 
 ## 参考
 
@@ -155,8 +155,8 @@
 - .NET for Apache Spark™ | Big data analytics\
   https://dotnet.microsoft.com/apps/data/spark
 
-  - Get started in 10 minutes > .NET for Apache Spark Tutorial（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
-  - Channel 9 > .NET for Apache Spark 101（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+  - Get started in 10 minutes > .NET for Apache Spark Tutorial（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
+  - Channel 9 > .NET for Apache Spark 101（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
   - [ML.NET | Machine Learning made for .NET](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
 
 #### Microsoft Learn > .NET for Apache Spark ガイド
@@ -172,7 +172,7 @@
 
 - 使い方ガイド
 
-  - データへの接続（.NET for Apache Sparkのデータ接続（`MS_DotNetForApacheSparkDataAccess.md`））
+  - データへの接続（[.NET for Apache Sparkのデータ接続](MS_DotNetForApacheSparkDataAccess)）
 
   - アプリケーションをビルドする
     - Ubuntu
@@ -194,7 +194,7 @@
   - アプリケーションをデバッグする
   - Azure HDInsight に対話型ノートブックをインストールする
 
-- チュートリアル（.NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`））
+- チュートリアル（[.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)）
 
 ### 開発基盤部会 Wiki & Blog
 

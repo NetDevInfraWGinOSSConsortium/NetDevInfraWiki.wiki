@@ -184,7 +184,7 @@ Android では FCM を、iOS では APNs を使用する。
 >    → Web リクエストの中で同期送信しない
 > ```
 
-### CodePush（`MS_CodePush.md`）
+### [CodePush](MS_CodePush)
 
 OTA アップデートをサポートするためのプラットフォーム
 

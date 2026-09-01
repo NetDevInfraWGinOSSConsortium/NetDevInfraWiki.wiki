@@ -62,7 +62,7 @@
 ### サード・パーティー
 
 本仕様（コンテキスト）中で、「サード・パーティー」という用語は、\
-以下に関連する（JWT bearer token authorization グラント種別：`MS_JWTBearerGrant.md`）。
+以下に関連する（[JWT bearer token authorization グラント種別](MS_JWTBearerGrant)）。
 
 - Assertion Created by Third Party
 - Self-Issued Assertion

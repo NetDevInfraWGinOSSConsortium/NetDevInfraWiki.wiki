@@ -1,8 +1,8 @@
 # Microsoft Exchange Online
 
 - [TOP](MS_FrontPage) > [Office 365（Microsoft 365）](MS_Office365)
-  - Microsoft Teams（`MS_MicrosoftTeams.md`）
-  - Microsoft Forms（`MS_MicrosoftForms.md`）
+  - [Microsoft Teams](MS_MicrosoftTeams)
+  - [Microsoft Forms](MS_MicrosoftForms)
   - Microsoft [Exchange](MS_Exchange) Online
   - [Microsoft SharePoint Online](MS_SharePointOnline)
   - [Microsoft Power Automate](MS_PowerAutomate)

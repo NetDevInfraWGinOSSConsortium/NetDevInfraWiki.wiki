@@ -1,12 +1,12 @@
 # Azure DatabricksのNotebook
 
 - 戻る（[Azure Databricks](MS_AzureDatabricks)）
-  - Azure Databricksチュートリアル（`MS_AzureDatabricksTutorial.md`）
+  - [Azure Databricksチュートリアル](MS_AzureDatabricksTutorial)
   - Azure DatabricksのNotebook
 
 ## 概要
 
-→ AzureのNotebook（`MS_AzureNotebook.md`）
+→ [AzureのNotebook](MS_AzureNotebook)
 
 > **補足（原文が転送のみのため、要点を補う）**: 本ページは\
 > 「AzureのNotebook」への転送だけが書かれたページである。\

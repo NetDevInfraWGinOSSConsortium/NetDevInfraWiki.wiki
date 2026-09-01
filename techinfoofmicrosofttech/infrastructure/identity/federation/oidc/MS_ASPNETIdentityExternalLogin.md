@@ -340,7 +340,7 @@ https://learn.microsoft.com/aspnet/core/security/authentication/social/
 
 プロトコルも不定で、例えば [OAuth](MS_OpenIDOAuth) 2.0 の場合、\
 詳しい仕様は記載されていないので\
-必要に応じて分析が必要になる（OAuthによる外部ログイン（認証）の研究（`MS_OAuthExternalLoginResearch.md`））。
+必要に応じて分析が必要になる（[OAuthによる外部ログイン（認証）の研究](MS_OAuthExternalLoginResearch)）。
 
 #### 変更
 

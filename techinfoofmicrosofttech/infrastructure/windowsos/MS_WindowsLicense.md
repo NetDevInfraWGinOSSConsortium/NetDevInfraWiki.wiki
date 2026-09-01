@@ -8,17 +8,17 @@
 Windowsのライセンス形態について説明。
 
 - 基本的には、
-  - クライアント・アクセス・ライセンス（CAL）（`MS_CAL.md`）
+  - [クライアント・アクセス・ライセンス（CAL）](MS_CAL)
     - デバイスCAL
     - ユーザーCAL
-  - サーバ・ライセンス（`MS_ServerLicense.md`）
+  - [サーバ・ライセンス](MS_ServerLicense)
 
   > がある。
 - その他、
   - ボリューム・ライセンス
   - サブスクリプション
 
-  > などのライセンス・プログラム（`MS_LicensingProgram.md`）がある。
+  > などの[ライセンス・プログラム](MS_LicensingProgram)がある。
 
 ## 詳細
 
@@ -58,7 +58,7 @@ Windowsのライセンス形態について説明。
 - トランザクション ベースのライセンス契約
 - MSDNサブスクリプション（開発者用）
 
-などが含まれる、企業単位で契約を行うライセンス・プログラム（`MS_LicensingProgram.md`）
+などが含まれる、企業単位で契約を行う[ライセンス・プログラム](MS_LicensingProgram)
 
 ## 参考
 
@@ -86,7 +86,7 @@ Windowsのライセンス形態について説明。
 
 ### Windowsクライアントのサーバー機能
 
-（`MS_WindowsClientServerFeatures.md`）
+詳しくは「[Windowsクライアントのサーバー機能](MS_WindowsClientServerFeatures)」を参照。
 
 ---
 

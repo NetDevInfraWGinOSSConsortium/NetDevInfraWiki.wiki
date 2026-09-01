@@ -41,7 +41,7 @@
   - [標準UIコントロールと、そのカスタマイズ](MS_DotNetControlCustomization)
 
 - イベント処理
-  - マルチプル・イベントとマルチキャスト・イベント（`MS_MultipleAndMulticastEvents.md`）
+  - [マルチプル・イベントとマルチキャスト・イベント](MS_MultipleAndMulticastEvents)
   - 単項目、関連チェック機能
   - データ・バインディング
 

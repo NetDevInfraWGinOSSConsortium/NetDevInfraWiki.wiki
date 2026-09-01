@@ -112,14 +112,14 @@ Windows OS付属の簡易的な各種リソース監視ツール。
 
 #### ツール
 
-- Wireshark（`MS_WiresharkUsage.md`）
+- [Wireshark](MS_WiresharkUsage)
   - パケットキャプチャとパケット分析
   - 管理：マクロ分析、プロファイル：ミクロ分析
 
 #### ログ
 
 - ネットワークモニタツール
-  - Wireshark（`MS_WiresharkUsage.md`）
+  - [Wireshark](MS_WiresharkUsage)
 - 負荷分散装置のログ
 - ファイアウォール装置のログ
 - スイッチのログ

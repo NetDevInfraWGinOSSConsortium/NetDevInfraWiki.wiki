@@ -157,7 +157,7 @@ Microsoft Passport は、公開鍵暗号（PKI）ビルトイン サービスで
 
 | 種別 | API |
 | --- | --- |
-| **Native** | `Windows.Security.Credentials`（`MS_WindowsSecurityCredentials.md`）<br>`KeyCredential` / `KeyCredentialManager` / `KeyCredentialAttestationResult` / `UserConsentVerifier` |
+| **Native** | [`Windows.Security.Credentials`](MS_WindowsSecurityCredentials)<br>`KeyCredential` / `KeyCredentialManager` / `KeyCredentialAttestationResult` / `UserConsentVerifier` |
 | **Web** | [Web Authentication API](MS_WebAuthenticationAPI) |
 
 > **移行メモ（最新化：FIDO2 認定を取得した）**: 本ページ執筆時は\
@@ -181,7 +181,7 @@ Microsoft Passport は、公開鍵暗号（PKI）ビルトイン サービスで
 [Active Directory](MS_ActiveDirectory)、Microsoft アカウント、\
 Azure AD（組織アカウント）との統合も可能。
 
-- **Windows Hello for Business**（`MS_WindowsHelloForBusiness.md`）
+- **[Windows Hello for Business](MS_WindowsHelloForBusiness)**
   - 「PIN コード / 生体認証」経由で対応サービスへの横断的なアクセスが可能。
   - 企業でのセキュリティ強化や運用バリエーションのオプションが複数用意。
   - Windows Hello 以外にも IC チップを内蔵したスマートカードの利用

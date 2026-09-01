@@ -30,8 +30,8 @@
 
 - OSと人間のUIがGUI ＝ GUIシェル
 - Windowsでは、
-  - Windows shell（`MS_WindowsShell.md`）
-  - Windows Explorer（`MS_WindowsExplorer.md`）
+  - [Windows shell](MS_WindowsShell)
+  - [Windows Explorer](MS_WindowsExplorer)
 
 ### シェル・スクリプト
 
@@ -217,8 +217,8 @@ PowerShell Remoting も SSH をトランスポートに使える。
 
 ### UI (GUI)
 
-- Windows shell（`MS_WindowsShell.md`）
-- Windows Explorer（`MS_WindowsExplorer.md`）
+- [Windows shell](MS_WindowsShell)
+- [Windows Explorer](MS_WindowsExplorer)
 - [自作CUI（CLI）の話](MS_BuildingYourOwnCLI)
 
 ### 体で覚えるLinuxの基本

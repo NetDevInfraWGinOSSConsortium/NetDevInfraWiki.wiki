@@ -70,7 +70,7 @@
   - [アプリケーション プールの自動スタートアップを構成する (IIS 7)](https://learn.microsoft.com/ja-jp/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc772112(v=ws.10))
   - IIS 8 以降は Application Initialization モジュールで、初回リクエストを待たずにウォームアップできる。
 - IIS6 以前\
-  定期的にダミーのリクエストを送信するなどの作りこみが必要。元 Wiki の添付 `pingWebApp.vbs` は以下の内容。
+  定期的にダミーのリクエストを送信するなどの作りこみが必要。元 Wiki の添付 [`pingWebApp.vbs`](MS_SlowFirstRequest_pingWebApp.vbs) は以下の内容。
 
 ```vbscript
 Set objIE = CreateObject("InternetExplorer.Application")

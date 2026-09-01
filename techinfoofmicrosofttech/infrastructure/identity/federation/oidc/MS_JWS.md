@@ -572,7 +572,7 @@ RS256 は署名に使用した秘密鍵に対応する公開鍵を指定する�
 - 複雑に関係しあうJWTまわりの仕様を見る: JWS (JSON Web Signature) - 理系学生日記\
   http://kiririmode.hatenablog.jp/entry/20170225/1488020088
 
-- jose-jwt（ライブラリ）（`MS_JoseJwt.md`）
+- [jose-jwt](MS_JoseJwt)（ライブラリ）
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
   - JWA - JWS用（[JWA](MS_JWA)）
   - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)

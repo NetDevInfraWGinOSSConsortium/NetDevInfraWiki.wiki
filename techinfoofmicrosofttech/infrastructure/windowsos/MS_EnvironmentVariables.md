@@ -42,7 +42,7 @@ PowerShell の `[Environment]::SetEnvironmentVariable()` を使うのが安全�
 #### 例
 
 - [プロキシの設定方法](MS_ProxySettings)
-- .NET for Apache Sparkチュートリアル（`MS_DotNetForApacheSparkTutorial.md`）
+- [.NET for Apache Sparkチュートリアル](MS_DotNetForApacheSparkTutorial)
 - [AWS CLI - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?AWS%20CLI)
 
 ### REG_SZ、REG_EXPAND_SZ

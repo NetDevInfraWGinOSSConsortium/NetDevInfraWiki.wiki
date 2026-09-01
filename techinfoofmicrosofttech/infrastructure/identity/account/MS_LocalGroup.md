@@ -50,7 +50,7 @@ C:\Windows\system32>net localgroup
 | Administrators | すべての管理操作が可能 |
 | Users | 一般ユーザ。システム全体に影響する変更はできない |
 | Guests | 制限されたゲスト |
-| Remote Desktop Users | リモート デスクトップ接続を許可（`MS_AllowRemoteDesktop.md`） |
+| Remote Desktop Users | [リモート デスクトップ接続を許可](MS_AllowRemoteDesktop) |
 | Performance Monitor Users | [パフォーマンス カウンタ](MS_PerformanceCounters)の参照 |
 | Performance Log Users | パフォーマンス ログの採取 |
 | Event Log Readers | [イベント・ログ](MS_EventLog)の読み取り |

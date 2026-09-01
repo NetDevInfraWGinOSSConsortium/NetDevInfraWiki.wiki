@@ -18,7 +18,7 @@
 
 #### [GitHub](MS_GitHub)
 
-#### GitBucket（`MS_GitBucket.md`）
+#### [GitBucket](MS_GitBucket)
 
 > **補足（本ページの位置付けと、Git の要点）**: 本ページは\
 > **リンク集（ハブ）**であり、利用ノウハウは開発基盤部会 Wiki 側にある。\

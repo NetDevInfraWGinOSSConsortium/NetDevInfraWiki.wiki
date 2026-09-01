@@ -1,8 +1,8 @@
 # Microsoft Power Automate
 
 - 戻る（[Office 365（Microsoft 365）](MS_Office365)、[RPA (Robotic Process Automation)](MS_RPA)）
-  - Microsoft Teams（`MS_MicrosoftTeams.md`）
-  - Microsoft Forms（`MS_MicrosoftForms.md`）
+  - [Microsoft Teams](MS_MicrosoftTeams)
+  - [Microsoft Forms](MS_MicrosoftForms)
   - [Microsoft Exchange Online](MS_ExchangeOnline)
   - [Microsoft SharePoint Online](MS_SharePointOnline)
   - Microsoft Power Automate
@@ -397,7 +397,7 @@ Microsoft は古くから [UIオートメーション](MS_UIAutomation) に取�
 
 #### Microsoft Forms
 
-- Microsoft Forms（`MS_MicrosoftForms.md`）
+- [Microsoft Forms](MS_MicrosoftForms)
 
 #### テンプレートから
 

@@ -50,7 +50,7 @@
 
 ### [OAuth 2.1](MS_OAuth21)
 
-### OAuth XYZ(3.0)（Transactional Authorization(XYZ): `MS_TransactionalAuthorization.md`）
+### [OAuth XYZ(3.0)](MS_TransactionalAuthorization)
 
 > **補足（最新化）**: OAuth XYZ とその対抗案 OAuth TxAuth は統合され、\
 > **GNAP（Grant Negotiation and Authorization Protocol / RFC 9635, 2024）**\

@@ -6,15 +6,15 @@
     - [Azure Machine Learning](MS_AzureMachineLearning)
     - [Azure Databricks](MS_AzureDatabricks)
     - Azure Cognitive Services
-    - Azure OpenAI Service（`MS_AzureOpenAIService.md`）
-    - Azure Applied AI Services（`MS_AzureAppliedAIServices.md`）
-    - Azure AI インフラストラクチャ（`MS_AzureAIInfrastructure.md`）
+    - [Azure OpenAI Service](MS_AzureOpenAIService)
+    - [Azure Applied AI Services](MS_AzureAppliedAIServices)
+    - [Azure AI インフラストラクチャ](MS_AzureAIInfrastructure)
 
 ## 概要
 
 - 視覚、音声、言語、意思決定のためのカスタマイズ可能な API
 
-- Microsoft Cognitive Services（`MS_MicrosoftCognitiveServices.md`）（マイクロソフト認知サービス API）\
+- [Microsoft Cognitive Services](MS_MicrosoftCognitiveServices)（マイクロソフト認知サービス API）\
   → Azure Cognitive Services（Azure 認知サービス API）
 
   - 音声を言葉に変換したり
@@ -81,7 +81,7 @@
 
 非構造化テキストから意味を取り出す
 
-#### LUIS（Azure LUIS(Language Understanding Intelligent Service)（`MS_AzureLUIS.md`））
+#### [LUIS](MS_AzureLUIS)
 
 自然言語を解釈する機能をアプリ、ボット、IoT デバイスに組み込む。
 
@@ -108,7 +108,7 @@
 > | Translator | **Azure AI Translator**（継続） |
 >
 > さらに実務では、\
-> **意図解釈や質疑応答を Azure OpenAI（`MS_AzureOpenAIService.md`）＋ RAG で\
+> **意図解釈や質疑応答を [Azure OpenAI](MS_AzureOpenAIService)＋ RAG で\
 > 実装する**選択肢が主流になりつつある。\
 > 「意図を事前に定義して学習させる」LUIS 型のアプローチから、\
 > 「モデルに文脈を渡して解釈させる」LLM 型へ移った、という構図。

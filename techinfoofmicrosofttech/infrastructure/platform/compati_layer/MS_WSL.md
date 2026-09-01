@@ -138,8 +138,8 @@ WSL が β 版だった頃。
 
 ### 相互運用
 
-- WSLでのWindowsとLinuxの相互運用（`MS_WSLInterop.md`）
-- WindowsとWSL間の接続（`MS_WindowsWSLConnection.md`）
+- [WSLでのWindowsとLinuxの相互運用](MS_WSLInterop)
+- [WindowsとWSL間の接続](MS_WindowsWSLConnection)
 
 ### Docker（`DNET_Docker.md`）との関係
 

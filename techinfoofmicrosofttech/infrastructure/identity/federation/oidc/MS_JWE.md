@@ -463,14 +463,14 @@ JWE JSON Serialization の場合に必要な、受信者毎に個別の非保護
 > AEAD の使い方、IV の管理、パディング オラクルの回避など、\
 > 誤ると即座に破綻する要素が多い。\
 > .NET なら `Microsoft.IdentityModel.JsonWebTokens`、\
-> あるいは jose-jwt（`MS_JoseJwt.md`）のような実績のあるライブラリを使う。
+> あるいは [jose-jwt](MS_JoseJwt) のような実績のあるライブラリを使う。
 
 ## 参考
 
 - RFC 7516 - JSON Web Encryption (JWE)\
   https://tools.ietf.org/html/rfc7516
 
-- jose-jwt（ライブラリ）（`MS_JoseJwt.md`）
+- [jose-jwt](MS_JoseJwt)（ライブラリ）
 - [暗号化アルゴリズム](MS_EncryptionAlgorithms)
   - JWA - JWE用（[JWA](MS_JWA)）
   - [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)

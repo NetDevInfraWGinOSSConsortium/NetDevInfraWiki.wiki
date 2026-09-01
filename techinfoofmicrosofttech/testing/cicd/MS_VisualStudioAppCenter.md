@@ -11,7 +11,7 @@ Visual Studio App Center (旧 Mobile Center)。
 - モバイルアプリ（iOS / Android）およびデスクトップアプリの開発者向け\
   統合クラウドサービス（mBaaS（`DNET_mBaaS.md`） / Mobile DevOps）
 - モバイルアプリの開発から運用（DevOps サイクル）に必要な機能\
-  （Build/Test/Distribute/Analytics & Diagnostics/CodePush（`MS_CodePush.md`））を\
+  （Build/Test/Distribute/Analytics & Diagnostics/[CodePush](MS_CodePush)）を\
   ワンストップで提供。
   - 前身となるアプリ配布・クラッシュ解析サービス「HockeyApp」や、\
     Microsoft の「Xamarin Test Cloud」などを統合

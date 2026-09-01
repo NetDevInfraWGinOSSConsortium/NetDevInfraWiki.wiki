@@ -16,9 +16,7 @@ Excel系のトピック纏め。
 
 ### 主要な機能
 
-#### Excel数式と関数
-
-（`MS_ExcelFormulasAndFunctions.md`）
+#### [Excel数式と関数](MS_ExcelFormulasAndFunctions)
 
 #### Excel VBA
 
@@ -34,9 +32,7 @@ Excel系のトピック纏め。
 
 - [Excelをフロントエンドとして使う](MS_ExcelAsFrontend)
 
-#### Excel ピボット・テーブル、ピボット・グラフ
-
-（`MS_ExcelPivotTable.md`）
+#### [Excel ピボット・テーブル、ピボット・グラフ](MS_ExcelPivotTable)
 
 > **補足（最新化）**: 昨今の Excel には、EUC 用途で以下の選択肢も加わっている。
 > - **Office スクリプト**（TypeScript ベース。Web 版でも動作し、Power Automate から呼べる）
