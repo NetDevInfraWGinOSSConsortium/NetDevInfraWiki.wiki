@@ -1,6 +1,6 @@
 # NetBIOS
 
-- [TOP](MS_FrontPage) > [インフラストラクチャ](MS_Infrastructure) > [Windowsネットワーク編](MS_WindowsNetworking)
+- [TOP](MS_FrontPage) > [トラブルシュート](MS_Troubleshooting) > [Windowsネットワーク編](MS_WindowsNetworking)
   - NetBIOS
 
 ## 概要
