@@ -151,7 +151,9 @@ ML（Machine Learning）＝マシン・ラーニング（機械学習）は、�
   - [Azure Machine Learning](MS_AzureMachineLearning)
   - [Azure Cognitive Services](MS_AzureCognitiveServices)
 
-### 人工知能（AI）（`DNET_AI.md`）
+### 人工知能（AI）
+
+[人工知能（AI）](DNET_ArtificialIntelligence)
 
 ---
 

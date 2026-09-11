@@ -37,7 +37,7 @@
   Promise で実装されている。
 
 （Polyfill・Promise については\
-JavaScript（`DNET_JavaScript.md`）を参照）
+[JavaScript](DNET_JavaScript)を参照）
 
 ### メソッド
 

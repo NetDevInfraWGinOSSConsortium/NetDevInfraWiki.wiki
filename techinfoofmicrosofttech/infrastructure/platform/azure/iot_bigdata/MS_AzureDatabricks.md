@@ -45,8 +45,8 @@
 
 #### レイクハウス
 
-- データレイク（`DNET_BusinessIntelligence.md`）と\
-  データウェアハウス（`DNET_BusinessIntelligence.md`）の特徴を併せ持つ。
+- データレイク（[ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence) の該当節を参照）と\
+  データウェアハウス（[ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence) の該当節を参照）の特徴を併せ持つ。
 
 - ただ、
 
@@ -93,8 +93,8 @@
 
 #### 処理タイプ
 
-- バッチ処理（`DNET_DistributedProcessing.md`）
-- ストリーミング処理（`DNET_DistributedProcessing.md`）
+- バッチ処理（[分散処理](DNET_DistributedProcessing)の該当節を参照）
+- ストリーミング処理（[分散処理](DNET_DistributedProcessing)の該当節を参照）
 
 #### 拡張性
 
@@ -110,7 +110,7 @@
 - データ・サイエンティスト
 - データ・エンジニア
 
-→ デジタルイニシアティブ実行体制（`DNET_UseCaseVerificationDX.md`）
+→ デジタルイニシアティブ実行体制（[ユースケース検証（DX系）](DNET_UseCaseVerificationDX)）
 
 #### 言語
 
@@ -170,7 +170,7 @@
 
 #### データレイク
 
-- データレイクとは（`DNET_BusinessIntelligence.md`）
+- データレイクとは（[ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence) の該当節を参照）
 
 - 多種多様な全てのデータをデータレイクに格納
 
@@ -318,7 +318,7 @@
 
 #### Workspace
 
-機械学習のツールの課題（`DNET_MachineLearning.md`）に対するソリューション
+機械学習のツールの課題（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）に対するソリューション
 
 - データ・サイエンスチームの生産性を向上
 - 1 つのプラットフォームにて多種多様な\
@@ -327,7 +327,7 @@
 
 #### MLflow
 
-機械学習のデプロイの課題（`DNET_MachineLearning.md`）に対するソリューション
+機械学習のデプロイの課題（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）に対するソリューション
 
 - 標準化された機械学習ライフサイクル
 
@@ -482,7 +482,7 @@ https://learn.microsoft.com/ja-jp/azure/databricks/
   - Azure Databricks を Azure Synapse と統合する
   - Azure Databricks のベスト プラクティスについて説明する
 
-  - DataFrames（Spark SQL）関連（`DNET_SparkSQL.md`）
+  - [DataFrames（Spark SQL）関連](DNET_SparkSQL)
 
 ### YouTube
 

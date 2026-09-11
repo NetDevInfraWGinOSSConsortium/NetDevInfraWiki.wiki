@@ -19,7 +19,7 @@ SQL Server は Microsoft の RDBMS 製品である。\
 > | **Azure SQL Database** | PaaS。運用は最小だが機能に制約（SQL Agent 無し等） |
 >
 > また **SQL Server 2017 以降は Linux でも動作**する。\
-> Docker（`DNET_Docker.md`） イメージも公式提供されており、\
+> [Docker](DNET_Docker) イメージも公式提供されており、\
 > 開発環境として使う分にはコンテナが手軽である。
 
 ## 内部リンク

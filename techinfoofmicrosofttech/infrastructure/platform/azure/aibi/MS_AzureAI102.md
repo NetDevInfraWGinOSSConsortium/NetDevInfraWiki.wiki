@@ -958,7 +958,7 @@ https://learn.microsoft.com/ja-jp/training/modules/develop-multi-agent-azure-ai-
 
 https://learn.microsoft.com/ja-jp/training/modules/connect-agent-to-mcp-tools/
 
-- MCP（Model Context Protocol）（`DNET_MCP.md`）
+- [MCP（Model Context Protocol）](DNET_MCP)
 
 - 利点
   - 動的ツール検出：パッケージマネージャ的（スケーラビリティ/モジュール性/保守容易性/柔軟性）

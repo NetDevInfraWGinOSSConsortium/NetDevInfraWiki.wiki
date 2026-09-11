@@ -85,7 +85,7 @@ Project ファイルで以下の様な設定を行う。
 
 #### Docker
 
-- Docker（`DNET_Docker.md`）から接続する場合\
+- [Docker](DNET_Docker)から接続する場合\
   「`host.docker.internal`」が使用できる。
 - 以下の様に `applicationhost.config` に定義を追加する。
 

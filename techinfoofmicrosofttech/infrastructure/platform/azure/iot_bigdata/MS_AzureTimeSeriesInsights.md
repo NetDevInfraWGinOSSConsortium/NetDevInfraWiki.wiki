@@ -6,7 +6,7 @@
 
 IoT データをリアルタイムで視覚化する
 
-- IoT デバイスが生成する時系列（`DNET_NoSQLTimeSeries.md`）データを取り込み、\
+- IoT デバイスが生成する[時系列](DNET_NoSQLTimeSeries)データを取り込み、\
   クエリを実行する PaaS
 - 2025 年 3 月以降はサポートされなくなるらしい（[Azure Data Explorer](MS_AzureDataExplorer) へ移行）。
 

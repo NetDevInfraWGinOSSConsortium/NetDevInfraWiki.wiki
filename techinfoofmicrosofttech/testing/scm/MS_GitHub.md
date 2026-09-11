@@ -8,7 +8,7 @@
 ## 概要
 
 - 買収前の名残\
-  （開発基盤部会 Wiki の GitHub ページ（`DNET_GitHub.md`））
+  （開発基盤部会 Wiki の [GitHub](DNET_GitHub) ページ）
 
 > **補足（「買収前の名残」の背景）**: この一行が指しているのは、\
 > **本 Wiki（マイクロソフト系技術情報 Wiki）に GitHub のページがあること自体**\

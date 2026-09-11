@@ -38,7 +38,7 @@
 - 基本的には、WSL プラグインを使って WSL2 へ接続して使用。
 - 更に Jupyter プラグインを使って ipykernel カーネルに接続して使用。
 
-- Python - .NET 開発基盤部会 Wiki（`DNET_Python.md`）
+- [Python - .NET 開発基盤部会 Wiki](DNET_Python)
 
 > **補足（この構成の意味）**: **「Windows の VS Code から\
 > WSL2 上の Python を使う」**という構成は、\

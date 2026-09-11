@@ -36,7 +36,7 @@ CIBA Flow ユーザ（なんでも OK）だが、\
 - Public であるが、Public "Client" ではない。
   - 要するに、従来の[OAuth2 の登場人物](MS_OAuth)の範囲外
   - 従って、CIBA の仕様上でも、仕様の詳細は語られない。
-- 認証デバイスへの通知には、スマホのプッシュ通知（`DNET_PushNotification.md`）を使う想定。
+- 認証デバイスへの通知には、[スマホのプッシュ通知](DNET_PushNotification)を使う想定。
 
 #### BA EP（バックチャネル認証エンドポイント）
 
@@ -263,7 +263,7 @@ CIBA は [FAPI](MS_FAPI) の "Part X"（CIBA Profile）としても\
 
 - [Financial API (FAPI)](MS_FAPI)
 - [OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)
-- プッシュ通知（`DNET_PushNotification.md`）
+- [プッシュ通知](DNET_PushNotification)
 
 ---
 

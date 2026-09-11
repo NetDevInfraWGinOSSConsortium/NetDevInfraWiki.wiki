@@ -277,7 +277,7 @@ az iot hub monitor-events --output table -p all -n OsscJpDevInfra
 
 #### Raspberry Pi Simulator
 
-（Raspberry Pi（`DNET_RaspberryPi.md`））
+（[Raspberry Pi](DNET_RaspberryPi)）
 
 - [デバイス監視の設定](#デバイスの監視)を行っておく。
 

@@ -7,7 +7,7 @@
 下記リンク先に記載。
 
 > **補足（本ページはハブである）**: 原文はリンク集で、\
-> 内容の本体は **開発基盤部会 Wiki（`DNET_WebAssembly.md`）**側にある。\
+> 内容の本体は **[開発基盤部会 Wiki](DNET_WebAssembly)**側にある。\
 > ここでは、**.NET 開発者にとっての WebAssembly**を補っておく。
 
 > **補足（WebAssembly とは何か）**: **.NET 開発の文脈で最も重要な技術の 1 つ**\
@@ -123,7 +123,7 @@
 
 ### .NET 開発基盤部会 Wiki
 
-- WebAssembly（`DNET_WebAssembly.md`）
+- [WebAssembly](DNET_WebAssembly)
 
 ### Microsoft Learn
 

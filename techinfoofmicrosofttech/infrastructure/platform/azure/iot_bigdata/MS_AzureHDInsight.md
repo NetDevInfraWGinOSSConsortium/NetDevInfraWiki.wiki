@@ -50,7 +50,7 @@
 
 ## 詳細
 
-## [開発](#開発) → [デプロイ](#デプロイ) → [実行](#実行)
+## [開発](#開発net-for-apache-sparkチュートリアル) → [デプロイ](#デプロイ) → [実行](#実行)
 
 取り敢えず、[.NET for Apache Spark ガイド](MS_DotNetForApacheSpark)のコンテンツをやってみる。
 

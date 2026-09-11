@@ -16,7 +16,7 @@
 
 - デバイスやセンサーなどからのストリーミングデータを分析するサービス
 
-- Spark Structured Streaming（`DNET_SparkStructuredStreaming.md`）も\
+- [Spark Structured Streaming](DNET_SparkStructuredStreaming)も\
   少しづつ解ってきているケド、解らない事と言うか、\
   ハマり所が多いので、Stream Analytics でイイかな？などと思い始めたりした。
 

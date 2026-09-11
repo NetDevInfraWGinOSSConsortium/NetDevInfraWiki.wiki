@@ -64,7 +64,7 @@
 
   - その他
 
-    - VM起動後の開発環境のセットアップ（Windows）（`DNET_DevEnvSetupWindows.md`）を土台に使用。
+    - [VM起動後の開発環境のセットアップ（Windows）](DNET_DevEnvSetupWindows)を土台に使用。
 
     - Mono libraries package (installer)\
       https://files.xamarin.com/~jeremie/MonoLibraries.msi
@@ -76,7 +76,7 @@
 
 - 恐らくコチラは構築可能と思われる。
 
-- VM起動後の開発環境のセットアップ（Linux）（`DNET_DevEnvSetupLinux.md`）を土台に使用。
+- [VM起動後の開発環境のセットアップ（Linux）](DNET_DevEnvSetupLinux)を土台に使用。
 
 > **補足（MonoDevelop の現況：実質的に終了している）**: 本ページの内容は\
 > **2019〜2021 年頃までの状況**を反映している。その後の変化を補う。

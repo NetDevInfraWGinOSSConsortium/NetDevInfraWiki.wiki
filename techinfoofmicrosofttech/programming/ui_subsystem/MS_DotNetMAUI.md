@@ -56,7 +56,7 @@
 
 > **補足（現状の評価）**: MAUI は Xamarin の後継として\
 > 唯一の選択肢になったが、モバイル開発全体で見れば\
-> Flutter（`DNET_Flutter.md`）/ React Native（`DNET_ReactNative.md`）の\
+> [Flutter](DNET_Flutter)/ [React Native](DNET_ReactNative)の\
 > 後塵を拝している状況は変わっていない。
 >
 > 採用が妥当なのは、

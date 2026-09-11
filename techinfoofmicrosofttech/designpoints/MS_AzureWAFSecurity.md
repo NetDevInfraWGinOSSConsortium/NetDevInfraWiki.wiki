@@ -43,7 +43,7 @@
 
 ### セキュリティ運用
 
-ISMS（`DNET_SecurityManagement.md`）、ITIL（`DNET_ServiceManagement.md`）の
+ISMS（[SC](DNET_SC)）、ITIL（[SM](DNET_SM)）の
 
 #### 検知
 
@@ -314,7 +314,7 @@ https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/govern/
 
 #### ネットワーク・セキュリティ
 
-- NIDS / NIPS / NDLP（`DNET_SecurityCountermeasureDefense.md`）の利用
+- NIDS / NIPS / NDLP（[SC：対策技術 - 防御・侵入検知](DNET_SCDefenseIDS)）の利用
 
 - ネットワーク通信の可視化\
   Azure Sentinel（SIEM）によるログ統合
@@ -468,7 +468,7 @@ https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/govern/
 
 - 脅威
   - 自動攻撃や繰り返し攻撃
-  - 人手による攻撃（標的型攻撃（`DNET_SecurityThreats.md`）等）
+  - 人手による攻撃（[標的型攻撃](DNET_SecurityThreats)等）
 
 - 対策
   - Detect（検出）

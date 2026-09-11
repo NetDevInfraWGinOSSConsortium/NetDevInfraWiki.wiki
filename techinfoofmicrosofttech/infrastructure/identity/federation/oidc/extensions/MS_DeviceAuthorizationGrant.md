@@ -105,7 +105,7 @@ client_id=459691054427
 | `device_code` | 必須 | デバイスを検証するコード。**高いエントロピーを要求** |
 | `user_code` | 必須 | エンドユーザー確認コード。`BCDFGHJKLMNPQRSTVWXZ`（基数20）から8文字（XXXX-XXXX）、または9桁の有効数字（nnn-nnn-nnn） |
 | `verification_uri` | 必須 | 承認のエンドユーザー検証 URI。**手動入力可能なように短く** |
-| `verification_uri_complete` | オプション | QueryString に `user_code` を含む `verification_uri`。QRコード（`DNET_QRCode.md`）や NFC で使用 |
+| `verification_uri_complete` | オプション | QueryString に `user_code` を含む `verification_uri`。[QRコード](DNET_QRCode)や NFC で使用 |
 | `expires_in` | 必須 | `device_code`、`user_code` の有効期間（秒） |
 | `interval` | オプション | Polling 間隔の最小待機時間（秒）。既定は 5 |
 

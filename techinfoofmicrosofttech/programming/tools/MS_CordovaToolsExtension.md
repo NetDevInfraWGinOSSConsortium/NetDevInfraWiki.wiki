@@ -100,27 +100,27 @@ cordova -v
 
 #### Android Studio
 
-（Android Studio（`DNET_AndroidStudio.md`）を参照）
+（[Android Studio](DNET_AndroidStudio)を参照）
 
 Visual Studio のエミュレータ\
-（Androidのデバッグ（`DNET_AndroidDebugging.md`）の該当節を参照）は、\
-Android Studio（`DNET_AndroidStudio.md`）のインストールで代替できる。\
+（[Androidのデバッグ](DNET_AndroidDebugging)の該当節を参照）は、\
+[Android Studio](DNET_AndroidStudio)のインストールで代替できる。\
 ※ Android Virtual Device (AVD)\
-（Androidのデバッグ（`DNET_AndroidDebugging.md`）の該当節を参照）を使用するため。
+（[Androidのデバッグ](DNET_AndroidDebugging)の該当節を参照）を使用するため。
 
 - インストール
   - Java SDK
   - Android Studio と SDK
 
-  （いずれも Android Studio（`DNET_AndroidStudio.md`）の該当節を参照）
+  （いずれも [Android Studio](DNET_AndroidStudio)の該当節を参照）
 
 - 設定
   - 初期設定
   - PATH 設定
 
-  （いずれも Android Studio（`DNET_AndroidStudio.md`）の該当節を参照）
+  （いずれも [Android Studio](DNET_AndroidStudio)の該当節を参照）
 
-#### Xcode（`DNET_Xcode.md`）
+#### [Xcode](DNET_Xcode)
 
 ## 開発
 
@@ -250,7 +250,7 @@ Some of requirements check failed
 - 以下を実施
   - 前述の「Android Studio」の Cordova 開発環境のインストール
   - プラットフォーム毎の前提環境の構築\
-    （Cordova (PhoneGap)（`DNET_Cordova.md`）の該当節を参照）
+    （[Cordova (PhoneGap)](DNET_Cordova)の該当節を参照）
 
 #### ロード
 
@@ -275,7 +275,7 @@ Some of requirements check failed
   - 表示された入力候補から Cordova: Prepare を選択。
 
 - Cordova CLI から実行する場合\
-  （Cordova (PhoneGap)（`DNET_Cordova.md`）の該当節を参照）
+  （[Cordova (PhoneGap)](DNET_Cordova)の該当節を参照）
 
 #### ビルド
 
@@ -283,7 +283,7 @@ Some of requirements check failed
   - [Visual Studio Code](MS_VisualStudioCode) から実行する場合、
     - 表示された入力候補から Cordova: Build を選択。
   - Cordova CLI から実行する場合\
-    （Cordova (PhoneGap)（`DNET_Cordova.md`）の該当節を参照）
+    （[Cordova (PhoneGap)](DNET_Cordova)の該当節を参照）
 
 - iOS のアプリについては、
   - `.\platforms\ios` フォルダに Xcode 用のプロジェクトが格納されている。
@@ -372,7 +372,7 @@ Some of requirements check failed
 
 - [Visual Studio Tools for Apache Cordova](MS_VSToolsForApacheCordova) の\
   「Cordova プラグインの追加」のように GUI が使えないので、
-- Cordova (PhoneGap)（`DNET_Cordova.md`）にある手順で、\
+- [Cordova (PhoneGap)](DNET_Cordova)にある手順で、\
   プラグインを追加する（CLI で手動インストール）。
 
 ### IntelliSenseの設定
@@ -448,7 +448,7 @@ Some of requirements check failed
 
 ### [Visual Studio Code](MS_VisualStudioCode)
 
-### Cordova (PhoneGap)（`DNET_Cordova.md`）
+### [Cordova (PhoneGap)](DNET_Cordova)
 
 ### ニュースリリース
 

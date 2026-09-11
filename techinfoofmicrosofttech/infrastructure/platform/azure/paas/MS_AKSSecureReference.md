@@ -83,10 +83,10 @@
 
 - Pod を物理ノードに配置する方式
 
-  - ReplicaSet 方式（`DNET_Kubernetes.md`）\
+  - [ReplicaSet 方式](DNET_Kubernetes)\
     通常は、空いている物理ノードに均等に割り当てる。
 
-  - DaemonSet 方式（`DNET_Kubernetes.md`）\
+  - [DaemonSet 方式](DNET_Kubernetes)\
     すべての、または特定の物理ノードに 1 つだけ配置する
 
 > **移行メモ（誤字）**: 原文の「DemonSet」は\
@@ -107,7 +107,7 @@
   - した場合、AKS クラスタ 管理者権限のクレデンシャルを取得
   - しない場合、AKS クラスタ ユーザ権限のクレデンシャルを取得
 
-> ※ K8s の権限については、Kubernetes（`DNET_Kubernetes.md`）を参照。\
+> ※ K8s の権限については、[Kubernetes](DNET_Kubernetes)を参照。\
 > ※ 「`--admin`」オプションを付与するには、Azure RBAC ロールの要件がある。
 
 - 以下の手順でも登場している。
@@ -115,7 +115,7 @@
   - [Azure Kubernetes Service (AKS)](MS_AKS)
   - [Docker Desktop for Windows](MS_DockerDesktopForWindows)
 
-- kube config ファイルの一般的な話は Kubernetes（`DNET_Kubernetes.md`）。
+- kube config ファイルの一般的な話は [Kubernetes](DNET_Kubernetes)。
 
 > **補足（`--admin` が閉域化の抜け穴になる）**: `--admin` で取得できる\
 > クレデンシャルは、**Azure AD の認証を経ずに Master API を操作できる**\
@@ -300,11 +300,11 @@ kubectl port-forward <Pod名> --namespace nmssample 8000:80
 
 #### ツールやライブラリ
 
-- Helm（`DNET_HelmCharts.md`）パッケージマネージャ
+- [Helm](DNET_HelmCharts)パッケージマネージャ
   - Pod, Service, Ingress などの構成を一括で行うことができるパッケージマネージャ
   - K8s リソースのインストール / アンインストールを容易化できるのがメリット
 
-- nginx（`DNET_nginx.md`）
+- [nginx](DNET_nginx)
   - OSS の軽量 Web サーバで、リバースプロキシとしてよく利用される
   - K8s では、簡易な Ingress として利用されることが多い
 
@@ -399,7 +399,7 @@ kubectl port-forward <Pod名> --namespace nmssample 8000:80
 
 - ネットワーク分離
 
-  - CNI 方式（`DNET_ContainerStandards.md`）\
+  - [CNI 方式](DNET_ContainerStandards)\
     ≒Pod の IP アドレスの付与の方式
 
     - kubenet 方式\

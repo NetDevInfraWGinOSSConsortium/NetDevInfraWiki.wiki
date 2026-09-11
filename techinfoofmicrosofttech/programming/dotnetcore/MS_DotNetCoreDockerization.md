@@ -254,8 +254,8 @@ Docker対応（`OTR_DockerSupport.md`）
 
 #### 開発基盤部会 Wiki
 
-- ASP.NET Coreをコンテナ化する際の設定ポリシー（`DNET_ASPNETCoreContainerPolicy.md`）
-- ASP.NET Coreをスクラッチでコンテナ化する際の手順（`DNET_ASPNETCoreContainerSteps.md`）
+- [ASP.NET Coreをコンテナ化する際の設定ポリシー](DNET_ASPNETCoreContainerPolicy)
+- [ASP.NET Coreをスクラッチでコンテナ化する際の手順](DNET_ASPNETCoreContainerSteps)
 
 ---
 

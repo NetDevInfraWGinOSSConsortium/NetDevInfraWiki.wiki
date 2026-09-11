@@ -120,7 +120,7 @@
 
 ### 開発基盤部会 Wiki
 
-- JavaScript（`DNET_JavaScript.md`）
+- [JavaScript](DNET_JavaScript)
 
 ### Microsoft Learn
 

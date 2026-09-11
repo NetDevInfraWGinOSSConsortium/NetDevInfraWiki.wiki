@@ -41,7 +41,7 @@
 
 ### Azure系
 
-区分についてはクラウド・インフラ自動化ツール（`DNET_CloudAutomationTools.md`）を参照。
+区分については[クラウド・インフラ自動化ツール](DNET_CloudAutomationTools)を参照。
 
 #### VM構成
 
@@ -62,7 +62,7 @@
 
 ### Azure系以外
 
-クラウド・インフラ自動化ツール（`DNET_CloudAutomationTools.md`）を参照。
+[クラウド・インフラ自動化ツール](DNET_CloudAutomationTools)を参照。
 
 > **補足（最新化：Azure 側の現在の選択肢）**: 本ページ執筆時から\
 > ツールが世代交代している。

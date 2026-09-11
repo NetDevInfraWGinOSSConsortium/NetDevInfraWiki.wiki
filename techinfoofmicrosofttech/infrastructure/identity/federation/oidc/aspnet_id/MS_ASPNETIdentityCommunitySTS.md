@@ -104,7 +104,7 @@ ASOS = AspNet.Security.OpenIdConnect.Server
 ## 自作と比較
 
 高品質なプロダクトを作成する場合、\
-技術的 STP（`DNET_STPMarketing.md`）で設計ディシジョンに対する\
+技術的 [STP](DNET_STPMarketing)で設計ディシジョンに対する\
 意思決定をすべきと考える。
 
 ### 利用

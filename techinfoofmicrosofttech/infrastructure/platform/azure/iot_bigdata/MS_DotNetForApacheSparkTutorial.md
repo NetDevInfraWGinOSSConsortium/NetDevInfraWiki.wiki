@@ -184,7 +184,7 @@
     ...
     ```
 
-  - SQL の説明（`DNET_SparkSQL.md`）
+  - [SQL の説明](DNET_SparkSQL)
 
 #### バッチ処理
 
@@ -317,7 +317,7 @@
     ...
     ```
 
-  - SQL の説明（`DNET_SparkSQL.md`）
+  - [SQL の説明](DNET_SparkSQL)
 
 > **補足（出力に `null` の行が並ぶ理由）**: 1 つ目の表に `null` だらけの行が\
 > 混ざっているのは、CSV の説明文フィールドに改行やカンマが含まれており、\
@@ -348,7 +348,7 @@
 
   - 実行
 
-    - nc コマンド（`DNET_NcCommand.md`）でリスナーを作成（[WSL](MS_WSL)を使用）
+    - nc コマンド（[nc (netcat) コマンド](DNET_NcCommand)）でリスナーを作成（[WSL](MS_WSL)を使用）
 
       ```text
       $ nc -lk 9999
@@ -375,10 +375,10 @@
       +---------+
       ```
 
-  - SQL の説明（`DNET_SparkSQL.md`）
+  - [SQL の説明](DNET_SparkSQL)
 
 - 参考
-  - Spark Streaming - 開発基盤部会 Wiki > Structured Streaming（`DNET_SparkStructuredStreaming.md`）
+  - Spark Streaming - 開発基盤部会 Wiki > [Structured Streaming](DNET_SparkStructuredStreaming)
   - Spark Structured Streaming with Kafka\
     https://www.slideshare.net/SotaroKimura/spark-structured-streaming-with-kafka
 
@@ -476,7 +476,7 @@
   > - UDF 仕込んで `show` するとエラーになったり、
   > - `Could not load type 'Microsoft.ML.Data.DataViewTypeAttribute'` と言うエラーが出たり。
 
-  - SQL の説明（`DNET_SparkSQL.md`）
+  - [SQL の説明](DNET_SparkSQL)
 
 > **移行メモ（脱字）**: 「トレーニ**ン**する時間」→「トレーニ**ング**する時間」を修正した。
 
@@ -574,7 +574,7 @@
 
 - 参考
   - 同様の処理を Python (PySpark) で書く（`structured_network_wordcount_windowed.py`）\
-    （`DNET_PySpark.md`）
+    （[PySpark](DNET_PySpark)の該当節を参照）
 
 ### デプロイ
 
@@ -593,7 +593,7 @@
 #### 分散環境
 
 - 基本的には、マネージド・サービスのクラスタを利用する。
-- 分散処理は、Spark SQL により、隠蔽される。（`DNET_ApacheSpark.md`）
+- 分散処理は、Spark SQL により、隠蔽される（[Apache Spark](DNET_ApacheSpark)）。
 
 #### 入出力
 

@@ -36,7 +36,7 @@ Azure の マネージド Kubernetes(k8s)。
 
 ### K8s 基本のアーキテクチャ
 
-Kubernetes（`DNET_Kubernetes.md`：開発基盤部会 Wiki）を参照。
+[Kubernetes](DNET_Kubernetes)（開発基盤部会 Wiki）を参照。
 
 ### AKS 追加のアーキテクチャ
 
@@ -1411,10 +1411,10 @@ https://tech-lab.sios.jp/archives/category/azure/
   - [Visual Studio Kubernetes Tools](MS_VSKubernetesTools)
 
 - .NET 開発基盤部会 Wiki
-  - Kubernetes（`DNET_Kubernetes.md`）
-    - Helm Charts（`DNET_HelmCharts.md`）
-    - Kompose（`DNET_Kompose.md`）
-    - Compose on Kubernetes（`DNET_ComposeOnKubernetes.md`）
+  - [Kubernetes](DNET_Kubernetes)
+    - [Helm Charts](DNET_HelmCharts)
+    - [Kompose](DNET_Kompose)
+    - [Compose on Kubernetes](DNET_ComposeOnKubernetes)
 
 ---
 

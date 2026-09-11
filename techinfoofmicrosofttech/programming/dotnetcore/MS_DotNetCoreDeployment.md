@@ -139,7 +139,7 @@ https://learn.microsoft.com/ja-jp/dotnet/core/install/linux
 
 ### こちら (on Linux)
 
-.NET Coreのインストールとデプロイ（`DNET_DotNetCoreInstallDeploy.md`）
+[.NET Coreのインストールとデプロイ](DNET_DotNetCoreInstallDeploy)
 
 ### 結果
 
@@ -163,12 +163,12 @@ https://learn.microsoft.com/ja-jp/dotnet/core/install/linux
 
 ### 開発基盤部会 Wiki
 
-#### .NET Coreのインストールとデプロイ（`DNET_DotNetCoreInstallDeploy.md`）
+#### [.NET Coreのインストールとデプロイ](DNET_DotNetCoreInstallDeploy)
 
 - CentOS
 - Ubuntu
 
-#### ASP.NET Coreのインストールとデプロイ（`DNET_ASPNETCoreInstallDeploy.md`）
+#### [ASP.NET Coreのインストールとデプロイ](DNET_ASPNETCoreInstallDeploy)
 
 - CentOS
 - Ubuntu

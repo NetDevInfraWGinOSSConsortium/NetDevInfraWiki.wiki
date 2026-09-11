@@ -57,7 +57,7 @@ https://www.oracle.com/database/technologies/xe-downloads.html
     別途 JDK をダウンロード＆インストールする必要は無いとのこと。
 
   - 参考：Java 有償化（正確には Oracle Java の有償化）\
-    （Java有償化について調べてみた。（`DNET_JavaLicensing.md`））
+    （[Java有償化について調べてみた。](DNET_JavaLicensing)）
 
 > **補足（最新化）**: AdoptOpenJDK は現在\
 > **Eclipse Temurin（Adoptium）**に改称されている。\
@@ -67,7 +67,7 @@ https://www.oracle.com/database/technologies/xe-downloads.html
 
 #### A5:SQL Mk-2
 
-A5:SQL Mk-2（言語等に依存しない汎用開発支援ツール（`DNET_GeneralDevTools.md`））
+A5:SQL Mk-2（[言語等に依存しない汎用開発支援ツール](DNET_GeneralDevTools)の該当節を参照）
 
 - 参考
   - A5:SQL Mk-2 でかんたんに Oracle へ接続する手順・方法 | Oracle 初心者でもスッキリわかる\

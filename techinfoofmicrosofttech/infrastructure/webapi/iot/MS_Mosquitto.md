@@ -179,7 +179,7 @@ $ sudo apt-get install mosquitto-clients
 
 #### Docker on Windows
 
-ミドルウェアなので、Docker（`DNET_Docker.md`）の作法で動かせるっぽい。\
+ミドルウェアなので、[Docker](DNET_Docker)の作法で動かせるっぽい。\
 （ただし、コンフィグ・ファイルの準備は必要）
 
 > https://github.com/OpenTouryoProject/DxCommon/tree/develop/Edge/Mosquitto/IaC
@@ -523,7 +523,7 @@ namespace msqt_pub
 [証明書認証](#証明書)（サーバー認証とクライアント認証）＋[パスワード認証](#パスワード)を構成し、\
 [Paho M2Mqtt](#paho-m2mqtt)、[MQTTnet](#mqttnet) からアクセスする。
 
-### [Windows](#windowsms_windows)
+### [Windows](#windows)
 
 #### サーバー認証
 

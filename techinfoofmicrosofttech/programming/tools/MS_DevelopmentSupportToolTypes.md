@@ -84,7 +84,7 @@ Visual Studio は、VB 時代から進化を続けている\
 
 ### 参考
 
-- 統合開発環境 (IDE) - .NET 開発基盤部会 Wiki（`DNET_IDE.md`）
+- [統合開発環境 (IDE)](DNET_IDE) - .NET 開発基盤部会 Wiki
 
 - 開発支援ツール徹底調査2008年版\
   Visual StudioとEclipse、満足度が高いのは？：ITpro\
@@ -242,7 +242,7 @@ RAD : Rapid Application Development
 >      → 【同じ注意点（ロックイン、柔軟性）が
 >        そのまま当てはまる】★
 >      → 詳細は
->        ノーコード・ローコード（`DNET_NoCodeLowCode.md`）
+>        [ノーコード・ローコード](DNET_NoCodeLowCode)
 >    ・【AI コード生成】
 >      → 「コーディング・レス」ではなく
 >        「コーディングを速くする」方向

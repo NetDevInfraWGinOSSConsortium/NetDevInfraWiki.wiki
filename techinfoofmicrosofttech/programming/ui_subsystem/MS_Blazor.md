@@ -104,7 +104,7 @@
 #### ハイブリッド化が可能
 
 - [SPA](MS_SinglePageApplication) フレームワークなので、\
-  PWA（`DNET_PWA.md`）などで側（皮）ネイティブ的にラップして、ハイブリッド化が可能。
+  [PWA](DNET_PWA)などで側（皮）ネイティブ的にラップして、ハイブリッド化が可能。
 - .NET 6 から、デスクトップアプリの開発にも対応する「Blazor desktop」が加わり、
 - 以降、Blazor Hybrid や .NET 8 で Blazor United という俗称で呼ばれる\
   新しい Blazor が登場\

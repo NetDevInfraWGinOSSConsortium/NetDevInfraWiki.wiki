@@ -52,7 +52,7 @@
   - ゼロリスク追求\
     低生産性・高コストに
 
-> ※ 参考：PMP：計画 - リスク - 開発基盤部会 Wiki（`DNET_PMPPlanningRisk.md`）
+> ※ 参考：[PMP：計画 - リスク](DNET_PMPPlanningRisk)（開発基盤部会 Wiki）
 
 - 対応
 

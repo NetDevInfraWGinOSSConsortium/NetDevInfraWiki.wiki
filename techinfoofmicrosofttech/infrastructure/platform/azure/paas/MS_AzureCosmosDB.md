@@ -35,11 +35,11 @@
 
 ### MongoDB API
 
-中身は良く解らないが、インターフェイスは MongoDB（`DNET_MongoDB.md`）
+中身は良く解らないが、インターフェイスは [MongoDB](DNET_MongoDB)
 
 ### Cassandra API
 
-中身は良く解らないが、インターフェイスは Cassandra（`DNET_Cassandra.md`）
+中身は良く解らないが、インターフェイスは [Cassandra](DNET_Cassandra)
 
 ### Gremlin API
 
@@ -127,7 +127,7 @@
   - パーティション分割の概要\
     https://learn.microsoft.com/ja-jp/azure/cosmos-db/partitioning-overview
 
-### NoSQL（`DNET_NoSQL.md`）
+### [NoSQL](DNET_NoSQL)
 
 ---
 

@@ -1,6 +1,6 @@
 # .NET 開発基盤部会 Wiki
 
-- [TOP](HOME)
+- [TOP](Home)
 
 ## 概要
 
@@ -18,14 +18,14 @@
 
 - [企画](DNET_ServicePlanning)
 - [価値](DNET_ServiceValue)
-- [技術](DNET_ServiceTechnology)
+- [技術](DNET_Technology)
 - [見積](DNET_ServiceEstimation)
 - [運用・保守](DNET_ServiceOperationMaintenance)
 - [資格](DNET_Qualification)
-  - [マネジメント](DNET_QualificationManagement)
-  - [セキュリティ](DNET_QualificationSecurity)
-  - [ストラテジ](DNET_QualificationStrategy)
-  - [アナリスト](DNET_QualificationAnalyst)
+  - マネジメント（[資格](DNET_Qualification) の該当節）
+  - [セキュリティ](DNET_SC)
+  - [ストラテジスト](DNET_ST)
+  - [データアナリスト](DNET_DS)
 
 #### ポイント
 - [SaaS設計のポイント](DNET_SaaSDesignPoints)
@@ -39,7 +39,7 @@
 
 ### [DX](DNET_DXPoints)
 
-- [ユースケース検証（DX系）](DNET_DXUseCases)
+- [ユースケース検証（DX系）](DNET_UseCaseVerificationDX)
 - [DX設計のポイント](DNET_DXDesignPoints)
 - [IoT](DNET_IoT)
 - [ビッグデータ](DNET_BigData)
@@ -109,7 +109,7 @@
 - [統合開発環境 (IDE)](DNET_IDE)
 - [汎用開発支援ツール](DNET_GeneralDevTools)
 - [テスト・ツール類の歴史](DNET_TestToolsHistory)
-- [クロスプラットフォーム開発ツール](DNET_CrossPlatformTools)
+- [クロスプラットフォーム開発ツール](DNET_CrossPlatformDevTools)
 - [クラウド・インフラ自動化ツール](DNET_CloudAutomationTools)
 - [セキュリティ脆弱性対策ツール](DNET_OSSSecurityTools)
 

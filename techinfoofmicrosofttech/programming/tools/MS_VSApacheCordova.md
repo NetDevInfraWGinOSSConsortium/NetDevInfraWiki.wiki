@@ -4,7 +4,7 @@
 
 ## 概要
 
-[Visual Studio](MS_VisualStudio) ＋ Apache Cordova（Cordova (PhoneGap)（`DNET_Cordova.md`））で\
+[Visual Studio](MS_VisualStudio) ＋ Apache Cordova（[Cordova (PhoneGap)](DNET_Cordova)）で\
 開発する際の共通項。
 
 ## 詳細
@@ -16,7 +16,7 @@
 - with [Visual Studio Tools for Apache Cordova](MS_VSToolsForApacheCordova)
 
 - 特徴
-  - IDE として、Cordova (PhoneGap)（`DNET_Cordova.md`）をブラックボックス化している。
+  - IDE として、[Cordova (PhoneGap)](DNET_Cordova)をブラックボックス化している。
   - エミュレータ、実機との連携などは [Visual Studio](MS_VisualStudio) 同梱の機能を使用する。
 
 #### [Visual Studio Code](MS_VisualStudioCode)
@@ -24,9 +24,9 @@
 - with [Cordova Tools Extension](MS_CordovaToolsExtension)
 
 - 特徴
-  - ただのテキスト・エディタで、Cordova (PhoneGap)（`DNET_Cordova.md`）を使用併用する。
+  - ただのテキスト・エディタで、[Cordova (PhoneGap)](DNET_Cordova)を使用併用する。
   - エミュレータ、実機との連携などは\
-    Android Studio や Xcode（Cordova (PhoneGap)（`DNET_Cordova.md`）を参照）が必要になる。
+    Android Studio や Xcode（[Cordova (PhoneGap)](DNET_Cordova)を参照）が必要になる。
 
 ### デプロイ
 
@@ -34,9 +34,9 @@
 
 Android 向けのビルド・デバッグは、Windows 上でエミュレータを使用して行うことができる。
 
-- エミュレータ（Androidのデバッグ（`DNET_AndroidDebugging.md`））
+- エミュレータ（[Androidのデバッグ](DNET_AndroidDebugging)）
 
-- 実機（Androidのデプロイ（`DNET_AndroidDeployment.md`））
+- 実機（[Androidのデプロイ](DNET_AndroidDeployment)）
 
 > **移行メモ（誤記）**: 移行元では「**Window上**でエミュレータを使用して」と\
 > なっていたため、「**Windows 上**」に修正した。
@@ -45,9 +45,9 @@ Android 向けのビルド・デバッグは、Windows 上でエミュレータ�
 
 iOS 向けのビルド・デバッグは、別途 Mac マシンを用意する必要がある。
 
-- エミュレータ（iOSのデバッグ（`DNET_iOSDebugging.md`））
+- エミュレータ（[iOSのデバッグ](DNET_iOSDebugging)）
 
-- 実機（iOSのデプロイ（`DNET_iOSDeployment.md`））
+- 実機（[iOSのデプロイ](DNET_iOSDeployment)）
 
 > **補足（Visual Studio Tools for Apache Cordova は廃止された）**: 本ページの\
 > 構図（VS 版と VS Code 版の対比）は当時の実態を正しく捉えているが、\
@@ -108,20 +108,20 @@ iOS 向けのビルド・デバッグは、別途 Mac マシンを用意する�
 
 ### 開発基盤部会 Wiki
 
-#### スマホ（`DNET_Smartphone.md`）
+#### [スマホ](DNET_Smartphone)
 
-#### ハイブリッドアプリ（`DNET_HybridApp.md`）
+#### [ハイブリッドアプリ](DNET_HybridApp)
 
-- Cordova (PhoneGap)（`DNET_Cordova.md`）
+- [Cordova (PhoneGap)](DNET_Cordova)
 
-#### HTML/CSS/JavaScript（`DNET_HTMLCSSJavaScript.md`）
+#### [HTML/CSS/JavaScript](DNET_HTMLCSSJavaScript)
 
-- HTML（`DNET_HTML.md`）
-  - Content-Security-Policy（`DNET_ContentSecurityPolicy.md`）
+- [HTML](DNET_HTML)
+  - [Content-Security-Policy](DNET_ContentSecurityPolicy)
 
-- CSS（`DNET_CSS.md`）
+- [CSS](DNET_CSS)
 
-- JavaScript（`DNET_JavaScript.md`）
+- [JavaScript](DNET_JavaScript)
 
 ---
 

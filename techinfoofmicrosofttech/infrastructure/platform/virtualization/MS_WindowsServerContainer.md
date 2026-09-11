@@ -8,7 +8,7 @@
 ## 概要
 
 - Windows ネイティブなコンテナで、\
-  Linux 上の Docker（`DNET_Docker.md`）と同じような仕組みで動作する。
+  Linux 上の [Docker](DNET_Docker)と同じような仕組みで動作する。
 - **コンテナ・ホストのコンテナ用 Windows カーネルを共有して動作する、\
   コンテナ・ホスト上のプロセス。**
 

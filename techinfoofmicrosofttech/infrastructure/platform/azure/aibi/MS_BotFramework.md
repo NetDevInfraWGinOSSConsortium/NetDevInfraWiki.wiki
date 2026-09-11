@@ -218,7 +218,7 @@ Gateway のエンドポイントに設定する。
 - Microsoft Bot Framework\
   https://dev.botframework.com
 
-- チャット - .NET 開発基盤部会 Wiki（`DNET_Chat.md`）
+- チャット - .NET 開発基盤部会 [Wiki](DNET_Chat)
 
 ### Qiita
 

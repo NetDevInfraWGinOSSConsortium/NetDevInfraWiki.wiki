@@ -39,7 +39,7 @@
 
 ### 方式
 
-#### Drawbridge（`DNET_Drawbridge.md`）
+#### [Drawbridge](DNET_Drawbridge)
 
 「ライブラリ OS」・「ピコプロセス」というテクノロジを土台にしている。
 
@@ -141,7 +141,7 @@ WSL が β 版だった頃。
 - [WSLでのWindowsとLinuxの相互運用](MS_WSLInterop)
 - [WindowsとWSL間の接続](MS_WindowsWSLConnection)
 
-### Docker（`DNET_Docker.md`）との関係
+### [Docker](DNET_Docker)との関係
 
 #### WSL(1)
 

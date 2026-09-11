@@ -291,7 +291,7 @@
 
 #### （予測）時系列予測したい。
 
-RNN、LSTM など（`DNET_NeuralNetwork.md`）
+RNN、LSTM など（[ニューラルネットワーク](DNET_NeuralNetwork)の該当節を参照）
 
 #### （その他）レコメンドしたい。
 
@@ -349,7 +349,7 @@ RNN、LSTM など（`DNET_NeuralNetwork.md`）
   - ステークホルダーへモデル自体を説明
 
 - 説明性
-  - 説明可能な AI（`DNET_AIProjectManagement.md`）
+  - [説明可能な AI](DNET_AIProjectManagement)
   - ユーザへモデルの出力した結果の根拠を説明したいケース
 
 #### 大域的・局所的
@@ -364,22 +364,22 @@ RNN、LSTM など（`DNET_NeuralNetwork.md`）
 
 - 解釈可能なモデル（Glass Box AI Model）
 
-  - 主に統計的機械学習のモデル（`DNET_MachineLearning.md`）
+  - 主に統計的機械学習のモデル（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）
     - シンプルな「統計モデル」
     - 階層的な木構造の確率的な「生成モデル」
 
-  - 数理最適化（`DNET_MachineLearning.md`）も、簡単な関数の近似なら解釈可能か。
+  - 数理最適化（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）も、簡単な関数の近似なら解釈可能か。
 
 - ブラック・ボックスなモデル（Black Box AI Model）
-  - 深層学習で使用される DNN（Deep Neural Network）（`DNET_NeuralNetwork.md`）
-  - 複数の決定木を使用するモデル（ランダムフォレスト・勾配ブースティング木）（`DNET_MachineLearning.md`）
+  - 深層学習で使用される DNN（Deep Neural Network）（[ニューラルネットワーク](DNET_NeuralNetwork)の該当節を参照）
+  - 複数の決定木を使用するモデル（ランダムフォレスト・勾配ブースティング木）（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）
 
 - トレードオフ\
   一般的に、精度と[解釈性・説明性](#解釈性説明性)はトレードオフ関係にある。
   - 解釈可能なモデルを採用するなら、精度を上げる。
   - ブラック・ボックスなモデルを採用するなら、[解釈性・説明性](#解釈性説明性)を上げる。
 
-- 参考：機械学習（machine learning） - 開発基盤部会 Wiki > 詳細 > 理論（`DNET_MachineLearning.md`）
+- 参考：[機械学習（machine learning）](DNET_MachineLearning) - 開発基盤部会 Wiki > 詳細 > 理論
 
 #### ライブラリ・フレームワーク
 
@@ -388,7 +388,7 @@ InterpretML と言う、機械学習の解釈を説明可能\
 
 - 「高精度」を実現した「解釈可能なモデル」\
   Explainable Boosting Machine（EBM）
-  - scikit-learn（`DNET_ScikitLearn.md`）準拠（Estimator というインターフェイスが基本）
+  - [scikit-learn](DNET_ScikitLearn)準拠（Estimator というインターフェイスが基本）
 
   - [大域的](#大域的局所的)な解釈
     - 「教師データの密度」と「説明変数のスコア（結果を上げた度合い）」などで説明ができる。

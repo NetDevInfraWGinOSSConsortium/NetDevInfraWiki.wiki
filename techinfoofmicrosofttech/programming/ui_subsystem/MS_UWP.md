@@ -23,10 +23,10 @@
 
 [Windows](MS_Windows)、[Visual Studio](MS_VisualStudio)に\
 ロックインされているためか、あまり流行っていないように思う。\
-（スマホ（`DNET_Smartphone.md`）はプラットフォームに競争力があるので\
+（[スマホ](DNET_Smartphone)はプラットフォームに競争力があるので\
 ロックインされていても「已む無し」という感じだが）
 
-- スマホネイティブ（`DNET_SmartphoneNative.md`）のような\
+- [スマホネイティブ](DNET_SmartphoneNative)のような\
   [Microsoft Store](https://www.microsoft.com/ja-jp/store/b/home) 対応の\
   Windows ネイティブ
 
@@ -45,7 +45,7 @@
   技術的に洗練されていると言うメリットもあるが、\
   その他の面でデメリットが多いという話もある。
   - 開発の難易度が高い。
-  - HTML-based（HTML/CSS/JavaScript：`DNET_HTMLCSSJavaScript.md`）と比較するとクローズド
+  - HTML-based（[HTML/CSS/JavaScript](DNET_HTMLCSSJavaScript)）と比較するとクローズド
 
 - 一応、UWP以外のWindowsのデスクトップ・アプリを\
   [Microsoft Store](https://www.microsoft.com/ja-jp/store/b/home) 対応させる\
@@ -75,19 +75,19 @@
 
 - 今後、主流は、ロックインされない、オープンな、\
   「[Visual Studio Code](MS_VisualStudioCode)」+\
-  「npm（`DNET_npm.md`） ,etc.のNode.js（JavaScript：`DNET_JavaScript.md`）系のツール」\
+  「[npm](DNET_npm) ,etc.のNode.js（[JavaScript](DNET_JavaScript)）系のツール」\
   になる可能性がある。
 
 - [Chrome ウェブストア](https://chromewebstore.google.com/)などの方が\
   流行るかもしれない\
   （既にOneNoteのChrome拡張などがリリースされている）。
 
-- 2018年内に高品質なPWA（Progressive Web Apps）（`DNET_PWA.md`）を\
+- 2018年内に高品質な[PWA（Progressive Web Apps）](DNET_PWA)を\
   [Microsoft Store](https://www.microsoft.com/ja-jp/store/b/home) に登録し\
   Edge で利用可能にする計画が発表されている。
 
 - その他、[React Native for Windows](MS_ReactNativeForWindows) や\
-  Electron（`DNET_Electron.md`）を、\
+  [Electron](DNET_Electron)を、\
   UWPアプリとしてストア登録する事も出来る模様。
 
 ### [Windows App SDK](MS_WindowsAppSDK)

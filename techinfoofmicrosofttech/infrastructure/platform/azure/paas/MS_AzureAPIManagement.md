@@ -11,7 +11,7 @@
 ## 概要
 
 - [Azure](MS_Azure) 上で、[API Gateway](MS_APIGateway) の機能を提供する。
-- [Azure Functions](MS_AzureFunctions) と組み合わせサーバレス（`DNET_Serverless.md`）で構築できる。
+- [Azure Functions](MS_AzureFunctions) と組み合わせ[サーバレス・アーキテクチャ](DNET_Serverless)で構築できる。
 
 ## 機能
 

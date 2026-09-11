@@ -79,7 +79,7 @@
 > 「[Windows Forms](MS_WindowsForms)」や「[WPF](MS_WPF)」など、\
 > その開発が容易にできるようになっている。
 
-- 一方、「HTML/CSS/JavaScript（`DNET_HTMLCSSJavaScript.md`）」は、
+- 一方、「[HTML/CSS/JavaScript](DNET_HTMLCSSJavaScript)」は、
   - そのクロスプラットフォーム性が注目され、昨今、UI サブシステムと認識されつつある。
   - しかし、下位スタックの進化が著しく、不安定で、フレームワークのライフサイクルが短いことが多い。\
     （これは、「HTML/CSS/JavaScript」が、「テキスト修飾・閲覧のための UI から\
@@ -111,11 +111,11 @@
 
 #### Dry (Don't repeat yourself)
 
-Dry (Don't repeat yourself)（`DNET_DRY.md`）
+[Dry(Don't repeat yourself)](DNET_DRY)
 
 #### オレオレ・フレームワーク
 
-オレオレ・フレームワーク（`DNET_OreOreFramework.md`）
+[オレオレ・フレームワーク](DNET_OreOreFramework)
 
 ## 参考
 

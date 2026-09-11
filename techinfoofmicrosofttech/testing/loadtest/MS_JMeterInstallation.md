@@ -20,7 +20,7 @@ JMeter のインストールについて。
   同等の機能を持つ Adopt Open JDK をインストール
 
   - Java8 の LTS 版で、hotspot を選択する。\
-    （Java有償化について調べてみた。（`DNET_JavaLicensing.md`））
+    （[Java有償化について調べてみた。](DNET_JavaLicensing)）
 
 > **移行メモ（誤字）**: 元ページの「Oracke Java」は「**Oracle** Java」の誤記。
 

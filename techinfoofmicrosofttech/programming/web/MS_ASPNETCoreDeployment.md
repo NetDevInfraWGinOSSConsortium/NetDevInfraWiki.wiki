@@ -299,12 +299,12 @@ dotnet MVC_Sample.dll
 
 ### 開発基盤部会 Wiki
 
-#### .NET Coreのインストールとデプロイ（`DNET_DotNetCoreInstallDeploy.md`）
+#### [.NET Coreのインストールとデプロイ](DNET_DotNetCoreInstallDeploy)
 
 - CentOS
 - Ubuntu
 
-#### ASP.NET Coreのインストールとデプロイ（`DNET_ASPNETCoreInstallDeploy.md`）
+#### [ASP.NET Coreのインストールとデプロイ](DNET_ASPNETCoreInstallDeploy)
 
 - CentOS
 - Ubuntu

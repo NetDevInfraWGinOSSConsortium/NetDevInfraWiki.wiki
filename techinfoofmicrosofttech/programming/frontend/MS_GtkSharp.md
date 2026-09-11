@@ -4,7 +4,7 @@
 
 ## 概要
 
-GTK+（`DNET_GTKPlus.md`）の C# 版（.NET バインディングセット）
+[GTK+](DNET_GTKPlus)の C# 版（.NET バインディングセット）
 
 - GUI ツールキット
 - GNOME ライブラリ
@@ -107,7 +107,7 @@ GTK+（`DNET_GTKPlus.md`）の C# 版（.NET バインディングセット）
 
 #### Glade
 
-（Glade Interface Designer（`DNET_GladeInterfaceDesigner.md`））
+（[Glade Interface Designer](DNET_GladeInterfaceDesigner)）
 
 - 「GTK2」「GTK3」両方に対応
 - 個別にインストールする。
@@ -172,13 +172,15 @@ GTK+（`DNET_GTKPlus.md`）の C# 版（.NET バインディングセット）
 
 #### [.NET Core On Rasbian](MS_DotNetCoreOnRaspbian)
 
-### GTK+（`DNET_GTKPlus.md`）
+### GTK+
+
+- [GTK+](DNET_GTKPlus)
 
 #### GTK2
 
 #### GTK3
 
-（いずれも GTK+（`DNET_GTKPlus.md`）の該当節を参照）
+（いずれも [GTK+](DNET_GTKPlus)の該当節を参照）
 
 ### mono-project.com
 

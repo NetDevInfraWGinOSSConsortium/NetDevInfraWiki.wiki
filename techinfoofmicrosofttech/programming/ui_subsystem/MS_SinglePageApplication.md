@@ -15,7 +15,7 @@ Single-page application（以下、SPA と略す）は、
 
 - HTML5 / CSS や、各種
   - JavaScript ライブラリ
-  - ハイブリッド・アプリ開発ツール（`DNET_HybridApp.md`）
+  - [ハイブリッド・アプリ開発ツール](DNET_HybridApp)
 
   > を使用することで、
 

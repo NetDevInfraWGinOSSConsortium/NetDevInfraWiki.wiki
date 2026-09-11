@@ -1,10 +1,10 @@
 # React Native for Windows
 
-- 戻る（ReactNative（`DNET_ReactNative.md`）、[デスクトップ・アプリ](MS_DesktopApplications)）
+- 戻る（[ReactNative](DNET_ReactNative)、[デスクトップ・アプリ](MS_DesktopApplications)）
 
 ## 概要
 
-- Windows 用の React Native（`DNET_ReactNative.md`）\
+- Windows 用の [React Native](DNET_ReactNative)\
   （React Native は、iOS と Android をサポート）。
 
 - [XAML](MS_XAML) 系の UI サブシステムで敗走を重ねた Microsoft 社が、\
@@ -13,12 +13,12 @@
 ## 詳細
 
 - [Visual Studio Code](MS_VisualStudioCode) で使用していた\
-  Electron（`DNET_Electron.md`）はどうなった？
+  [Electron](DNET_Electron)はどうなった？
 
   - と言う気もするが、よりネイティブとの親和性が高く、性能的も良いので\
     React Native for Windows が優れている。という話になったのかも知れない。
 
-  - 余談だが、React（`DNET_React.md`） + Electron（`DNET_Electron.md`）という\
+  - 余談だが、[React](DNET_React) + [Electron](DNET_Electron)という\
     アーキテクチャも実現可能である模様。\
     それでも、React Native for Windows に突っ込んでくると言う事は...。
 
@@ -29,7 +29,7 @@
 
   - UI 部分は、ネイティブ UI で、ライブラリ部分をクロスコンパイル、となる。
 
-  - React Native（`DNET_ReactNative.md`）辛い問題もあるらしいが、\
+  - [React Native](DNET_ReactNative)辛い問題もあるらしいが、\
     [Office 365](MS_Office365) のクロスプラットフォーム対応で\
     大きなベネフィットを発揮できるようなケースがあって始めて、\
     当該技術を採用できるのかなぁ？と。

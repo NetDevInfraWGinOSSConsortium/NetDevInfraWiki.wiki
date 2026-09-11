@@ -278,7 +278,7 @@ SI 案件は規模、契約価格が大きくリスクが高いので、\
 #### STPとは
 
 開発技術、開発支援ツール選定をする上で、\
-STPマーケティング（`DNET_STPMarketing.md`）の
+[STPマーケティング](DNET_STPMarketing)の
 
 - セグメンテーション（segmentation、セグメント化）
 - ターゲティング（targeting、ターゲット選定）
@@ -287,7 +287,7 @@ STPマーケティング（`DNET_STPMarketing.md`）の
 ST（セグメンテーション・ターゲティング）ぐらいは、\
 前述の技術面、非技術面含め考えたほうが良い。
 
-※ STPマーケティング（`DNET_STPMarketing.md`）はマーケティング用語
+※ [STPマーケティング](DNET_STPMarketing)はマーケティング用語
 
 #### STPの例
 
@@ -299,7 +299,7 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
   - @mizchi さんのツイート:\
     https://twitter.com/mizchi/status/957851145531043840
   - そもそも、汎用的であれば「AltJS」は登場していないものと思われる\
-    （JavaScript（`DNET_JavaScript.md`）の該当節を参照）。
+    （[JavaScript](DNET_JavaScript)の該当節を参照）。
 
 - 特にエンタープライズ分野では、このような問題が解決され、\
   成熟したタイミングで、やっと利用できるようになることが多い。
@@ -353,9 +353,9 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
   - 開発基盤とは（`OTR_WhatIsDevelopmentInfrastructure.md`）
 
 - [開発基盤部会](https://dotnetdevelopmentinfrastructure.osscons.jp/)
-  - オレオレ・フレームワーク（`DNET_OreOreFramework.md`）
-  - 言語等に依存しない汎用開発支援ツール（`DNET_GeneralDevTools.md`）
-  - ノーコード・ローコード（`DNET_NoCodeLowCode.md`）
+  - [オレオレ・フレームワーク](DNET_OreOreFramework)
+  - [言語等に依存しない汎用開発支援ツール](DNET_GeneralDevTools)
+  - [ノーコード・ローコード](DNET_NoCodeLowCode)
 
 #### Blog
 
@@ -437,7 +437,7 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
   - システムエンジニアリング
 
     - ハードウェアやソフトウェアにかかわらず、\
-      システムを開発するエンジニアリング（技術（`DNET_Technology.md`）の該当節を参照）。
+      システムを開発するエンジニアリング（[技術](DNET_Technology)の該当節を参照）。
 
     - **ツールは「エンジニアリング」を補完する。**
 

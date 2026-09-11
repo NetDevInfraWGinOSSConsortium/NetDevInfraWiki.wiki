@@ -105,7 +105,7 @@
 #### 4. Future/Promise
 
 - 概要
-  - [C#](MS_CSharp)には無いが、JavaScript の Promise（`DNET_JavaScript.md`）が有名。
+  - [C#](MS_CSharp)には無いが、JavaScript の [Promise](DNET_JavaScript)が有名。
   - その他にも、JavaVM（Java、Scala）、C++ などで\
     標準ライブラリが提供されている模様。
 

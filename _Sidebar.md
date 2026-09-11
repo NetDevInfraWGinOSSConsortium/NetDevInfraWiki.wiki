@@ -77,14 +77,14 @@
 - [サービス](DNET_Service)
   - [企画](DNET_ServicePlanning)
   - [価値](DNET_ServiceValue)
-  - [技術](DNET_ServiceTechnology)
+  - [技術](DNET_Technology)
   - [見積](DNET_ServiceEstimation)
   - [運用・保守](DNET_ServiceOperationMaintenance)
   - [資格](DNET_Qualification)
   - [SaaS設計のポイント](DNET_SaaSDesignPoints)
   - [DXのポイント](DNET_DXPoints)
 - DX
-  - [ユースケース検証（DX系）](DNET_DXUseCases)
+  - [ユースケース検証（DX系）](DNET_UseCaseVerificationDX)
 
 </details>
 

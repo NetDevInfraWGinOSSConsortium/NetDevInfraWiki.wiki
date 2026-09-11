@@ -83,8 +83,8 @@ Android では FCM を、iOS では APNs を使用する。
 
 - 詳しくは、個々のフロントエンドの項を参照。
 
-  - Cordova（`DNET_Cordova.md`）
-  - Flutter（`DNET_Flutter.md`）
+  - [Cordova](DNET_Cordova)
+  - [Flutter](DNET_Flutter)
   - , etc.
 
 #### サーバ側の手順
@@ -249,12 +249,12 @@ OTA アップデートをサポートするためのプラットフォーム
 
 ### 開発基盤部会 Wiki
 
-#### スマホ（`DNET_Smartphone.md`）
+#### [スマホ](DNET_Smartphone)
 
-#### プッシュ通知（`DNET_PushNotification.md`）
+#### [プッシュ通知](DNET_PushNotification)
 
-- iOS (APNs)（`DNET_iOSAPNs.md`）
-- Android (FCM)（`DNET_AndroidFCM.md`）
+- [iOS (APNs)](DNET_iOSAPNs)
+- [Android (FCM)](DNET_AndroidFCM)
 
 ### Microsoft Learn
 

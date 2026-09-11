@@ -64,7 +64,7 @@ ReactReduxTemplate
 ### スタック
 
 [ASP.NET Core React.jsテンプレート](MS_ASPNETCoreReactTemplate) に\
-Redux（`DNET_Redux.md`）が追加されている。
+[Redux](DNET_Redux)が追加されている。
 
 > **補足（Redux とは何を解決するものか）**: 「React に Redux を足す」\
 > という話の**動機**を押さえておく。
@@ -459,13 +459,13 @@ isomorphic-fetch と、json-loader が削除されている。
 
 #### JavaScript > React / Redux
 
-- JavaScript（`DNET_JavaScript.md`）
-  - React（`DNET_React.md`）
-  - Redux（`DNET_Redux.md`）
+- [JavaScript](DNET_JavaScript)
+  - [React](DNET_React)
+  - [Redux](DNET_Redux)
 
 #### この処理を、create-react-appで作成し、掘り下げを行う。
 
-React のセカンド・ステップ（`DNET_ReactSecondStep.md`）
+[React のセカンド・ステップ](DNET_ReactSecondStep)
 
 ### Microsoft Learn
 

@@ -663,10 +663,12 @@ MD ファイル中で使用するケースで異なる。
 
 ### 開発基盤部会 Wiki
 
-#### Master Vibe Coding with AI Coding Agents：Claude Code...（`DNET_MasterVibeCoding.md`）
+#### Master Vibe Coding with AI Coding Agents：Claude Code...
 
-#### オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）（`DNET_LLMCodingAgent.md`）
+- [Master Vibe Coding with AI Coding Agents：Claude Code...](DNET_MasterVibeCoding)
+#### オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）
 
+- [オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）](DNET_LLMCodingAgent)
 ---
 
 Tags: 移行, .NET開発, 構成管理ツール, CI, BI/AI

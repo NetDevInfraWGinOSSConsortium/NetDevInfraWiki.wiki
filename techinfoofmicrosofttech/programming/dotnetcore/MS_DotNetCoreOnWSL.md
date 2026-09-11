@@ -10,7 +10,7 @@
 - 手軽に動作確認を行うなどの用途では、WSL は非常に便利だと思う。
 
 - ただし、所詮、エミュレーションなので、実機確認を行う場合は、\
-  Docker（`DNET_Docker.md`）などを使用すべきと考える。
+  [Docker](DNET_Docker)などを使用すべきと考える。
 
 > **補足（本ページを今読む際の前提）**: 本ページは\
 > **WSL1 + .NET Core 2.0 + Ubuntu 16.04（xenial）**という、\
@@ -493,7 +493,7 @@ sudo apt install -y openssh-server
 
 - /etc/ssh/sshd_config ファイルを編集
 
-  - 「vi」エディタで開く（vi（`DNET_Vi.md`）を参照）
+  - 「vi」エディタで開く（[vi](DNET_Vi)を参照）
 
 ```bash
 sudo vi /etc/ssh/sshd_config

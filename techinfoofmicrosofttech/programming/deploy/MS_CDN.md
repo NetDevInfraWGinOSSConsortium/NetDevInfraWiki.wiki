@@ -7,7 +7,7 @@
 下記リンク先に記載。
 
 > **補足（本ページはハブである）**: 原文はリンク集で、\
-> 内容の本体は **開発基盤部会 Wiki（`DNET_CDN.md`）**側にある。\
+> 内容の本体は **開発基盤部会 Wiki の [CDN（Content Delivery Network）](DNET_CDN)** 側にある。\
 > ここでは、**本 Wiki の他ページから CDN が参照される文脈**を\
 > 整理しておく。
 >
@@ -165,7 +165,7 @@
 
 ### 開発基盤部会 Wiki
 
-- CDN（Content Delivery Network）（`DNET_CDN.md`）
+- [CDN（Content Delivery Network）](DNET_CDN)
 
 ### Microsoft Learn
 

@@ -113,7 +113,7 @@
 
 ### [AzureのBI系サービス](MS_AzureBIServices)
 
-### ビジネス インテリジェンス（BI）（`DNET_BusinessIntelligence.md`）
+### [ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence)
 
 ---
 

@@ -58,7 +58,7 @@
 - 必要なディスク容量が多い。
 
 - Visual Studio Emulator for Android\
-  （Androidのデバッグ（`DNET_AndroidDebugging.md`）の該当節を参照）の制限がある。
+  （[Androidのデバッグ](DNET_AndroidDebugging)の該当節を参照）の制限がある。
 
 - バージョンが古い
 
@@ -129,7 +129,7 @@ SyntaxError: Use of const in strict mode.
 
 - 補足
   - その他のエミュレータや、実機を使用してデバッグするには\
-    Androidのデバッグ（`DNET_AndroidDebugging.md`）を参照。
+    [Androidのデバッグ](DNET_AndroidDebugging)を参照。
   - なお、VS2017 からは、VS2017 で定義したエミュレーターイメージのみに対応。\
     （AVD Manager で定義したエミュレーターイメージへのデプロイは対応していない）。
 

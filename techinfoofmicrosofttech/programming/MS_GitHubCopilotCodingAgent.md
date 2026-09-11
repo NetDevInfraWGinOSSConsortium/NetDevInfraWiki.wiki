@@ -24,7 +24,7 @@
 ### 実装可能な機能
 
 Claude Code（オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）\
-（`DNET_LLMCodingAgent.md`）を参照）と同じ。
+[](DNET_LLMCodingAgent)を参照）と同じ。
 
 #### エージェント
 
@@ -291,11 +291,11 @@ description: 入力されたテキストをそのままユーザーに返しま�
 - 検証
   - みたいな：https://github.com/codecypher/NorthwindForms
   - Northwind を用いて生成した仕様\
-    （生成AIを活用した設計書のブレークダウン（`DNET_DesignDocBreakdownWithAI.md`））を用いて、\
+    （[生成AIを活用した設計書のブレークダウン](DNET_DesignDocBreakdownWithAI)）を用いて、\
     GitHub Copilot Coding Agent で実装を行った。
   - ココでの方式は、プロ用（フェーズ毎の検収）＋ ドキュメント・フォワード\
     （いずれもオリジナル・コンテンツ（イキナリLLMコーディング・エージェント）\
-    （`DNET_LLMCodingAgent.md`）の該当節）と言える。
+    [](DNET_LLMCodingAgent)の該当節）と言える。
 
 #### [Northwind WinForms](https://github.com/OpenTouryoProject/CodingAgentPlayground/tree/main/GHC/NorthwindWinForms)
 
@@ -443,10 +443,12 @@ claude plugin install winui@win-dev-skills
 
 ### 開発基盤部会 Wiki
 
-#### Master Vibe Coding with AI Coding Agents：Claude Code...（`DNET_MasterVibeCoding.md`）
+#### Master Vibe Coding with AI Coding Agents：Claude Code...
 
-#### オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）（`DNET_LLMCodingAgent.md`）
+- [Master Vibe Coding with AI Coding Agents：Claude Code...](DNET_MasterVibeCoding)
+#### オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）
 
+- [オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）](DNET_LLMCodingAgent)
 ---
 
 Tags: 移行, .NET開発, 構成管理ツール, CI, BI/AI

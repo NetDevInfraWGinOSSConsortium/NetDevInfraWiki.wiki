@@ -40,7 +40,7 @@
 
 - 既存の SMS を用いた 2 要素認証に加えて、
 - [TOTP](MS_OneTimePassword)の二要素認証機能が追加されている。
-  - QR コード（`DNET_QRCode.md`）の生成には、qrcode.js を使用する。
+  - [QR コード](DNET_QRCode)の生成には、qrcode.js を使用する。
   - [TOTP](MS_OneTimePassword)には、各種 Authenticator app を使用する。
     - Google Authenticator app
     - Microsoft Authenticator app

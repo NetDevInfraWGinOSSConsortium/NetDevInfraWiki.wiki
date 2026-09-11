@@ -114,7 +114,7 @@ DB キュー（Service Broker 的なもの）等がある。
 
 ### NiFi
 
-Apache NiFi（`DNET_ApacheNiFi.md`）
+[Apache NiFi](DNET_ApacheNiFi)
 
 EAI/ETL 系のデータフロー・オーケストレーション・ツール。
 

@@ -109,7 +109,7 @@ SQL Server 2014 の[バッファー プール拡張](MS_BufferPoolExtension)の�
 
 ### NoSQL
 
-NoSQL（`DNET_NoSQL.md`）
+[NoSQL](DNET_NoSQL)
 
 #### 重視するもの
 
@@ -119,11 +119,11 @@ NoSQL（`DNET_NoSQL.md`）
 
 #### プロダクト
 
-NoSQL（`DNET_NoSQL.md`）を参照。
+[NoSQL](DNET_NoSQL)を参照。
 
 ### 分散処理
 
-分散処理（`DNET_DistributedProcessing.md`）
+[分散処理](DNET_DistributedProcessing)
 
 #### 重視するもの
 
@@ -132,7 +132,7 @@ NoSQL（`DNET_NoSQL.md`）を参照。
 
 #### プロダクト
 
-分散処理（`DNET_DistributedProcessing.md`）を参照。
+[分散処理](DNET_DistributedProcessing)を参照。
 
 ## クエリ
 
@@ -151,7 +151,7 @@ Spark（[.NET for Apache Spark](MS_DotNetForApacheSpark)）向けのクエリ。
 
 ### HiveQL
 
-Apache Hive（`DNET_ApacheHive.md`）のクエリ。
+[Apache Hive](DNET_ApacheHive)のクエリ。
 
 ### PolyBase
 

@@ -58,7 +58,7 @@
 
 ### eKYC（electronic Know Your Customer）
 
-eKYC（electronic Know Your Customer）（`DNET_eKYC.md`）
+[eKYC（electronic Know Your Customer）](DNET_eKYC)
 
 ### connpass
 

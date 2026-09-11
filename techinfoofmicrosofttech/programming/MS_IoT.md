@@ -19,7 +19,7 @@
 ### 組込系Linux（組み込み系のLinuxを調査：[組み込み系のLinuxを調査](MS_EmbeddedLinux)）
 
 - [Azure Sphere](MS_AzureSphere)
-- IoT向けLinux（`DNET_Electronics.md`）
+- IoT向けLinux（[電子工作](DNET_Electronics)の該当節を参照）
 
 ### 組込系ファームウェア
 
@@ -96,7 +96,7 @@
 
 ### 開発基盤部会 Wiki
 
-- IoT（`DNET_IoT.md`）
+- [IoT](DNET_IoT)
   - 効果の段階 / IoT デバイス / ゲートウェイとサーバ / アーキテクチャ
 
 ### Microsoft Learn

@@ -305,7 +305,7 @@ Environment.OSVersion を使用して分岐させる。
 
 ### [マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)
 
-### .NET Core on Linuxのポイント > P/Invoke（`DNET_DotNetCoreOnLinux.md`）
+### [.NET Core on Linuxのポイント > P/Invoke](DNET_DotNetCoreOnLinux)
 
 ### Microsoft Learn
 

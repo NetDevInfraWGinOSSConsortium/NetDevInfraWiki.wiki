@@ -117,10 +117,10 @@
 
 ### 開発基盤部会 Wiki
 
-- React（`DNET_React.md`）
-- ReactNative（`DNET_ReactNative.md`）
-- Cordova (PhoneGap)（`DNET_Cordova.md`）
-- Flutter（`DNET_Flutter.md`）
+- [React](DNET_React)
+- [ReactNative](DNET_ReactNative)
+- [Cordova (PhoneGap)](DNET_Cordova)
+- [Flutter](DNET_Flutter)
 
 ---
 

@@ -12,7 +12,7 @@
 
 ## 詳細
 
-Flutterのファースト・ステップ２（`DNET_FlutterFirstStep2.md`）
+[Flutterのファースト・ステップ２](DNET_FlutterFirstStep2)
 
 > **補足（拡張機能の構成と主要機能）**: 本文が参照リンクのみのため、\
 > 押さえどころを補う。

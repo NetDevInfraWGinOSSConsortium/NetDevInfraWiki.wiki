@@ -167,7 +167,7 @@
 
 - [アンマネージドコードのクロスプラットフォーム化](MS_UnmanagedCodeCrossPlatform)
 - マネージドコード・インターフェイスを Linux アンマネージドコードに公開\
-  （`DNET_DotNetCoreOnLinux.md`）
+  （[.NET Core on Linuxのポイント](DNET_DotNetCoreOnLinux)）
   - 現時点では、できない模様。.NET Core の C++/CLI が Linux で\
     サポートされていない。
   - JCOBridge と言う謎のソフトウェアもあるようです。https://www.jcobridge.com/

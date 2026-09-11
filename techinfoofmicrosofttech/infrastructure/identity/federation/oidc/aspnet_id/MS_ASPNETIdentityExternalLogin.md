@@ -143,7 +143,7 @@
 
 #### Apple ID
 
-- 最近、Sign in with Apple（`DNET_SignInWithApple.md`）がリリースされたが、\
+- 最近、[Sign in with Apple](DNET_SignInWithApple)がリリースされたが、\
   NuGet 上にライブラリは、まだ確認できない。
 - iOS 上での Native SDK が本丸なので、\
   Web から外部ログインするための IdP としては、あまり使用されないかも。

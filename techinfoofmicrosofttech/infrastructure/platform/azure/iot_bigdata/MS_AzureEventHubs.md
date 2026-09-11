@@ -137,7 +137,7 @@
 
 ### 開発基盤部会 Wiki
 
-- Apache Kafka（`DNET_ApacheKafka.md`）
+- [Apache Kafka](DNET_ApacheKafka)
 
 ---
 

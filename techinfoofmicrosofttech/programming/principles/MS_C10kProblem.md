@@ -42,10 +42,10 @@
 
 ## nginxとNode.js
 
-- nginx（エンジンエックス）（`DNET_nginx.md`）
+- [nginx（エンジンエックス）](DNET_nginx)
 - Node.js（ノードジェイエス）
 
-### nginx（`DNET_nginx.md`）
+### [nginx](DNET_nginx)
 
 ### Node.js
 
@@ -298,9 +298,9 @@ Web サーバーに関するコンテキストでは、C10k に対応するア�
 >    仕組みの層が違う
 > ```
 
-### nginx（`DNET_nginx.md`）とNode.js
+### [nginx](DNET_nginx)とNode.js
 
-#### nginx（`DNET_nginx.md`）
+#### [nginx](DNET_nginx)
 
 #### Node.js
 

@@ -31,7 +31,7 @@
 
 Linux ネイティブなコンテナ。
 
-- Docker（`DNET_Docker.md`）を参照。
+- [Docker](DNET_Docker)を参照。
 
 ### Windowsコンテナ
 
@@ -74,7 +74,7 @@ Windows や Linux をコンテナとして動かす。
 
 ### Docker系
 
-#### Docker（`DNET_Docker.md`）
+#### [Docker](DNET_Docker)
 
 Linux コンテナを使った、主にソフトウェアの自動デプロイメント（展開）を\
 支援するシステム
@@ -106,7 +106,7 @@ Linux コンテナを使った、主にソフトウェアの自動デプロイ�
 
 ### クラウド・コンテナ・エコシステム
 
-#### Open PaaS（`DNET_OpenPaaS.md`）
+#### [Open PaaS](DNET_OpenPaaS)
 
 Docker を基盤として動く、オープンソースによって構成される PaaS。
 

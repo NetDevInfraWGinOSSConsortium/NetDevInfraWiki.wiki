@@ -100,7 +100,7 @@
 #### コーディング・エージェント
 
 新発明の「コーディング・エージェント」\
-（Master Vibe Coding with AI Coding Agents：Claude Code...（`DNET_MasterVibeCoding.md`））の\
+（[Master Vibe Coding with AI Coding Agents：Claude Code...](DNET_MasterVibeCoding)）の\
 機能・作法が輸入されている。
 
 - [GitHub Copilot Coding Agent](MS_GitHubCopilotCodingAgent)
@@ -336,7 +336,7 @@ Settings.json に以下の様な設定を追加
 ### 雑感
 
 タイタニックデータセットのデータ分類問題を GPT を使って解いた\
-（開発基盤部会 Wiki の Kaggle - Competitions - Getting Started（`DNET_KaggleGettingStarted.md`））。
+（開発基盤部会 Wiki の [Kaggle - Competitions - Getting Started](DNET_KaggleGettingStarted)）。
 
 （当然と言えば当然だが、）同様のことが、他の GPT 系 Chat サービスでも可能。
 

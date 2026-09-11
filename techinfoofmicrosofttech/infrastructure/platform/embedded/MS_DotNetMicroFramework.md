@@ -6,7 +6,7 @@
 
 ## 概要
 
-Arduino（Arduino Wiring sketches（`DNET_ArduinoWiringSketches.md`））のような\
+Arduino（[Arduino Wiring sketches](DNET_ArduinoWiringSketches)）のような\
 小型マイコンボード用の技術で、
 
 - 後述の Netduino や、
@@ -84,7 +84,7 @@ Arduino（Arduino Wiring sketches（`DNET_ArduinoWiringSketches.md`））のよ�
 
 #### コンセプト
 
-Arduino（Arduino Wiring sketches（`DNET_ArduinoWiringSketches.md`））のような思想で、
+Arduino（[Arduino Wiring sketches](DNET_ArduinoWiringSketches)）のような思想で、
 
 - ハードウェアコンポーネントをソフトウェアライブラリでカプセル化する\
   というコンセプトを採っている。
@@ -141,7 +141,7 @@ Arduino（Arduino Wiring sketches（`DNET_ArduinoWiringSketches.md`））のよ�
 
 ### 電子工作
 
-- 電子工作 - 開発基盤部会 Wiki（`DNET_Electronics.md`）
+- [電子工作 - 開発基盤部会 Wiki](DNET_Electronics)
 
 ### その他
 

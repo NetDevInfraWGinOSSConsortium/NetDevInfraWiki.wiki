@@ -115,10 +115,10 @@ ReactTemplate
 
 Node.js、React、TypeScript、webpack からなる。
 
-- Node.js（`DNET_NodeJs.md`）
-- React（`DNET_React.md`）
+- [Node.js](DNET_NodeJs)
+- [React](DNET_React)
 - [TypeScript](MS_TypeScript)
-- webpack（`DNET_Webpack.md`）
+- [webpack](DNET_Webpack)
 
 > **補足（各要素の役割と現況）**:
 >
@@ -646,12 +646,12 @@ WebAPI からデータを取得しリスト表示する処理のテスト画面�
 
 #### JavaScript - React
 
-- JavaScript（`DNET_JavaScript.md`）
-  - React（`DNET_React.md`）
+- [JavaScript](DNET_JavaScript)
+  - [React](DNET_React)
 
 #### この処理を、create-react-appで作成し、掘り下げを行う。
 
-React のセカンド・ステップ（`DNET_ReactSecondStep.md`）
+[React のセカンド・ステップ](DNET_ReactSecondStep)
 
 > **移行メモ（`create-react-app` は非推奨になった）**: 参考リンクが挙げる\
 > **`create-react-app`（CRA）は、React 公式から非推奨**とされた\

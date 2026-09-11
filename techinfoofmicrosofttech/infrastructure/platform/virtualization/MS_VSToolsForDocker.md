@@ -114,13 +114,13 @@
 
 [ASP.NET Core MVC](MS_ASPNETCoreMVC) アプリケーションの作成
 
-- Docker（`DNET_Docker.md`）サポートなし
+- [Docker](DNET_Docker)サポートなし
 - 認証なし
 
 ### プロジェクトの設定
 
 - プロジェクトを作成した後にプロジェクトを右クリックして\
-  Docker（`DNET_Docker.md`）サポートを追加\
+  [Docker](DNET_Docker)サポートを追加\
   （VS2019 では、「コンテナー オーケストレーター」を選択。後述の「手順５」を参照）
 
 ![手順１](MS_VSToolsForDocker_1.png)
@@ -138,7 +138,7 @@
 ![手順３](MS_VSToolsForDocker_3.png)
 
 - [Docker for Windows](MS_DockerForWindows) のインストール・ウィザード\
-  （Docker（`DNET_Docker.md`）≒ Linux コンテナなので\
+  （[Docker](DNET_Docker)≒ Linux コンテナなので\
   下の Check Box は外しておく）
 
 ![手順４](MS_VSToolsForDocker_4.png)
@@ -149,7 +149,7 @@
 
 ### デバッグ実行の準備
 
-- デバッグのドロップダウン・リストから Docker（`DNET_Docker.md`）を選択した状態で\
+- デバッグのドロップダウン・リストから [Docker](DNET_Docker)を選択した状態で\
   デバッグ実行しようとすると、以下のエラー・メッセージが表示されるが、\
   Docker CE for Windows（Docker Community Edition for Windows）\
   （[Docker for Windows](MS_DockerForWindows) を参照）は\
@@ -166,7 +166,7 @@
 ![手順８](MS_VSToolsForDocker_8.png)
 
 - エラー・メッセージが以下のように変更される\
-  （Docker（`DNET_Docker.md`）が実行されていないとのこと）。
+  （[Docker](DNET_Docker)が実行されていないとのこと）。
 
 ![手順９](MS_VSToolsForDocker_9.png)
 
@@ -182,7 +182,7 @@
 
 - この時点で、以下の docker コマンドを cmd から実行すると、\
   docker コマンドが適切に実行され結果が返り、\
-  Docker（`DNET_Docker.md`）（のクライアント）が実行されていることを確認する。
+  [Docker](DNET_Docker)（のクライアント）が実行されていることを確認する。
 
 ```
 > docker version
@@ -218,7 +218,7 @@
 ![手順15](MS_VSToolsForDocker_15.png)
 
 - これにより、アプリケーションが [Hyper-V コンテナ](MS_HyperVContainer) 内の\
-  Docker（`DNET_Docker.md`）（Linux コンテナ）で起動し、デバッグが開始される。
+  [Docker](DNET_Docker)（Linux コンテナ）で起動し、デバッグが開始される。
 
 > **補足（「ボリューム共有」でつまずく理由と、現在の状況）**: 手順13〜14 の\
 > エラーは、**Docker for Windows の最も有名なつまずきどころ**だった。
@@ -286,7 +286,7 @@
 
 #### 余談：PDBのタイプ
 
-Docker（`DNET_Docker.md`）側でライブラリのデバッグをする場合、\
+[Docker](DNET_Docker)側でライブラリのデバッグをする場合、\
 ライブラリの PDB が、\
 「完全（full）」ではなくて、「ポータブル（portable）」である必要がある。
 
@@ -326,7 +326,7 @@ Docker（`DNET_Docker.md`）側でライブラリのデバッグをする場合�
 ## 手順２
 
 - より実践的な開発環境を構成したい。
-  - Web サーバ：Docker（`DNET_Docker.md`）側の\
+  - Web サーバ：[Docker](DNET_Docker)側の\
     Kestrel（[ASP.NET CoreのWebサーバ](MS_ASPNETCoreWebServer) を参照）で動作する。
   - DB：ホスト側の DB で動作する。
 
@@ -500,17 +500,17 @@ Express の場合は、SQL Server 構成マネージャーの設定も必要に�
 
 #### オーケストレーション
 
-Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を使用して、\
+Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を使用して、\
 コンテナ・オーケストレーションを行う。
 
 - Web サーバを、Kestrel（[ASP.NET CoreのWebサーバ](MS_ASPNETCoreWebServer) を参照）から\
-  nginx（`DNET_nginx.md`）プロキシ経由に変更する。
+  [nginx](DNET_nginx)プロキシ経由に変更する。
 
-- Docker Hub から、[ASP.NET Core](MS_ASPNETCore) + nginx（`DNET_nginx.md`）の\
+- Docker Hub から、[ASP.NET Core](MS_ASPNETCore) + [nginx](DNET_nginx)の\
   イメージ・ファイルを取得する（「nginx:latest」と「aspnetcore:latest」）。
 
 - 上記の２つのコンテナを作成・管理する場合、\
-  Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を利用する。
+  Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を利用する。
 
 > **移行メモ（誤字）**: 移行元の「２つのコンテナを**作成を・管理する**場合」を\
 > 「２つのコンテナを**作成・管理する**場合」に修正した。
@@ -518,7 +518,7 @@ Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を使用�
 #### 構成
 
 - ホスト(VPNKit？の 8888)
-  - -> nginx-proxy（`DNET_nginx.md`）コンテナ (nginx の 80)
+  - -> [nginx-proxy](DNET_nginx)コンテナ (nginx の 80)
   - -> [ASP.NET Core](MS_ASPNETCore) コンテナ\
     (Kestrel（[ASP.NET CoreのWebサーバ](MS_ASPNETCoreWebServer) を参照）の 5000)と\
     ブリッジする。
@@ -536,7 +536,7 @@ Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を使用�
 
 #### docker コマンド
 
-（Docker（`DNET_Docker.md`）の該当節を参照）
+（[Docker](DNET_Docker)の該当節を参照）
 
 - docker image
   - docker image ls
@@ -580,9 +580,9 @@ Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を使用�
 
 #### Kitematic のインストール
 
-（Kitematic（`DNET_Kitematic.md`）を参照）
+（[Kitematic](DNET_Kitematic)を参照）
 
-- Kitematic（`DNET_Kitematic.md`）は GUI の Docker（`DNET_Docker.md`）管理ツール。
+- [Kitematic](DNET_Kitematic)は GUI の [Docker](DNET_Docker)管理ツール。
 
 - Windows 環境からは、以下のように [Docker for Windows](MS_DockerForWindows) の\
   タスクトレイ (Task tray) の Context Menu からダウンロードする。
@@ -798,7 +798,7 @@ ENTRYPOINT ["dotnet", "WebApplication1.dll"]
 
 #### nginx コンテナ
 
-（nginx については nginx（`DNET_nginx.md`）を参照）
+（nginx については [nginx](DNET_nginx)を参照）
 
 nginx フォルダに Dockerfile ファイル（Dockerfile）を作成する。\
 ※ nginx フォルダは、\
@@ -817,7 +817,7 @@ nginx フォルダに default.conf を作成する。\
 
 #### 既定値
 
-（nginxでASP.NET Coreをホストする（`DNET_NginxHostASPNETCore.md`）の該当節を参照）
+（[nginxでASP.NET Coreをホストする](DNET_NginxHostASPNETCore)の該当節を参照）
 
 ```nginx
 server {
@@ -919,7 +919,7 @@ links:
 
 ### Docker Compose ファイルの編集
 
-Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））ファイル\
+Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）ファイル\
 （docker-compose.yml）の編集
 
 #### 既定値
@@ -1622,7 +1622,7 @@ public IActionResult About()
 ## 手順５
 
 VS2019 で素のプロジェクト・テンプレートを\
-生成して Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を\
+生成して Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を\
 やってみた。\
 （前述の手順４までは、VS2017 で実行している）
 
@@ -1649,7 +1649,7 @@ VS2019 で素のプロジェクト・テンプレートを\
 VS2019 では、「コンテナー オーケストレーター」が追加されている。
 
 - VS2017 では「Docker サポート」で\
-  Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））が\
+  Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）が\
   構成されていたが、
 
 - VS2019 の「Docker サポート」では Docker File が追加されるダケになった。
@@ -1697,11 +1697,11 @@ VS2019 では、「コンテナー オーケストレーター」が追加され
 
 #### Dockerファイルとは？
 
-Dockerファイル（`DNET_Dockerfile.md`）を参照。
+[Dockerファイル](DNET_Dockerfile)を参照。
 
 #### 生成されたDockerファイル
 
-Dockerファイル（`DNET_Dockerfile.md`）の該当節を参照。
+[Dockerファイル](DNET_Dockerfile)の該当節を参照。
 
 ### Docker Composeファイル
 
@@ -1926,7 +1926,7 @@ dotnetapp-dev                          latest              beccad7e863b        1
 #### Docker Compose単体使い
 
 - 生成されたプロジェクトに「コンテナー オーケストレーター」の\
-  Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を選択して追加。
+  Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を選択して追加。
 
 - docker-compose.yml と docker-compose.override.yml が生成されるのでマージする。\
   （マージすると言いつつ、以下の部分を修正してある。）
@@ -1991,13 +1991,13 @@ docker-compose up -d
 
 - 平たく言って、
   - 前述の手順２の Open 棟梁テンプレートを、
-  - 前述の手順４の Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））で\
+  - 前述の手順４の Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）で\
     動かす。
 
 - ...そう思ったけど、面倒なのでやってない（出来るという情報はキャッチしている）。
 
 - 後日、[Visual Studio Kubernetes Tools](MS_VSKubernetesTools) の手順８の\
-  Docker Compose → Kubernetes（`DNET_Kubernetes.md`）の流れの中で、\
+  Docker Compose → [Kubernetes](DNET_Kubernetes)の流れの中で、\
   実施する運びとなった。
 
 ## 続き
@@ -2103,7 +2103,7 @@ https://github.com/daisukenishino2/EvaluateAspNetCoreOnDocker/tree/master/WebApp
 
 ### データストア・コンテナ関連
 
-Dockerコンポーズ（`DNET_DockerCompose.md`）の該当節に移動。
+[Dockerコンポーズ](DNET_DockerCompose)の該当節に移動。
 
 ### OSSコンソーシアム
 
@@ -2116,11 +2116,11 @@ Dockerコンポーズ（`DNET_DockerCompose.md`）の該当節に移動。
   - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
 
 - 開発基盤部会 Wiki
-  - Docker（`DNET_Docker.md`）
-  - Dockerコマンド（`DNET_DockerCommand.md`）
-  - Dockerファイル（`DNET_Dockerfile.md`）
-  - Dockerレジストリ（`DNET_DockerRegistry.md`）
-  - Dockerコンポーズ（`DNET_DockerCompose.md`）
+  - [Docker](DNET_Docker)
+  - [Dockerコマンド](DNET_DockerCommand)
+  - [Dockerファイル](DNET_Dockerfile)
+  - [Dockerレジストリ](DNET_DockerRegistry)
+  - [Dockerコンポーズ](DNET_DockerCompose)
 
 #### Blog
 

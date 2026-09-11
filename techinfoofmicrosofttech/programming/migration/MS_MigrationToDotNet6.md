@@ -177,11 +177,11 @@
 
 #### 開発基盤部会 Wiki
 
-- .NET Core on Linux（`DNET_DotNetCoreOnLinux.md`）
-  - .NET Core on Linuxのポイント（`DNET_DotNetCoreOnLinux.md`）
-  - .NET Coreのインストールとデプロイ（`DNET_DotNetCoreInstallDeploy.md`）
-  - ASP.NET Coreのインストールとデプロイ（`DNET_ASPNETCoreInstallDeploy.md`）
-    - nginxでASP.NET Coreをホストする（`DNET_nginx.md`）
+- [.NET Core on Linux](DNET_DotNetCoreOnLinuxOverview)
+  - [.NET Core on Linuxのポイント](DNET_DotNetCoreOnLinux)
+  - [.NET Coreのインストールとデプロイ](DNET_DotNetCoreInstallDeploy)
+  - [ASP.NET Coreのインストールとデプロイ](DNET_ASPNETCoreInstallDeploy)
+    - [nginxでASP.NET Coreをホストする](DNET_NginxHostASPNETCore)
 
 ---
 

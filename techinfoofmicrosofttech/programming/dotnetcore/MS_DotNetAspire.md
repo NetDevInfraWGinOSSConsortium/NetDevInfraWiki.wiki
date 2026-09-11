@@ -92,7 +92,7 @@
 
 ## 参考
 
-- ASP.NET Coreをスクラッチでコンテナ化する際の手順（`DNET_ASPNETCoreContainerSteps.md`）
+- [ASP.NET Coreをスクラッチでコンテナ化する際の手順](DNET_ASPNETCoreContainerSteps)
 
 - https://techblog.jmdc.co.jp/entry/20251210
 - https://zenn.dev/microsoft/articles/dotnet-aspire

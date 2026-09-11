@@ -6589,4 +6589,6024 @@ PukiWiki 本体・プラグインの設定であり、コンテンツではな�
 
 数フェーズ移行を実施したが、低性能のLLMで実施した結果、精度が低かったため一度、ロールバックした。
 
+### フェーズ1（10ページ）
 
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「サービス」「DX」節の先頭から、\
+サービス系 7 ページと DX 系 3 ページを移行した。添付ファイルは無し。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| サービス | [`DNET_Service.md`](DNET_Service) | `dotnetdevinfra/` | 2020-11-13 |
+| 企画 | [`DNET_ServicePlanning.md`](DNET_ServicePlanning) | `dotnetdevinfra/` | 2020-11-13 |
+| 価値 | [`DNET_ServiceValue.md`](DNET_ServiceValue) | `dotnetdevinfra/` | 2021-11-02 |
+| 技術 | [`DNET_Technology.md`](DNET_Technology) | `dotnetdevinfra/` | 2023-11-22 |
+| 見積 | [`DNET_ServiceEstimation.md`](DNET_ServiceEstimation) | `dotnetdevinfra/` | 2021-11-15 |
+| 運用・保守 | [`DNET_ServiceOperationMaintenance.md`](DNET_ServiceOperationMaintenance) | `dotnetdevinfra/` | 2020-03-07 |
+| 資格 | [`DNET_Qualification.md`](DNET_Qualification) | `dotnetdevinfra/` | 2024-03-21 |
+| SaaS設計のポイント | [`DNET_SaaSDesignPoints.md`](DNET_SaaSDesignPoints) | `dotnetdevinfra/` | 2026-06-23 |
+| DXのポイント | [`DNET_DXPoints.md`](DNET_DXPoints) | `dotnetdevinfra/` | 2023-01-23 |
+| ユースケース検証（DX系） | [`DNET_UseCaseVerificationDX.md`](DNET_UseCaseVerificationDX) | `dotnetdevinfra/` | 2022-07-26 |
+
+#### ファイル名の決定について
+
+`DNET_FrontPage.md`（ロールバック前の移行で作成済み）と TODO.md の予約名が\
+2 件で食い違っていた。TODO.md に「当該サイトの移行を再開する際は、これらの\
+ファイル名で作成すること」と明記されており、また techinfoofmicrosofttech 側の\
+移行済みページが既に予約名でプレースホルダを書いているため、\
+**TODO.md の予約名を採用**し、`DNET_FrontPage.md` 側を修正した。
+
+| 元ページ名 | FrontPage の記載 | TODO.md の予約 | 採用 |
+| --- | --- | --- | --- |
+| 技術 | `DNET_ServiceTechnology.md` | `DNET_Technology.md` | TODO.md |
+| ユースケース検証（DX系） | `DNET_DXUseCases.md` | `DNET_UseCaseVerificationDX.md` | TODO.md |
+
+#### `DNET_FrontPage.md` のその他の修正
+
+「資格」の配下に挙げられていた 4 項目は、元 Wiki では独立ページではなく\
+「資格」ページ内のアンカーだった（ロールバック前の移行が独立ページ名を\
+与えてしまっていた）。実体に合わせて次のように修正した。
+
+| FrontPage の記載 | 実体 |
+| --- | --- |
+| `DNET_QualificationManagement.md` | 「資格」ページ内のアンカー |
+| `DNET_QualificationSecurity.md` | `SC` ページ（`DNET_SC.md`）へのリンク |
+| `DNET_QualificationStrategy.md` | `ST` ページ（`DNET_ST.md`）へのリンク |
+| `DNET_QualificationAnalyst.md` | `DS` ページ（`DNET_DS.md`）へのリンク |
+
+### フェーズ2（10ページ）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「DX」「BI / AI」節を移行した。添付ファイルは無し。\
+`機械学習（machine learning）`（51KB）、`人工知能（AI）`（35KB）、\
+`深層学習（deep learning）`（33KB）は当サイトでも大部のページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| DX設計のポイント | [`DNET_DXDesignPoints.md`](DNET_DXDesignPoints) | `dotnetdevinfra/` | 2022-07-26 |
+| IoT | [`DNET_IoT.md`](DNET_IoT) | `dotnetdevinfra/` | 2022-07-26 |
+| ビッグデータ | [`DNET_BigData.md`](DNET_BigData) | `dotnetdevinfra/` | 2022-07-26 |
+| BI / AI | [`DNET_BIAI.md`](DNET_BIAI) | `dotnetdevinfra/` | 2026-05-13 |
+| ビジネス インテリジェンス（BI） | [`DNET_BusinessIntelligence.md`](DNET_BusinessIntelligence) | `dotnetdevinfra/` | 2024-04-03 |
+| 人工知能（AI） | [`DNET_ArtificialIntelligence.md`](DNET_ArtificialIntelligence) | `dotnetdevinfra/` | 2024-04-10 |
+| 機械学習（machine learning） | [`DNET_MachineLearning.md`](DNET_MachineLearning) | `dotnetdevinfra/` | 2025-10-30 |
+| 深層学習（deep learning） | [`DNET_DeepLearning.md`](DNET_DeepLearning) | `dotnetdevinfra/` | 2025-10-31 |
+| 強化学習（Reinforcement Learning） | [`DNET_ReinforcementLearning.md`](DNET_ReinforcementLearning) | `dotnetdevinfra/` | 2026-04-10 |
+| 生成系AI（Generative AI） | [`DNET_GenerativeAI.md`](DNET_GenerativeAI) | `dotnetdevinfra/` | 2026-07-23 |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_ArtificialIntelligence.md` | 「まだ持ってい。」で切れていた文を「まだ持っていない。」に補った |
+| `DNET_DeepLearning.md` | 「層の深」→「層の深さ」、「SNACR」→「SNARC」、「ポップフィールドネットワーク」→「ホップフィールドネットワーク」 |
+| `DNET_IoT.md` | 参考リンク【第7回】のURLが【第6回】と同一だったため `_07` に修正 |
+| `DNET_SaaSDesignPoints.md` | 「Lets’s Encrypt」→「Let's Encrypt」 |
+
+#### 元 Wiki 側のリンク切れ
+
+`DNET_IoT.md` の「デジタルツイン」節から\
+`index.php?人工知能（AI）：予測・診断・最適化` へリンクしていたが、\
+当該ページはダンプに存在しない。移行メモを添えてリンクを外した。
+
+#### 表の縦セル結合について
+
+`機械学習（machine learning）` の「機械学習の分類」表は PukiWiki の\
+縦セル結合（`|~|`）を使っていたが、GitHub Markdown では表現できないため\
+空セルとし、移行メモを添えた。
+
+### フェーズ3（10ページ・添付 3 点）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「Linux」節 8 ページと「Java」節 2 ページを移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Linux | [`DNET_Linux.md`](DNET_Linux) | `dotnetdevinfra/` | 2020-03-21 |
+| Linuxのディストリビューション | [`DNET_LinuxDistributions.md`](DNET_LinuxDistributions) | `dotnetdevinfra/` | 2021-04-15 |
+| Linuxを触ってみる。 | [`DNET_TryLinux.md`](DNET_TryLinux) | `dotnetdevinfra/` | 2021-10-11 |
+| Linuxの各種 基礎 | [`DNET_LinuxBasics.md`](DNET_LinuxBasics) | `dotnetdevinfra/` | 2024-11-19 |
+| Linuxの各種 手順 | [`DNET_LinuxProcedures.md`](DNET_LinuxProcedures) | `dotnetdevinfra/` | 2025-08-04 |
+| Docker | [`DNET_Docker.md`](DNET_Docker) | `dotnetdevinfra/` | 2026-05-21 |
+| Open PaaS | [`DNET_OpenPaaS.md`](DNET_OpenPaaS) | `dotnetdevinfra/` | 2026-05-21 |
+| Linux上で動くWindows | [`DNET_WindowsOnLinux.md`](DNET_WindowsOnLinux) | `dotnetdevinfra/` | 2020-02-28 |
+| Java | [`DNET_Java.md`](DNET_Java) | `dotnetdevinfra/` | 2021-04-13 |
+| Javaを書いてみる。 | [`DNET_TryJava.md`](DNET_TryJava) | `dotnetdevinfra/` | 2020-02-25 |
+
+添付は `Javaを書いてみる。` の 3 点で、`DNET_TryJava_1.png`〜`_3.png` として取得した。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_TryJava.md` | 「イントラ・プロシキ」→「プロキシ」、「Oracke Java」→「Oracle Java」、「Adopt Open JDK」→「AdoptOpenJDK」。あわせて Eclipse Temurin への改称を補足した |
+| `DNET_Docker.md` | 「先頭にsodoを付与」→「sudo」 |
+| `DNET_LinuxDistributions.md` | 「日本のパシフィックハイテック日本国内パッケージ販売」の脱字を補い、CentOS Linux 7 の終息と AlmaLinux / Rocky Linux を補足した |
+| `DNET_Java.md` | Java SE 15 で止まっていたため、LTS 17 / 21 / 25 を補足した |
+
+#### 書きかけの節について
+
+`Linuxの各種 基礎` の「Advanced」節、`Docker` の「ストレージ・ドライバ」など、見出しのみで本文が無い節が複数ある。原文どおり見出しを残し、移行メモを添えた。
+
+### フェーズ4（10ページ）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「OSS」節 6 ページ、「開発環境」節 2 ページ、フェーズ3 で積み残した Java 系 1 ページ、および「クラウド」を移行した。添付は無し。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Java有償化について調べてみた。 | [`DNET_JavaLicensing.md`](DNET_JavaLicensing) | `dotnetdevinfra/` | 2022-04-08 |
+| OSS | [`DNET_OSS.md`](DNET_OSS) | `dotnetdevinfra/` | 2020-11-28 |
+| OSSのライセンス | [`DNET_OSSLicense.md`](DNET_OSSLicense) | `dotnetdevinfra/` | 2021-03-19 |
+| OSSの開発方法論 | [`DNET_OSSMethodology.md`](DNET_OSSMethodology) | `dotnetdevinfra/` | 2020-02-21 |
+| OSSのビジネスモデル | [`DNET_OSSBusinessModel.md`](DNET_OSSBusinessModel) | `dotnetdevinfra/` | 2020-02-17 |
+| OSSの導入事例 | [`DNET_OSSCaseStudy.md`](DNET_OSSCaseStudy) | `dotnetdevinfra/` | 2020-10-09 |
+| セキュリティ脆弱性対策ツール | [`DNET_OSSSecurityTools.md`](DNET_OSSSecurityTools) | `dotnetdevinfra/` | 2020-11-11 |
+| GitHub | [`DNET_GitHub.md`](DNET_GitHub) | `dotnetdevinfra/` | 2025-03-04 |
+| 開発環境 | [`DNET_DevelopmentEnvironment.md`](DNET_DevelopmentEnvironment) | `dotnetdevinfra/` | 2021-02-17 |
+| クラウド | [`DNET_Cloud.md`](DNET_Cloud) | `dotnetdevinfra/` | 2021-09-29 |
+
+#### ファイル名の食い違い（2 件目）
+
+フェーズ1 と同様、`DNET_FrontPage.md` と TODO.md の予約名が食い違っていたため、TODO.md の予約名を採用し FrontPage 側を修正した。
+
+| 元ページ名 | FrontPage の記載 | TODO.md の予約 | 採用 |
+| --- | --- | --- | --- |
+| クロスプラットフォーム開発ツール | `DNET_CrossPlatformTools.md` | `DNET_CrossPlatformDevTools.md` | TODO.md |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_OSSLicense.md` | 「TLSのサポート」→「LTS」、引用中の「SPサービス」→「ASPサービス」 |
+| `DNET_JavaLicensing.md` | 「今迄どうり」→「今迄どおり」。NFTC の期限付き無償提供と AdoptOpenJDK → Eclipse Temurin の改称を補足した |
+| `DNET_OSSCaseStudy.md` | WhiteSource → Mend の改称、Black Duck Software の独立を補足した |
+
+#### 表の結合セルについて
+
+`OSSのライセンス` のマトリックス表と `セキュリティ脆弱性対策ツール` の比較表は、PukiWiki の横結合（`|>|`）・縦結合（`|~|`）による 2 段ヘッダだった。GitHub Markdown では表現できないため、ヘッダは 1 段にまとめ、縦結合は「〃」として移行メモを添えた。
+
+### フェーズ5（10ページ・添付 28 点）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「BI / AI」節に積み残していた LLM 系 8 ページと、「その他」節の 2 ページを移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| テキスト生成系（Transformer系） | [`DNET_TextGenerationTransformer.md`](DNET_TextGenerationTransformer) | `dotnetdevinfra/` | 2026-07-23 |
+| LLMへの様々な質問例 | [`DNET_LLMQuestionExamples.md`](DNET_LLMQuestionExamples) | `dotnetdevinfra/` | 2026-04-06 |
+| LLMのユースケース | [`DNET_LLMUseCases.md`](DNET_LLMUseCases) | `dotnetdevinfra/` | 2026-06-09 |
+| LLMのPE | [`DNET_LLMPE.md`](DNET_LLMPE) | `dotnetdevinfra/` | 2026-07-02 |
+| LLMのRAG | [`DNET_LLMRAG.md`](DNET_LLMRAG) | `dotnetdevinfra/` | 2026-04-08 |
+| LLMのFT | [`DNET_LLMFT.md`](DNET_LLMFT) | `dotnetdevinfra/` | 2026-04-10 |
+| LLMエージェント | [`DNET_LLMAgent.md`](DNET_LLMAgent) | `dotnetdevinfra/` | 2026-07-21 |
+| 推論エージェント | [`DNET_ReasoningAgent.md`](DNET_ReasoningAgent) | `dotnetdevinfra/` | 2026-07-23 |
+| Github上の成果物 | [`DNET_GitHubAchievements.md`](DNET_GitHubAchievements) | `dotnetdevinfra/` | 2026-05-21 |
+| 某承用語集 | [`DNET_ApprovalGlossary.md`](DNET_ApprovalGlossary) | `dotnetdevinfra/` | 2025-04-04 |
+
+添付は `テキスト生成系（Transformer系）` の 27 点と `LLMのRAG` の 1 点。本文の `#ref` 出現順に `_1`〜`_27` / `_1` として取得した。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_LLMPE.md` | 「規模言語モデル」→「大規模言語モデル」。平方完成の例の解が式と一致しないため修正（解の公式の例と取り違えと思われる） |
+| `DNET_LLMRAG.md` | 「Retrireve」→「Retrieve」、「複座なネットワーク構造」→「複雑な」 |
+| `DNET_LLMFT.md` | 「TLSのサポート」→「LTS」 |
+| `DNET_LLMAgent.md` | 「前提スキーマがSON Schema」→「JSON Schema」 |
+| `DNET_LLMQuestionExamples.md` | 「散見さた」「文字列か可能な」「立ち向かりながら」「真疑を扱う」の誤記を修正 |
+| `DNET_LLMUseCases.md` | 「ブレークダウンが可能も得意」→「ブレークダウンも得意」、「文章構正」→「文章校正」 |
+| `DNET_TextGenerationTransformer.md` | 「Pre-Training dejective」→「objective」 |
+| `DNET_ReasoningAgent.md` | 「PRA定義」→「RPA定義」 |
+
+#### 元 Wiki 側のリンク切れ
+
+`推論エージェント` から `Reasoning Paradigms` / `Acting Paradigms` へリンクしていたが、いずれもダンプに存在しない。移行メモを添えてリンクを外し、[LLMエージェント](DNET_LLMAgent) の「推論・行動戦略（Reasoning & Acting Paradigms）」節を案内した。
+
+#### 図表レイアウトについて
+
+`テキスト生成系（Transformer系）` は PukiWiki の表組み（横結合 `|>|` を含む）で図とキャプションをレイアウトしていた。GitHub Markdown では表現できないため、図を縦に並べ、見出し的な説明文を各図の前に置く形に組み替え、移行メモを添えた。
+
+### フェーズ6（10ページ）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「開発環境」節（クラウド 4 ＋ ツール 5）と「その他」節の「リモワ関連」を移行した。添付は無し。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| AWSの評価環境を入手する | [`DNET_AWSTrialEnvironment.md`](DNET_AWSTrialEnvironment) | `dotnetdevinfra/` | 2025-03-03 |
+| AWS上に素早く環境を構築する | [`DNET_AWSQuickSetup.md`](DNET_AWSQuickSetup) | `dotnetdevinfra/` | 2025-03-03 |
+| GCEのSSDインスタンスで開発環境を作ってみた。 | [`DNET_GCEDevEnvironment.md`](DNET_GCEDevEnvironment) | `dotnetdevinfra/` | 2020-03-31 |
+| VM起動後の開発環境のセットアップ | [`DNET_VMSetup.md`](DNET_VMSetup) | `dotnetdevinfra/` | 2023-07-31 |
+| 統合開発環境 (IDE) | [`DNET_IDE.md`](DNET_IDE) | `dotnetdevinfra/` | 2022-02-28 |
+| 言語等に依存しない汎用開発支援ツール | [`DNET_GeneralDevTools.md`](DNET_GeneralDevTools) | `dotnetdevinfra/` | 2026-04-24 |
+| テスト・ツール類の歴史 | [`DNET_TestToolsHistory.md`](DNET_TestToolsHistory) | `dotnetdevinfra/` | 2021-02-18 |
+| クロスプラットフォーム開発ツール | [`DNET_CrossPlatformDevTools.md`](DNET_CrossPlatformDevTools) | `dotnetdevinfra/` | 2021-06-16 |
+| クラウド・インフラ自動化ツール | [`DNET_CloudAutomationTools.md`](DNET_CloudAutomationTools) | `dotnetdevinfra/` | 2021-04-26 |
+| リモワ関連 | [`DNET_RemoteWork.md`](DNET_RemoteWork) | `dotnetdevinfra/` | 2021-06-14 |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_GCEDevEnvironment.md` | 「ネットワークキング」→「ネットワーキング」 |
+| `DNET_TestToolsHistory.md` | 「自動化できるとから」→「自動化できるところから」 |
+| `DNET_AWSQuickSetup.md` | 「有効しておく」→「有効にしておく」、「指定しているが」の脱字を補った |
+
+### フェーズ7（10ページ・添付 3 点）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` の「その他」節（翻訳・動画・子供向け）と「各種データ分析の例」の索引ページを移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 翻訳関連 | [`DNET_Translation.md`](DNET_Translation) | `dotnetdevinfra/` | 2024-07-22 |
+| 動画関連 | [`DNET_Video.md`](DNET_Video) | `dotnetdevinfra/` | 2022-03-06 |
+| 動画作成 | [`DNET_VideoCreation.md`](DNET_VideoCreation) | `dotnetdevinfra/` | 2024-09-03 |
+| 動画編集 | [`DNET_VideoEditing.md`](DNET_VideoEditing) | `dotnetdevinfra/` | 2024-09-03 |
+| 動画音声の翻訳 | [`DNET_VideoTranslation.md`](DNET_VideoTranslation) | `dotnetdevinfra/` | 2025-01-04 |
+| 動画コンテンツ | [`DNET_VideoContent.md`](DNET_VideoContent) | `dotnetdevinfra/` | 2024-09-03 |
+| 子供向けトピック | [`DNET_KidsTopics.md`](DNET_KidsTopics) | `dotnetdevinfra/` | 2023-02-21 |
+| ゲームの作り方 | [`DNET_GameDevelopment.md`](DNET_GameDevelopment) | `dotnetdevinfra/` | 2023-02-21 |
+| GIMPで絵を描く方法 | [`DNET_GIMPDrawing.md`](DNET_GIMPDrawing) | `dotnetdevinfra/` | 2025-03-10 |
+| 各種データ分析の例 | [`DNET_DataAnalysisExamples.md`](DNET_DataAnalysisExamples) | `dotnetdevinfra/` | 2025-04-25 |
+
+添付は `動画音声の翻訳` の 3 点で、`DNET_VideoTranslation_1.png`〜`_3.png` として取得した。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_VideoTranslation.md` | 「翻訳できるよが」→「翻訳できるが」、「若干課金されるがは」→「若干課金されるが」 |
+| `DNET_GameDevelopment.md` | 「コードが合っても」→「コードが有っても」 |
+| `DNET_VideoEditing.md` | 「同じでプラグイン・操作で」→「同じプラグイン・操作で」 |
+| `DNET_GIMPDrawing.md` | 「変えれる」→「変えられる」、「違い連続していることが条件」の脱字を補った |
+
+なお `各種データ分析の例` からリンクする 5 ページはフェーズ8 で移行する。
+
+### フェーズ8（10ページ・添付 11 点）
+
+配置先: `dotnetdevinfra/`
+
+`各種データ分析の例` からリンクする 5 ページ（＋ 家族ページの `陰謀論の仕組み`）と、
+参照数の多い TODO 予約ページ 4 件を移行した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| データ分析例 - マーケティング | [`DNET_DataAnalysisMarketing.md`](DNET_DataAnalysisMarketing) | `dotnetdevinfra/` | 2025-04-25 |
+| データ分析例 - 施策の傾向 | [`DNET_DataAnalysisPolicy.md`](DNET_DataAnalysisPolicy) | `dotnetdevinfra/` | 2025-04-25 |
+| データ分析例 - お金の話 | [`DNET_DataAnalysisMoney.md`](DNET_DataAnalysisMoney) | `dotnetdevinfra/` | 2026-06-14 |
+| データ分析例 - コロワク系 | [`DNET_DataAnalysisCovidVaccine.md`](DNET_DataAnalysisCovidVaccine) | `dotnetdevinfra/` | 2025-04-25 |
+| データ分析例 - 宇露戦争 | [`DNET_DataAnalysisUkraine.md`](DNET_DataAnalysisUkraine) | `dotnetdevinfra/` | 2026-02-12 |
+| データ分析例 - 陰謀論の仕組み | [`DNET_DataAnalysisConspiracy.md`](DNET_DataAnalysisConspiracy) | `dotnetdevinfra/` | 2026-03-30 |
+| 要素技術 | [`DNET_ElementalTechnologies.md`](DNET_ElementalTechnologies) | `dotnetdevinfra/` | 2023-06-21 |
+| Linux OSの基礎的トピック | [`DNET_LinuxBasicTopics.md`](DNET_LinuxBasicTopics) | `dotnetdevinfra/` | 2020-02-27 |
+| データ・パイプライン | [`DNET_DataPipeline.md`](DNET_DataPipeline) | `dotnetdevinfra/` | 2022-07-28 |
+| データ解析 | [`DNET_DataAnalytics.md`](DNET_DataAnalytics) | `dotnetdevinfra/` | 2024-05-08 |
+
+添付は 11 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_DataAnalysisMoney.md` | `_1.png`（xauusd_cur.png）、`_2.png`（hoge.png） |
+| `DNET_DataAnalysisUkraine.md` | `_1.jpg`（20220528_222244.jpg） |
+| `DNET_DataAnalysisConspiracy.md` | `_1.png`（1.png）、`_2.jpg`（2.jpg）、`_3.jpg`（11.jpg）、`_4.jpg`（21.jpg）、`_5.png`（3.png） |
+| `DNET_DataPipeline.md` | `_1.png`（無題.png）、`_2.png`（無題2.png）、`_3.png`（無題3.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_DataAnalysisMarketing.md` | 「自出」→「出自」、「オプトエレクトニクス」→「オプトエレクトロニクス」、「ピーディーに」→「スピーディーに」 |
+| `DNET_DataAnalysisPolicy.md` | 「一般可」→「一般化」、「着手次期」→「着手時期」、「Jupiter Notebook」→「Jupyter Notebook」 |
+| `DNET_DataAnalysisMoney.md` | 「投棄に使えない」→「投機に使えない」、「関節的」→「間接的」、「日米間税交渉」→「日米関税交渉」、「消費制廃止」→「消費税廃止」、「資産・借金の現象」→「資産・借金の減少」 |
+| `DNET_DataAnalysisUkraine.md` | 「領選挙」→「大統領選挙」、「自由投入党」→「自由党入党」、「リスアニア」→「リトアニア」、Jimmy Dore の Twitter リンクの表示名が「Jackson Hinkle」になっていたのを修正 |
+| `DNET_DataAnalysisConspiracy.md` | 「リクス」→「リスク」、「アケメネス朝ルシア」→「アケメネス朝ペルシア」、「エプシタイン・ファイル」→「エプスタイン・ファイル」、安倍晋三銃撃事件「1922」→「2022」 |
+| `DNET_DataAnalytics.md` | リフト値の式の括弧の対応が崩れていたため補った |
+
+#### 移行メモ
+
+- `データ分析例 - コロワク系` は元ページが見出しの骨格のみの書きかけで、
+  「背景」「問題」「結果」「参考」の大半に本文が無い。構成をそのまま維持し 移行メモ に明記した。
+
+- `データ解析` の「アソシエーション分析」の「データ」「計算方法」の項は元ページで「...」のまま。
+
+- `データ分析例 - 陰謀論の仕組み` の冒頭の 4 画像は、PukiWiki の表組み（1 行 4 セル）で
+  並べられていたため、ヘッダのない 4 列テーブルとして再現した。
+
+- `データ分析例 - 宇露戦争` の「統一協会の問題」節から
+  `データ分析例 - 宇露戦争 - 陰謀論の仕組み` という存在しないページへのリンクがあったため、
+  正しい `データ分析例 - 陰謀論の仕組み` に張り替えた。
+
+- `データ分析例 - 宇露戦争` の「軍事系」節で `Military Watch Magazine` が
+  2 回重複して記載されていたため 1 件に統合した。
+
+- 情勢分析系の 4 ページ（`宇露戦争` `コロワク系` `お金の話` `陰謀論の仕組み`）は
+  元Wiki著者の個人的な見解・主張を含むため、内容は変更せず、その旨を 移行メモ に明記した。
+
+- `データ分析例 - 宇露戦争` の子ページ 17 件（エンディング／イベント 1〜3／エピローグ／
+  The Twitter Files ほか）は TODO.md に予約のみ行い、移行は次フェーズ以降とする。
+
+### フェーズ9（10ページ・添付 4 点）
+
+配置先: `dotnetdevinfra/`
+
+`DNET_FrontPage.md` からのリンクは全て移行済みとなったため、以降は TODO.md の予約から
+参照数の多いものを選ぶ。本フェーズはデータサイエンス／データ分析の幹となる 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| データサイエンス力 | [`DNET_DataScienceSkill.md`](DNET_DataScienceSkill) | `dotnetdevinfra/` | 2025-08-03 |
+| データサイエンティスト | [`DNET_DataScientist.md`](DNET_DataScientist) | `dotnetdevinfra/` | 2023-02-26 |
+| データ分析 | [`DNET_DataAnalysis.md`](DNET_DataAnalysis) | `dotnetdevinfra/` | 2023-10-03 |
+| クロス集計分析 | [`DNET_CrossTabulationAnalysis.md`](DNET_CrossTabulationAnalysis) | `dotnetdevinfra/` | 2022-08-24 |
+| ベイズ統計 | [`DNET_BayesianStatistics.md`](DNET_BayesianStatistics) | `dotnetdevinfra/` | 2024-04-26 |
+| 統計解析 | [`DNET_StatisticalAnalysis.md`](DNET_StatisticalAnalysis) | `dotnetdevinfra/` | 2024-06-11 |
+| EAI/ETL | [`DNET_EAIETL.md`](DNET_EAIETL) | `dotnetdevinfra/` | 2020-09-19 |
+| NoSQL | [`DNET_NoSQL.md`](DNET_NoSQL) | `dotnetdevinfra/` | 2020-10-27 |
+| 分散処理 | [`DNET_DistributedProcessing.md`](DNET_DistributedProcessing) | `dotnetdevinfra/` | 2021-03-19 |
+| ハブ＆メッセージ・サービス | [`DNET_HubAndMessageService.md`](DNET_HubAndMessageService) | `dotnetdevinfra/` | 2022-07-28 |
+
+添付は 4 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_DataScienceSkill.md` | `_1.png`（無題.png） |
+| `DNET_HubAndMessageService.md` | `_1.png`（無題1.png） |
+| `DNET_BayesianStatistics.md` | `_1.jpg`（1.jpg） |
+| `DNET_StatisticalAnalysis.md` | `_1.png`（ノルム.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_DataScientist.md` | 「ジャイルによる」→「アジャイルによる」 |
+| `DNET_HubAndMessageService.md` | 「幣部会」→「弊部会」 |
+| `DNET_EAIETL.md` | 「47全銀システム」→「全銀システム」（前行の箇条書き番号の混入と判断） |
+| `DNET_DistributedProcessing.md` | 「二時記憶」→「二次記憶」、「Linearlizability」→「Linearizability」、Eventual Consistency の説明「Lazyは、Strong Consistencyを保証する。」→「Eventual Consistency」（直前の記述と矛盾）、「返さない」の脱字、「ZABと比較する複雑な仕組」→「比較すると」、「定足数が同意があれば」→「定足数の同意があれば」 |
+| `DNET_CrossTabulationAnalysis.md` | 「だだし」→「ただし」、「スタース・キーマ」→「スター・スキーマ」、「調査可能する」→「調査可能にする」、レコメンド応用２が 2 つ続いていたため後者を「レコメンド応用３」に |
+| `DNET_DataAnalysis.md` | 「Algorism」→「Algorithm」、「季節製以外」→「季節性以外」、「[移動平均]を選択肢」→「選択し」、「図表を用いずには」→「用いずに」、「機会に格差」→「機会の格差」、「新しい者でも」→「新しい物でも」、「影響受ける」→「影響を受ける」、「工業製品がを海外に」→「工業製品を海外に」 |
+| `DNET_BayesianStatistics.md` | 「1 - 20/10,000」→「1 - 20/100,000」（算出値 0.9998 と不整合）、「パタメタ学習」→「パラメタ学習」、括弧の対応が崩れていた式を補った |
+| `DNET_StatisticalAnalysis.md` | 「y=γx1+βx2+αという単回帰」→「重回帰」、有意水準「0.01（10%）」→「0.01（1%）」、「McNemaの検定」→「McNemarの検定」、「仮定したいるため」→「仮定しているため」、「損失関数を小さくなったか」→「損失関数が小さくなったか」、「ランダムの選択し」→「ランダムに選択し」、「特微量」→「特徴量」、「らいし」→「らしい」、一般化線形モデルの「拡張された拡張」→「拡張」、一般化線形混合モデルの途切れた文末を整理 |
+
+#### 移行メモ
+
+- `DNET_DataAnalysis.md` の「定量分析 > プロセス」表と「分析の目的で分類」の 3 表は、
+  元表が PukiWiki の縦横セル結合（`|>|` `|~|`）を多用していたため、
+  結合セルを 〃 / － に置き換えて再現した。
+
+- `DNET_StatisticalAnalysis.md` の「数量化理論Ⅰ類」のダミー変数表は、
+  元表が「曜日」「天候」の 2 段ヘッダだったため 1 段に展開した。
+  「ロジスティック回帰分析」の表も同様に「含有率：物質A」の形式に展開した。
+
+- `DNET_StatisticalAnalysis.md` では「離散分布」「連続分布」の PukiWiki アンカが
+  双方 `#r5c60594` で重複していたため、見出しごとの別アンカとして扱った。
+
+- `DNET_DataAnalysis.md` の「アンケート」節の PPDAC のリンク先は
+  `BI / AI` ページのアンカ `#ef5f4720` になっていたが、当該アンカは
+  `データサイエンティスト` の「ビジネス力（イノベーション力）」節のものであるため、
+  [`DNET_DataScientist.md`](DNET_DataScientist) に張り替えた。
+
+- 数式・コード片は元ページの整形済みテキスト（行頭スペース）をそのまま
+  フェンス付きコード ブロックに移した（アスキー・アートの罫線を含むため）。
+
+### フェーズ10（10ページ・添付 21 点）
+
+配置先: `dotnetdevinfra/`
+
+AI / 機械学習 / 深層学習系の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| AIの活用例 | [`DNET_AIUseCases.md`](DNET_AIUseCases) | `dotnetdevinfra/` | 2024-04-10 |
+| 言語処理（AI） | [`DNET_NLPAI.md`](DNET_NLPAI) | `dotnetdevinfra/` | 2025-10-31 |
+| 画像処理とコンピュータビジョン（AI） | [`DNET_ImageProcessingCVAI.md`](DNET_ImageProcessingCVAI) | `dotnetdevinfra/` | 2024-05-15 |
+| 画像処理とコンピュータビジョン | [`DNET_ImageProcessingCV.md`](DNET_ImageProcessingCV) | `dotnetdevinfra/` | 2023-06-23 |
+| ニューラルネットワーク | [`DNET_NeuralNetwork.md`](DNET_NeuralNetwork) | `dotnetdevinfra/` | 2024-12-09 |
+| 機械学習の理論 | [`DNET_MachineLearningTheory.md`](DNET_MachineLearningTheory) | `dotnetdevinfra/` | 2026-07-23 |
+| ChatGPT | [`DNET_ChatGPT.md`](DNET_ChatGPT) | `dotnetdevinfra/` | 2026-06-29 |
+| OSSのLLM | [`DNET_OSSLLM.md`](DNET_OSSLLM) | `dotnetdevinfra/` | 2025-10-31 |
+| 深層学習のテクニック | [`DNET_DeepLearningTechniques.md`](DNET_DeepLearningTechniques) | `dotnetdevinfra/` | 2025-10-30 |
+| 自己符号化器（AE：オートエンコーダ） | [`DNET_Autoencoder.md`](DNET_Autoencoder) | `dotnetdevinfra/` | 2026-07-23 |
+
+添付は 21 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_MachineLearningTheory.md` | `_1.png`（conditional_entropy.png） |
+| `DNET_NeuralNetwork.md` | `_1.png`（step_graf.png）、`_2.png`（sigmoid_graf.png）、`_3.png`（温度パラメタ.png）、`_4.png`（tanh_graf.png）、`_5.png`（relu _graf.png）、`_6.png`（leaky_relu_graf.png） |
+| `DNET_NLPAI.md` | `_1.png`（bm25.png）、`_2.png`（AdditiveCompositionality.png）、`_3.jpg`（one-hot_vector.jpg）、`_4.jpg`（distributed_representation.jpg）、`_5.png`（MatMul.png）、`_6.jpg`（w2vModel.jpg）、`_7.png`（CBOW.png）、`_8.png`（CBOW2.png）、`_9.png`（Skip-gram.png）、`_10.png`（Embedding.png）、`_11.png`（Embedding1.png）、`_12.png`（Embedding2.png）、`_13.png`（NegativeSampling.png）、`_14.png`（Gensim.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Autoencoder.md` | 「VEと異なり」→「AEと異なり」、「入力の情報を圧縮される」→「情報が圧縮される」、「構造の押し込む」→「構造に押し込む」 |
+| `DNET_ImageProcessingCVAI.md` | 「磁気マーカーを埋込方式は」→「磁気マーカーの埋込方式は」 |
+| `DNET_MachineLearningTheory.md` | 「情報理論の習得する」→「情報理論を習得する」 |
+| `DNET_ChatGPT.md` | 「多用なタスク」→「多様なタスク」、見出し「ChatGP」→「ChatGPT」 |
+| `DNET_ImageProcessingCV.md` | 単板式の比率「R=4/N, G=2/N, B=4/N」→ ベイヤー配列の「R=1/4, G=1/2, B=1/4」、「3版式」→「3板式」、イメージスキャナの「線状に配列したエリアイメージセンサ」→「ラインイメージセンサ」、「Potable Netwprk Graphics」→「Portable Network Graphics」、PNG/GIF の拡張子が双方「*.tif」→「*.png」「*.gif」、「レm化が大きい」→「劣化が大きい」、「(式数変更が無いなら)なし」→「(色数変更が無いなら)なし」、「色合いを返る」→「色合いを変える」、「数段回に制限」→「数段階に制限」、せん断変形の 2 項目が「鏡映変換」→「せん断変形」、「保管を行う」→「補間を行う」、「あるのもとし」→「あるものとし」、見出し「PPI（Integrated Performance Primitives）」→「IPP」 |
+| `DNET_DeepLearningTechniques.md` | 「ガウス分布(（正規分布）」の括弧の乱れ、「経験則に選択された定数」→「経験則で選択された定数」、一様分布の式「1√(6/(m+n))」の余分な 1、「重みを初期値する」→「重みを初期化する」、「重みを初期値し」→「重みを初期化し」 |
+| `DNET_NeuralNetwork.md` | ReLU 実装の `np.maximum(0, x)` → `np.maximum(0, x_1)`（引数名の不一致）、「く 0 部分」→「< 0 部分」、「どれだけ学習るか？」→「学習するか？」、「素早く学習官僚するものの」→「素早く学習完了するものの」、「メリットのは大きい」→「メリットは大きい」 |
+| `DNET_NLPAI.md` | 「単語感の類似度」→「単語間の類似度」、「意味を負うことが難しい」→「意味を追うことが難しい」、「含まなたいめ」→「含まないため」、「つかている計画」→「つかっている計画」、BM25 の「検索クエリ : g = {g1, ...}」→「q = {q1, ...}」（式中の記号と不一致）、「精度が落ちないを事を確認」→「精度が落ちない事を確認」 |
+| `DNET_OSSLLM.md` | 見出し「検環環境」→「検証環境」、稼働時間 60時間/月に対し「30/730 = 0.04ヵ月分」→「60/730 ≒ 0.08ヵ月分」、「cuDNNn」→「cuDNN」、バージョン確認の 2 例が双方「torch 2.7.0+cu...を想定」→ 後者を「torch 2.6.0+cu... を想定」（出力と不一致）、「Azureバッション」→「Azure Bastion」 |
+
+#### 移行メモ
+
+- `DNET_AIUseCases.md` の「ゴミ識別AI搭載自動運転クレーン」「画像認識による診断」
+  「自動運転」「画像のパターン認識を使用し」のリンク先アンカ `#l5485c45` は
+  `画像処理とコンピュータビジョン` ではなく `画像処理とコンピュータビジョン（AI）` の
+  「パターン認識」節のものであるため、
+  [`DNET_ImageProcessingCVAI.md`](DNET_ImageProcessingCVAI) に張り替えた。
+
+- `DNET_ImageProcessingCV.md` の「OpenCVでサポートされるAPI」表は、
+  元表が OS 行を横セル結合（`|>|`）で見出しにしていたため OS 列に展開し、
+  結合セルを 〃 / － に置き換えた。
+
+- `DNET_MachineLearningTheory.md` の「例題１」表は、
+  「確率変数 Y」の行が縦セル結合（`|~|`）だったため各行に見出しを付与して展開した。
+
+- `DNET_NLPAI.md` の word2vec 節の図表は、元が 2 列テーブル内に `#ref` と
+  出典 URL を並べる構成だったため、画像テーブルと出典 URL に分けて再現した。
+
+- `DNET_NLPAI.md` の「上記の学習手法の総称」は、元ページが「６パターン（2 * 3 = 6）」と
+  しながら内訳が 2 項目のみで、損失関数高速化は本文では 3 種類挙げられている。
+  ここでは元の記述をそのまま残し、移行メモで指摘した。
+
+- `DNET_ChatGPT.md` の「深い考察」節の 6 項目は元ページの記述が途中で切れている
+  （引用符が閉じていない）ため、そのまま移行し移行メモで指摘した。
+
+- 数式・アスキーアート・コード片は元ページの整形済みテキスト（行頭スペース）を
+  そのままフェンス付きコード ブロックに移した。
+
+### フェーズ11（10ページ・添付 1 点）
+
+配置先: `dotnetdevinfra/`
+
+生産技術・マーケティング等のビジネス系 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 生産技術 | [`DNET_ProductionEngineering.md`](DNET_ProductionEngineering) | `dotnetdevinfra/` | 2026-04-08 |
+| マーケティング | [`DNET_Marketing.md`](DNET_Marketing) | `dotnetdevinfra/` | 2022-12-22 |
+| シェア | [`DNET_Share.md`](DNET_Share) | `dotnetdevinfra/` | 2023-01-23 |
+| STPマーケティング | [`DNET_STPMarketing.md`](DNET_STPMarketing) | `dotnetdevinfra/` | 2021-07-09 |
+| 基幹系 / 情報系システム | [`DNET_CoreAndInformationSystems.md`](DNET_CoreAndInformationSystems) | `dotnetdevinfra/` | 2020-03-04 |
+| エンジニア / マネージャ | [`DNET_EngineerVsManager.md`](DNET_EngineerVsManager) | `dotnetdevinfra/` | 2020-03-13 |
+| 顧客事業/ 自社事業 / 技術 | [`DNET_CustomerAndOwnBusiness.md`](DNET_CustomerAndOwnBusiness) | `dotnetdevinfra/` | 2020-04-22 |
+| アーキテクチャ宇宙飛行士 | [`DNET_ArchitectureAstronaut.md`](DNET_ArchitectureAstronaut) | `dotnetdevinfra/` | 2023-11-22 |
+| オープン・アーキテクチャ | [`DNET_OpenArchitecture.md`](DNET_OpenArchitecture) | `dotnetdevinfra/` | 2021-10-26 |
+| GO/NOGO判定用事例データベース | [`DNET_GoNoGoCaseDatabase.md`](DNET_GoNoGoCaseDatabase) | `dotnetdevinfra/` | 2022-08-09 |
+
+添付は 1 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_Share.md` | `_1.png`（temp.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Marketing.md` | 「需要共有曲線」→「需要供給曲線」、「重点回帰分析」→「重回帰分析」、「需要決定湯押印」→「需要決定要因」、「大量供が容易」→「大量供給が容易」、「顧客購買意思決定のマジメント」→「マネジメント」 |
+| `DNET_Share.md` | 「コンテキストを保管する」→「コンテキストを補完する」 |
+| `DNET_OpenArchitecture.md` | 「オープン・アークテクチャ」→「オープン・アーキテクチャ」、「押しことが難しく」→「押すことが難しく」 |
+| `DNET_GoNoGoCaseDatabase.md` | 「終止するケース」→「終始するケース」、「Long Time Support」→「Long Term Support」 |
+| `DNET_ProductionEngineering.md` | 「熟練工が不要にした」→「熟練工を不要にした」、「高度経済経済成長」→「高度経済成長」、固定費の「産量にかかわらず」→「生産量にかかわらず」、「ソフトェア界隈的には」→「ソフトウェア界隈的には」、「企業が保有すリスク登録簿」→「保有するリスク登録簿」、「ソフトウェアはハードウェアはおまけから」→「ハードウェアのおまけから」、「フィードバッグの反映」→「フィードバックの反映」、7つのムダの「不良をつくる」→「不良をつくるムダ」 |
+
+#### 移行メモ
+
+- `DNET_Marketing.md` では「4C:買い手側の視点」と
+  「4P（売り手側）、4C（買い手側）の対応」の PukiWiki アンカが
+  双方 `#f27da188` で重複していたため、見出しごとの別アンカとして扱った。
+
+- `DNET_Marketing.md` の 7Cs COMPASS MODEL の `w:Competitor` などの `w:` は
+  PukiWiki の Wikipedia interwiki 記法の名残と判断し省いた。
+
+- `DNET_Share.md` の JavaScript 界隈のリンク先は、
+  DNET 側の `JavaScript`（`DNET_JavaScript.md`、TODO.md にフェーズ38 で予約済）を
+  指すものと判断した（MS 側の `MS_JavaScript.md` ではない）。
+
+- `DNET_ArchitectureAstronaut.md` から参照される MS 側ページは、
+  `MS_ExcelAndExcelVBA` `MS_MiscDevelopmentTopics` `MS_TestAutomation`
+  `MS_VisualStudioContents` `MS_ArchitectureDesign` `MS_DependencyInversionPrinciple`
+  に張り替えた。
+
+- `DNET_GoNoGoCaseDatabase.md` から参照される MS 側ページは、
+  `MS_ADONETDataProvider` `MS_Dapper` `MS_EntityFramework` `MS_CICD`
+  `MS_VisualStudioContents` に張り替えた。
+
+- `DNET_ProductionEngineering.md` の Open棟梁 Wiki（opentouryo.osscons.jp）への
+  リンクは、当該サイトの移行が未着手のため URL のまま残した。
+
+### フェーズ12（10ページ・添付 38 点）
+
+配置先: `dotnetdevinfra/`
+
+深層学習の各種ニューラルネットワーク 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| パーセプトロン | [`DNET_Perceptron.md`](DNET_Perceptron) | `dotnetdevinfra/` | 2024-04-08 |
+| ニューラルネットワーク（推論） | [`DNET_NeuralNetworkInference.md`](DNET_NeuralNetworkInference) | `dotnetdevinfra/` | 2024-04-08 |
+| ニューラルネットワーク（学習） | [`DNET_NeuralNetworkTraining.md`](DNET_NeuralNetworkTraining) | `dotnetdevinfra/` | 2024-09-10 |
+| 深層学習の誤差逆伝播法 | [`DNET_DeepLearningBackpropagation.md`](DNET_DeepLearningBackpropagation) | `dotnetdevinfra/` | 2025-10-31 |
+| 畳み込みニューラルネットワーク（CNN） | [`DNET_CNN.md`](DNET_CNN) | `dotnetdevinfra/` | 2026-07-23 |
+| 再帰型ニューラルネットワーク（RNN） | [`DNET_RNN.md`](DNET_RNN) | `dotnetdevinfra/` | 2026-07-23 |
+| 長短期記憶ニューラルネットワーク（LSTM） | [`DNET_LSTM.md`](DNET_LSTM) | `dotnetdevinfra/` | 2026-07-23 |
+| RNN Encoder-Decoder（Sequence-to-Sequence） | [`DNET_RNNEncoderDecoder.md`](DNET_RNNEncoderDecoder) | `dotnetdevinfra/` | 2026-07-23 |
+| 敵対的生成ネットワーク（GAN） | [`DNET_GAN.md`](DNET_GAN) | `dotnetdevinfra/` | 2026-07-23 |
+| 拡散モデル（Diffusion Model） | [`DNET_DiffusionModel.md`](DNET_DiffusionModel) | `dotnetdevinfra/` | 2026-07-23 |
+
+添付は 38 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_NeuralNetworkInference.md` | `_1.png`（simple.png）、`_2.png`（3tier.png）、`_3.png`（identity.png）、`_4.png`（softmax.png）、`_5.png`（batch1.png）、`_6.png`（batch2.png）、`_temp.pptx`（temp.pptx） |
+| `DNET_NeuralNetworkTraining.md` | `_1.png`（learning.png）、`_2.png`（accuracy.png） |
+| `DNET_DeepLearningBackpropagation.md` | `_1.png`〜`_3.png`（1.png〜3.png） |
+| `DNET_CNN.md` | `_1.png`（ILSVRCbefore2017.png）、`_2.png`（ILSVRCafter2017.png）、`_3.png`（filter.png）、`_4.png`（ConvolutionalLayer.png）、`_5.png`（PoolingLayer.png） |
+| `DNET_RNN.md` | `_1.png`（mlst_1403.png）、`_2.png`（rnn_dnn1.png）、`_3.png`（rnn_dnn2.png） |
+| `DNET_LSTM.md` | `_1.png`〜`_4.png`（gru-overview-0〜3.png）、`_5.png`〜`_10.png`（lstm-overview-0〜5.png） |
+| `DNET_RNNEncoderDecoder.md` | `_1.png`（Encoder-Decoder.png）、`_2.png`（Attention_RNN_Search1.png）、`_3.png`（Attention_RNN_Search2.png）、`_4.png`（Attention_RNN_Search0.png）、`_5.png`〜`_8.png`（Attention_RNN_Search3〜6.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Perceptron.md` | 「人口ニューロン」→「人工ニューロン」、「NADNゲート」→「NANDゲート」、活性化関数の説明「出力信号に変換する変数」→「変換する関数」、「組みわせた」→「組み合わせた」 |
+| `DNET_NeuralNetworkInference.md` | 第三層の重み・バイアスの表記 W(2) → W(3)、行列式の `A(1) = x(1) W(1) + B(1)` → `X(1)`、「出力層が10個のする」→「10個とする」 |
+| `DNET_NeuralNetworkTraining.md` | 勾配降下法の説明「最小（最大）値を出力する鞍点」→「最小（最大）値を出力するパラメタ」、「この指標を損失関数を呼び」→「損失関数と呼び」、行列の `vw31, vw32` → `w31, w32`、「1 行つづ取り出し」→「1 行ずつ取り出し」、2乗和誤差／多クラス交差エントロピー誤差の冒頭の壊れた文の修復、`grads` の子項目の番号 1-1〜1-4 → 2-1〜2-4 とキー `params[...]` → `grads[...]` |
+| `DNET_DeepLearningBackpropagation.md` | 計算グラフの利点「最大の利点は順伝播できる点」→「逆伝播できる点」、乗算ノードの逆伝播 dL/dx・dL/dy に掛ける値の入れ違い（x↔y）、計算グラフの y 側の分母 dx → dy、「パイパー・パラメタ」→「ハイパー・パラメタ」 |
+| `DNET_CNN.md` | 「YOCLACT」→「YOLACT」、ResNet の「154層」→「152層」（2箇所）、AlexNet の全結合層「2024*2」→「2048*2」および conv4/conv5 の 5*5,P=2 → 3*3,P=1、LeNet-5 の Avg Pooling S=1 → S=2 と出力 5*5*6 → 5*5*16、「MINST」→「MNIST」、「（SDGの）局所解」→「（SGDの）局所解」、「適当した場合」→「適用した場合」（4箇所）、閉じ括弧の欠落6箇所 |
+| `DNET_RNN.md` | 「通り長期に渡る」→「長期に渡る」、「見れられる」→「見られる」、「連鎖率」→「連鎖律」、閉じ括弧の欠落3箇所 |
+| `DNET_LSTM.md` | ゲート・ベクトルの計算式「x と ht-1 の Wx との全結合（xWx+ht-1Wx）」→「x と Wx、ht-1 と Wh との全結合（xWx+ht-1Wh）」 |
+| `DNET_RNNEncoderDecoder.md` | 「ニ番目以降」（カタカナのニ）→「二番目以降」、「にについての説明」→「についての説明」、「直行する場合」→「直交する場合」、「すベキ的な情報」→「すべき的な情報」 |
+
+#### 移行メモ
+
+- 本フェーズの各ページは、元の PukiWiki では他ページ内アンカ（`#xxxxxxxx`）を
+  多用していたが、GitHub Wiki では見出しから生成されるアンカが異なるため、
+  既存の方針どおり「〜（`ページ名`の該当節を参照）」の形に置き換えた。
+
+- `DNET_NeuralNetworkTraining.md` の「バッチ、ミニバッチ、オンライン学習」の表は、
+  元の PukiWiki で最終行の後ろ２列が横結合（`|>|`）されていたため、
+  ミニバッチ学習の欄に値を置き、オンライン学習の欄を 〃 とした。
+
+- `DNET_NeuralNetworkTraining.md` の「2層NNのクラス」の変数・メソッドの表は、
+  元の PukiWiki でセルの横結合を用いた２階層の表だったため、
+  GitHub Wiki では単一のヘッダ行に整理した。
+
+- `DNET_NeuralNetworkTraining.md` の「曲線の勾配計算」にあった「上記の例」のリンクは、
+  元の PukiWiki のアンカが本ページ内に存在しない（削除された節を指す）ため、
+  参照先の式 f(x0, x1) = x0² + x1² を直接記述した。
+
+- `DNET_NeuralNetworkTraining.md` の「訓練データサイズをバッチサイズで割った値」は
+  イテレーション数の説明であるため、バッチサイズの項からイテレーション数の項へ移した。
+
+- `DNET_DeepLearningBackpropagation.md` の「逆伝播による勾配の自動計算」の連鎖律のリンクは、
+  元の PukiWiki では本ページ内アンカ（`#w092a77a`）を指していたが、実体は
+  「DS：数学的基礎 - 微分・偏微分」側の節であるため、そちらを参照先とした。
+
+- `DNET_CNN.md` の ILSVRC の進展、`DNET_LSTM.md` の数式と構造、
+  `DNET_RNN.md` の逆伝播、`DNET_RNNEncoderDecoder.md` の各図は、
+  元の PukiWiki でセル内に画像を置いた表だったため、
+  表内に画像を配置するか、画像と出典行に分けて書き出した。
+  縦結合（`|~|`）は 〃、セル背景色（`BGCOLOR`）は太字に置き換えた。
+
+- `DNET_LSTM.md` のチルダ付きの記号（\~ht、\~Ct）は Markdown の取り消し線記法と
+  衝突するため、`\~` とエスケープして記述している。
+
+- `DNET_NeuralNetworkInference.md` には図の元となる PowerPoint ファイルが
+  添付されていたため、`DNET_NeuralNetworkInference_temp.pptx` として併置した。
+
+### フェーズ13（10ページ・添付 7 点）
+
+配置先: `dotnetdevinfra/`
+
+言語処理・音声処理・画像処理（AI）と AI 周辺の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 言語処理 | [`DNET_LanguageProcessing.md`](DNET_LanguageProcessing) | `dotnetdevinfra/` | 2023-06-23 |
+| 機械翻訳 | [`DNET_MachineTranslation.md`](DNET_MachineTranslation) | `dotnetdevinfra/` | 2024-07-22 |
+| 音声処理 | [`DNET_SpeechProcessing.md`](DNET_SpeechProcessing) | `dotnetdevinfra/` | 2023-07-05 |
+| 音声処理（AI） | [`DNET_SpeechProcessingAI.md`](DNET_SpeechProcessingAI) | `dotnetdevinfra/` | 2024-01-29 |
+| 画像処理とコンピュータビジョン（物体識別） | [`DNET_ImageProcessingCVObjectID.md`](DNET_ImageProcessingCVObjectID) | `dotnetdevinfra/` | 2024-09-10 |
+| 画像処理とコンピュータビジョン（物体検出） | [`DNET_ImageProcessingCVObjectDetection.md`](DNET_ImageProcessingCVObjectDetection) | `dotnetdevinfra/` | 2024-09-10 |
+| 画像処理とコンピュータビジョン（領域検出） | [`DNET_ImageProcessingCVSegmentation.md`](DNET_ImageProcessingCVSegmentation) | `dotnetdevinfra/` | 2024-09-10 |
+| 画像処理とコンピュータビジョン（特定領域検出） | [`DNET_ImageProcessingCVInstanceSeg.md`](DNET_ImageProcessingCVInstanceSeg) | `dotnetdevinfra/` | 2024-09-10 |
+| 人工知能（AI）：ロボティクス | [`DNET_AIRobotics.md`](DNET_AIRobotics) | `dotnetdevinfra/` | 2024-04-10 |
+| AIプロジェクトのマネジメント | [`DNET_AIProjectManagement.md`](DNET_AIProjectManagement) | `dotnetdevinfra/` | 2026-01-07 |
+
+添付は 7 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_SpeechProcessingAI.md` | `_1.png`（CausalConvolution.png）、`_2.gif`（DilatedCausalConvolution.gif）、`_3.png`（ResidualBlock.png）、`_4.png`（ResidualNet.png）、`_5.png`（WaveNet.png） |
+| `DNET_ImageProcessingCVInstanceSeg.md` | `_1.png`（MaskR-CNN1.png）、`_2.png`（MaskR-CNN2.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_LanguageProcessing.md` | 「同犠牲」→「同義性」、「深層構造の曖昧性」の例文 `The chickens are ready to eat.` の説明を「readyが『すでに』か？『今にも』か？」→「鶏が『食べる』のか？鶏が『食べられる』のか？」、閉じ括弧の欠落4箇所 |
+| `DNET_SpeechProcessing.md` | A/D変換（標本化／量子化／符号化）と音素の説明の閉じ括弧の欠落 |
+| `DNET_SpeechProcessingAI.md` | 「text to speach」→「text to speech」、「読みあげらる」→「読みあげられる」、「一定の時間感覚で」→「一定の時間間隔で」、「出ててくるか？」→「出てくるか？」、「（問診など」の閉じ括弧 |
+| `DNET_MachineTranslation.md` | 見出し「ルールベース機械翻訳（RMT）」→「（RbMT）」、「用例ベース機械翻訳（EMT）」→「（EbMT）」、「2015年： Google TranslateがNMTを採用」→「2016年」（同ページの「2016年にNMTに移行するまで」と矛盾）、「セマンティック・ストラクチャー」→「シンタクティック・ストラクチャー（統語構造）」、「始めてのNMTの試作機」→「初めての」 |
+| `DNET_AIRobotics.md` | 「ロボット・マニュピレーター」→「ロボット・マニピュレーター」、「エンコード・デコート　モデル」→「エンコード・デコード　モデル」、閉じ括弧の欠落6箇所、康熙部首の文字（⼊⼒・関節⾓度）を通常の漢字（入力・関節角度）に置換 |
+| `DNET_AIProjectManagement.md` | 「Spork（ビジネスユニット）」→「Spoke（ビジネスユニット）」（Hub and Spoke 型）、「変化駆手法」→「変化駆動型手法」、「教師データを用意してしてトライ」→「用意してトライ」、「公募精度」→「公募制度」、「テスト与えられたテストケースの集合により」→「与えられたテストケースの集合により」、混同行列の表・「（✕：業務委託」・「（DeepSaucer」の閉じ括弧の欠落、「撮影方法等）」の余分な閉じ括弧の除去 |
+
+#### 移行メモ
+
+- `DNET_ImageProcessingCVObjectDetection.md`、`DNET_ImageProcessingCVSegmentation.md`、
+  `DNET_ImageProcessingCVInstanceSeg.md` は、元の PukiWiki のページが
+  目次と参考のみで本文が未執筆だったため、その旨を移行メモに記した。
+
+- `DNET_ImageProcessingCVInstanceSeg.md` は本文から参照されていない
+  Mask R-CNN の図が 2 点添付されていたため、「添付図（Mask R-CNN）」の節を設けて併置した。
+
+- `DNET_SpeechProcessingAI.md` の「HMM（隠れマルコフモデル）」の組合せ最適化の図は、
+  元の PukiWiki ではセルの横結合（`|>|`）と `&br;` を用いた表だったため、
+  コード ブロックの流れ図として書き出した。
+  「Residual Block / Residual Net」の表の最下段にあった WaveNet 全体図と出典 URL は
+  表の下に書き出した。
+
+- `DNET_AIRobotics.md` の PukiWiki 取り消し線（`%%言語・%%`）は
+  Markdown の `~~言語・~~` に置き換えた。
+
+- 本フェーズでも、元の PukiWiki の他ページ内アンカ（`#xxxxxxxx`）は
+  既存の方針どおり「〜（`ページ名`の該当節を参照）」の形に置き換えた。
+
+### フェーズ14（10ページ・添付 7 点）
+
+配置先: `dotnetdevinfra/`
+
+PMP / OPM とその周辺（生産技術側のプログラム・マネジメント）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP | [`DNET_PMP.md`](DNET_PMP) | `dotnetdevinfra/` | 2024-10-07 |
+| PMP：共通 | [`DNET_PMPCommon.md`](DNET_PMPCommon) | `dotnetdevinfra/` | 2022-07-22 |
+| PMP：共通 - 組織的プロジェクト・マネジメント（OPM） | [`DNET_PMPOPM.md`](DNET_PMPOPM) | `dotnetdevinfra/` | 2022-12-01 |
+| PMP：共通 - OPM - ポートフォリオ・マネジメント | [`DNET_PMPOPMPortfolioManagement.md`](DNET_PMPOPMPortfolioManagement) | `dotnetdevinfra/` | 2022-12-01 |
+| PMP：共通 - OPM - プログラム・マネジメント | [`DNET_PMPOPMProgramManagement.md`](DNET_PMPOPMProgramManagement) | `dotnetdevinfra/` | 2020-10-29 |
+| PMP：品質マネジメント | [`DNET_PMPQualityManagement.md`](DNET_PMPQualityManagement) | `dotnetdevinfra/` | 2022-04-18 |
+| プロジェクト選定委員会運営 | [`DNET_ProjectSelectionCommittee.md`](DNET_ProjectSelectionCommittee) | `dotnetdevinfra/` | 2021-11-26 |
+| スタック＆コラボレーション | [`DNET_StackAndCollaboration.md`](DNET_StackAndCollaboration) | `dotnetdevinfra/` | 2021-11-02 |
+| バリューチェーン分析 | [`DNET_ValueChainAnalysis.md`](DNET_ValueChainAnalysis) | `dotnetdevinfra/` | 2021-03-01 |
+| 認知バイアスのパターン | [`DNET_CognitiveBiasPatterns.md`](DNET_CognitiveBiasPatterns) | `dotnetdevinfra/` | 2022-08-09 |
+
+添付は 7 点。
+
+| 移行先ファイル | 添付 |
+| --- | --- |
+| `DNET_ValueChainAnalysis.md` | `_1.png`（temp1.png）、`_2.png`（temp2.png） |
+| `DNET_StackAndCollaboration.md` | `_1.png`（無題0.png）、`_2.png`（無題1.png）、`_3.png`（無題2.png）、`_4.png`（無題X.png）、`_5.png`（無題.png） |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMP.md` | 「計画駆動型（ウォーターフォール型」の閉じ括弧 |
+| `DNET_PMPCommon.md` | 「変化駆手法」→「変化駆動型手法」、「PMーとしての役割」→「PMとしての役割」、「ローリング・ウェーブ計画方」→「計画法」、「フィードバッグ」→「フィードバック」、「スケーリングの要員」→「要因」、「計画的駆動形手法」→「計画駆動型手法」、「リスク発生の確立」→「確率」、「ステークホルダー・エンゲージメント活度」→「活動」、「リクスと報酬」→「リスクと報酬」、「再優先度付」→「再優先度付け」、見出し「要素成果物（中間生成物」と「（？？」の閉じ括弧 |
+| `DNET_PMPOPM.md` | 「プロジェクトマネジメント・プロセスを対象した成熟度モデル」→「対象とした」、「プログラムマネジメント標準 第4版 (日本語版」の閉じ括弧 |
+| `DNET_PMPOPMProgramManagement.md` | 「非対称」→「非対象」（直前の「対象」と対）、「その板」→「その他」、「外部リスクが増え振れ、且つ幅も大きい」→「外部リスクが増え、且つ振れ幅も大きい」、「こちらのは、」→「こちらは、」、「しかも、することがある。」→「しかも、以下のようなことがある。」、閉じ括弧の欠落 |
+| `DNET_PMPOPMPortfolioManagement.md` | 戦略マップの「Cache」→「Cash」、「高業績者の行動特性などと訳さる」→「訳される」、「以下のの4つの頭文字」→「以下の4つ」、「弱みをを最小化し」→「弱みを最小化し」、7S・「（リソース・アロケーション」・「（意思決定ポイント」などの閉じ括弧、「コンピテンシ」の参考リンクのラベルを URL に合わせ「コンピテンシー - Wikipedia」に修正 |
+| `DNET_PMPQualityManagement.md` | シックスシグマの「（平均値標、標準偏差σ）」→「（平均値μ、標準偏差σ）」、「下方管理限線（LCL）」→「下方管理限界線（LCL）」、「無作為にサンプルの抽出行い」→「抽出を行い」、「一つづつではなく」→「一つずつではなく」、「トヨタ生産方式を融合手法」→「融合した手法」、「下記の決定して遵守する方法」→「下記を決定して」、行頭の余分な `'`、見出し「品質マネジメント（品質保証（QA」「品質コントロール（品質管理（QC」の閉じ括弧 |
+| `DNET_ProjectSelectionCommittee.md` | 「フィードバッグ」→「フィードバック」、「具体的のある一覧」→「具体性のある一覧」、「大きく異る」→「大きく異なる」、「教訓登簿」→「教訓登録簿」、「どのようにし」→「どのようにして」 |
+| `DNET_StackAndCollaboration.md` | 「プロジェクトの差 別化ポイント」→「差別化ポイント」 |
+| `DNET_CognitiveBiasPatterns.md` | 「人・物・事にのみを基準として」→「人・物・事のみを基準として」、「ツァイガルニク効果（…ゼイガルニック効果」の閉じ括弧 |
+
+#### 移行メモ
+
+- `DNET_PMP.md` の「マトリックス」の表は、元の PukiWiki では各プロセス名が
+  それぞれの詳細ページの節アンカへリンクしていたが、GitHub Wiki では
+  アンカが再現できないため、表中のプロセス名は素のテキストとし、
+  参照先ページを表の直前に一覧として書き出した。
+
+- `DNET_PMPOPMPortfolioManagement.md` の VRIO分析「競争優位の状態」の表は、
+  元の PukiWiki で Value〜Organization 列が横結合（`|>|`）されていたため、
+  VRIO の判定順に沿って各列を Yes / No / －（不問）に展開した。
+
+- 5 Forcesモデル、戦略への展開のモデル、ポートフォリオのモデル、戦略マップ、
+  バリューチェーンの図、PMプロセスの入出力の図は、元の PukiWiki で
+  罫線文字と結合セルを使って図として組まれた表だったため、
+  コード ブロックの図として書き出した。
+
+- その他の表も、横結合（`|>|`）の見出しは「A＼B」の形の単一ヘッダ行に、
+  縦結合（`|~|`）は 〃、セル背景色（`BGCOLOR`）は太字、`&br;` は `<br>` に置き換えた。
+
+- `DNET_PMPQualityManagement.md` の「成果物（プロダクト / サービス / 所産）」のリンクは、
+  元の PukiWiki のアンカ（`#d2910c2d`）が同ページ内に存在しない
+  （定義側の節は `PMP：共通` にある）ため、素のテキストとした。
+
+- `DNET_PMPOPMProgramManagement.md` の「知識エリア」の見出し行は、元の PukiWiki で
+  「プログラム \*\*\* マネジメント」（`***` は各知識エリア名の差し込み位置）と
+  書かれていたが、Markdown の水平線記法と衝突するため
+  「プログラム ○○ マネジメント（○○ に以下が入る）」と書き換えた。
+
+- `DNET_StackAndCollaboration.md` は本文から参照されていない添付図（`無題.png`）が
+  あったため、「付図」の節を設けて併置した。
+
+- `DNET_AIRobotics.md` 同様、PukiWiki 取り消し線（`%%...%%`）は
+  Markdown の `~~...~~` に置き換えた。
+
+- Open棟梁 Wiki（opentouryo.osscons.jp）へのリンクは、
+  当該サイトの移行が未着手のため URL のまま残した。
+
+- 本フェーズで新たに参照された PMP 配下のページ 20 件を TODO.md に予約した。
+
+### フェーズ15（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+PMP のプロセス群（立上・計画・終結）・環境・役割・試験・PDU と、PMI の上位資格 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP：環境 | [`DNET_PMPEnvironment.md`](DNET_PMPEnvironment) | `dotnetdevinfra/` | 2019-02-18 |
+| PMP：役割 | [`DNET_PMPRoles.md`](DNET_PMPRoles) | `dotnetdevinfra/` | 2019-03-08 |
+| PMP：立上 | [`DNET_PMPInitiating.md`](DNET_PMPInitiating) | `dotnetdevinfra/` | 2019-02-27 |
+| PMP：計画 | [`DNET_PMPPlanning.md`](DNET_PMPPlanning) | `dotnetdevinfra/` | 2019-03-10 |
+| PMP：終結 | [`DNET_PMPClosing.md`](DNET_PMPClosing) | `dotnetdevinfra/` | 2019-03-07 |
+| PMP：変更点 | [`DNET_PMPChanges.md`](DNET_PMPChanges) | `dotnetdevinfra/` | 2022-07-22 |
+| PMP：試験 | [`DNET_PMPExam.md`](DNET_PMPExam) | `dotnetdevinfra/` | 2021-02-04 |
+| PMP：PDU | [`DNET_PMPPDU.md`](DNET_PMPPDU) | `dotnetdevinfra/` | 2022-08-26 |
+| PgMP | [`DNET_PgMP.md`](DNET_PgMP) | `dotnetdevinfra/` | 2020-11-02 |
+| PfMP | [`DNET_PfMP.md`](DNET_PfMP) | `dotnetdevinfra/` | 2020-11-02 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMPExam.md` | 「受験者のPM知識と理解度を図る」→「測る」 |
+| `DNET_PMPChanges.md` | 「傾向と新たな実務敢行」→「実務慣行」、「変化駆手法」→「変化駆動型手法」、「『グローバル調達』のついての記述」→「についての記述」、削除された「調達終結」の見出し「実行 * 調達マネジメント」→「終結 * 調達マネジメント」（リンク先も削除プロセスも終結プロセス群） |
+| `DNET_PMPRoles.md` | 見出し「コンピテンシー（PMIタレント・トライアングル」の閉じ括弧、リーダーシップ・スタイルの表のヘッダ「項番」→「スタイル」、「継続的な優先度付」「適切な優先度付方法」→「優先度付け」「優先度付け方法」 |
+| `DNET_PMPInitiating.md` | 「経営者の戦略的目標とのマッピンク」→「マッピング」、ファシリテーション技法の「開示のマネジメント」→「会議のマネジメント」、ベネフィット・マネジメント計画書の「戦略との成功性」→「戦略との整合性」・「前提知識」→「前提条件」、「関与度と影響度のグリッド」の説明を見出しに合わせ「参加レベル（関与度）と影響力（影響度）に基づいて」に修正 |
+| `DNET_PMPPlanning.md` | 「(p) フィードバッグ」→「フィードバック」、「フェーズの開始（時に新しいステークホルダーが特定されることがあるので、そ）の度に実行。」→「フェーズの開始時に新しいステークホルダーが特定されることがあるので、その度に実行。」 |
+| `DNET_PMPClosing.md` | 「PMBOKにはそう書はいてない」→「そう書いてない」、「教訓の特定・収取」→「教訓の特定・収集」（2箇所） |
+
+#### 移行メモ
+
+- `DNET_PMPInitiating.md`、`DNET_PMPPlanning.md`、`DNET_PMPClosing.md` の
+  ITTO の表は、元の PukiWiki で各項目がそれぞれの詳細ページの節アンカへ
+  リンクしていたが、GitHub Wiki ではアンカが再現できないため、
+  表中の項目は素のテキストとし、参照先ページを表の直前に一覧として書き出した。
+  縦結合（`|~|`）は 〃、`&br;` は `<br>` に置き換えた。
+
+- `DNET_PMPPlanning.md` の ITTO の 12 行目（原価）の知識エリアのリンクだけが
+  「PMP：計画 - 原価」を指しており他の行（いずれも「PMP：共通」の知識エリアの節）と
+  不統一だったが、表中を素のテキストとしたため、この不統一は解消されている。
+
+- `DNET_PMPInitiating.md` の権力／関心度のグリッドとステークホルダー可能性グリッドは、
+  元の PukiWiki で整形済みテキストとして書かれていたため、コード ブロックとした。
+
+- 元の PukiWiki で同一アンカを共有していた見出しが以下にあったが、
+  GitHub Wiki では見出しから別々のアンカが生成されるため、そのまま移行した。
+
+  - `PMP：試験` の「テクニック」と「共通、環境、役割」（`#k8dee1f0`）
+  - `PMP：PDU` の「PMコンピテンシー」と「アジャイル関連」（`#ie9ea882`）
+  - `PMP：立上` の「プロジェクト憲章」と「公式化と発行」（`#c6b11201`）
+
+- 本フェーズで新たに参照された PMP 試験配下などのページ 8 件を TODO.md に予約した。
+
+### フェーズ16（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+スマホ／フロントエンド（ハイブリッドアプリと JavaScript 周辺）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| スマホ | [`DNET_Smartphone.md`](DNET_Smartphone) | `dotnetdevinfra/` | 2021-06-16 |
+| スマホネイティブ | [`DNET_SmartphoneNative.md`](DNET_SmartphoneNative) | `dotnetdevinfra/` | 2021-06-16 |
+| ハイブリッドアプリ | [`DNET_HybridApp.md`](DNET_HybridApp) | `dotnetdevinfra/` | 2021-06-16 |
+| (MV*) UIフレームワーク | [`DNET_MVStarUIFramework.md`](DNET_MVStarUIFramework) | `dotnetdevinfra/` | 2021-06-16 |
+| JavaScript | [`DNET_JavaScript.md`](DNET_JavaScript) | `dotnetdevinfra/` | 2021-04-14 |
+| npm | [`DNET_npm.md`](DNET_npm) | `dotnetdevinfra/` | 2021-04-08 |
+| Cordova (PhoneGap) | [`DNET_Cordova.md`](DNET_Cordova) | `dotnetdevinfra/` | 2021-06-08 |
+| ReactNative | [`DNET_ReactNative.md`](DNET_ReactNative) | `dotnetdevinfra/` | 2021-05-24 |
+| Electron | [`DNET_Electron.md`](DNET_Electron) | `dotnetdevinfra/` | 2021-06-15 |
+| PWA（Progressive Web Apps） | [`DNET_PWA.md`](DNET_PWA) | `dotnetdevinfra/` | 2021-12-21 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Smartphone.md` | 「接続（ネットワーク」の閉じ括弧 |
+| `DNET_HybridApp.md` | 「利用しない機能があらかじめ有効にしない。」→「利用しない機能はあらかじめ有効にしない。」、末尾の空の箇条書き項目（`--`）を削除 |
+| `DNET_MVStarUIFramework.md` | 「AngularJSをの開発者によって開発され」→「AngularJSの開発者によって開発され」、参考 URL 末尾の PukiWiki 改行記法（`~`）を除去 |
+| `DNET_npm.md` | 「Node.js 上で動作するライブラリを管理するためのもだが」→「〜ためのものだが」、devDependencies の説明「`--save-dev` オプションを使用した際に dependencies で保存される」→「devDependencies で保存される」（直前の dependencies の説明と矛盾） |
+| `DNET_Cordova.md` | jQuery Mobile の `$(document).bind("bobileinit", ...)` → `"mobileinit"`、「ソースの外だし」の `<src script=""></src>` → `<script src=""></script>`、「デプロイしデバックできる」→「デバッグできる」、「およびデプロイするサービス（と、サーバー」の閉じ括弧、HTML 実体参照（`&lt;`）の復元 |
+| `DNET_Electron.md` | Qiita の記事名の HTML 実体参照 `&amp;` → `&` |
+| `DNET_PWA.md` | 「ホーム画面インストールして」→「ホーム画面にインストールして」、「各Storeに乗るように推められている」→「勧められている」 |
+
+#### 移行メモ
+
+- `DNET_Cordova.md` の iOS スプラッシュスクリーンのファイル名に含まれる `~` が
+  Markdown の取り消し線記法と衝突するため、表中はコード スパンで記述した。
+
+- `DNET_PWA.md` の「プラットフォーム」にある
+  「Androidでも、ブラウザによる。（主なブラウザだとSafariが未対応）」は、
+  Safari が Android のブラウザではないため記述として整合しないが、
+  著者の意図を測りかねるため原文のまま残し、その旨をページの移行メモに記した。
+
+- 元の PukiWiki で同一アンカを共有していた見出しが `npm` にあったが
+  （「bowerとの連携」と「webpackとの連携」が `#aab94c1b`）、
+  GitHub Wiki では見出しから別々のアンカが生成されるため、そのまま移行した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_ASPNETModernization` `MS_TypeScript`（`DNET_JavaScript.md`）
+  - `MS_SPAAndMPA` `MS_SinglePageApplication`（`DNET_MVStarUIFramework.md`）
+  - `MS_CordovaToolsExtension`（`DNET_npm.md`、`DNET_Cordova.md`）
+  - `MS_MigrationToASPNETCore` `MS_CodePush`
+    `MS_UserAgentOAuthBestPractice` `MS_OpenIDOAuth`（`DNET_Cordova.md`）
+  - `MS_ReactNativeForWindows`（`DNET_ReactNative.md`）
+  - `MS_WebAuthenticationAPI` `MS_ClickOnce`（`DNET_PWA.md`）
+
+- MS 側の `MS_UWP.md` / `MS_Xamarin.md` にあった
+  「Node.js（JavaScript：`DNET_JavaScript.md`）」形式のプレースホルダも
+  `[JavaScript](DNET_JavaScript)` に変換した。
+
+- 本フェーズで新たに参照されたページ 35 件を TODO.md に予約した。
+
+### フェーズ17（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+コンテナ・インフラと分散処理の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Dockerファイル | [`DNET_Dockerfile.md`](DNET_Dockerfile) | `dotnetdevinfra/` | 2026-05-21 |
+| Dockerコンポーズ | [`DNET_DockerCompose.md`](DNET_DockerCompose) | `dotnetdevinfra/` | 2026-05-21 |
+| Kubernetes | [`DNET_Kubernetes.md`](DNET_Kubernetes) | `dotnetdevinfra/` | 2021-03-03 |
+| nginx | [`DNET_nginx.md`](DNET_nginx) | `dotnetdevinfra/` | 2020-03-16 |
+| Git | [`DNET_Git.md`](DNET_Git) | `dotnetdevinfra/` | 2025-05-26 |
+| .NET Core on Linuxのポイント | [`DNET_DotNetCoreOnLinux.md`](DNET_DotNetCoreOnLinux) | `dotnetdevinfra/` | 2020-12-08 |
+| .NET Coreのインストールとデプロイ | [`DNET_DotNetCoreInstallDeploy.md`](DNET_DotNetCoreInstallDeploy) | `dotnetdevinfra/` | 2020-12-08 |
+| 分散処理：ストリーム系 | [`DNET_DistributedProcessingStream.md`](DNET_DistributedProcessingStream) | `dotnetdevinfra/` | 2020-12-21 |
+| Apache Spark | [`DNET_ApacheSpark.md`](DNET_ApacheSpark) | `dotnetdevinfra/` | 2022-03-02 |
+| Spark SQL | [`DNET_SparkSQL.md`](DNET_SparkSQL) | `dotnetdevinfra/` | 2022-01-25 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Dockerfile.md` | 命令一覧の「作業ディレクトリ指定する」→「作業ディレクトリを指定する」、「コンテナを終了時の」→「コンテナ終了時の」 |
+| `DNET_DockerCompose.md` | 個別削除の構文がサブコマンド名を欠いていた（`docker-compose [Option] [ServiceName...]`）ため `docker-compose rm [Option] [ServiceName...]` に修正、`-timeout(-t)` → `--timeout(-t)` |
+| `DNET_Kubernetes.md` | 「リソースで分類」冒頭の「に分類されます。」に主語を補い「以下に分類される。」、「マシンリソースを超えたリソースを割当を行う場合」→「リソースの割当を行う場合」、「Komposeと同じだが、開発元が社」→「開発元が別の会社。」 |
+| `DNET_DotNetCoreInstallDeploy.md` | 「将来的に解消得する可能性はある」→「解消する可能性はある」 |
+| `DNET_DistributedProcessingStream.md` | 「（差分計算」「（状態変化の検知」の閉じ括弧 |
+| `DNET_ApacheSpark.md` | 「パーティション数はが何か？によって決まる。」→「以下のいずれであるかによって決まる。」、「限り多くの操作を〜」→「できる限り多くの操作を〜」、「二時記憶」→「二次記憶」、「基本はScalarで実装する。」→「Scala」、「パーテョション」→「パーティション」、「[RDD]抽象化した各種の実装」→「RDDを抽象化した各種の実装」 |
+| `DNET_SparkSQL.md` | 「wordと言うaliasの列名を設定する」→「wordsと言うaliasの列名」（直後のコード `.Alias("words")` と不一致） |
+
+#### 移行メモ
+
+- `DNET_ApacheSpark.md` の「分散処理」にあった処理とデータの関係の図は、
+  元の PukiWiki が Qiita 上の外部画像を `#ref` で直接参照していたため、
+  画像の埋め込みではなく引用元記事へのリンクとした。
+
+- `DNET_ApacheSpark.md` の「コンポーネント」の表は、横結合・縦結合を用いた
+  積み上げ図だったため結合部分を 〃 に置き換えた
+  （MLlib が 2 列にあるのは RDD ベースと DataFrame ベースの 2 つを指すため原文どおり）。
+
+- `DNET_DistributedProcessingStream.md` の ETL のリンク先が
+  `http://eai/ETL#eed58b6f` という不正な URL だったため、
+  同 Wiki の「EAI/ETL」ページ（`DNET_EAIETL`）に張り替えた。
+
+- 元の PukiWiki で同一アンカを共有していた見出しが `nginx` にあったが
+  （「インストール」と「設定」が `#zb31aab0`）、
+  GitHub Wiki では見出しから別々のアンカが生成されるため、そのまま移行した。
+
+- 「.NET Core on Linux」（親ページ）と「.NET Core on Linuxのポイント」は
+  別ページであるため、前者を `DNET_DotNetCoreOnLinuxOverview.md` として TODO.md に予約し、
+  `DNET_LinuxProcedures.md` の見出しのプレースホルダをそちらへ張り替えた。
+  同様に `MS_MigrationToDotNet6.md` の「nginxでASP.NET Coreをホストする」も
+  `DNET_NginxHostASPNETCore.md` に張り替えた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_C10kProblem`（`DNET_nginx.md`）
+  - `MS_DotNetCoreDockerfile`（`DNET_Dockerfile.md`）
+  - `MS_DockerForWindows` `MS_VSToolsForDocker`
+    `MS_VSKubernetesTools`（`DNET_DockerCompose.md`）
+  - `MS_DockerDesktopForWindows` `MS_AKS`（`DNET_Kubernetes.md`）
+  - `MS_DotNetCoreDeployment` `MS_ASPNETCoreDeployment`（`DNET_DotNetCoreInstallDeploy.md`）
+  - `MS_DotNetForApacheSpark`（`DNET_ApacheSpark.md`）
+  - `MS_DotNetForApacheSparkTutorial` `MS_LINQ`
+    `MS_AzureDatabricksTutorial`（`DNET_SparkSQL.md`）
+
+- 本フェーズで新たに参照されたページ 17 件を TODO.md に予約した。
+
+### フェーズ18（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+コンテナ（Docker / Kubernetes 周辺）と分散処理の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Dockerコマンド | [`DNET_DockerCommand.md`](DNET_DockerCommand) | `dotnetdevinfra/` | 2026-05-21 |
+| Dockerレジストリ | [`DNET_DockerRegistry.md`](DNET_DockerRegistry) | `dotnetdevinfra/` | 2026-05-21 |
+| コンテナの標準仕様 | [`DNET_ContainerStandards.md`](DNET_ContainerStandards) | `dotnetdevinfra/` | 2021-02-19 |
+| Kompose | [`DNET_Kompose.md`](DNET_Kompose) | `dotnetdevinfra/` | 2021-02-01 |
+| Compose on Kubernetes | [`DNET_ComposeOnKubernetes.md`](DNET_ComposeOnKubernetes) | `dotnetdevinfra/` | 2021-02-01 |
+| Kubernetesの構築 | [`DNET_KubernetesSetup.md`](DNET_KubernetesSetup) | `dotnetdevinfra/` | 2021-03-03 |
+| 分散処理：データ収集・格納系 | [`DNET_DistributedProcessingCollect.md`](DNET_DistributedProcessingCollect) | `dotnetdevinfra/` | 2020-11-29 |
+| 分散処理：分散（バッチ）系 | [`DNET_DistributedProcessingBatch.md`](DNET_DistributedProcessingBatch) | `dotnetdevinfra/` | 2020-11-29 |
+| Hadoop | [`DNET_Hadoop.md`](DNET_Hadoop) | `dotnetdevinfra/` | 2020-11-17 |
+| PySpark | [`DNET_PySpark.md`](DNET_PySpark) | `dotnetdevinfra/` | 2022-06-06 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_DockerCommand.md` | `docker image rm` の `--no-prun` → `--no-prune`、`docker container ls` の `--all(-a)` の説明「すべてのイメージ」→「すべてのコンテナ（停止中を含む）」、`docker image pull` の `-all(-a)`（ハイフン1つ）→ `--all-tags(-a)`、ログアウトの構文 `docker login [Server]` → `docker logout [Server]`、`docker container rm` の `--volume(-v)` の空欄の説明を補完、`stop` / `restart` の `--time(-t)` を「停止までの猶予時間（秒）」に、「Mosquito」→「Mosquitto」 |
+| `DNET_DockerRegistry.md` | 「Docker Trusted Registry」の節が実際には OSS の公式イメージ `registry` を指していたため、DTR（現 Mirantis Secure Registry）との関係を補足 |
+| `DNET_ContainerStandards.md` | 「cgropus」→「cgroups」、「external-provisoner」→「external-provisioner」、「ブラグイン」→「プラグイン」、「name servers」→「nameservers」、「kubeletとが通信する」→「kubeletと通信する」、「問い合わせに対応3つのサービス」→「〜に対応する3つのサービス」、「ネットワーク設定が標準入力とする」→「〜を標準入力とする」、「IPアドレスが割り当てる」→「〜が割り当てられる」、「CRI-O をv4.0からデフォルトに採用する予定」→ 採用済みのため「採用した」 |
+| `DNET_Kompose.md` | 「インストールするらいし」→「らしい」、「マニフェストを書た方が良い」→「書いた方が良い」、WSL のパス `mnt/c/...` → `/mnt/c/...`、参考の見出し「kx.io」→ 記載 URL に合わせ「kompose.io」 |
+| `DNET_ComposeOnKubernetes.md` | 「マニュフェスト」→「マニフェスト」、本文が無かった見出し「コンポーズ・ファイルの作成」に参照先を補完、Compose on Kubernetes の開発終了に関する注記を追加 |
+| `DNET_KubernetesSetup.md` | 見出し「プロタクト」→「プロダクト」、「クラスタて化」→「クラスタ化」、「Egdeコンピューティング」→「Edgeコンピューティング」、「ワンコマンドでK8sが実行環境を作る」→「K8sの実行環境を作る」 |
+| `DNET_DistributedProcessingCollect.md` | 「Logsatsh」→「Logstash」、「データ生成元 → HadoopのHDFS, etc. 部の課題」の文意を整理 |
+| `DNET_Hadoop.md` | 「MRv2」で「MapReduceジョブが停止した場合、JobTrackerを再起動して〜」とあったが MRv2 に JobTracker は存在せず同ページの記述と矛盾するため「ジョブ毎の ApplicationMaster が再起動される」に修正、「汎用化したコンテナ単位でリソースを割り当てるので、」で途切れていた文を補完、「分析クエリような処理」→「分析クエリのような処理」、「コモディティサーバはでは」→「コモディティサーバでは」、「YARN上でMapReduce上が動作し」→「YARN上でMapReduceが動作し」、「クエリを低い（レイテンシ）で実行可能」→「低い遅延（レイテンシ）で実行可能」、「計算リソースの管理する基盤システム」→「計算リソースを管理する基盤システム」、「NodeManagerヘの」（カタカナのヘ）→「への」、余分な閉じ括弧を除去 |
+| `DNET_PySpark.md` | ハロー・ワールドの実行結果 `\|Test\|` がコード `SELECT "Test1" as c1` と不一致のため `\|Test1\|` に修正、「セルの分割 > 列に分割」のコードが `c2` を上書きして `c3` / `c4` を追加する内容で直後の実行結果（`c2`=XXX のまま `d1` / `d2` / `d3` を追加）と矛盾していたためコードを `d1` / `d2` / `d3` に修正、「行に分割」の説明「分割したデータを列に追加し」→「行に展開し」、Parquet を出力する箇所の見出し「CSV出力」→「ファイル出力」 |
+
+#### 移行メモ
+
+- 元の PukiWiki はページ内に同名の見出しが多数あり、GitHub Wiki では
+  見出しからアンカが自動生成されて衝突するため、括弧で文脈を補って一意にした
+  （`DNET_DockerCommand.md` の「調査」「削除」「作成」「一覧」「停止」、
+  `DNET_Hadoop.md` の「Hadoop MapReduce」「Hadoop YARN」「特性」「構成」「処理系」「機能」、
+  `DNET_KubernetesSetup.md` の「概要」「ツール」、
+  `DNET_ContainerStandards.md` の「, etc.」など）。
+
+- `DNET_DockerCommand.md` では「コンテナの削除」と「イメージの削除」が
+  元の PukiWiki でアンカ（`#d49250e8`）まで重複しており、
+  「イメージの一括削除」へのリンクが「コンテナの一括削除」に飛んでいたため、
+  リンクを正しい節へ張り替えた。
+
+- `DNET_KubernetesSetup.md` の「マスタ」「ノード」への `#x3a054be` /
+  `#w630aafb` というページ内アンカは、元ページに対応する見出しが無く
+  解決できなかったため、[Kubernetes](DNET_Kubernetes) の該当節への参照に置き換えた。
+
+- `DNET_Hadoop.md` の「目的別 / プロダクト > 分散（バッチ）系」への
+  `分散処理#jb20d368` / `#ked24982` は、実体が
+  [分散処理：分散（バッチ）系](DNET_DistributedProcessingBatch) の節だったため、
+  そちらへ張り替えた。
+
+- `DNET_DistributedProcessingCollect.md` / `DNET_DistributedProcessingBatch.md` は、
+  元の PukiWiki が「概要」に本文のない見出しを索引として並べていたため、
+  箇条書きのリンクにまとめた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）および
+  .NET 開発基盤部会 Wiki への URL リンクは、移行済み・予約済みのファイル名に張り替えた。
+
+  - `MS_DockerForWindows` `MS_Mosquitto`（`DNET_DockerCommand.md`）
+  - `MS_DockerForWindows` `MS_ContainerChain`（`DNET_DockerRegistry.md`）
+  - `MS_AKSSecureReference`（`DNET_ContainerStandards.md`）
+  - `MS_DockerDesktopForWindows`（`DNET_ComposeOnKubernetes.md`）
+  - `MS_FgCF` `MS_AzureWAFSecurity` `MS_DockerForWindows`（`DNET_KubernetesSetup.md`）
+  - `MS_WSLToWSL2` `MS_DotNetForApacheSparkTutorial`
+    `MS_AzureDatabricksTutorial` `MS_DockerForWindows` `DNET_NcCommand`（`DNET_PySpark.md`）
+
+- 本フェーズの移行により、`MS_AzureNotebook.md` / `MS_AzureMachineLearning.md` /
+  `MS_DotNetForApacheSparkTutorial.md` の「PySpark」への予約リンクを実リンクに変更した。
+
+- 本フェーズで新たに参照されたページ 10 件を TODO.md に予約した。
+
+### フェーズ19（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+PMP の計画プロセス群（範囲 / 時間 / 原価 / リスク / 資源）と関連技法の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP：計画 - 範囲 | [`DNET_PMPPlanningScope.md`](DNET_PMPPlanningScope) | `dotnetdevinfra/` | 2019-08-12 |
+| PMP：計画 - 時間 | [`DNET_PMPPlanningTime.md`](DNET_PMPPlanningTime) | `dotnetdevinfra/` | 2019-08-10 |
+| PMP：計画 - 原価 | [`DNET_PMPPlanningCost.md`](DNET_PMPPlanningCost) | `dotnetdevinfra/` | 2020-03-12 |
+| PMP：計画 - リスク | [`DNET_PMPPlanningRisk.md`](DNET_PMPPlanningRisk) | `dotnetdevinfra/` | 2020-11-06 |
+| PMP：計画 - 資源 | [`DNET_PMPPlanningResource.md`](DNET_PMPPlanningResource) | `dotnetdevinfra/` | 2019-03-07 |
+| PMP：アーンド・バリュー（EV） | [`DNET_PMPEarnedValue.md`](DNET_PMPEarnedValue) | `dotnetdevinfra/` | 2019-03-07 |
+| PMP：コミュニケーション・マネジメント | [`DNET_PMPCommunicationManagement.md`](DNET_PMPCommunicationManagement) | `dotnetdevinfra/` | 2019-03-10 |
+| PMP：グループ意思決定技法 | [`DNET_PMPGroupDecision.md`](DNET_PMPGroupDecision) | `dotnetdevinfra/` | 2021-11-25 |
+| PMP：チーム・マネジメント | [`DNET_PMPTeamManagement.md`](DNET_PMPTeamManagement) | `dotnetdevinfra/` | 2020-01-26 |
+| PMP：利益測定法（意思決定モデル） | [`DNET_PMPProfitMeasurement.md`](DNET_PMPProfitMeasurement) | `dotnetdevinfra/` | 2019-10-21 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMPPlanningScope.md` | 「プロダクト分析」の「プロダクトの最終結果がプロダクトであるとき」→「プロジェクトの最終結果が〜」、「立ち上げプロセス群れ」→「立ち上げプロセス群」、「合意されてた基準」→「合意された基準」、「短な、要求事項を特定可能な情報」→「簡潔な、〜」、「相互作用の視覚化する」→「相互作用を視覚化する」、「含まれれている情報」→「含まれている情報」、「労働市場状況によ左右される」→「により左右される」、ラベルとリンク先が食い違っていた「プロダクト・スコープ記述書」→「プロジェクト・スコープ記述書の構成要素」 |
+| `DNET_PMPPlanningTime.md` | CPM の「フロート = 最遅終了日 - 最早開始日」が同ページの「フロート 0 のCPでは最遅終了日 = 最早終了日」と整合しないため「= 最遅終了日 - 最早終了日」に修正、復路計算の「前のアクティビティの最遅開始日の前日」→「後続のアクティビティの〜」、見出し「GEAT（Graphical Evaluative Review Technique）」→ 本文の記述どおり「GERT（Graphical Evaluation and Review Technique）」、「こてにより」→「これにより」、「制度が劣る」「制度は高い」→「精度」、「悪条件化での」→「悪条件下での」、「ハード依存症」→「ハード依存関係」、「タクス」→「タスク」、「WBSの要素分解所なり」→「〜と同様で」 |
+| `DNET_PMPPlanningCost.md` | 「責任を追うことがある」→「責任を負うことがある」、「正味現在価値（内部収益率」（括弧が閉じていない）→「正味現在価値、内部収益率」、「CA - > 会計システム」→「CA -> 会計システム」 |
+| `DNET_PMPPlanningRisk.md` | 「期待金額価値（EVM）」→ EMV（EVM はアーンド・バリュー・マネジメント）、「収集されたデーの有用性」→「データ」、「インビュー」→「インタビュー」、「リスクの影響でるまで期間」→「リスクの影響が出るまでの期間」、「リスクの発生前後が検出容易性」→「〜の検出容易性」、リスク・パラメタ「接続度」の説明「リスク型のリスクに関連している度合い」→「他のリスクに関連している度合い」、「優先順位の低いが監視」→「優先順位は低いが監視」、「特的目的会社」→「特別目的会社」、「関すリスク予測」→「関するリスク予測」 |
+| `DNET_PMPPlanningResource.md` | 契約タイプの略語 FFP「Fixed Firm Price」→「Firm Fixed Price」、FPIF「Fixed Plus Incentive Fee」→「Fixed Price Incentive Fee」、「Requset For Informattion」→「Request For Information」、「どの実現するか？」→「どのように実現するか？」、「リクス」→「リスク」（2箇所）、「調達専門化」→「調達専門家」、「段階的詳細家により」→「段階的詳細化により」、「働らかない」→「働かない」、「ルールの遵守する責任の共有」→「ルールを遵守する〜」 |
+| `DNET_PMPEarnedValue.md` | コスト差異（CV）の判定「0 以上(AC <= EV)であればスケジュール的に良好」→ CV はコストの指標のため「コスト的に良好」、「何れの指揮も先頭はEVである」→「何れの式も」、「ベースラインと実績と比較し」→「〜を比較し」、TSPI の 2 式（PD 基準／ED 基準）と PD の定義を補足 |
+| `DNET_PMPCommunicationManagement.md` | 「フィードバッグ・応答」→「フィードバック・応答」、「好ましくない態度（敵意・不振）」→「（敵意・不信）」 |
+| `DNET_PMPGroupDecision.md` | 本文が空だった「概要」に位置付けを補完、「参加者アイディアが連鎖する」→「参加者のアイディアが連鎖する」、「偏見要因の特定と克服し、あらゆる不一致の解決する」→「偏見要因を特定・克服し、あらゆる不一致を解決する」 |
+| `DNET_PMPTeamManagement.md` | 見出し「コンフリクトを避ける要因」が本文（高ストレス環境・あいまいな役割 等）と矛盾するため「コンフリクトを招く要因」に、「協調性のあるオープン（≒ 公式）な対話」が直前の「なるべく非公式に解決する」と矛盾するため「（≒ 率直）」に、「コンティンジェンシー理論（Y＋衛星）」→「Y＋衛生」、「価値観 / 規範 / 新年など」→「信念など」、「ウイリアム・オオウチ」→「ウィリアム・オオウチ」、「デイビット・マクレランド」→「デイビッド・マクレランド」、パーソナリティ表の番号（6 を飛ばして 5 → 7）を 1〜11 に振り直し |
+| `DNET_PMPProfitMeasurement.md` | 割引キャッシュ・フローの投資判断の大小が逆（「流入 < 流出ならば投資を行い」）で直前の「現在価値が高い方がイイ」・NPV の説明と矛盾するため入れ替え、得点モデルの Pj2「見込利益」重み 4 × 得点 3 = 13 → 12（合計 53 → 52）、「資本にかかるコスト」のリンク先が自ノードを指していたため「株主資本コスト」「負債コスト」に張り替え、「ァイナンス理論」→「ファイナンス理論」、「賃借科・火災保険科」→「賃借料・火災保険料」、「経理管理者方針」→「経営管理者の方針」、負債コストの「支払利息や、発行費用及び支払利息」の重複を整理 |
+
+#### 移行メモ
+
+- ITTO（インプット・アウトプット）の表は、元の PukiWiki ではセル内が
+  すべてページ内・ページ間リンクで埋まっていて GitHub Wiki では可読性を損なうため、
+  セルの内容をプレーンテキストとし、参照先ページを表の直上に列挙する形に統一した。
+  セルの縦結合（`~`）は 〃 に、ヘッダの横結合（`>`）は列の展開に置き換えた。
+
+- 元の PukiWiki は各プロセスに「インプット」「プロセス（ツールと技法）」
+  「アウトプット」「専門家の判断」「プロジェクト文書更新版」などの同名見出しを
+  繰り返しており、GitHub Wiki では見出しからアンカが自動生成されて衝突するため、
+  括弧で文脈を補って一意にした。
+
+- `DNET_PMPPlanningTime.md` では、「プロセス（ツールと技法）」配下の見出しの多くが
+  本文を持たず「ツールと技法」節を指すだけだったため、箇条書きのリンクにまとめた。
+
+- PMBOK 第6版で削除された項目（アクティビティ資源見積、クリティカル・チェーン法、
+  プロセス改善計画書、品質チェックリスト）の見出しは、打ち消し線ではアンカが
+  不安定になるため「（PMBOK 第6版で削除）」という表記に改めた（表中の打ち消し線はそのまま）。
+
+- `DNET_PMPPlanningScope.md` で頻出する「成果物（プロダクト / サービス / 所産）」は、
+  元の PukiWiki では出現の都度 [PMP：共通](DNET_PMPCommon) へのリンクだったが、
+  数が多く可読性を損なうため、冒頭に一度だけ参照先を示す形にした。
+
+- `DNET_PMPPlanningRisk.md` の「リスク発生確率・影響度査定」「発生確率・影響度マトリックス」の
+  表は、ヘッダが横結合＋縦結合の 3 行構成だったため、ヘッダ 1 行＋重み行に展開した。
+
+- 本フェーズで新たに参照されたページは、すべて TODO.md に予約済みだったため追加は無い。
+
+### フェーズ20（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+PMP の実行・監視・制御プロセス群と、環境 / OPM の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP：実行 | [`DNET_PMPExecuting.md`](DNET_PMPExecuting) | `dotnetdevinfra/` | 2022-07-22 |
+| PMP：実行 - 資源 | [`DNET_PMPExecutingResource.md`](DNET_PMPExecutingResource) | `dotnetdevinfra/` | 2019-02-27 |
+| PMP：実行 - 調達 | [`DNET_PMPExecutingProcurement.md`](DNET_PMPExecutingProcurement) | `dotnetdevinfra/` | 2019-02-16 |
+| PMP：実行 - その他 | [`DNET_PMPExecutingOther.md`](DNET_PMPExecutingOther) | `dotnetdevinfra/` | 2020-08-25 |
+| PMP：監視・制御 | [`DNET_PMPMonitoringControl.md`](DNET_PMPMonitoringControl) | `dotnetdevinfra/` | 2022-07-22 |
+| PMP：監視・制御 - その他 | [`DNET_PMPMonitoringOther.md`](DNET_PMPMonitoringOther) | `dotnetdevinfra/` | 2019-03-07 |
+| PMP：監視・制御 - コミュニケーション、ステークホルダー | [`DNET_PMPMonitoringComm.md`](DNET_PMPMonitoringComm) | `dotnetdevinfra/` | 2019-02-18 |
+| PMP：監視・制御 - 調達 | [`DNET_PMPMonitoringProcurement.md`](DNET_PMPMonitoringProcurement) | `dotnetdevinfra/` | 2019-03-08 |
+| PMP：環境 - 組織のシステム | [`DNET_PMPEnvOrgSystems.md`](DNET_PMPEnvOrgSystems) | `dotnetdevinfra/` | 2019-02-27 |
+| PMP：共通 - OPM - プログラム・ライフサイクル | [`DNET_PMPOPMProgramLifecycle.md`](DNET_PMPOPMProgramLifecycle) | `dotnetdevinfra/` | 2021-11-15 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMPExecuting.md` | 「既存に知識から」→「既存の知識から」、「形式知の暗黙知の両方」→「形式知と暗黙知の両方」、「把握したな生の観測値」→「把握した生の観測値」、「暗黙知や形式知の共有する条件」→「〜を共有する条件」、「インプット・アプトプット」→「インプット・アウトプット」 |
+| `DNET_PMPExecutingResource.md` | 「重要な役割と果す」→「重要な役割を果たす」、「他社への影響力」→「他者への影響力」（機能部門マネージャや内部組織も対象のため）、「専門知識・労働力を利用が可能」→「〜の利用が可能」、「信頼と調和の構築し得る」→「〜を構築し得る」、「目的チーム・メンバが、」→「目的：チーム・メンバが、」、「要因スキル」→「要員スキル」 |
+| `DNET_PMPExecutingProcurement.md` | 入札説明会の「明確な共通理解を得られるよう構成に取り扱う」→「公正に取り扱う」、「契約履歴保証」→「契約履行保証」、「広告と広告」（項目は 広告 / 公告）→「広告と公告」、「序、以下を実施する。」→「次いで、以下を実施する。」 |
+| `DNET_PMPExecutingOther.md` | 「文書分析」の説明「品質管理(QA)プロセスのアウトプット」→ QA は品質保証のため「品質保証(QA)プロセスの〜」、品質改善ツールの「PCDA」→「PDCA」、「解決策の有効検証」→「解決策の有効性検証」、「資格資料の影響力」→「視覚資料の影響力」、「教訓と振返」→「教訓と振り返り」、「反応を理解に役立つ」→「反応の理解に役立つ」、アウトプットの見出し「プロジェクト・マネジメント計画書」「プロジェクト文書」を ITTO に合わせ「〜更新版」に統一 |
+| `DNET_PMPMonitoringControl.md` | 「変更要求のソース」の「調達の実行」のリンク先が「PMP：実行 - その他」だったため [PMP：実行 - 調達](DNET_PMPExecutingProcurement) に張り替え、「作業パフォーマンス報告書」から「承認済み変更要求」へのリンクが「PMP：実行」のインプット節を指していたため本ページの該当節へ張り替え、統合変更管理の専門家の判断「法令及び調達」→「法務及び調達」、「課題への対処（処置）の認識する」→「〜を認識する」、「確立されてた後は」→「確立された後は」、「通知される・」→「通知される。」、「ボイス・メース」→「ボイス・メール」、「オンライン・コミュニティ形成合アプリ」→「〜形成アプリ」 |
+| `DNET_PMPMonitoringOther.md` | 「不適合の修正項スト削減」→「修正コスト削減」、「異なるテストが必要にな鵜r。」→「必要になる。」、「スケジュール・リスクを特的出来る」→「特定出来る」、「プロジェクトの性質時間予算などの制約条件」→「性質・時間・予算などの〜」、「チェックシート（タリー・シート」の閉じ括弧を補完 |
+| `DNET_PMPMonitoringComm.md` | 「テークホルダーの関与度」→「ステークホルダーの関与度」、「予防処理」→「予防処置」、「振り返り（レトロスペクティブ」の閉じ括弧を補完 |
+| `DNET_PMPMonitoringProcurement.md` | 「契約締結前であれば、契約の変更管理条項に従って〜改定できる」は締結前には変更管理条項が適用されないため「契約終結前であれば」に修正、「重要姓」→「重要性」、「義務図ける」→「義務付ける」、「要求事項を満たしてる」→「満たしている」、「補償に合意に達しない」→「補償で合意に達しない」、「調達作業範囲記述の作業」→「調達作業範囲記述書の作業」 |
+| `DNET_PMPEnvOrgSystems.md` | 「弱いマトリックス型」の評価表で「業務要員」が「フルタイム」となっていたが、同型の「PMの役割：パートタイム」および機能型・バランス型の記載と整合しないため「パートタイム」に修正、「連略レベル」→「戦略レベル」、「パランス」→「バランス」、「一貫性を持ってマネジメントさせる」→「マネジメントされる」、PMO の「目的」が「教訓を保管し、」で途切れていたため「以下を担う。」を補完 |
+| `DNET_PMPOPMProgramLifecycle.md` | 「フェーズ事に書く」→「フェーズ毎に書く」、「カバナンス・アクティビティ」→「ガバナンス・アクティビティ」、「資源化可用性」→「資源の可用性」、「「恩恵」「便益」などを意味する意味」→「〜を意味する語」、「セットアップ（計画）」の流れ図の 4 箇所の閉じ括弧を補完 |
+
+#### 移行メモ
+
+- ITTO（インプット・アウトプット）の表は、フェーズ19 と同様に、
+  セルの内容をプレーンテキストとし、参照先ページを表の直上に列挙する形に統一した。
+  ヘッダの横結合（`>`）は「分野」列として展開し、セルの縦結合（`~`）は 〃 に置き換えた。
+
+- 各プロセスで「インプット」「プロセス（ツールと技法）」「アウトプット」
+  「データ分析」「監査」「会議」「変更要求」「プロジェクト・マネジメント計画書更新版」
+  「プロジェクト文書更新版」「その他」などの同名見出しが繰り返されており、
+  GitHub Wiki ではアンカが衝突するため、括弧でプロセス名を補って一意にした。
+  1 ページに 7 プロセスを含む `DNET_PMPMonitoringOther.md` が最大。
+
+- `DNET_PMPMonitoringControl.md` の「各種フロー」では
+  「↓ ↓ ↓（…）」という記号だけの見出しが並んでいたが、GitHub Wiki では
+  アンカが不安定になるため、見出しには段階の名称を与え、矢印は本文の先頭に置いた。
+
+- 打ち消し線を含む見出し（`%%人的%%資源のコントロール` など）は、
+  アンカが不安定になるため打ち消し線を外し、注記で第6版の変更を示した
+  （表中の打ち消し線はそのまま）。
+
+- `DNET_PMPExecutingResource.md` の「付録」は、見出しだけが残り本文が
+  [PMP：チーム・マネジメント](DNET_PMPTeamManagement) へ移動済みだったため、
+  移動先を示す箇条書きにまとめた。
+
+- `DNET_PMPOPMProgramLifecycle.md` の「参考」の 2 つのリンクは
+  Open 棟梁 Wiki（opentouryo.osscons.jp）の「開発基盤のプログラム・マネジメント」
+  ページへのアンカだった。当該サイトは未移行のため、
+  予約ファイル名（`OTR_DevInfraProgramManagement.md`）で示し、TODO.md に登録した。
+
+- 本フェーズで新たに参照されたページは、上記 1 件（opentouryo 側）のみ。
+
+### フェーズ21（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+Kubernetes / コンテナ基盤の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Helm Charts | [`DNET_HelmCharts.md`](DNET_HelmCharts) | `dotnetdevinfra/` | 2021-02-01 |
+| Rancher Charts | [`DNET_RancherCharts.md`](DNET_RancherCharts) | `dotnetdevinfra/` | 2021-02-01 |
+| kubectl | [`DNET_Kubectl.md`](DNET_Kubectl) | `dotnetdevinfra/` | 2021-02-01 |
+| Kubernetesの運用 | [`DNET_KubernetesOperation.md`](DNET_KubernetesOperation) | `dotnetdevinfra/` | 2021-03-03 |
+| Kubernetesの監視 | [`DNET_KubernetesMonitoring.md`](DNET_KubernetesMonitoring) | `dotnetdevinfra/` | 2021-03-03 |
+| Kubernetesのインストール | [`DNET_KubernetesInstall.md`](DNET_KubernetesInstall) | `dotnetdevinfra/` | 2021-02-18 |
+| OpenShift | [`DNET_OpenShift.md`](DNET_OpenShift) | `dotnetdevinfra/` | 2020-04-20 |
+| Dockerのネットワーク設定 | [`DNET_DockerNetworking.md`](DNET_DockerNetworking) | `dotnetdevinfra/` | 2021-10-13 |
+| Docker Hub | [`DNET_DockerHub.md`](DNET_DockerHub) | `dotnetdevinfra/` | 2021-04-26 |
+| Cloud Foundry | [`DNET_CloudFoundry.md`](DNET_CloudFoundry) | `dotnetdevinfra/` | 2020-06-18 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_HelmCharts.md` | 「リソース群ひとまとめにしたもの」→「リソース群をひとまとめにしたもの」、「リソースマニフェストで置き換えらる」→「置き換えられる」。Tiller が Helm 3 で廃止されている旨を補足 |
+| `DNET_RancherCharts.md` | 見出しだけで本文が無かった「Charts」に一文を補完 |
+| `DNET_Kubectl.md` | 「マニュフェスト・ファイル」→「マニフェスト・ファイル」 |
+| `DNET_KubernetesOperation.md` | 元ページが見出しのみのプレースホルダ状態だったため、その旨を明記し関連ページへのポインタを補完 |
+| `DNET_KubernetesMonitoring.md` | Heapster が Kubernetes 1.13 で廃止されている旨を補足 |
+| `DNET_KubernetesInstall.md` | 「各種設定」冒頭「K8sインストール後の設定手順」のリンクが自ノードを指していたため「インストール」へ張り替え、参考見出しの「Kuberentesクラスタ」→「Kubernetesクラスタ」 |
+| `DNET_OpenShift.md` | 「抽象レイヤを提供しポッドグループ化する」→「ポッドをグループ化する」、「Dockerファイルを使用にせずに」→「使用せずに」、「Dockerイメージ使用してDockerを実行する準備」→「Dockerイメージを使用して〜」、本文が無かった見出し「Dockerファイル」「Dockerレジストリ」に参照先を補完 |
+| `DNET_DockerNetworking.md` | 概要の「内部通信の話（外部公開は、を使用）。」が目的語を欠いていたため、本文の記述に合わせ「外部公開は、ポートマッピング（NAPT）を使用」とした。本文が無かった見出し「Dockerコンポーズ」に一文を補完 |
+| `DNET_DockerHub.md` | 「単体使い」の冒頭が 2 つの箇条書きに分断され末尾が「登録できるが、」で途切れていたため 1 文にまとめて結び、本文の無い見出し「...」を除去 |
+| `DNET_CloudFoundry.md` | 参考リンク「Cloud FoundryがDocker互換の〜Diegoを立ち上げ、DEAを廃棄へ｜TechCrunch Japan」の URL が同ページ内の別記事（Impress クラウド Watch）と同一で記事名と一致しないため、URL を掲載せずその旨を注記 |
+
+#### 移行メモ
+
+- 同名の見出し（`DNET_KubernetesMonitoring.md` の「ツール」「ポイント」、
+  `DNET_DockerNetworking.md` の「参考」、`DNET_CloudFoundry.md` の
+  「参考」「アーキテクチャ」「Diego」、`DNET_OpenShift.md` の「概要」）が
+  複数あり、GitHub Wiki ではアンカが衝突するため、括弧で文脈を補って一意にした。
+
+- `DNET_KubernetesInstall.md` の「初期設定」「その他の手順（RBAC / Dashboard）」
+  「kubectlの有効化」は、見出しのみで本文が無い手順名だったため箇条書きにまとめた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_Token`（`DNET_Kubectl.md`）
+  - `MS_AKS`（`DNET_DockerHub.md`）
+  - `MS_NetworkDeviceList` `MS_WSLToWSL2`
+    `MS_DockerForWindowsNetwork`（`DNET_DockerNetworking.md`）
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）の「部会メモ」へのリンクは、
+  当該サイトが未移行のため予約ファイル名（`OTR_MeetingMemo.md`）で示した。
+
+- 本フェーズで新たに参照されたページ 5 件を TODO.md に予約した。
+
+### フェーズ22（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+分散処理・ストリーム処理のプロダクト 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Elasticsearch | [`DNET_Elasticsearch.md`](DNET_Elasticsearch) | `dotnetdevinfra/` | 2023-06-23 |
+| Apache Kafka | [`DNET_ApacheKafka.md`](DNET_ApacheKafka) | `dotnetdevinfra/` | 2021-10-14 |
+| Apache NiFi | [`DNET_ApacheNiFi.md`](DNET_ApacheNiFi) | `dotnetdevinfra/` | 2021-01-26 |
+| Spark Structured Streaming | [`DNET_SparkStructuredStreaming.md`](DNET_SparkStructuredStreaming) | `dotnetdevinfra/` | 2021-12-06 |
+| Spark Streaming | [`DNET_SparkStreaming.md`](DNET_SparkStreaming) | `dotnetdevinfra/` | 2021-10-14 |
+| Apache Storm | [`DNET_ApacheStorm.md`](DNET_ApacheStorm) | `dotnetdevinfra/` | 2020-11-29 |
+| Apache Samza | [`DNET_ApacheSamza.md`](DNET_ApacheSamza) | `dotnetdevinfra/` | 2020-10-27 |
+| Apache Hive | [`DNET_ApacheHive.md`](DNET_ApacheHive) | `dotnetdevinfra/` | 2020-11-13 |
+| Apache HBase | [`DNET_ApacheHBase.md`](DNET_ApacheHBase) | `dotnetdevinfra/` | 2020-04-07 |
+| Apache Kudu | [`DNET_ApacheKudu.md`](DNET_ApacheKudu) | `dotnetdevinfra/` | 2020-09-19 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Elasticsearch.md` | 「Logsatsh」→「Logstash」（本文・参考リンク）、「親子関連のデータは別の Index にはできない Type で分けで、」が文として繋がっておらず助詞も誤っていたため「〜にはできないため、Type で分けて、」に整えた |
+| `DNET_ApacheKafka.md` | 「Miller Maker」→「MirrorMaker」、「レプリケーションLeader / Follower型レプリケーション」（語の重複）→「Leader / Follower型レプリケーション」、「これらのメリックを収集」→「メトリックを収集」、「Logsatsh, Beats」→「Logstash, Beats」 |
+| `DNET_ApacheNiFi.md` | FBP 用語対応表の 2 行目「Processor」の FBP 用語が 1 行目（FlowFile）と同じ「Information Packet」になっていたが、FBP では処理ノードにあたるため「Black Box Process」に修正。「Attirbutes」→「Attributes」、「複数のファイルシステム格納場所を指定するできる。」→「指定できる。」、「CEPも実は単純な事（SEP）しかシていない」→「しかしていない」、冒頭「戻る」の閉じ括弧を補完 |
+| `DNET_SparkStructuredStreaming.md` | ファイルソースのコード例で行末コメントが改行で分断され `format("csv").load(...)` がコードのように見えていたため 1 行のコメントにまとめた。ソケット ソースの `// Read text from socket` がコードブロックの外にあったためブロック内に収めた。入力ソースの「ソースのレート」→「レート ソース」 |
+| `DNET_ApacheHive.md` | 「以下の5つの主要コンポーネント」とありながら列挙は 4 項目のみだったため件数を書かない表現に改めた |
+| `DNET_ApacheHBase.md` | 本文中の HDFS へのリンクが `#l2a0cd99`（[Hadoop](DNET_Hadoop) 側のアンカ）を本ページ内アンカとして参照しており解決できなかったため、[Hadoop](DNET_Hadoop) の該当節への参照に置き換えた |
+
+#### 移行メモ
+
+- 本文の無い見出しは箇条書きにまとめた
+  （`DNET_SparkStreaming.md` の「属性の選択やフィルタ」「エンリッチメント」、
+  `DNET_ApacheHive.md` の「コンポーネント」配下 4 項目、
+  `DNET_ApacheNiFi.md` の「監視」「データの起源・出所」配下）。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Elasticsearch.md` の「Elasticsearch」「Elastic Stack」、
+  `DNET_SparkStructuredStreaming.md` の「その他」、
+  `DNET_ApacheNiFi.md` の「その他」「step by step的な」「Qiita」「nifi.apache.org」「MiNiFi」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_Mail` `MS_Certificate` `MS_AzureEventHubs`（`DNET_ApacheKafka.md`）
+  - `MS_AzureStreamAnalytics`（`DNET_SparkStructuredStreaming.md`）
+
+- `DNET_ApacheNiFi.md` の「API Gateway」は、本 Wiki
+  （dotnetdevelopmentinfrastructure）側にも同名ページが存在するため、
+  予約ファイル名（`DNET_APIGateway.md`）で示した
+  （マイクロソフト系技術情報 Wiki の [API Gateway](MS_APIGateway) とは別ページ）。
+
+- 本フェーズで新たに参照されたページ 8 件を TODO.md に予約した。
+
+### フェーズ23（10ページ・添付7点）
+
+配置先: `dotnetdevinfra/`
+
+Python 本体と、データ分析系ライブラリ（NumPy / Pandas / Matplotlib / scikit-learn）、
+実行環境（Jupyter Notebook / JupyterLab）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Python | [`DNET_Python.md`](DNET_Python) | `dotnetdevinfra/` | 2025-10-31 |
+| Pythonファースト・ステップ | [`DNET_PythonFirstStep.md`](DNET_PythonFirstStep) | `dotnetdevinfra/` | 2025-10-29 |
+| Pythonセカンド・ステップ | [`DNET_PythonSecondStep.md`](DNET_PythonSecondStep) | `dotnetdevinfra/` | 2025-10-14 |
+| Pythonサード・ステップ | [`DNET_PythonThirdStep.md`](DNET_PythonThirdStep) | `dotnetdevinfra/` | 2025-10-14 |
+| Jupyter Notebook | [`DNET_JupyterNotebook.md`](DNET_JupyterNotebook) | `dotnetdevinfra/` | 2025-07-08 |
+| JupyterLab | [`DNET_JupyterLab.md`](DNET_JupyterLab) | `dotnetdevinfra/` | 2025-10-14 |
+| NumPy | [`DNET_NumPy.md`](DNET_NumPy) | `dotnetdevinfra/` | 2025-10-30 |
+| Pandas | [`DNET_Pandas.md`](DNET_Pandas) | `dotnetdevinfra/` | 2025-10-30 |
+| Matplotlib | [`DNET_Matplotlib.md`](DNET_Matplotlib) | `dotnetdevinfra/` | 2025-10-30 |
+| scikit-learn | [`DNET_ScikitLearn.md`](DNET_ScikitLearn) | `dotnetdevinfra/` | 2022-12-04 |
+
+添付ファイル（7 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Pythonファースト・ステップ | VSCode.png | `DNET_PythonFirstStep_1.png` |
+| Jupyter Notebook | 無題.png | `DNET_JupyterNotebook_1.png` |
+| Pandas | temp.csv | `DNET_Pandas_temp.csv` |
+| Pandas | temp.xlsx | `DNET_Pandas_temp.xlsx` |
+| Matplotlib | sin_Matplotlib.png | `DNET_Matplotlib_1.png` |
+| Matplotlib | SinAndCos_Matplotlib.png | `DNET_Matplotlib_2.png` |
+| Matplotlib | img_Matplotlib.png | `DNET_Matplotlib_3.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Python.md` | 「本項ではPython 3を取り扱ってる。」→「取り扱っている。」、「仮想環境い（virtualenv）」→「仮想環境（virtualenv）」 |
+| `DNET_PythonFirstStep.md` | bool型の「偽 : Frue」→「False」。比較演算子「< =」（半角スペース混入）→「<=」。クラスのインポート構文「from import モジュール名 import クラス名」→「from モジュール名 import クラス名」。`def hello(object): print("hello " + object + "!")` の実行結果が「hoge hello!」→「hello hoge!」。`del hoge[0]` 直後の `len` が 4 のまま→ 3。「集合」の説明「C#のListに近い」は順序も重複も持たない集合の説明と矛盾するため「C#のHashSetに近い」。文字列の繰り返しの例で変数名が `X` と `x` に割れていたため `x` に統一。「WLS2/Linux上で」→「WSL2/Linux上で」 |
+| `DNET_JupyterNotebook.md` | 参考リンクの表題「Ubuntu22.04にJpyter Lab環境構築」→「Jupyter Lab」 |
+| `DNET_JupyterLab.md` | 「新extensionが追加かのうになった」→「追加可能になった」 |
+| `DNET_NumPy.md` | 「Ａ行列の列数とＢ行列の行数が一致ししている」（2 箇所）→「一致している」 |
+| `DNET_Pandas.md` | 「SS ⇔ DF型変換」の 2 項目のラベルが逆だったため入れ替えた（「アクセスの所で説明済み」なのは DataFrame から Series を取り出す DF → SS、`pd.DataFrame(pd.Series(...))` は SS → DF）。「集計操作」も同様に、行方向（axis=0）の集計結果は「集計行」、列方向（axis=1）の集計結果は「集計列」として追加されるのにラベルが逆だったため入れ替え、あわせて見出し「行方向に集系」→「行方向に集計」。`df.iloc[:,[m:n]]` は Python の構文として誤りのため `df.iloc[:, m:n]`。「要列名付与」→「列名付与」。`df.tail(2)` の説明が「先頭２行を出力（明示）」→「後尾２行」。条件が `>=` の例の説明「5より大きい」「30より大きい」→「5以上」「30以上」 |
+| `DNET_Matplotlib.md` | 三次関数の式「y=x^3+x^2x+x+1」→コード `0.01*(x**3+x**2+x+1)` に合わせて「y=x^3+x^2+x+1」（2 箇所）。y 座標を生成する行のコメント「#x座標」→「#y座標」。散布図の「データ１」で生成した変数は x1 / y1 なのに表示例が x2 / y2 だったため x1 / y1 に修正。ヒストグラムの階層別表示で cls 列の値は 0/1/2 なのに `zip([1,2,3], ...)` だったため `zip([0,1,2], ...)` に修正 |
+| `DNET_ScikitLearn.md` | アルゴリズムの列挙にあった「DBSCA」→「DBSCAN」 |
+
+#### 移行メモ
+
+- 本文の無い見出しは箇条書きにまとめた
+  （`DNET_Python.md` の「step by step的な」「環境構築履歴メモ」、
+  `DNET_PythonFirstStep.md` の「命名規則」、
+  `DNET_JupyterNotebook.md` の「使用例」、
+  `DNET_NumPy.md` の「信号処理」配下、
+  `DNET_ScikitLearn.md` の「機能」配下 6 項目）。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_PythonFirstStep.md` の「インストール」「クラス」「インタプリタ」、
+  `DNET_NumPy.md` の「生成」「確認」「算術計算」「統計計算」「置換」「要素の追加」「計算方法」、
+  `DNET_Pandas.md` の「生成」「アクセス」「インデックス」「抽出」「コピー」「NumPyから」、
+  `DNET_Matplotlib.md` の「データの生成」「データの可視化」「データの描画」「準備」）。
+  また `DNET_JupyterNotebook.md` / `DNET_JupyterLab.md` では
+  「インストール」配下の見出しがページ名と重複するため
+  「Jupyter Notebook のインストール」「JupyterLab のインストール」とした。
+
+- 元 Wiki の「戻る」の並びで、自ページ名が HTML 実体参照
+  （`&#74;upyterLab` / `&#78;umPy` / `&#80;andas` / `&#77;atplotlib`）で
+  書かれていたが、PukiWiki のページ内リンク自動生成を避けるための記法と
+  思われるため、通常の文字列に戻した。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた
+  （`DNET_Pandas.md` → [機械学習（machine learning）](DNET_MachineLearning) /
+  [Matplotlib](DNET_Matplotlib)、
+  `DNET_Matplotlib.md` → [統計解析](DNET_StatisticalAnalysis) / [Pandas](DNET_Pandas)）。
+  同一ページ内のアンカは見出しから生成されるアンカに張り替えた。
+
+- `DNET_Pandas.md` の添付 2 点（temp.csv / temp.xlsx）は元 Wiki の本文から
+  参照されていなかったが、CSV / Excel 読込のサンプル・データと思われるため、
+  「CSVから」「Excelから」の節から参照した。
+
+- `DNET_PythonThirdStep.md` の「scikit-learn」は、元 Wiki ではリンク先が
+  「データマイニング（DM）- Python」ページだったため、そちらを参照先としつつ、
+  単独ページ（[scikit-learn](DNET_ScikitLearn)）へのリンクも併記した。
+
+- `DNET_Matplotlib.md` では、元 Wiki の「sin関数グラフ」と「sin, cos関数グラフ」が
+  同一のアンカ（`#m6ad31a6`）を持っていたが、GitHub Wiki では見出しごとに
+  別のアンカが生成されるため、そのまま移行した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_PythonOnWindows` `MS_EnvironmentVariables` `MS_ProxySettings`（`DNET_Python.md`）
+  - `MS_VisualStudioCode`（`DNET_PythonFirstStep.md`）
+
+- 本フェーズの 10 ページが移行されたことにより、既存 16 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 35 箇所を Markdown リンクに張り替えた。
+
+- 本フェーズで新たに参照された「LangFlowのファースト・ステップ」を TODO.md に予約した。
+
+### フェーズ24（10ページ・添付5点）
+
+配置先: `dotnetdevinfra/`
+
+データマイニング（DM）系と DS（データサイエンス）の数学的基礎 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| データマイニング（DM）- Python | [`DNET_DataMiningPython.md`](DNET_DataMiningPython) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- Python - DL | [`DNET_DataMiningPythonDL.md`](DNET_DataMiningPythonDL) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- Python - DNN | [`DNET_DataMiningPythonDNN.md`](DNET_DataMiningPythonDNN) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- Python - RNN | [`DNET_DataMiningPythonRNN.md`](DNET_DataMiningPythonRNN) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- DataSet | [`DNET_DataMiningDataSet.md`](DNET_DataMiningDataSet) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- Excel | [`DNET_DataMiningExcel.md`](DNET_DataMiningExcel) | `dotnetdevinfra/` | 2026-05-13 |
+| DS | [`DNET_DS.md`](DNET_DS) | `dotnetdevinfra/` | 2023-11-06 |
+| DS：数学的基礎 - 微分・偏微分 | [`DNET_DSMathDifferentiation.md`](DNET_DSMathDifferentiation) | `dotnetdevinfra/` | 2023-11-09 |
+| DS：数学的基礎 - 確率・統計 | [`DNET_DSMathProbability.md`](DNET_DSMathProbability) | `dotnetdevinfra/` | 2023-11-09 |
+| DS：数学的基礎 - 微分・積分 | [`DNET_DSMathCalculus.md`](DNET_DSMathCalculus) | `dotnetdevinfra/` | 2023-11-09 |
+
+添付ファイル（5 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| データマイニング（DM）- Python | n_ice+vs+temp.xlsx | `DNET_DataMiningPython_n_ice+vs+temp.xlsx` |
+| DS：数学的基礎 - 微分・偏微分 | graf.png | `DNET_DSMathDifferentiation_1.png` |
+| DS：数学的基礎 - 微分・偏微分 | gradient_1d.png | `DNET_DSMathDifferentiation_2.png` |
+| DS：数学的基礎 - 微分・偏微分 | gradient_2d.png | `DNET_DSMathDifferentiation_3.png` |
+| DS：数学的基礎 - 微分・積分 | kasoku1.jpg | `DNET_DSMathCalculus_1.jpg` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_DataMiningPython.md` | **概要が KNIME の説明（「ドイツのコンスタンツ大学で作られたOSS」「GUI、データ分析の一連の流れを実行できる」「日本語版は無いため表記は英語」）になっていた**ため、ページ内容（Python によるデータマイニング）に沿った概要に書き改めた。`model_cubic.fit(x_train_quad, y_train)` → `x_train_cubic`、`x_cubic = np.hstack((x_cubic, x2_org))` → `x1_cubic`、`np.arange(上限, 下限, 間隔)` → `np.arange(下限, 上限, 間隔)`、未定義の `ratio = y_prop / y_pred` → `y_true`、`porter_stem()` の except 節の未定義変数 `stem_ls` → `words`、2値分類のデータ準備の `print(x3.shape)` → `print(x2.shape)`。主成分分析「4を指定するなら、yに4列を残しておく」→「xに4列」、累積寄与率のコードが通常の寄与率と同一だったため `np.cumsum(...)` に修正。TF-IDF の DF「すべての文書の中でその単語が出現した回数」→「すべての文書のうち、その単語が出現した文書の数」。`ElasticNet` のコメント「多項式回帰のLASSO回帰」→「多項式回帰のElastic Net回帰」。「分類機」→「分類器」、「クラスタリングを正解率を計算する」→「クラスタリングの正解率」、「各トピックに関連性する単語」→「関連する単語」 |
+| `DNET_DataMiningPythonRNN.md` | `LSTM（units, batch_input_shape=batch_size, time_step, input_dim））` の括弧を整理。「回帰の損失関数は誤差二乗和」→ `mean_squared_error` は「平均二乗誤差（MSE）」 |
+| `DNET_DataMiningPythonDL.md` | Adam の `beta_2` の説明「AdaGradのrho」→ AdaGrad に rho は無く指数移動平均の係数は RMSprop で導入されたものなので「RMSpropのrho」 |
+| `DNET_DataMiningDataSet.md` | CIFAR10 / CIFAR100 の「10種（100種）のカテゴリの**それぞれに** 50,000枚のtrain・10,000枚のtest」→ カテゴリ全体での枚数のため「〜からなる、」。Keras の MNIST は 28x28 画像のため「8x8」を修正（8x8 は scikit-learn の `load_digits()`）。BMI「肥満度（体重kg/身長m）^2」→「体重kg / (身長m)^2」。「少し小さデータセット」→「少し小さいデータセット」。糖尿病データセットは、コード（`load_diabetes()`：回帰用）と説明の表（Pima Indians Diabetes：2クラス分類）が別物のため補足で明示 |
+| `DNET_DataMiningExcel.md` | 自由度の式 `((COUNTA(...) - 1)` と `CHIDIST(..., 自由度))` の括弧を修正。クラスタ分析の「⑨ 変化が収束するまで④～⑨を繰り返す」→ ⑨ 自体が繰り返しの指示のため「④～⑧」 |
+| `DNET_DS.md` | 参考の「E検定とは」→ リンク先（`/certificate/engineer/`）および本文と整合しないため「E資格とは」。「情報処理安全確保士（SC）」→「情報処理安全確保支援士」 |
+| `DNET_DSMathDifferentiation.md` | 「ラフの接線の傾き」→「グラフの接線の傾き」、「連鎖率」→「連鎖律」（2 箇所）。ネイピア数の導出 `a^(x-dx) - a^x` → 導関数の定義に従い `a^(x+dx) - a^x`（`e^x` の式も同様）。「y=logea^xの微分」の公式 `dy/dx = logea・x` は直後の導出（逆関数の微分値の逆数）と矛盾するため `dy/dx = 1/(logea・x)`。例2 の偏微分の分母 `dx0` / `dx1` → `∂x0` / `∂x1`。Python 実装の先頭に紛れ込んでいた `numerical_diff` の文字列を除去 |
+| `DNET_DSMathProbability.md` | 「不確実性を扱う学問（で）。」→「〜学問。」。P(Ā) の式の分子 `n(A)` → `n(Ā)`。順列 `nPr = n * (n-1) * ... * (n-r-1)` → 最終項は `(n-r+1)`。条件付き確率・同時確率の例「雨が降っていて、且つ、条件下で交通事故に遭う確率」の「条件下で」は衍字のため除去。「2を3に変更したサイコロ」は続く「偶数の出る場合の数：2, 2, 4, 6」「2は2回数えるので」と整合しないため「3を2に変更したサイコロ」。「散らばり度ありの数値化」→「散らばり度合いの数値化」、「インフレンザ」→「インフルエンザ」 |
+| `DNET_DSMathCalculus.md` | 「時間と距離は非線形の２次間数になる」→「２次関数」。「円のみかんの場合の「直連続した三角形」」の「直」は衍字のため除去 |
+
+#### 移行メモ
+
+- 本文の無い見出しは箇条書きにまとめ、未記載である旨を明示した
+  （`DNET_DataMiningPythonDNN.md` の「回帰」「分類」、
+  `DNET_DataMiningDataSet.md` の Keras データセット 4 件、
+  `DNET_DSMathDifferentiation.md` の「全微分」「実際の計算」配下、
+  `DNET_DataMiningPython.md` の「正規化」「展開」）。
+  `DNET_DataMiningExcel.md` の「基本操作」「データ読込」（元は「...」のみ）には
+  前後の文脈から分かる範囲の説明を補った。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_DS.md` の「難易度」「出題範囲」「実施概要」「受験費用」「申し込み」「試験対策」（G検定／E資格）、
+  `DNET_DataMiningDataSet.md` の「アイリス・データセット」「ワイン・データセット」
+  「乳がんデータセット」「糖尿病データセット」（scikit-learn／UCI）と「IMDB映画レビュー感情分類」、
+  `DNET_DSMathDifferentiation.md` の「概要」「公式」「導出」、
+  `DNET_DataMiningPython.md` の「特徴量の選択とエンジニアリング」）。
+
+- 元 Wiki の「戻る」の並びで DataSet が HTML 実体参照（`&#68;ataSet`）で
+  書かれていたが、PukiWiki のページ内リンク自動生成を避けるための記法と
+  思われるため、通常の文字列に戻した。
+
+- `DNET_DS.md` では、元 Wiki で「微分・偏微分」「確率・統計」「線形代数」の
+  リンク先が「DS：数学的基礎」ページ内のアンカだったが、
+  そのアンカ自体が各専用ページへのリンクを持つ見出しだったため、
+  各専用ページを直接指すようにした。
+
+- 最新化の補足を追記した。
+  - `load_boston()` は scikit-learn 1.2 で削除（`DNET_DataMiningDataSet.md`）
+  - `CountVectorizer.get_feature_names()` は 1.2 で削除（`DNET_DataMiningPython.md`）
+  - Keras の `lr=` は非推奨で `learning_rate=`（`DNET_DataMiningPythonDL.md`）
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの
+  [Azure Machine Learningチュートリアル](MS_AzureMachineLearningTutorial)
+  に張り替えた（`DNET_DataMiningPythonDL.md`）。
+
+- 添付のうち `n_ice+vs+temp.xlsx`（気温とアイスの販売数）と `gradient_2d.png` は
+  元 Wiki の本文から参照されていなかったが、前者は単回帰分析用のサンプル・データと
+  判断して当該節から参照し、後者もファイルとして取得した。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 25 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 62 箇所を Markdown リンクに張り替えた。
+
+- 本フェーズで新たに参照された「DS：数学的基礎」「DS：数学的基礎 - 線形代数」を
+  TODO.md に予約した。
+
+### フェーズ25（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+スマホ（Android / iOS）とクロスプラットフォーム開発、プッシュ通知・mBaaS の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Flutter | [`DNET_Flutter.md`](DNET_Flutter) | `dotnetdevinfra/` | 2022-02-04 |
+| Android | [`DNET_Android.md`](DNET_Android) | `dotnetdevinfra/` | 2021-05-29 |
+| iOS | [`DNET_iOS.md`](DNET_iOS) | `dotnetdevinfra/` | 2019-08-28 |
+| Android Studio | [`DNET_AndroidStudio.md`](DNET_AndroidStudio) | `dotnetdevinfra/` | 2021-03-30 |
+| Androidのデバッグ | [`DNET_AndroidDebugging.md`](DNET_AndroidDebugging) | `dotnetdevinfra/` | 2022-08-04 |
+| Android (FCM) | [`DNET_AndroidFCM.md`](DNET_AndroidFCM) | `dotnetdevinfra/` | 2021-06-09 |
+| iOS (APNs) | [`DNET_iOSAPNs.md`](DNET_iOSAPNs) | `dotnetdevinfra/` | 2021-06-08 |
+| プッシュ通知 | [`DNET_PushNotification.md`](DNET_PushNotification) | `dotnetdevinfra/` | 2021-06-08 |
+| mBaaS | [`DNET_mBaaS.md`](DNET_mBaaS) | `dotnetdevinfra/` | 2021-09-29 |
+| ReactNative vs Flutter | [`DNET_ReactNativeVsFlutter.md`](DNET_ReactNativeVsFlutter) | `dotnetdevinfra/` | 2021-04-13 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Flutter.md` | 概要の「独事描画」→「独自描画」、要素の概要図の「PageSate」→「PageState」。「Flutter for Desktop」の説明「Mac、Windows、Linux上で動作するFlutterアプリを開発するための」で文が途切れていたため「〜開発するための仕組み。」とした。Dart のサンプル・コードでコメント行の 1 つが `/`（スラッシュ 1 つ）で始まっていたため `//` に修正。「Widget」の箇条書きにあった空の項目を除去 |
+| `DNET_Android.md` | 「-android-versionCode」は直後の記述（`android:versionName`）と揃わないため「android:versionCode」に修正。参考の「minSdkVersionとtargetSdkVersionの関係」と「android:versionCodeの最大値＋管理しやすい設定値」に同一の URL が記載されている（元 Wiki のとおり。後者はリンク先が異なる可能性あり） |
+| `DNET_AndroidStudio.md` | 「Oracke Javaは有償」→「Oracle Java」、「ビルドの用途でしか着かたことがない」→「使ったことがない」、「画面のザイズ：dp」→「画面のサイズ」。「Analyze Data Flow」の「to Here」「from Here」の説明末尾にあった対応の無い閉じ括弧を除去。「デバッガ」の参考にあった空の箇条書きを除去 |
+| `DNET_AndroidFCM.md` | 「Firebase Cloud Messaging 略称。」→「〜 の略称。」、「登録後、以下の手順は示される。」→「〜 が示される。」。Qiita の記事名「AndroidのPush通知を試してみよう [サーバー知識不要」の閉じ括弧を補完 |
+| `DNET_PushNotification.md` | 「（Nativeからに〜サーバに直アクセス）」の「に」は衍字のため除去。「グループを作成依頼を〜サーバに送信して、」→「グループの作成依頼を」 |
+| `DNET_mBaaS.md` | Parse の説明の「mBaas」→「mBaaS」 |
+| `DNET_ReactNativeVsFlutter.md` | `[[Swift]]` はリンク先のページが元 Wiki 側に存在しない（リンク切れ）ため、プレーン・テキストとした |
+
+#### 移行メモ
+
+- 本文の無い見出しは箇条書きにまとめ、未記載である旨を明示した
+  （`DNET_iOS.md` の「iOS OS」配下 4 件、
+  `DNET_iOSAPNs.md` の「詳細」、
+  `DNET_AndroidStudio.md` の「Gradle Script」、
+  `DNET_mBaaS.md` の「kinvey」「Appiaries」「BaasBox」「Apache Usergrid」）。
+  `DNET_AndroidDebugging.md` の「デバッガ（ツール）」配下と
+  `DNET_AndroidFCM.md` の「注：ハイブリッド、クロスプラットフォーム系」配下にあった
+  見出し名の無い空見出しは除去した。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Android.md` の「概要」、
+  `DNET_AndroidStudio.md` の「参考」「その他」「初心者必見！10時間で作るはじめてのAndroidアプリ」、
+  `DNET_Flutter.md` の「その他」「フォルダ」「Widget」、
+  `DNET_mBaaS.md` の「その他」「参考」「概要」、
+  `DNET_PushNotification.md` の「初期化」「通知の送信」）。
+
+- 最新化の補足を追記した。
+  - レガシーな FCM HTTP API（サーバーキー認証）は 2024年6月に廃止され、
+    現在は HTTP v1 API（OAuth 2.0 アクセス・トークン）を使用する（`DNET_AndroidFCM.md`）
+  - Azure DocumentDB → Azure Cosmos DB、Azure Active Directory → Microsoft Entra ID、
+    Google Cloud Messaging → Firebase Cloud Messaging（`DNET_mBaaS.md`）
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_WindowsForms` `MS_XAML`（`DNET_Flutter.md`）
+  - `MS_DotNetCoreOnWSL`（`DNET_AndroidDebugging.md`）
+  - `MS_DotNetAndSmartphone`（`DNET_iOSAPNs.md` / `DNET_AndroidFCM.md`）
+  - `MS_OAuthPKCE`（`DNET_PushNotification.md`）
+
+- `DNET_Flutter.md` の「Dart言語」のリンク先は、元 Wiki では
+  同 Wiki の「JavaScript」ページ内のアンカだったため、
+  移行済みの [JavaScript](DNET_JavaScript)（本 Wiki 側）の該当節を指すようにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 19 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 56 箇所を Markdown リンクに張り替えた。
+
+- 本フェーズで新たに参照された 8 ページ（「Androidのエミュレータ」「Androidの実機」
+  「Android Debug Bridge (adb)」「Flutter - ビルドとデプロイ」
+  「Flutterのファースト／セカンド／サード／4thステップ」）を TODO.md に予約した。
+
+### フェーズ26（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+JavaScript / React / Node.js 系のフロントエンド 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| React | [`DNET_React.md`](DNET_React) | `dotnetdevinfra/` | 2026-04-10 |
+| Reactのファースト・ステップ | [`DNET_ReactFirstStep.md`](DNET_ReactFirstStep) | `dotnetdevinfra/` | 2026-04-20 |
+| Reactのセカンド・ステップ | [`DNET_ReactSecondStep.md`](DNET_ReactSecondStep) | `dotnetdevinfra/` | 2026-04-20 |
+| Node.js | [`DNET_NodeJs.md`](DNET_NodeJs) | `dotnetdevinfra/` | 2020-04-16 |
+| npmのコマンド | [`DNET_NpmCommands.md`](DNET_NpmCommands) | `dotnetdevinfra/` | 2021-04-08 |
+| HTML/CSS/JavaScript | [`DNET_HTMLCSSJavaScript.md`](DNET_HTMLCSSJavaScript) | `dotnetdevinfra/` | 2019-08-24 |
+| JavaScriptライブラリの作り方 | [`DNET_JavaScriptLibraryDevelopment.md`](DNET_JavaScriptLibraryDevelopment) | `dotnetdevinfra/` | 2020-08-25 |
+| JavaScript の HTTP Client | [`DNET_JavaScriptHTTPClient.md`](DNET_JavaScriptHTTPClient) | `dotnetdevinfra/` | 2021-05-21 |
+| Vue.js | [`DNET_VueJs.md`](DNET_VueJs) | `dotnetdevinfra/` | 2026-03-26 |
+| WebAssembly | [`DNET_WebAssembly.md`](DNET_WebAssembly) | `dotnetdevinfra/` | 2026-05-21 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Reactのファースト・ステップ | Debug.png | `DNET_ReactFirstStep_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_React.md` | 「React自信にデザインの機能はない」→「React自身に」、「JSXタグは頭文字を大文字になる」→「頭文字が大文字になる」、「React 要素作成する仮想DOM」→「React 要素を作成する仮想DOM」。「ｎクラス、インポート（１ファイルに複数定義されている場合。」の閉じ括弧を補完 |
+| `DNET_ReactFirstStep.md` | 「デバッグ実行の開始の開始前に、npm startを実行しておく。」は「開始」が重複していたため「デバッグ実行の開始前に、」 |
+| `DNET_ReactSecondStep.md` | 手順２「実行」の「mapDispatchToPropsで、コレを考慮した設定にする必要があった。」は、直後のコードが `mapStateToProps` の定義のため「mapStateToProps」に修正。手順１「Reducer修正」のポイントにあった空の箇条書きを除去 |
+| `DNET_NpmCommands.md` | 「npx githhub:ユーザー名/リポジトリ名」→「github:」。「GitHubやGistで公開されている実行」→「〜公開されているものを実行」 |
+| `DNET_HTMLCSSJavaScript.md` | 「Mobile Backend as a Service（MBaas）」→「mBaaS」 |
+| `DNET_JavaScriptLibraryDevelopment.md` | 概要の「最近、のJavaScriptモジュール以下のような文字列が入っていたりして」は助詞が崩れていたため「最近のJavaScriptモジュールには、以下のような文字列が〜」。参考の記事名の先頭にあった「# 」を除去（「CommonJS と ES6の import/export で迷うなら」と「javascript - Home does not contain an export named Home - Stack Overflow」に同一の URL が記載されている点は元 Wiki のとおり） |
+| `DNET_JavaScriptHTTPClient.md` | 「JSON文字列へのデシリアライズ処理には JSON.stringify() を使用する」は、`JSON.stringify()` がシリアライズ（JSON 文字列化）を行うメソッドのため「シリアライズ処理」に修正。参考の「Differences between contentType and dataType in jQuery ajax function」は URL の位置に同じ表題が入っておりリンク先が不明のため、その旨を注記 |
+| `DNET_VueJs.md` | 「hashbang（#!）分割されたURLを提供している」→「hashbang（#!）で分割されたURL」 |
+| `DNET_WebAssembly.md` | 「マイクロソフトの新しいSAPフレームワークである Blazor」の「SAP」→「SPA」 |
+
+#### 移行メモ
+
+- 本文の無い見出しは箇条書きにまとめ、未記載である旨を明示した
+  （`DNET_NodeJs.md` の「パッケージ・マネージャ」「サーバ・サイド開発」
+  「クライアント・サイド開発」配下、
+  `DNET_React.md` の「Pointer Events」「getDerivedStateFromError」「Css in JS」の概要と
+  「データ連携」「step by step 的な」配下、
+  `DNET_JavaScriptHTTPClient.md` の axios / xhr の「サンプル」、
+  `DNET_JavaScriptLibraryDevelopment.md` の ES2015 Module「通常のクラス」、
+  `DNET_HTMLCSSJavaScript.md` の「詳細」「その他」配下）。
+  `DNET_ReactFirstStep.md` の「0からreact習得記 まとめ」「React初心者のまとめ」
+  「今からはじめるReact.js」は見出しと本文が 1 行ずつ交互に並ぶ構成だったため
+  箇条書きにまとめた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_React.md` の「特徴」「Css in JS」「参考」「Qiita」「概要」「props」
+  「componentWillReceiveProps」、
+  `DNET_ReactFirstStep.md` の「インストール」「実行」「概要」「参考」「Component」「CSS」「サンプル」、
+  `DNET_ReactSecondStep.md` の手順ごとの「インストール」「デバッグ設定」「実装」「実行」
+  「サンプル」「参考」「Store作成」「Reducer作成（仮）」「Reduxの組込」「Component作成」
+  「Action作成」「Reducer修正」「Container作成」「Component修正」「プロジェクトの準備」、
+  `DNET_NpmCommands.md` の「パッケージ」「グローバル・パッケージ」「npx」「概要」、
+  `DNET_JavaScriptLibraryDevelopment.md` の「CommonJS」「ES2015 Module」「※ AMD」、
+  `DNET_JavaScriptHTTPClient.md` の「サンプル」「クロスドメイン」「参考」、
+  `DNET_NodeJs.md` の「概要」）。
+
+- 最新化の補足を追記した。
+  - Deno は 2020年5月に 1.0、2024年10月に 2.0 がリリースされ、
+    元 Wiki 記載時点の「プロトタイプモード」ではない（`DNET_NodeJs.md`）
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_XAML` `MS_ASPNETCoreSPATemplate` `MS_ASPNETCoreReactTemplate`
+    `MS_ASPNETCoreReactReduxTemplate`（`DNET_React.md` / `DNET_ReactFirstStep.md` /
+    `DNET_ReactSecondStep.md`）
+  - `MS_ASPNETCore`（`DNET_ReactFirstStep.md` / `DNET_ReactSecondStep.md`）
+  - `MS_CORS` `MS_JSONParseExperiments`（`DNET_JavaScriptHTTPClient.md`）
+  - `MS_Blazor`（`DNET_WebAssembly.md`）
+
+- 元 Wiki で「JavaScript」ページ内のアンカを指していたリンク
+  （`Node.js` / `CommonJS` / `ES2015` / `TypeScript` / `Browserify` / `webpack` など）は、
+  本 Wiki 側の移行済みページ [JavaScript](DNET_JavaScript) の該当節を指すようにした。
+
+- `DNET_ReactFirstStep.md` の見出し「手順１」などは全角数字のため、
+  ページ内アンカも全角数字（`#手順１`）で記述している。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 26 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 63 箇所を Markdown リンクに張り替えた。
+
+- 本フェーズで新たに参照された 9 ページ（「Flux」「Hooks」「Reactのサード・ステップ」
+  「Reactの4thステップ」「Reactの5thステップ」「Reactのファースト・ステップ２」
+  「Reactのセカンド・ステップ２」「Promise (JavaScript)」「開発者ツールによるデバッグ」）を
+  TODO.md に予約した。
+
+### フェーズ27（10ページ・添付2点）
+
+配置先: `dotnetdevinfra/`
+
+データマイニング（DM）系と DS 数学的基礎の残り、および機械翻訳サービス 10 ページ。
+これでデータマイニング（DM）系と DS：数学的基礎はすべて移行済みとなった。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| データマイニング（DM）- CRISP-DM | [`DNET_DataMiningCRISPDM.md`](DNET_DataMiningCRISPDM) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- KNIME | [`DNET_DataMiningKNIME.md`](DNET_DataMiningKNIME) | `dotnetdevinfra/` | 2026-05-13 |
+| データマイニング（DM）- Python - CNN | [`DNET_DataMiningPythonCNN.md`](DNET_DataMiningPythonCNN) | `dotnetdevinfra/` | 2026-05-13 |
+| TensorFlow・Keras | [`DNET_TensorFlowKeras.md`](DNET_TensorFlowKeras) | `dotnetdevinfra/` | 2025-07-21 |
+| Kaggle | [`DNET_Kaggle.md`](DNET_Kaggle) | `dotnetdevinfra/` | 2025-08-03 |
+| Kaggle - Competitions - Getting Started | [`DNET_KaggleGettingStarted.md`](DNET_KaggleGettingStarted) | `dotnetdevinfra/` | 2025-10-30 |
+| DS：数学的基礎 | [`DNET_DSMathBasics.md`](DNET_DSMathBasics) | `dotnetdevinfra/` | 2024-04-02 |
+| DS：数学的基礎 - 線形代数 | [`DNET_DSMathLinearAlgebra.md`](DNET_DSMathLinearAlgebra) | `dotnetdevinfra/` | 2024-04-05 |
+| Google翻訳 | [`DNET_GoogleTranslate.md`](DNET_GoogleTranslate) | `dotnetdevinfra/` | 2024-09-03 |
+| DeepL翻訳 | [`DNET_DeepLTranslate.md`](DNET_DeepLTranslate) | `dotnetdevinfra/` | 2024-12-09 |
+
+添付ファイル（2 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| データマイニング（DM）- CRISP-DM | タイトルなし.png | `DNET_DataMiningCRISPDM_1.png` |
+| DS：数学的基礎 - 線形代数 | matrix-det3-1024x608.png | `DNET_DSMathLinearAlgebra_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_DataMiningCRISPDM.md` | **混同行列の指標表で precision と recall の和名が入れ替わっていた**ため、計算式に合わせて「precision（適合率、陽性反応的中率）= TP/(TP+FP)」「recall（再現率、感度）= TP/(TP+FN)」に修正。**ROC曲線の説明で TPR と FPR の式が入れ替わっていた**ため「TPR = TP/(TP+FN)」「FPR = FP/(FP+TN)」に修正。「AUC（area under）」→「AUC（Area Under the Curve）」。「Data Under Standing」→「Data Understanding」。「単一代入量」→「単一代入法」（対になる「多重代入法」に合わせて）。「RMSE = √MSLE」→「RMSLE = √MSLE」。「Local Interpretable Model-agnostic Explainations」→「Explanations」、「解釈可能し易い線形回帰モデル」→「解釈し易い」、「モデルの解釈し説明を行う」→「モデルを解釈し」、「セキュリエィ・エンジニア」→「セキュリティ・エンジニア」。データの構築の例「IBM値」は文脈（平均値や差から特徴量を算出）から「BMI値」の誤記と判断して修正 |
+| `DNET_DataMiningKNIME.md` | 決定木分析のノード名「Decision Tree Learner Predictor」は同節の結果確認の記述および KNIME の実際のノード名と整合しないため「Decision Tree Predictor」に修正。参考の「日経クロステック（xTECH） - 無料ツールで始めるデータ分析入門」に日立産業制御ソリューションズの URL が記載されていた（コピー＆ペーストの誤りと思われる）ため除去 |
+| `DNET_DataMiningPythonCNN.md` | `# プーリング増`（コメント）→「プーリング層」（3 箇所）。`top_model.add(Flatten(input_shape=inputs.output_shape[1:]))` の未定義変数 `inputs` → `base_model`。`hub.Keras.Layer` → `hub.KerasLayer`。「調整てfitを行う」→「調整して」、`get_augmented()` のコメント「# 左右度回転」→「# 回転」、「Opencv」→「OpenCV」 |
+| `DNET_Kaggle.md` | 「Competetion」→「Competition」（見出し・本文）。「私用での目的にのみに制限しています」の助詞の重複を整理 |
+| `DNET_KaggleGettingStarted.md` | 特徴量の表の「地位とと関係し」→「地位と関係し」。Age の「欠損値はから推定」は語句が欠落していたため「欠損値は他の特徴量から推定」 |
+| `DNET_DSMathBasics.md` | 「微分・積分」という見出しが 2 つあり、片方（アンカ `#t5b67cdf`）はリンク先が「DS：数学的基礎 - 線形代数」になっていた。「線形代数」の見出しが別に存在すること、および [DS](DNET_DS) 側からこのアンカが「線形代数」として参照されていることから、重複した誤りの見出しと判断して除去 |
+| `DNET_DSMathLinearAlgebra.md` | 2行2列の逆行列の公式の係数 `1/(ab-cd)` は行列式が `ad-bc` のため `1/(ad-bc)` に修正。固有値の計算過程 `(λ - x)(d - y) = 0` は直前の式・直後の結論と整合しないため `(λ - x)(λ - y) = 0` に修正。`𝛬^n = 𝑉^-1 A^n 𝑉𝛬` は直後の導出と合わないため `𝛬^n = 𝑉^-1 A^(n-1) 𝑉𝛬` に修正。「ベクトルの変Bに変換している」の「の変」は衍字、「コレを立てに並べると」→「縦に並べると」、「正規直行性」→「正規直交性」。「UV直交行列を単位行列にすると転置すると逆行列になる。」は文が崩れていたため「U・V（直交行列）は転置が逆行列になる（𝑈^T𝑈 = 𝐼、𝑉^T𝑉 = 𝐼）。」に整えた |
+| `DNET_TensorFlowKeras.md` | 「男女を判別するモデルを作成（VGG16を転移学習」など閉じ括弧の欠落を補完 |
+
+#### 移行メモ
+
+- `DNET_DataMiningCRISPDM.md` の一変量要約・二変量要約の表は、元 Wiki で
+  セル結合（`|>|` / `|~|`）を使っていた。GitHub の表はセル結合ができないため、
+  横結合は列を展開し、縦結合は「〃」で表現した。
+
+- 本文の無い見出しは箇条書きにまとめ、未記載である旨を明示した
+  （`DNET_DSMathLinearAlgebra.md` の「概要」、
+  `DNET_DataMiningKNIME.md` の「Extension」、
+  `DNET_DeepLTranslate.md` の「歴史」「特徴」「テキスト機械翻訳」、
+  `DNET_KaggleGettingStarted.md` の「住宅価格予測（House Prices）」配下）。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_TensorFlowKeras.md` の「概要」「言語」「特徴」、
+  `DNET_DSMathLinearAlgebra.md` の「計算方法」、
+  `DNET_KaggleGettingStarted.md` の Titanic / House Prices で重複する各見出し）。
+
+- 最新化の補足を追記した。
+  - `keras.utils.np_utils.to_categorical` は `keras.utils.to_categorical` に移動、
+    `SGD(lr=...)` は非推奨で `SGD(learning_rate=...)`（`DNET_DataMiningPythonCNN.md`）
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの
+  [Azure Machine Learningのアルゴリズム・モデル](MS_AzureMachineLearningAlgorithms)
+  に張り替えた（`DNET_DataMiningCRISPDM.md`）。
+
+- `DNET_TensorFlowKeras.md` の「Azure Machine Learning」は、元 Wiki で
+  同ページ内に存在しないアンカ（`#e9f9e334`）を指していたため、
+  [Azure Machine Learningチュートリアル](MS_AzureMachineLearningTutorial) に張り替えた。
+  同様に `DNET_DSMathLinearAlgebra.md` の「逆行列」も存在しないアンカ（`#w69521bd`）を
+  指していたため、同ページの「逆行列」の節に張り替えた。
+
+- `DNET_GoogleTranslate.md` の本文中にあった自ページへのリンク（`[[Google翻訳]]`）は
+  プレーン・テキストにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 27 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 95 箇所を Markdown リンクに張り替えた。
+
+- 本フェーズで新たに参照された「Kaggle - Notebook (Kernel)」を TODO.md に予約した。
+
+### フェーズ28（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+フロントエンド（React 周辺のアーキテクチャ、言語仕様、HTML/CSS）10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Redux | [`DNET_Redux.md`](DNET_Redux) | `dotnetdevinfra/` | 2026-04-15 |
+| Flux | [`DNET_Flux.md`](DNET_Flux) | `dotnetdevinfra/` | 2018-06-29 |
+| Hooks | [`DNET_Hooks.md`](DNET_Hooks) | `dotnetdevinfra/` | 2020-01-30 |
+| Dart | [`DNET_Dart.md`](DNET_Dart) | `dotnetdevinfra/` | 2021-06-30 |
+| Express | [`DNET_Express.md`](DNET_Express) | `dotnetdevinfra/` | 2019-07-17 |
+| ECMAScript | [`DNET_ECMAScript.md`](DNET_ECMAScript) | `dotnetdevinfra/` | 2019-11-04 |
+| HTML | [`DNET_HTML.md`](DNET_HTML) | `dotnetdevinfra/` | 2018-02-01 |
+| CSS | [`DNET_CSS.md`](DNET_CSS) | `dotnetdevinfra/` | 2017-03-31 |
+| WebView | [`DNET_WebView.md`](DNET_WebView) | `dotnetdevinfra/` | 2018-03-17 |
+| HTML5 JavaScript API | [`DNET_HTML5JavaScriptAPI.md`](DNET_HTML5JavaScriptAPI) | `dotnetdevinfra/` | 2021-06-15 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Redux.md` | 「アプリケーションに必ず1つしか設けらない。」→「設けられない。」。「Fluxとの違い」の節にある Store / Dispatcher のリンクは、元 Wiki では同ページ内アンカ（`#p3c60442` / `#o1ac7ccf`）として書かれていたが、実際には [Flux](DNET_Flux) ページ側のアンカのため、同ページの該当節への参照に置き換えた。「定義（actions.js」「定義（reducer.js」の閉じ括弧の欠落を補完 |
+| `DNET_Dart.md` | ラムダ式の説明にあった全角の「＄」を、直後のコード例に合わせて半角の `$` とした。「ワンライナー（右辺に式」「無名関数（右辺にコードブロック（クロージャ」の閉じ括弧を補完 |
+| `DNET_Express.md` | 概要のリンクは同ページ内に存在しないアンカ（`#q9fc6e24`。元 Wiki の「JavaScript」ページ側のアンカ）を指していたため [Node.js](DNET_NodeJs) に張り替えた |
+| `DNET_ECMAScript.md` | 「ECMA : European Computer Manufacture Association」→ 正式名称「European Computer Manufacturers Association」。`[[Javascript]]`（小文字 s）はリンク先のページが元 Wiki 側に存在しない（リンク切れ）ため、移行済みの [JavaScript](DNET_JavaScript) を指すようにした |
+| `DNET_CSS.md` | 「CSS2仕様書の定義が不明瞭で非互換が生じたた記述」の「た」の重複を除去。「タグのstyle属性に直接各場合は」→「直接書く場合は」 |
+| `DNET_WebView.md` | iOS の節の書き出しが「Android WebViewには、」となっていたが、列挙されているのは iOS の WebView（UIWebView / WKWebView / SFSafariViewController）のため「iOSには、」に修正。「iOS（ネイティブ→HTML）」の本文は UIWebView の `stringByEvaluatingJavaScriptFromString` を説明しているが、コード例は WKWebView の `evaluateJavaScript:` になっている（元 Wiki の記載どおり） |
+| `DNET_HTML5JavaScriptAPI.md` | 参考の「列処理を実現！Web Workersを使いこなそう」→「並列処理を実現！」。記事一覧の先頭にあった衍字「~」を除去 |
+| `DNET_Express.md`（補足） | 「HTMLを返す。」の例は、`clientPath` に `client` ディレクトリを指定しているのにコンテンツの配置が `server/hoge.html` になっている（元 Wiki の記載どおり） |
+
+#### 移行メモ
+
+- 本文の無い見出しは統合・箇条書きにまとめ、未記載である旨を明示した
+  （`DNET_Redux.md` の「Saga > 詳細」、
+  `DNET_CSS.md` の「体系」配下、
+  `DNET_HTML5JavaScriptAPI.md` の「Geolocation」「Drag and Drop」「History」、
+  `DNET_WebView.md` の iOS 配下の「簡易ブラウザ開発」「プロキシ」「その他」および
+  デバッグ・セキュリティ・バージョン間の差異の各「iOS」）。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Redux.md` の「概要」「参考」「詳細」「その他」、
+  `DNET_Express.md` の「サーバを設定」「コンテンツの配置」「サーバを実行」「サーバにアクセス」、
+  `DNET_ECMAScript.md` の「参考」、
+  `DNET_HTML.md` の「バージョン」「その他」「参考」、
+  `DNET_CSS.md` の「CSS3」「CSS2」「その他」「概要」「参考」、
+  `DNET_WebView.md` の「Android」「iOS」「WebView」ほか、
+  `DNET_Hooks.md` の参考の「React」→「React（公式）」）。
+
+- `DNET_HTML.md` では、HTML タグの記述が GitHub Wiki でタグとして解釈されないよう、
+  本文中は `\<` / `\>` でエスケープした（コードブロック内はそのまま）。
+  また「JavaScript API」の節に、本 Wiki 側で移行済みの
+  [HTML5 JavaScript API](DNET_HTML5JavaScriptAPI) へのリンクを補った。
+
+- 補足を追記した。
+  - CSS3 以降、擬似要素は `::before` / `::after` のようにコロン 2 つで書くことが
+    推奨されている（`DNET_CSS.md`）
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_ASPNETCoreReactReduxTemplate`（`DNET_Redux.md`）
+  - `MS_LINQ` `MS_ReactiveExtensions`（`DNET_Dart.md`）
+  - `MS_WebAuthenticationAPI`（`DNET_HTML5JavaScriptAPI.md`）
+
+- 自ページへのリンク（`DNET_CSS.md` の `[[CSS]]`）はプレーン・テキストにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 19 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 38 箇所を Markdown リンクに張り替えた。
+
+- 本フェーズで新たに参照された 6 ページ（「async/await (JavaScript)」「CSS3」
+  「CSSのレイアウト」「CSSのスタイル」「Private-Use URI Scheme Redirection」
+  「WebRTC」）を TODO.md に予約した。
+
+### フェーズ29（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+LLM 系（OpenAI / LangChain / LlamaIndex / Hugging Face / コーディング・エージェント）と
+ノーコード・ローコードの 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OpenAI | [`DNET_OpenAI.md`](DNET_OpenAI) | `dotnetdevinfra/` | 2026-06-29 |
+| OpenAI API | [`DNET_OpenAIAPI.md`](DNET_OpenAIAPI) | `dotnetdevinfra/` | 2026-06-29 |
+| OpenAI Agents SDK | [`DNET_OpenAIAgentsSDK.md`](DNET_OpenAIAgentsSDK) | `dotnetdevinfra/` | 2026-02-14 |
+| LangChain | [`DNET_LangChain.md`](DNET_LangChain) | `dotnetdevinfra/` | 2025-12-11 |
+| LlamaIndex | [`DNET_LlamaIndex.md`](DNET_LlamaIndex) | `dotnetdevinfra/` | 2025-10-30 |
+| Hugging Face | [`DNET_HuggingFace.md`](DNET_HuggingFace) | `dotnetdevinfra/` | 2026-01-19 |
+| LLM系ツール | [`DNET_LLMTools.md`](DNET_LLMTools) | `dotnetdevinfra/` | 2026-07-23 |
+| Claude Code | [`DNET_ClaudeCode.md`](DNET_ClaudeCode) | `dotnetdevinfra/` | 2026-07-29 |
+| Claude Cowork | [`DNET_ClaudeCowork.md`](DNET_ClaudeCowork) | `dotnetdevinfra/` | 2026-07-21 |
+| ノーコード・ローコード | [`DNET_NoCodeLowCode.md`](DNET_NoCodeLowCode) | `dotnetdevinfra/` | 2021-09-27 |
+
+添付は無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_LlamaIndex.md` | 「インデックス評価」の表と本文で、VectorStoreIndex のリンクが KnowledgeGraphIndex のアンカ（`#w9b9cec0`）を指していたため、同節の VectorStoreIndex を指すよう修正。「以上期以降の部分は、NLSQLTableQueryEngineと同じ。」の「以上期」は衍字のため除去。「Retreiver」→「Retriever」、「NeburaGraph」→「NebulaGraph」 |
+| `DNET_HuggingFace.md` | `[[Google Colaboratory]]` はリンク先のページが元 Wiki 側に存在しない（リンク切れ）ためプレーン・テキストとした |
+| `DNET_ClaudeCode.md` / `DNET_ClaudeCowork.md` | 参考の `[[Claude Design]]` はリンク先のページが元 Wiki 側に存在しない（リンク切れ）ためプレーン・テキストとした |
+| `DNET_NoCodeLowCode.md` | 「（過去形」「（未来形」の閉じ括弧の欠落を補完 |
+| `DNET_LangChain.md` | 「可能になります」など文体の揺れは元 Wiki のまま。末尾の本文の無い見出し「...」は除去 |
+
+#### 移行メモ
+
+- 元 Wiki で HTML 実体参照で書かれていた語（`&#79;penAI` / `&#76;angChain` /
+  `Vector&#83;tore&#73;ndex` など）は、PukiWiki のページ内リンク自動生成を
+  避けるための記法と思われるため、通常の文字列に戻した。
+
+- 本文の無い見出しは箇条書きにまとめ、未記載である旨を明示した
+  （`DNET_ClaudeCode.md` / `DNET_ClaudeCowork.md` の「概要」、
+  `DNET_LLMTools.md` の「サーバ（モデル）」「クライアント」「開発系ツール」
+  「ローコード系ツール」配下）。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_LlamaIndex.md` の「Loading」「Indexing」「Storing」「Querying」「Evaluation」
+  「VectorStoreIndex」「PropertyGraphIndex」「SummaryIndex」、
+  `DNET_LangChain.md` の「LCEL」「LangSmith」「LangGraph」「LangFlow」「実装」、
+  `DNET_LLMTools.md` の「サーバ（モデル）」「クライアント」「Ollama」「Hugging Face」
+  「OpenAI」「LangChain」「LlamaIndex」「Dify」「FlowiseAI」「LangFlow」「余談：ユースケース」、
+  `DNET_NoCodeLowCode.md` の「ノーコード」「ローコード」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの以下のファイルに張り替えた。
+
+  - `MS_AzureOpenAIService`（`DNET_OpenAI.md` / `DNET_OpenAIAPI.md` / `DNET_LLMTools.md`）
+  - `MS_AzureAI900`（`DNET_LlamaIndex.md`）
+  - `MS_GitHubCopilotCLI` `MS_GitHubCLI`（`DNET_ClaudeCode.md`）
+  - `MS_DevelopmentSupportTools` `MS_DevelopmentSupportToolTypes`
+    `MS_DevSupportToolCodeGen` `MS_RPA`（`DNET_NoCodeLowCode.md`）
+
+- 本 Wiki（dotnetdevelopmentinfrastructure.osscons.jp）への URL リンクは、
+  移行先のファイル名（予約名）に置き換えた
+  （`DNET_OpenAIAgentsSDK.md` の The Complete Agentic AI Engineering Course (2025)、
+  `DNET_LangChain.md` の LLM Engineering：Master AI、Large Language Models＆Agents）。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 17 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 36 箇所を Markdown リンクに張り替えた。
+  この張り替えで `DNET_TextGenerationTransformer.md` の見出し文字列が変わり、
+  同ページ内のアンカ参照が外れたため、あわせて修正した。
+
+- 本フェーズで新たに参照された 7 ページ（「LangSmith」「LangFlow」「LLMチャット系ツール」
+  「FlowiseAI」「OpenAI Codex」「Google Antigravity」「Cursor」）を TODO.md に予約した。
+
+### フェーズ30（10ページ・添付4点）
+
+配置先: `dotnetdevinfra/`
+
+LLM ツール（ローカル実行・エージェント・フレームワーク・ローコード・チャットUI）10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Ollama | [`DNET_Ollama.md`](DNET_Ollama) | `dotnetdevinfra/` | 2025-08-03 |
+| LangGraph | [`DNET_LangGraph.md`](DNET_LangGraph) | `dotnetdevinfra/` | 2026-02-14 |
+| LangSmith | [`DNET_LangSmith.md`](DNET_LangSmith) | `dotnetdevinfra/` | 2025-09-11 |
+| LangFlow | [`DNET_LangFlow.md`](DNET_LangFlow) | `dotnetdevinfra/` | 2025-12-01 |
+| FlowiseAI | [`DNET_FlowiseAI.md`](DNET_FlowiseAI) | `dotnetdevinfra/` | 2025-05-07 |
+| Dify | [`DNET_Dify.md`](DNET_Dify) | `dotnetdevinfra/` | 2026-05-17 |
+| CrewAI | [`DNET_CrewAI.md`](DNET_CrewAI) | `dotnetdevinfra/` | 2026-02-14 |
+| AutoGen | [`DNET_AutoGen.md`](DNET_AutoGen) | `dotnetdevinfra/` | 2026-02-14 |
+| MCP（Model Context Protocol） | [`DNET_MCP.md`](DNET_MCP) | `dotnetdevinfra/` | 2026-06-17 |
+| LLMチャット系ツール | [`DNET_LLMChatTools.md`](DNET_LLMChatTools) | `dotnetdevinfra/` | 2025-12-17 |
+
+添付ファイル（4 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| LangFlow | LangFlow.png | `DNET_LangFlow_1.png` |
+| LangFlow | LangFlow2.png | `DNET_LangFlow_2.png` |
+| LangFlow | LangFlow_log1.png | `DNET_LangFlow_3.png` |
+| LangFlow | LangFlow_log2.png | `DNET_LangFlow_4.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Ollama.md` | 見出し・本文の「Window」→「Windows」に統一 |
+| `DNET_LangGraph.md` | 「Human-in-theLoop」→「Human-in-the-Loop」 |
+| `DNET_CrewAI.md` | 「crewai create crew debatew」の末尾の「w」は衍字のため除去 |
+| `DNET_AutoGen.md` | 「２つのエージェントにジャンケンせさ、」→「じゃんけんさせ、」 |
+| `DNET_Dify.md` | 見出し・本文の「ナレッッジ」→「ナレッジ」 |
+| `DNET_LLMChatTools.md` | 「LI互換性は派生的メリット」は、続く「標準出力をst.xxxに置き換えれば、CLIを迅速にWeb化できる。」から「CLI互換性」の誤記と判断して修正。RAG を追加したサンプル・コードの `return reply` のインデントが 1 段ずれていたため揃えた |
+| `DNET_FlowiseAI.md` | 「GUIでのワークフロー設計」の直下にあった見出し「D&DでLLMアプリを設計可能。」は見出しではなく前者の説明文と判断して本文にまとめた。「インデックス管理: 」は後続の記述が無かったためコロンを除去（「自動インデックス化機能：ユーザーの関心に基づいて。」は元 Wiki の時点で文が途中で終わっている） |
+| `DNET_LangFlow.md` | 「Basic Prompting」（`#g09d13bc`）と「DataStax」（`#u10d2861`）のリンクは、同ページ内に存在しないアンカを指していたためプレーン・テキストとした。`[[LangFlowファースト・ステップ的な]]` / `[[LangFlowファーストステップ的な]]` はリンク先のページが元 Wiki 側に存在しない（リンク切れ）ため同様にプレーン・テキストとした |
+| `DNET_LangSmith.md` | 元 Wiki は見出しのみ（「概要」「詳細」「参考」がいずれも空）のページ。「概要」には [LangChain](DNET_LangChain) 側の説明を転記し、残りは未記載である旨を明示 |
+
+#### 移行メモ
+
+- 元 Wiki で HTML 実体参照で書かれていた語（`&#76;angGraph` / `&#76;angFlow` /
+  `&#67;rewAI` / `&#65;utoGen`）は、PukiWiki のページ内リンク自動生成を
+  避けるための記法と思われるため、通常の文字列に戻した。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Ollama.md` の「Windows」「Linux」、
+  `DNET_LangFlow.md` の「インストール」「基本的」「RAG系」「機能的」「バンドル」
+  「RAG」「Agent」「その他」、
+  `DNET_LLMChatTools.md` の「インストール」「動作確認」および各プロダクト名）。
+
+- `DNET_MCP.md` で `[[Claude Code>Master Vibe Coding with AI Coding Agents：Claude Code...]]` と
+  書かれていたリンクは、本 Wiki 側で移行済みの [Claude Code](DNET_ClaudeCode) と、
+  リンク先だった Udemy コースのページ（予約名）の両方を示すようにした。
+
+- 本 Wiki（dotnetdevelopmentinfrastructure.osscons.jp）への URL リンクは、
+  移行先のファイル名（予約名）に置き換えた
+  （`DNET_LangGraph.md` / `DNET_CrewAI.md` / `DNET_AutoGen.md` の
+  The Complete Agentic AI Engineering Course (2025)）。
+  元 Wiki ではページ内アンカで個別の節を指していたが、
+  GitHub Wiki では再現できないため「該当節」の参照に置き換えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 9 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 31 箇所を Markdown リンクに張り替えた。
+  あわせて `DNET_LLMTools.md` の LangFlow の参照先を、
+  [LangChain](DNET_LangChain) の該当節から [LangFlow](DNET_LangFlow) 本体に変更した。
+
+- 本フェーズで新たに参照された 3 ページ（「LangFlowのセカンド・ステップ」
+  「LangFlowのサード・ステップ」「LangFlowの4thステップ」）を TODO.md に予約した。
+
+### フェーズ31（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+React の step by step の続き（サード〜5th、および Vite 版のファースト／セカンド）と、
+CSS のレイアウト／スタイル系（CSS3・Bootstrap）＋ webpack の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Reactのサード・ステップ | [`DNET_ReactThirdStep.md`](DNET_ReactThirdStep) | `dotnetdevinfra/` | 2026-04-20 |
+| Reactの4thステップ | [`DNET_React4thStep.md`](DNET_React4thStep) | `dotnetdevinfra/` | 2026-04-20 |
+| Reactの5thステップ | [`DNET_React5thStep.md`](DNET_React5thStep) | `dotnetdevinfra/` | 2026-04-20 |
+| Reactのファースト・ステップ２ | [`DNET_ReactFirstStep2.md`](DNET_ReactFirstStep2) | `dotnetdevinfra/` | 2026-04-24 |
+| Reactのセカンド・ステップ２ | [`DNET_ReactSecondStep2.md`](DNET_ReactSecondStep2) | `dotnetdevinfra/` | 2026-04-20 |
+| CSS3 | [`DNET_CSS3.md`](DNET_CSS3) | `dotnetdevinfra/` | 2017-04-14 |
+| CSSのレイアウト | [`DNET_CSSLayout.md`](DNET_CSSLayout) | `dotnetdevinfra/` | 2017-03-31 |
+| CSSのスタイル | [`DNET_CSSStyle.md`](DNET_CSSStyle) | `dotnetdevinfra/` | 2017-03-31 |
+| Bootstrap | [`DNET_Bootstrap.md`](DNET_Bootstrap) | `dotnetdevinfra/` | 2017-03-30 |
+| webpack | [`DNET_Webpack.md`](DNET_Webpack) | `dotnetdevinfra/` | 2020-08-25 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Reactの4thステップ | 無題.png | `DNET_React4thStep_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_ReactThirdStep.md` | 見出し・本文の「JOSN-RPC」→「JSON-RPC」 |
+| `DNET_React4thStep.md` | 「mapStateToProps, mapDispatchToPropsを定義ぜず、」→「定義せず、」。元 Wiki では「手順１」と「手順２」の見出しに同じアンカ（`#l1074ab3`）が振られており、「子のContainer」からの「手順１」参照は実際には「子のComponent」を指していたため、そちらへのリンクとした |
+| `DNET_ReactFirstStep2.md` | 「上手く行かなことが多かった」→「上手く行かないことが多かった」。「ChromeのF12で「Application」の「Element」」は、Chrome DevTools では「Elements」が「Application」の下ではなく独立したパネルであるため「ChromeのF12（DevTools）で「Elements」パネル」に修正。生成AIの出力を貼り付けた際にコード先頭へ言語名が混入していた箇所（`css@import "tailwindcss";`）は言語名を除去しコード・フェンスの言語指定に移した |
+| `DNET_ReactSecondStep2.md` | プロンプト中の「追加フィアルの構成」→「追加ファイルの構成」。同じく言語名の混入（`tsximport { StrictMode } ...`、`tsx// 追加するインポート`）を修正。「Provider で App 全体を囲みます。」は元 Wiki では整形済みテキスト（コード）の一部になっていたが説明文であるため本文に戻した |
+| `DNET_CSS3.md` | 「Javascript」→「JavaScript」。グリッドの Properties の「子要素が自動的にフレックスアイテムになる」は Flexbox の説明の流用のため「グリッドアイテム」に修正。グリッドアイテム側のプロパティ名 `grid-columns:` / `grid-rows:` は CSS Grid の仕様上 `grid-column:` / `grid-row:` が正しいため修正 |
+| `DNET_CSSLayout.md` | 「親ブロックボックスの描写領域」→「描画領域」。「スタックさせるフローを実装が可能になる」→「フローの実装が可能になる」。見出し「display: table-cell;、display:table-cell;」は同じ値が 2 回書かれていたが、本文が「親要素に display:table; と子要素に display:table-cell; を指定する」であることから「display:table; と display:table-cell;」の誤記と判断して修正。`margin` による上下中央揃えは通常フローでは成立しない（`margin-top`/`bottom` の `auto` は 0 として扱われる）ため補足を追加 |
+| `DNET_Bootstrap.md` | グリッドの幅の段階（544px 区切り）と `xl` プレフィックスは、参照先の Bootstrap 3 の仕様ではなく Bootstrap 4 alpha の値であるため、本文はそのままとし補足を追加 |
+| `DNET_CSSStyle.md` | 元 Wiki は「概要」以外が本文の無い見出しのみのページ。「基本」は未記載である旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki の `[[Webpack]]`（先頭大文字、`DNET_ReactFirstStep2.md` の Vite の節）は
+  元 Wiki 側にページの実体が無いリンク切れだったため、
+  実在する [webpack](DNET_Webpack) へのリンクとした。
+
+- 本文の無い見出し（`DNET_React5thStep.md` の「手順２」の「参考」と末尾の「参考」、
+  `DNET_CSS3.md` のメディアクエリの「Properties」「アコーディオンメニュー」
+  「モーダルウィンドウ」、`DNET_CSSLayout.md` の「横並べ」配下と「その他」配下、
+  `DNET_CSSStyle.md` の「CSS3のスタイル」「Bootstrapのスタイル」）は、
+  除去するか箇条書きにまとめた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_ReactThirdStep.md` の「ポイント」「参考」ほか、
+  `DNET_React4thStep.md` の「前提」「トレードオフ」「方針」「モジュール化」
+  「サンプルの実装」「Component と Container」、
+  `DNET_React5thStep.md` の「共通」「その他」「参考」「IIS」「ASP.NET Core」「Express」、
+  `DNET_ReactFirstStep2.md` の「インストール」「設定」、
+  `DNET_CSS3.md` の「Standards and Drafts」「Properties」「参考」、
+  `DNET_CSSLayout.md` の「参考」「position プロパティ」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [OAuth 2.0 for Browser-Based Apps](MS_OAuthForBrowserBasedApps) に張り替えた
+  （`DNET_React5thStep.md` の PKCE の記述）。
+  元 Wiki ではページ内アンカで個別の節を指していたが、
+  GitHub Wiki では再現できないため「該当節」の参照に置き換えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 10 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 32 箇所を Markdown リンクに張り替えた
+  （`DNET_CSS.md` / `DNET_JavaScript.md` / `DNET_React.md` / `DNET_ReactFirstStep.md` /
+  `DNET_ReactSecondStep.md` / `DNET_Hooks.md` / `DNET_npm.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_Smartphone.md` /
+  `MS_ASPNETCoreReactTemplate.md`）。
+
+- 本フェーズで新たに参照された 1 ページ（「Reactのサード・ステップ２」）を TODO.md に予約した。
+
+### フェーズ32（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+Git / GitHub 系 10 ページ（Git の基本・コマンド・GUI ツール、GitHub の使い方・フロー・
+CI / CD・セキュリティ、および GitHub クローンの GitLab・GitBucket）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Gitの基本 | [`DNET_GitBasics.md`](DNET_GitBasics) | `dotnetdevinfra/` | 2025-05-16 |
+| Gitコマンド | [`DNET_GitCommands.md`](DNET_GitCommands) | `dotnetdevinfra/` | 2025-05-24 |
+| GitのGUIツール | [`DNET_GitGUITools.md`](DNET_GitGUITools) | `dotnetdevinfra/` | 2025-05-23 |
+| Github - フロー関連 | [`DNET_GithubFlow.md`](DNET_GithubFlow) | `dotnetdevinfra/` | 2025-02-21 |
+| Github - CI / CD関連 | [`DNET_GithubCICD.md`](DNET_GithubCICD) | `dotnetdevinfra/` | 2024-06-05 |
+| Githubの使い方 | [`DNET_GithubUsage.md`](DNET_GithubUsage) | `dotnetdevinfra/` | 2025-03-06 |
+| GitBucket | [`DNET_GitBucket.md`](DNET_GitBucket) | `dotnetdevinfra/` | 2022-08-10 |
+| GitLab | [`DNET_GitLab.md`](DNET_GitLab) | `dotnetdevinfra/` | 2025-03-04 |
+| GitHub Dependabot | [`DNET_GitHubDependabot.md`](DNET_GitHubDependabot) | `dotnetdevinfra/` | 2020-11-11 |
+| GitHub Code Scanning (CodeQL) | [`DNET_GitHubCodeScanning.md`](DNET_GitHubCodeScanning) | `dotnetdevinfra/` | 2020-11-11 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_GitBasics.md` | 「追跡されてない (untraced)」は Git の用語としては `untracked` が正しいため修正。「従ってGitHub」は、続く箇条書きが Git 自体の性質（分散開発が可能・コンフリクトが発生し得る・手動マージ）であることから「従ってGitでは」の誤記と判断して修正。ヘッダの無い表には「用語 / 説明」のヘッダを補った |
+| `DNET_GitCommands.md` | 「git commit を実行するまでは変更がは実際に記録されない。」→「変更が実際に」。「.gitignore. で指定したファイル」→「.gitignore で指定したファイル」。「ブランチを最新の `main` ブランチに追従させる（の最新の状態に適用し直す。）」は括弧内の主語が欠落していたため「（`main` の最新の状態に適用し直す）。」とした。HTML 実体参照（`&lt;commit&gt;`）は `` `<commit>` `` に戻した |
+| `DNET_GithubFlow.md` | 生成AIの出力を貼り付けた際に残った、行末の閉じられていない強調記号（`**`）を除去（「特徴（GitHub Flow）」「適用シーン（Git Flow）」の各項目）。比較表の 1 列目のヘッダが空欄だったため「項目」を補った |
+| `DNET_GitBucket.md` | 「サービス版は、BitBucketと呼ぶらしい。」は誤り（GitBucket と Bitbucket は名称が似ているだけの別製品で、GitBucket に SaaS 版は無い）。作者の記述は残したうえで補足を加えた |
+| `DNET_GitHubDependabot.md` | 2020 年時点の記述のため、旧 dependabot.com（Dependabot Preview）の終了と GitHub 本体への統合（`.github/dependabot.yml`、`/security/dependabot`）について補足を加えた |
+| `DNET_GitHubCodeScanning.md` | 2020 年（正式リリース時点）の記述のため、対象言語の追加・既定のセットアップ（default setup）・LGTM のサービス終了について補足を加えた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所
+  （`DNET_GitGUITools.md` / `DNET_GithubCICD.md` / `DNET_GithubUsage.md`）は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- 元 Wiki で HTML 実体参照で書かれていた語（`&#71;itBucket` / `&#71;itLab`）は、
+  PukiWiki のページ内リンク自動生成を避けるための記法と思われるため、
+  通常の文字列に戻した。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_GitCommands.md` の「インストール」「clone」「開発」「確認」「branch」
+  「ステージング」「commit」「概要」「注意点」、
+  `DNET_GithubFlow.md` の「特徴」「ブランチ構成」「適用シーン」「GitHub Flow」「git-flow」、
+  `DNET_GithubUsage.md` の「基本機能」）。
+  なお元 Wiki でも `Gitコマンド` の「git reset」と「git reset --hard」の見出しに
+  同じアンカ（`#y5c171a9`）が振られていた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [GitHub Actions](MS_GitHubActions) / [GitHub Copilot](MS_GitHubCopilot) /
+  [GitHub 資格](MS_GitHubCertification) / [OSSホスティング・サービス](MS_OSSHostingService) /
+  [GitLab](MS_GitLab) / [CI/CD](MS_CICD) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 9 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 23 箇所を Markdown リンクに張り替えた
+  （`DNET_Git.md` / `DNET_GitHub.md` / `DNET_DockerHub.md` /
+  `DNET_OSSSecurityTools.md` / `DNET_DataAnalysisMarketing.md` /
+  `DNET_TestToolsHistory.md` / `MS_GitHubFoundationsHandsOn.md` /
+  `MS_GitLab.md` ほか）。
+  あわせて `MS_GitLab.md` の移行メモにあった「リンク先を予約ファイル名
+  `DNET_GitLab.md` に置き換えた」という記述を、実リンクに張り替えた旨に更新した。
+
+- 本フェーズで新たに参照された 10 ページ（「rebase」「git-gui」「TortoiseGit」
+  「GitHub Desktop」「Github - ユースケース」「Github - Pull Request関連」
+  「Github - Issue、Label、Milestone関連」「Github - Markdown関連」
+  「Github - Security関連」「'Bump handlebars from X to Y in Z' と言う PR」）を
+  TODO.md に予約した。
+  なお「Git」「GitHub」は既に [Git](DNET_Git) / [GitHub](DNET_GitHub) として
+  移行済みであったため、予約ではなく実リンクとした。
+
+### フェーズ33（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+フェーズ32 の Git / GitHub 系から参照されていた 10 ページ
+（rebase、GUI ツール各種、GitHub の Issue / Pull Request / Markdown / Security 関連）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| rebase | [`DNET_Rebase.md`](DNET_Rebase) | `dotnetdevinfra/` | 2019-10-04 |
+| git-gui | [`DNET_GitGui.md`](DNET_GitGui) | `dotnetdevinfra/` | 2025-05-23 |
+| TortoiseGit | [`DNET_TortoiseGit.md`](DNET_TortoiseGit) | `dotnetdevinfra/` | 2025-05-23 |
+| GitHub Desktop | [`DNET_GitHubDesktop.md`](DNET_GitHubDesktop) | `dotnetdevinfra/` | 2025-05-23 |
+| Github - ユースケース | [`DNET_GithubUseCases.md`](DNET_GithubUseCases) | `dotnetdevinfra/` | 2025-03-04 |
+| Github - Pull Request関連 | [`DNET_GithubPullRequest.md`](DNET_GithubPullRequest) | `dotnetdevinfra/` | 2020-03-19 |
+| Github - Issue、Label、Milestone関連 | [`DNET_GithubIssueLabelMilestone.md`](DNET_GithubIssueLabelMilestone) | `dotnetdevinfra/` | 2019-09-25 |
+| Github - Markdown関連 | [`DNET_GithubMarkdown.md`](DNET_GithubMarkdown) | `dotnetdevinfra/` | 2018-02-22 |
+| Github - Security関連 | [`DNET_GithubSecurity.md`](DNET_GithubSecurity) | `dotnetdevinfra/` | 2020-11-11 |
+| 'Bump handlebars from X to Y in Z' と言う PR | [`DNET_BumpHandlebarsPR.md`](DNET_BumpHandlebarsPR) | `dotnetdevinfra/` | 2020-11-11 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_BumpHandlebarsPR.md` | 「Brunch」（複数箇所）→「Branch」に修正 |
+| `DNET_GithubPullRequest.md` | 「Milestone」の「同様にと同様に」の重複を除去。元 Wiki の「CONTRIBUTING.md」の見出しは同ページ内に存在しないアンカ（`#w5998e01`）を指していたが、当該アンカは [Github - Markdown関連](DNET_GithubMarkdown) 側の見出しのものであるため、そちらへの参照に置き換えた。空だった「概要」にはページの位置付けを示す 1 行を補った |
+| `DNET_GithubIssueLabelMilestone.md` | `[[Issue>#gbff806f]]` は同ページ内に存在しないアンカを指していたためプレーン・テキストとした |
+| `DNET_Rebase.md` | `--[[rebase]]フラグ` は `--rebase` オプションの記述に自ページへのリンクが掛かっていたものであるため、プレーン・テキスト（`` `--rebase` フラグ ``）とした |
+| `DNET_GitHubDesktop.md` | 「Mac / Windows / Linux版が揃っている。」について、GitHub が公式に配布しているのは macOS 版と Windows 版のみで Linux 版はコミュニティによるフォーク（shiftkey/desktop）である旨の補足を加えた。元 Wiki の「詳細」節は見出しのみで本文が無い（書きかけ）ページ |
+| `DNET_GitGui.md` | 元ページ名は「git-gui」だが本文中の表記が「Git GUI」であるため、見出しは「Git GUI（git-gui）」とした |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所
+  （`DNET_GithubSecurity.md` / `DNET_GithubPullRequest.md`）は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 元 Wiki で HTML 実体参照で書かれていた語（`&#84;ortoiseGit`）は、
+  PukiWiki のページ内リンク自動生成を避けるための記法と思われるため、
+  通常の文字列に戻した。
+
+- 同名の見出し（`DNET_Rebase.md` の「良い点」「悪い点」）が複数あり
+  GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [資格情報マネージャー](MS_CredentialManager) に張り替えた
+  （`DNET_TortoiseGit.md`）。
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）への URL リンクは、
+  移行先のファイル名（予約名）に置き換えた（`DNET_GithubUseCases.md`）。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 8 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 17 箇所を Markdown リンクに張り替えた
+  （`DNET_GitBasics.md` / `DNET_GitCommands.md` / `DNET_GitGUITools.md` /
+  `DNET_GitGui.md` / `DNET_GitHubDesktop.md` / `DNET_GitLab.md` /
+  `DNET_GitHubDependabot.md` / `DNET_GithubUsage.md`）。
+
+- 本フェーズで新たに参照された 5 ページを TODO.md に予約した。
+  - `dotnetdevinfra`：「SourceTree」「Pull Requestのコンフリクトの解消」
+    「PublicとPrivate Repository間でPull Requestを送信する。」
+  - `opentouryo`（未移行サイト）：「リリース情報」
+    「IE11対応（ダイアログ表示機能）の差分取込の方法」
+
+### フェーズ34（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+.NET Core / ASP.NET Core を Linux 上で動かす系（インストールとデプロイ、nginx でのホスト、
+コンテナ化）と、Web サーバ・サーバレス系の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| ASP.NET Coreのインストールとデプロイ | [`DNET_ASPNETCoreInstallDeploy.md`](DNET_ASPNETCoreInstallDeploy) | `dotnetdevinfra/` | 2020-12-08 |
+| .NET Core on Linux | [`DNET_DotNetCoreOnLinuxOverview.md`](DNET_DotNetCoreOnLinuxOverview) | `dotnetdevinfra/` | 2026-05-26 |
+| nginxでASP.NET Coreをホストする | [`DNET_NginxHostASPNETCore.md`](DNET_NginxHostASPNETCore) | `dotnetdevinfra/` | 2018-04-27 |
+| ASP.NET Coreをスクラッチでコンテナ化する際の手順 | [`DNET_ASPNETCoreContainerSteps.md`](DNET_ASPNETCoreContainerSteps) | `dotnetdevinfra/` | 2026-05-26 |
+| ASP.NET Coreをコンテナ化する際の設定ポリシー | [`DNET_ASPNETCoreContainerPolicy.md`](DNET_ASPNETCoreContainerPolicy) | `dotnetdevinfra/` | 2026-05-26 |
+| Apache | [`DNET_Apache.md`](DNET_Apache) | `dotnetdevinfra/` | 2020-03-16 |
+| Apache vs nginx | [`DNET_ApacheVsNginx.md`](DNET_ApacheVsNginx) | `dotnetdevinfra/` | 2020-03-16 |
+| Drawbridge | [`DNET_Drawbridge.md`](DNET_Drawbridge) | `dotnetdevinfra/` | 2020-03-21 |
+| サーバレス・アーキテクチャ | [`DNET_Serverless.md`](DNET_Serverless) | `dotnetdevinfra/` | 2020-04-24 |
+| FaaS | [`DNET_FaaS.md`](DNET_FaaS) | `dotnetdevinfra/` | 2020-11-07 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_ASPNETCoreContainerSteps.md` | 生成AIの出力を貼り付けた際にコード先頭へコード・ブロックの言語名が混入していた箇所（`dockerfile# ビルドステージ`）は言語名を除去しコード・フェンスの言語指定に移した。「そのネットワークの「定義」する。」→「そのネットワークを「定義」する。」。「Dockerコマンドによるコンテナ起動」が 2 回連続していたが、2 つ目は `docker compose up -d` の説明であるため「Dockerコンポーズによるコンテナ起動」に修正 |
+| `DNET_ASPNETCoreContainerPolicy.md` | 「ケースをサンプルリング」→「サンプリング」、「大きく異る」→「大きく異なる」 |
+| `DNET_NginxHostASPNETCore.md` | 「実⾏されている」に混入していた異体字（U+2F9F）を通常の「行」に修正。「時間オプションさらに絞り込む」→「時間オプションでさらに絞り込む」 |
+| `DNET_FaaS.md` | 「ツール」へのページ内アンカ（`#j12dcd6e`）は同ページ内に存在しないアンカだったため、文脈上これに対応すると考えられる「その他」（各種 FaaS プロダクトの一覧）へのリンクとした |
+| `DNET_Apache.md` | 元 Wiki は「概要」「詳細」「参考」の見出しのみで本文が無い（書きかけ）ページ。位置付けが分かる 1 行と関連ページを補い、「詳細」は未記載である旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた
+  （`DNET_ASPNETCoreInstallDeploy.md` / `DNET_DotNetCoreOnLinuxOverview.md` /
+  `DNET_NginxHostASPNETCore.md` / `DNET_ASPNETCoreContainerSteps.md` /
+  `DNET_ApacheVsNginx.md` / `DNET_Drawbridge.md` /
+  `DNET_Serverless.md` / `DNET_FaaS.md`）。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_ASPNETCoreInstallDeploy.md` の CentOS / Ubuntu 各節、
+  `DNET_ASPNETCoreContainerSteps.md` の「ソース」「解説」「Dockerファイル」、
+  `DNET_ASPNETCoreContainerPolicy.md` の「プロジェクト構成」「appsettings.json」
+  「docker-compose.yml」、`DNET_NginxHostASPNETCore.md` の「手順」）。
+  なお `DNET_ASPNETCoreContainerPolicy.md` では、同ページ内から参照されていた
+  参考の見出し「OSSコンソーシアム」を「OSSCコンソーシアム」と表記して一意にした。
+  また元 Wiki では `ASP.NET Coreのインストールとデプロイ` の
+  「Webサーバ上で動作させる。」と「WindowsのIIS上で動作させる。」の見出しに
+  同じアンカ（`#z2a7b525`）が振られていた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [ASP.NET Coreのデプロイ](MS_ASPNETCoreDeployment) /
+  [.NET Coreのデプロイ](MS_DotNetCoreDeployment) /
+  [ASP.NET CoreのWebサーバ](MS_ASPNETCoreWebServer) /
+  [WSL上での.NET Core開発](MS_DotNetCoreOnWSL) /
+  [Windows Subsystem for Linux](MS_WSL) /
+  [Visual Studio Tools for Docker](MS_VSToolsForDocker) /
+  [.NET CoreのDockerfile](MS_DotNetCoreDockerfile) /
+  [.NET CoreのDockerコンテナ化](MS_DotNetCoreDockerization) /
+  [コンテナのチェーン](MS_ContainerChain) /
+  [SameSite属性の件](MS_SameSiteAttribute) /
+  [Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork) /
+  [Azure Functions](MS_AzureFunctions) に張り替えた。
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）への URL リンクは、
+  移行先のファイル名（予約名 `OTR_DockerSupport.md`）に置き換えた
+  （`DNET_ASPNETCoreContainerPolicy.md`）。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 20 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 34 箇所を Markdown リンクに張り替えた
+  （`DNET_LinuxProcedures.md` / `DNET_DotNetCoreInstallDeploy.md` /
+  `DNET_DotNetCoreOnLinux.md` / `DNET_nginx.md` / `DNET_Docker.md` /
+  `DNET_GitHubAchievements.md` / `DNET_SaaSDesignPoints.md` /
+  `DNET_WindowsOnLinux.md` / `DNET_Linux.md` / `DNET_mBaaS.md` /
+  `DNET_Cloud.md` / `DNET_DataPipeline.md` / `DNET_React5thStep.md` /
+  `MS_AzureAPIManagement.md` ほか）。
+
+- 本フェーズで新たに予約したページは無し
+  （参照先の `DNET_NginxInstall.md` / `DNET_NginxConfig.md` /
+  `DNET_OpenShiftSecondStep.md` / `DNET_SQLServerOnLinux.md` /
+  `DNET_Wine.md` / `DNET_APIGateway.md` / `OTR_DockerSupport.md` は
+  いずれも TODO.md に登録済み）。
+
+### フェーズ35（10ページ・添付3点）
+
+配置先: `dotnetdevinfra/`
+
+Linux / WSL / VM の環境セットアップ系 10 ページ
+（WSL2・Azure 上の Ubuntu、開発環境セットアップ、vi、nc、パッケージ管理、プロキシ設定ほか）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| WSL2 Ubuntu 24.04 LTS 2025/1/21 | [`DNET_WSL2Ubuntu2404LTS.md`](DNET_WSL2Ubuntu2404LTS) | `dotnetdevinfra/` | 2025-12-01 |
+| Ubuntu 24.04 on Azure via Bastion 2025/2/27 | [`DNET_Ubuntu2404OnAzureBastion.md`](DNET_Ubuntu2404OnAzureBastion) | `dotnetdevinfra/` | 2025-07-12 |
+| WindowsユーザがLinuxに乗り換える際に、知っておくとイイ情報集。 | [`DNET_LinuxForWindowsUsers.md`](DNET_LinuxForWindowsUsers) | `dotnetdevinfra/` | 2024-11-19 |
+| VM起動後の開発環境のセットアップ（Windows） | [`DNET_DevEnvSetupWindows.md`](DNET_DevEnvSetupWindows) | `dotnetdevinfra/` | 2020-11-27 |
+| VM起動後の開発環境のセットアップ（Linux） | [`DNET_DevEnvSetupLinux.md`](DNET_DevEnvSetupLinux) | `dotnetdevinfra/` | 2026-06-01 |
+| vi | [`DNET_Vi.md`](DNET_Vi) | `dotnetdevinfra/` | 2024-11-19 |
+| nc (netcat) コマンド | [`DNET_NcCommand.md`](DNET_NcCommand) | `dotnetdevinfra/` | 2021-09-28 |
+| パッケージ管理システム | [`DNET_PackageManagementSystem.md`](DNET_PackageManagementSystem) | `dotnetdevinfra/` | 2020-07-15 |
+| Linux OSの設計思想 | [`DNET_LinuxDesignPhilosophy.md`](DNET_LinuxDesignPhilosophy) | `dotnetdevinfra/` | 2021-02-19 |
+| プロキシの設定方法 | [`DNET_ProxySettings.md`](DNET_ProxySettings) | `dotnetdevinfra/` | 2025-10-29 |
+
+添付ファイル（3 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| VM起動後の開発環境のセットアップ（Linux） | 1.png | `DNET_DevEnvSetupLinux_1.png` |
+| VM起動後の開発環境のセットアップ（Linux） | 2.png | `DNET_DevEnvSetupLinux_2.png` |
+| VM起動後の開発環境のセットアップ（Linux） | 3.png | `DNET_DevEnvSetupLinux_3.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_WSL2Ubuntu2404LTS.md` | 「Jupiter」→「Jupyter」。「実体はただのフォルダらいし」→「らしい」。仮想環境名の表記が `.python3_venv` / `.python3-venv` / `python3_venv` で揺れていたため、実際に作成しているディレクトリ名 `.python3_venv` に統一 |
+| `DNET_Ubuntu2404OnAzureBastion.md` | 「AzureC CLI」→「Azure CLI」。「SCSIコントローラ1二接続されているのがOSディスク」は直前の記述と矛盾し、かつ Azure VM では OS ディスクがコントローラ 0 に接続されるため「SCSIコントローラ0に接続されているのがOSディスク」に修正。`az vm disk attach` の `-g $AzureBastionRG` を、上に列挙された環境変数名に合わせて `-g $azureBastionRgName` に修正。マウント例の `/dev/sdc1` を前後の記述に合わせて `/dev/sdx1` に修正 |
+| `DNET_LinuxForWindowsUsers.md` | 「ボリューム(volume group)」→「ボリューム・グループ(volume group)」。「シェルはシェルは自分自身をfork」の重複を除去 |
+| `DNET_DevEnvSetupLinux.md` | 「接続からRDPを選択肢、」→「選択し、」。git config の 2 行目は `user.email` の設定であるのにコメントが「[任意のユーザ名]」だったため「[任意のメールアドレス]」に修正。docker-compose.yml のポート指定の全角コロン（`"5000：5000"`）を半角に修正。「確認（sodo無」→「sudo無」 |
+| `DNET_Vi.md` | 置換の表の由来欄で `s` / `S` が「Replace の r」、`cw` / `cf` / `C` も「Replace の r」となっていたため、それぞれ「Substitute の s」「Change の c」に修正（`~` は特定の英単語に由来しないため「－」）。「編集操作」の「行1, 行2」「&,」を削除コマンド `:行1, 行2 d` / `&` に整えた。「ノーマル・モード」の説明中の「編集モード」はリンク先が「挿入モード」であるため統一 |
+| `DNET_PackageManagementSystem.md` | 「アカウント管理（複数アカウントのグループ化の機能は持っている。」の閉じ括弧の欠落を補った |
+| `DNET_LinuxDesignPhilosophy.md` | 見出し「展開が用意」→「展開が容易」 |
+| `DNET_ProxySettings.md` | 「通常のプロシキ」→「通常のプロキシ」。「複数のキーチェーンがある。。」の句点の重複を除去。「ツール事の手順」→「ツール毎の手順」。`update-ca-certificates` の実行例の先頭に混入していた `text`（コード・ブロック言語名と思われる）を除去。APT の `sudo tee ... <<EOF` の例はヒアドキュメントの終端（`EOF`）が欠落していたため補った |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 元 Wiki の打ち消し線記法（`%%〜%%`）は Markdown の `~~〜~~` に、
+  `&color(red){〜};` は太字に置き換えた
+  （`DNET_WSL2Ubuntu2404LTS.md` / `DNET_DevEnvSetupWindows.md`）。
+
+- 元 Wiki の縦方向セル結合（`|~|`）は GitHub の表では表現できないため
+  「〃」に置き換えた（`DNET_Vi.md`）。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_WSL2Ubuntu2404LTS.md` の「準備」「設定」「インストール」「起動」、
+  `DNET_DevEnvSetupLinux.md` の「手順」「参考」「初期設定」「RDS」、
+  `DNET_LinuxForWindowsUsers.md` の「Windows」「Linux」「メモリ管理」、
+  `DNET_PackageManagementSystem.md` の「NuGet」「npm」「Docker Hub」、
+  `DNET_ProxySettings.md` の「認証プロキシ」）。
+
+- 元 Wiki では LangFlow が [LangChain](DNET_LangChain) ページ内の節への
+  リンクになっていたが、本 Wiki では [LangFlow](DNET_LangFlow) が
+  独立したページとして移行済みのため、そちらへのリンクに変更した
+  （`DNET_WSL2Ubuntu2404LTS.md`）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [WSL → WSL2](MS_WSLToWSL2) / [Azure Bastion](MS_AzureBastion) /
+  [Windows OSの設計思想](MS_WindowsOSDesignPhilosophy) / [ファイルシステム](MS_FileSystem) /
+  [仮想アドレス空間の確保のAPI](MS_VirtualAddressSpaceAPI) /
+  [Windows Terminal](MS_WindowsTerminal) / [PowerShell Core](MS_PowerShellCore) /
+  [Hyper-V](MS_HyperV) / [Windows Subsystem for Linux](MS_WSL) /
+  [MySQL + Connector/NET](MS_MySQLConnectorNET) / [PostgreSQL + NpgSql](MS_PostgreSQLNpgsql) /
+  [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET) / [SQL Server](MS_SQLServer) /
+  [IIS](MS_IIS) / [Visual Studio](MS_VisualStudio) / [MS_NuGetMSB3086](MS_NuGetMSB3086) /
+  [ASP.NET Coreのデプロイ](MS_ASPNETCoreDeployment) /
+  [ASP.NET Coreの分散キャッシュ](MS_ASPNETCoreDistributedCache) / [Azure CLI](MS_AzureCLI) /
+  [Azure Kubernetes Service (AKS)](MS_AKS) / [Visual Studio Code](MS_VisualStudioCode) /
+  [CSharp for Visual Studio Code](MS_CSharpForVSCode) /
+  [Visual Studio Tools for Docker](MS_VSToolsForDocker) /
+  [Windows 10のパッケージ・マネージャ](MS_WindowsPackageManager) / [NuGet](MS_NuGet) /
+  [.NET言語](MS_DotNetLanguages) /
+  [Windows 自動パラメタとチューニング](MS_WindowsAutoTuning) /
+  [プロキシの設定方法](MS_ProxySettings) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 22 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 38 箇所を Markdown リンクに張り替えた
+  （`DNET_Linux.md` / `DNET_LinuxBasics.md` / `DNET_LinuxBasicTopics.md` /
+  `DNET_LinuxProcedures.md` / `DNET_TryLinux.md` / `DNET_Python.md` /
+  `DNET_PythonFirstStep.md` / `DNET_OSSLLM.md` / `DNET_OpenAIAPI.md` /
+  `DNET_LangFlow.md` / `DNET_LLMFT.md` / `DNET_Git.md` / `DNET_GithubUsage.md` /
+  `DNET_DockerHub.md` / `DNET_npm.md` / `DNET_PySpark.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_ApacheKafka.md` /
+  `DNET_ContainerStandards.md` / `MS_DotNetForApacheSparkTutorial.md` ほか）。
+
+- 本フェーズで新たに予約したページは無し
+  （参照先の `DNET_LinuxDesktopEnv.md` / `DNET_Nano.md` /
+  `DNET_UnattendedUpgrades.md` / `DNET_ClamAV.md` / `DNET_EnvVarSettings.md` /
+  `DNET_RDBMSDockerCompose.md` / `DNET_NoSQLDockerCompose.md` は
+  いずれも TODO.md に登録済み）。
+
+### フェーズ36（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+スマホ（Android / iOS）の開発・デバッグ・デプロイ系と、
+その周辺（Xcode、Firebase、Sign in with Apple、Cordova の config.xml、専用端末化）10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Android開発 | [`DNET_AndroidDevelopment.md`](DNET_AndroidDevelopment) | `dotnetdevinfra/` | 2020-04-01 |
+| Androidのデプロイ | [`DNET_AndroidDeployment.md`](DNET_AndroidDeployment) | `dotnetdevinfra/` | 2021-03-30 |
+| iOS開発 | [`DNET_iOSDevelopment.md`](DNET_iOSDevelopment) | `dotnetdevinfra/` | 2020-02-26 |
+| iOSのデバッグ | [`DNET_iOSDebugging.md`](DNET_iOSDebugging) | `dotnetdevinfra/` | 2021-03-30 |
+| iOSのデプロイ | [`DNET_iOSDeployment.md`](DNET_iOSDeployment) | `dotnetdevinfra/` | 2020-10-22 |
+| Xcode | [`DNET_Xcode.md`](DNET_Xcode) | `dotnetdevinfra/` | 2020-02-21 |
+| Firebase | [`DNET_Firebase.md`](DNET_Firebase) | `dotnetdevinfra/` | 2021-09-29 |
+| Sign in with Apple | [`DNET_SignInWithApple.md`](DNET_SignInWithApple) | `dotnetdevinfra/` | 2019-08-28 |
+| Cordova - config.xml | [`DNET_CordovaConfigXml.md`](DNET_CordovaConfigXml) | `dotnetdevinfra/` | 2021-05-27 |
+| 専用端末化 | [`DNET_KioskMode.md`](DNET_KioskMode) | `dotnetdevinfra/` | 2020-03-12 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Sign in with Apple | AppleID.png | `DNET_SignInWithApple_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AndroidDevelopment.md` | 「HAXMA installer」→「HAXM installer」（Intel HAXM のインストーラ） |
+| `DNET_AndroidDeployment.md` | Google Play の配信形式が APK から Android App Bundle（AAB）へ、署名が Play App Signing へ移行している点、および「提供元不明のアプリ」の一括設定が Android 8.0 で廃止されインストール元アプリごとの許可に変更されている点を補足 |
+| `DNET_iOSDeployment.md` | サイドローディングの方法が Debug / AdHoc / In-House の 3 つ挙げられているのに「の2つの方法がある。」となっていたため「の3つの方法がある。」に修正。In-House の前提の「配布用 証明書（）」は括弧内が空だったためサマリ表に合わせて「（In House and Ad Hoc）」とした。「外部機器ｍ，MBaaS」→「外部機器、MBaaS」。配布用 Provisioning Profile の作成手順で Apple Developer Enterprise Program の選択が「[Development]->[Distribution]->…」となっていたが、直前の記述と同様に「[Distribution]->…」の誤記と判断して修正。あわせて、現在は Member Center が Apple Developer サイトに統合され、配布方法も App Store Connect / TestFlight・Ad Hoc・Enterprise・Custom Apps の整理になっている旨を補足 |
+| `DNET_Firebase.md` | 「passowrd認証」→「password認証」。Crash Reporting が Crashlytics に統合され、Dynamic Links も終了告知済みである旨を補足。`[[iOS (FCM)]]` はリンク先のページが元 Wiki 側に存在しない（リンク切れ）ためプレーン・テキストとした |
+| `DNET_SignInWithApple.md` | 「Apple IDこのApple IDによる外部ログイン」の重複を除去。「メールボックの実態はなく」→「メールボックスの実態はなく」。見出し「各種パラメタ、」の末尾の読点を除去 |
+| `DNET_CordovaConfigXml.md` | iOS の Platform 構成の表で項番が `%` になっていた FadeSplashScreen の行を「5」に修正。同表の BackupWebStorage の説明末尾にあった「デフォルトはfalse（自動再生を許可しない）。」は直前行からの混入と判断して除去（既定値は `cloud`） |
+| `DNET_KioskMode.md` | iOS の「Single App Mode」（MDM / Apple Configurator で監視モードの端末に適用）と「アクセスガイド」（単体端末で使える機能）は別機能である旨を補足 |
+| `DNET_Xcode.md` | 元 Wiki は各節が「...。」のみの書きかけページ。位置付けが分かる 1 行と参考リンクを補い、未記載である旨を明示 |
+| `DNET_iOSDebugging.md` | 元 Wiki は「概要」と「エミュレータ」の冒頭以外が見出しのみの書きかけページ。本文の無い見出しは箇条書きにまとめ、その旨を明示 |
+| `DNET_iOSDevelopment.md` | 「環境設定等」は元 Wiki でも見出しのみで本文が無い |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 元 Wiki の縦方向セル結合（`|~|`）は GitHub の表では表現できないため「〃」に、
+  `&br;` は `<br>` に、`&color(red){〜};` は太字に置き換えた
+  （`DNET_iOSDeployment.md` / `DNET_CordovaConfigXml.md`）。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_iOSDeployment.md` の「前提」「デプロイ方法」「アーカイブ」「取得」「登録」
+  「作成」「PCに登録」「開発用」「配布用」ほか、
+  `DNET_AndroidDeployment.md` の「概要」「(例)」、
+  `DNET_CordovaConfigXml.md` の「Android」「iOS」「参考」「Androidの場合」「iOSの場合」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [PKCS](MS_PKCS) / [ClickOnce](MS_ClickOnce) /
+  [認証基盤](MS_AuthenticationInfrastructure) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 17 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 33 箇所を Markdown リンクに張り替えた
+  （`DNET_Android.md` / `DNET_AndroidDebugging.md` / `DNET_AndroidFCM.md` /
+  `DNET_AndroidStudio.md` / `DNET_iOS.md` / `DNET_iOSAPNs.md` /
+  `DNET_Cordova.md` / `DNET_Flutter.md` / `DNET_IDE.md` / `DNET_WebView.md` /
+  `DNET_mBaaS.md` / `DNET_Cloud.md` / `DNET_SmartphoneNative.md` /
+  `DNET_SaaSDesignPoints.md` ほか）。
+
+- 本フェーズで新たに参照された 3 ページ（「ReactNative - ビルドとデプロイ」
+  「iOSの実機」「iOSのエミュレータ」）を TODO.md に予約した。
+
+### フェーズ37（10ページ・添付2点）
+
+配置先: `dotnetdevinfra/`
+
+Linux 周辺（nginx のインストール／設定、デスクトップ環境、nano、環境変数、
+ウィルス対策・自動更新、Wine、SQL Server on Linux）と、Git GUI ツールの SourceTree の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| nginxのインストール | [`DNET_NginxInstall.md`](DNET_NginxInstall) | `dotnetdevinfra/` | 2018-04-27 |
+| nginxの設定 | [`DNET_NginxConfig.md`](DNET_NginxConfig) | `dotnetdevinfra/` | 2020-10-27 |
+| Linuxのデスクトップ環境 | [`DNET_LinuxDesktopEnv.md`](DNET_LinuxDesktopEnv) | `dotnetdevinfra/` | 2025-07-12 |
+| nano | [`DNET_Nano.md`](DNET_Nano) | `dotnetdevinfra/` | 2024-11-19 |
+| 環境変数の設定方法 | [`DNET_EnvVarSettings.md`](DNET_EnvVarSettings) | `dotnetdevinfra/` | 2025-07-21 |
+| ClamAV | [`DNET_ClamAV.md`](DNET_ClamAV) | `dotnetdevinfra/` | 2025-07-11 |
+| UnattendedUpgrades | [`DNET_UnattendedUpgrades.md`](DNET_UnattendedUpgrades) | `dotnetdevinfra/` | 2025-07-11 |
+| Wine | [`DNET_Wine.md`](DNET_Wine) | `dotnetdevinfra/` | 2020-02-28 |
+| SQL Server on Linux | [`DNET_SQLServerOnLinux.md`](DNET_SQLServerOnLinux) | `dotnetdevinfra/` | 2020-03-16 |
+| SourceTree | [`DNET_SourceTree.md`](DNET_SourceTree) | `dotnetdevinfra/` | 2025-05-23 |
+
+添付ファイル（2 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| nginxのインストール | ubuntu_nginx_install.png | `DNET_NginxInstall_1.png` |
+| nginxのインストール | ubuntu_nginx_check.png | `DNET_NginxInstall_2.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_NginxInstall.md` | プロキシ設定の例が `http://ユーザID:パスワード@http://プロキシ:ポート` と `http://` が重複していたため修正。空だった「概要」に位置付けの 1 行を補った。あわせて `apt-key` が Ubuntu 22.04 以降で非推奨であること、`xenial`（16.04）がサポート終了していることを補足 |
+| `DNET_LinuxDesktopEnv.md` | KDE の「GUIルールキットにQtを採用」→「GUIツールキット」。Budgie の「開発を続けてられてきた」→「開発を続けられてきた」 |
+| `DNET_Nano.md` | 「GUI時代の仕様を寄せたnano」→「GUI時代の仕様に寄せたnano」 |
+| `DNET_EnvVarSettings.md` | 概要の「Linux環境で環境を設定する方法。」は主題から「環境変数を設定する方法。」の脱字と判断して修正。HTML 実体参照（`&#126;`）のチルダを `~` に戻した。「読み込み順番」は、bash のログインシェルでは `~/.bash_profile` / `~/.bash_login` / `~/.profile` のいずれか 1 つだけが読み込まれること、`~/.bashrc` はそこから明示的に呼ばれた場合に読み込まれること、`/etc/bashrc`（Debian/Ubuntu では `/etc/bash.bashrc`）は対話的な非ログインシェルで `~/.bashrc` より先に読まれることを補足 |
+| `DNET_ClamAV.md` | 「だたし、Linux＋OSS」→「ただし」。見出し「clamdcan」→「clamdscan」（本文のコマンドも `clamdscan`） |
+| `DNET_SQLServerOnLinux.md` | SQL Server 2019 以降、Linux 版のプロセス分離が Drawbridge ベースの SQLPAL から Linux ネイティブ寄りの実装へ置き換えられている旨を補足 |
+| `DNET_SourceTree.md` | 元 Wiki は「概要」以外が見出しのみの書きかけページ。本文の無い見出しは箇条書きにまとめ、空だった「参考」に公式サイトへのリンクを補った |
+| `DNET_UnattendedUpgrades.md` | 元 Wiki に「参考」節が無かったため、Debian Wiki / Ubuntu Server ドキュメントへのリンクを補った |
+| `DNET_NginxConfig.md` | 本文の無い見出し（「include」）は、未記載である旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所
+  （`DNET_NginxInstall.md` の「CentOSのインストール」「Ubuntuのインストール」、
+  `DNET_Wine.md` の「Drawbridge」）は、GitHub Wiki では見出しからアンカが
+  生成されるため、箇条書きにまとめた。
+
+- 元 Wiki で HTML 実体参照で書かれていた語（`Source&#84;ree`）は、
+  PukiWiki のページ内リンク自動生成を避けるための記法と思われるため、
+  通常の文字列に戻した。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_NginxConfig.md` の「編集方法」、`DNET_ClamAV.md` の「インストール」、
+  `DNET_LinuxDesktopEnv.md` の「設定手順」「その他」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Microsoft Office](MS_MicrosoftOffice) / [SQL Server](MS_SQLServer) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 18 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 33 箇所を Markdown リンクに張り替えた
+  （`DNET_nginx.md` / `DNET_ASPNETCoreInstallDeploy.md` /
+  `DNET_NginxHostASPNETCore.md` / `DNET_LinuxProcedures.md` /
+  `DNET_LinuxBasics.md` / `DNET_LinuxForWindowsUsers.md` / `DNET_Vi.md` /
+  `DNET_DevEnvSetupLinux.md` / `DNET_WSL2Ubuntu2404LTS.md` /
+  `DNET_Ubuntu2404OnAzureBastion.md` / `DNET_ProxySettings.md` /
+  `DNET_GitGUITools.md` / `DNET_WindowsOnLinux.md` / `DNET_Drawbridge.md` ほか）。
+
+- 本フェーズで新たに予約したページは無し
+  （参照先の `DNET_CentOSInstall.md` / `DNET_UbuntuInstall.md` /
+  `DNET_GTKPlus.md` / `DNET_AntiVirus.md` は
+  いずれも TODO.md に登録済み）。
+
+### フェーズ38（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+NoSQL の類型（KVS / 列指向 / ドキュメント指向 / 時系列）と Cassandra、
+データレイク系（Apache Hudi / Delta Lake）、
+コンテナ関連（OpenShift セカンド・ステップ、RDBMS / NoSQL の Docker コンポーズ化）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| OpenShiftセカンド・ステップ | [`DNET_OpenShiftSecondStep.md`](DNET_OpenShiftSecondStep) | `dotnetdevinfra/` | 2020-01-30 |
+| 各種RDBMSをDockerコンポーズ化する。 | [`DNET_RDBMSDockerCompose.md`](DNET_RDBMSDockerCompose) | `dotnetdevinfra/` | 2020-12-15 |
+| 各種NoSQLをDockerコンポーズ化する。 | [`DNET_NoSQLDockerCompose.md`](DNET_NoSQLDockerCompose) | `dotnetdevinfra/` | 2020-04-27 |
+| Cassandra | [`DNET_Cassandra.md`](DNET_Cassandra) | `dotnetdevinfra/` | 2020-04-07 |
+| NoSQL - 列（カラム）指向型 | [`DNET_NoSQLColumn.md`](DNET_NoSQLColumn) | `dotnetdevinfra/` | 2020-09-19 |
+| NoSQL - KVS型 | [`DNET_NoSQLKVS.md`](DNET_NoSQLKVS) | `dotnetdevinfra/` | 2020-09-19 |
+| NoSQL - ドキュメント指向型 | [`DNET_NoSQLDocument.md`](DNET_NoSQLDocument) | `dotnetdevinfra/` | 2020-09-05 |
+| NoSQL - 時系列型 | [`DNET_NoSQLTimeSeries.md`](DNET_NoSQLTimeSeries) | `dotnetdevinfra/` | 2021-05-07 |
+| Apache Hudi | [`DNET_ApacheHudi.md`](DNET_ApacheHudi) | `dotnetdevinfra/` | 2020-09-19 |
+| Delta Lake | [`DNET_DeltaLake.md`](DNET_DeltaLake) | `dotnetdevinfra/` | 2020-11-29 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_OpenShiftSecondStep.md` | 環境変数の一覧の `DOTNET_CONFIGURATION` の説明が「デバッグモード（Release）/リリースモード（Debug）」と入れ替わっていたため「リリースモード（Release）/デバッグモード（Debug）」に修正 |
+| `DNET_NoSQLColumn.md` | 「集計が行われるもの対して有用。」→「ものに対して有用。」。Publickey の記事タイトルの先頭 1 文字が欠落していた 2 件（「ンメモリデータベースで…」「ラム型データベースはなぜ…」）を「イン…」「カラム…」に補った |
+| `DNET_DeltaLake.md` | 元 Wiki は「概要」「詳細」が空だったため、位置付けが分かる 1 行を補い、「詳細」は未記載である旨を明示 |
+| `DNET_NoSQLTimeSeries.md` | 「特徴」「用例」は元 Wiki でも見出しのみで本文が無いため、未記載である旨を明示 |
+| `DNET_NoSQLKVS.md` | 「用例（KVSイネーブラ型）」は元 Wiki でも見出しのみで本文が無い |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_OpenShiftSecondStep.md` の「概要」「テンプレートからデプロイする。」
+  「Image Streams + GitソースURIからデプロイする。」、
+  `DNET_RDBMSDockerCompose.md` の「構築」「実行」「参考」「MySQL」「PostgreSQL」「SQL Server」、
+  `DNET_NoSQLColumn.md` / `DNET_NoSQLKVS.md` の「特徴」「用例」「プロダクト」
+  「アーキテクチャ」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [ASP.NET Coreの開発](MS_ASPNETCoreDevelopment) /
+  [Microsoft Azure IoT](MS_AzureIoT) /
+  [Azure Databricks](MS_AzureDatabricks) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 15 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 26 箇所を Markdown リンクに張り替えた
+  （`DNET_NoSQL.md` / `DNET_ApacheHBase.md` / `DNET_ApacheKudu.md` /
+  `DNET_Elasticsearch.md` / `DNET_MachineLearning.md` / `DNET_OpenShift.md` /
+  `DNET_DockerCompose.md` / `DNET_DevEnvSetupWindows.md` /
+  `DNET_DotNetCoreInstallDeploy.md` / `DNET_ASPNETCoreInstallDeploy.md` /
+  `DNET_DistributedProcessing.md` / `DNET_LangFlow.md` /
+  `DNET_RNNEncoderDecoder.md` / `MS_AzureTimeSeriesInsights.md` ほか）。
+  この張り替えにより `DNET_NoSQL.md` の見出しテキスト（したがってアンカ）も
+  変化したが、当該アンカを指す参照は無いことをアンカ検証で確認済み。
+
+- 本フェーズで新たに参照された 2 ページ（「OracleをDockerコンポーズ化する。」
+  「Redis Cache」）を TODO.md に予約した。
+
+### フェーズ39（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+IoT / 電子工作系 10 ページ（電子工作、Raspberry Pi / Raspbian、Arduino、
+エッジ・コンピューティング、デバイス認証、Node-RED、MiNiFi、QRコード）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 電子工作 | [`DNET_Electronics.md`](DNET_Electronics) | `dotnetdevinfra/` | 2021-06-24 |
+| Raspberry Pi | [`DNET_RaspberryPi.md`](DNET_RaspberryPi) | `dotnetdevinfra/` | 2021-05-01 |
+| Rasbian | [`DNET_Raspbian.md`](DNET_Raspbian) | `dotnetdevinfra/` | 2021-05-01 |
+| Arduino Wiring sketches | [`DNET_ArduinoWiringSketches.md`](DNET_ArduinoWiringSketches) | `dotnetdevinfra/` | 2017-07-14 |
+| IoT Edge Computing | [`DNET_IoTEdgeComputing.md`](DNET_IoTEdgeComputing) | `dotnetdevinfra/` | 2021-05-09 |
+| IoTデバイスの認証 | [`DNET_IoTDeviceAuthentication.md`](DNET_IoTDeviceAuthentication) | `dotnetdevinfra/` | 2021-07-14 |
+| Apple Pi | [`DNET_ApplePi.md`](DNET_ApplePi) | `dotnetdevinfra/` | 2021-09-06 |
+| Node-RED | [`DNET_NodeRED.md`](DNET_NodeRED) | `dotnetdevinfra/` | 2021-10-03 |
+| MiNiFi | [`DNET_MiNiFi.md`](DNET_MiNiFi) | `dotnetdevinfra/` | 2020-11-17 |
+| QRコード | [`DNET_QRCode.md`](DNET_QRCode) | `dotnetdevinfra/` | 2022-06-02 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| QRコード | QrCode.zip | `DNET_QRCode_QrCode.zip` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Electronics.md` | ダイオードの「特性」で「逆方向（のI-V）特性」が 2 回連続していたが、1 つ目は順方向電圧（VF）の説明であるため「順方向（のI-V）特性」に修正。ツェナーダイオードの「降伏電圧がを低くなるように」→「降伏電圧が低くなるように」。オームの法則の式の `I` の説明が「電気抵抗」になっていたため「電流」に修正。合成抵抗の式が同じ抵抗を 2 回参照し、かつ並列側の括弧が正しくなかったため「抵抗1 + 抵抗2 = 直列接続の合成抵抗」「1 / ( ( 1 / 抵抗1 ) + ( 1 / 抵抗2 ) ) = 並列接続の合成抵抗」に修正。AQM0802 の初期化手順の「26.3μmsec以上待機」→「26.3μsec以上待機」 |
+| `DNET_Raspbian.md` | 「autostart」の説明にあった `[[Raspbian Buster#hcef2f3f]]` は `>` を欠いた記法で、リンク先の「Raspbian Buster」というページも元 Wiki 側に存在しない。アンカ `#hcef2f3f` は本ページの「Buster」の見出しであるため、同ページ内の Buster へのリンクとした |
+| `DNET_ArduinoWiringSketches.md` | 「実行可能なプログラムを作るために2つの関数しか定義する。」→「2つの関数しか定義しない。」 |
+| `DNET_ApplePi.md` | 配線表の赤外線LEDのポートが「GPIO1 3」と分かれていたため「GPIO 13」に修正 |
+| `DNET_QRCode.md` | `[[ZXing>#s7a7537c]]` は同ページ内に存在しないアンカを指していたため、実在する ZXing の節へのリンクとした |
+
+#### 移行メモ
+
+- 元 Wiki の `[[IoT]]` は、リンク解決の優先順ではマイクロソフト系技術情報 Wiki 側の
+  同名ページになるが、本フェーズのページはいずれも開発基盤部会 Wiki 側であるため、
+  [IoT](DNET_IoT) にリンクした。同様に `DNET_NodeRED.md` の `[[JavaScript]]` も
+  [JavaScript](DNET_JavaScript) にリンクした。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 元 Wiki の横方向セル結合（`|>|`）は GitHub の表では表現できないため、
+  `DNET_Electronics.md` の BME280 の仕様表は「# / 項目 / 値」の 3 列に整理した。
+  モーターの表は先頭列・末尾列のヘッダが空欄だったため「種類」「説明」を補った。
+  縦方向セル結合（`|~|`）は「〃」に、`&br;` は `<br>` に、
+  打ち消し線（`%%〜%%`）は `~~〜~~` に置き換えた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_RaspberryPi.md` / `DNET_Raspbian.md` の「参考」「OSイメージ」、
+  `DNET_ArduinoWiringSketches.md` の「Arduino」「Wiring」、
+  `DNET_IoTDeviceAuthentication.md` の「クライアント証明書」「IDベース暗号」、
+  `DNET_IoTEdgeComputing.md` の「N某社」「H某社」、
+  `DNET_NodeRED.md` の「ローカル」「その他」「参考」「Node-RED」、
+  `DNET_QRCode.md` の「Native」「Web」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Windows 10 IoT Core](MS_Windows10IoTCore) /
+  [.NET Core On Rasbian](MS_DotNetCoreOnRaspbian) /
+  [Mono On Rasbian](MS_MonoOnRaspbian) / [.NET On Rasbian](MS_DotNetOnRaspbian) /
+  [PuTTY](MS_PuTTY) / [SSH](MS_SSH) /
+  [OAuth 2.0 Device Flow](MS_OAuthDeviceFlow) /
+  [Microsoft Azure IoT](MS_AzureIoT) / [Azure IoT Hub](MS_AzureIoTHub) /
+  [Azure Event Hubs](MS_AzureEventHubs) / [Azureのストレージ](MS_AzureStorage) /
+  [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 17 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 37 箇所を Markdown リンクに張り替えた
+  （`DNET_IoT.md` / `DNET_OSS.md` / `DNET_EAIETL.md` / `DNET_ApacheNiFi.md` /
+  `DNET_DataPipeline.md` / `DNET_DXPoints.md` / `DNET_Kompose.md` /
+  `DNET_KubernetesSetup.md` / `DNET_LinuxDistributions.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_TensorFlowKeras.md` /
+  `MS_IoT.md` / `MS_DotNetMicroFramework.md` /
+  `MS_ASPNETCoreIdentity.md` ほか）。
+
+- 本フェーズで新たに参照された 6 ページ（「LattePanda」「Docker On Rasbian」
+  「Sense HAT」「Wio」「高度午前 - コンピューター・システム - コンピュータ」
+  「SORACOM」）を TODO.md に予約した。
+
+### フェーズ40（10ページ・添付99点）
+
+配置先: `dotnetdevinfra/`
+
+Linux のインストール手順（VirtualBox 上の Ubuntu / CentOS）、OpenShift ファースト・ステップ、
+Raspbian 上の Docker / Node-RED、電子工作のハードウェア（Wio / LattePanda / Sense HAT）ほか 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Ubuntuのインストール | [`DNET_UbuntuInstall.md`](DNET_UbuntuInstall) | `dotnetdevinfra/` | 2018-05-22 |
+| CentOSのインストール | [`DNET_CentOSInstall.md`](DNET_CentOSInstall) | `dotnetdevinfra/` | 2020-10-13 |
+| OpenShiftファースト・ステップ | [`DNET_OpenShiftFirstStep.md`](DNET_OpenShiftFirstStep) | `dotnetdevinfra/` | 2021-06-16 |
+| AntiVirus | [`DNET_AntiVirus.md`](DNET_AntiVirus) | `dotnetdevinfra/` | 2018-05-22 |
+| Docker On Rasbian | [`DNET_DockerOnRaspbian.md`](DNET_DockerOnRaspbian) | `dotnetdevinfra/` | 2022-09-12 |
+| Node-RED On Rasbian | [`DNET_NodeREDOnRaspbian.md`](DNET_NodeREDOnRaspbian) | `dotnetdevinfra/` | 2022-09-12 |
+| Kitematic | [`DNET_Kitematic.md`](DNET_Kitematic) | `dotnetdevinfra/` | 2019-10-17 |
+| Wio | [`DNET_Wio.md`](DNET_Wio) | `dotnetdevinfra/` | 2021-04-28 |
+| LattePanda | [`DNET_LattePanda.md`](DNET_LattePanda) | `dotnetdevinfra/` | 2017-07-14 |
+| Sense HAT | [`DNET_SenseHAT.md`](DNET_SenseHAT) | `dotnetdevinfra/` | 2020-10-09 |
+
+添付ファイル（99 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Ubuntuのインストール | 1.png 〜 48.png（本文から参照される 40 点） | `DNET_UbuntuInstall_1.png` 〜 `DNET_UbuntuInstall_40.png` |
+| CentOSのインストール | 1.png 〜 53.png（49 点） | `DNET_CentOSInstall_1.png` 〜 `DNET_CentOSInstall_49.png` |
+| OpenShiftファースト・ステップ | 1.png 〜 10.png（10 点） | `DNET_OpenShiftFirstStep_1.png` 〜 `DNET_OpenShiftFirstStep_10.png` |
+
+※ 添付画像は本文中に現れる順で `_1` から連番を振り直した
+（見出し・代替テキストの番号は元 Wiki の手順番号のまま）。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_UbuntuInstall.md` | 「Ubentu Serverをインストール」→「Ubuntu Server」。手順47 の `/etc/network/interface` → `/etc/network/interfaces`、手順48 の `/etc/host.allow` → `/etc/hosts.allow`。手順47 の IP `192.16.56.100` は前後の記述（`192.168.56.0/24`）から `192.168.56.100` の誤記と判断して修正。コメント `# secondory` → `# secondary`。`lshw –class` / `shutdown –r now` の全角ダッシュを半角ハイフンに修正。`# PermitRootLogin no` はコメント化されていて設定として機能しないため `PermitRootLogin no` とした。手順48 の画像参照は行頭に半角空白が入っており元 Wiki 上で画像として展開されていなかったが、手順48 の図であるため画像として配置した |
+| `DNET_CentOSInstall.md` | 手順28 の閉じ括弧のみの「日本語」を選択し → 開き括弧を補った。手順35 のカーネル名「3.10.0-693.e17.x86_64」→「…el7…」。手順37 の「nutuiで」→「nmtuiで」。手順40・42・43 の「IPv4 CONFIGRATION」→「IPv4 CONFIGURATION」、2 行目は IPv6 の項目のため「IPv6 CONFIGURATION：Ignore」。手順44 の「ENterキー」→「Enterキー」。`# PermitRootLogin no` を `PermitRootLogin no` に、再起動対象を CentOS 7 の実ユニット名 `sshd` に修正。元 Wiki の手順43 には図が置かれていなかったが、ページに添付されている `43.png` は手順43 の図であるため当該箇所に配置した。手順54・56 は手順52 と同じ図の再掲だったため、重複配置を避けて手順52 への参照とした。`[[CentOSの構築]]` はリンク先が元 Wiki 側に存在しない（リンク切れ）ためプレーン・テキストとした |
+| `DNET_OpenShiftFirstStep.md` | 「"jboss-eap70-opensshift"」→「"jboss-eap70-openshift"」。`oc login … –insecure-skip-tls-verify=true` / `oc new-app … –p GIT_URI=…` の全角ダッシュを半角ハイフンに修正 |
+| `DNET_NodeREDOnRaspbian.md` | Dockerfile の `RUN npm node-red-node-pi-gpiod` はサブコマンドが欠落していたため `RUN npm install node-red-node-pi-gpiod` とした |
+| `DNET_Kitematic.md` | Kitematic は Docker Desktop から切り離され現在はアーカイブ扱い（開発終了）である旨を補足 |
+| `DNET_AntiVirus.md` | 「一覧」は元 Wiki では本文の無い見出しの並びだったため箇条書きにまとめた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- `DNET_OpenShiftFirstStep.md` では、元 Wiki が `oc` コマンドや用語
+  （プロジェクト / サービス / テンプレート / ポッド）に逐一
+  [OpenShift](DNET_OpenShift) / [Kubernetes](DNET_Kubernetes) のページ内アンカへの
+  リンクを張っていたが、GitHub Wiki では再現できないため、
+  「演習」の冒頭にまとめて参照を置き、本文中はプレーン・テキストとした。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_DockerOnRaspbian.md` の「インストール」「最新化」「自動起動」「その他」、
+  `DNET_OpenShiftFirstStep.md` の「プロジェクトのビルド」「エンドポイントにアクセス」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [.NET On Rasbian](MS_DotNetOnRaspbian) /
+  [.NET Core On Rasbian](MS_DotNetCoreOnRaspbian) /
+  [Windows Subsystem for Linux](MS_WSL) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 10 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 26 箇所を Markdown リンクに張り替えた
+  （`DNET_LinuxProcedures.md` / `DNET_NginxInstall.md` / `DNET_ClamAV.md` /
+  `DNET_Docker.md` / `DNET_Raspbian.md` / `DNET_Electronics.md` /
+  `DNET_IoT.md` / `DNET_NodeRED.md` / `DNET_OpenShift.md` /
+  `DNET_OpenShiftSecondStep.md`）。
+
+- 本フェーズで新たに参照された 3 ページ（「Wio Node」「Wio LTE」「Wio Terminal」）を
+  TODO.md に予約した。
+
+- あわせて、同一の元ページに対して 2 通りの予約ファイル名が残っていた 3 件を整理した
+  （「人工知能（AI）」`DNET_AI.md` → 移行済みの [人工知能（AI）](DNET_ArtificialIntelligence)、
+  「VM起動後の開発環境のセットアップ（Linux）」`DNET_VMSetupLinux.md` →
+  [VM起動後の開発環境のセットアップ（Linux）](DNET_DevEnvSetupLinux)、
+  「VM起動後の開発環境のセットアップ（Windows）」`DNET_VMSetupWindows.md` →
+  [VM起動後の開発環境のセットアップ（Windows）](DNET_DevEnvSetupWindows)）。
+  参照元 6 箇所を実リンクに張り替え、TODO.md の重複行 3 行を削除した。
+
+### フェーズ41（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+データストア系（MongoDB / Redis / Oracle のコンテナ化、NoSQL のグラフ型、
+Apache Flume / Drill）と、ストレージ・API Gateway・CDN・構築の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| MongoDB | [`DNET_MongoDB.md`](DNET_MongoDB) | `dotnetdevinfra/` | 2020-07-15 |
+| Redis Cache | [`DNET_RedisCache.md`](DNET_RedisCache) | `dotnetdevinfra/` | 2020-07-15 |
+| OracleをDockerコンポーズ化する。 | [`DNET_OracleDockerCompose.md`](DNET_OracleDockerCompose) | `dotnetdevinfra/` | 2020-12-16 |
+| ストレージ | [`DNET_Storage.md`](DNET_Storage) | `dotnetdevinfra/` | 2019-05-18 |
+| Apache Flume | [`DNET_ApacheFlume.md`](DNET_ApacheFlume) | `dotnetdevinfra/` | 2020-11-29 |
+| Apache Drill | [`DNET_ApacheDrill.md`](DNET_ApacheDrill) | `dotnetdevinfra/` | 2020-10-27 |
+| NoSQL - グラフ型 | [`DNET_NoSQLGraph.md`](DNET_NoSQLGraph) | `dotnetdevinfra/` | 2020-09-28 |
+| API Gateway | [`DNET_APIGateway.md`](DNET_APIGateway) | `dotnetdevinfra/` | 2021-06-11 |
+| CDN（Content Delivery Network） | [`DNET_CDN.md`](DNET_CDN) | `dotnetdevinfra/` | 2021-04-02 |
+| 構築 | [`DNET_ServiceConstruction.md`](DNET_ServiceConstruction) | `dotnetdevinfra/` | 2020-03-16 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_MongoDB.md` | `set PATH=...` の例で閉じ二重引用符が欠落していたため補った |
+| `DNET_RedisCache.md` | 「CLIツールが標準で付属のしているので」→「標準で付属しているので」。`redis-cli.exe` のパス先頭に混入していた不可視文字（U+202A）を除去 |
+| `DNET_OracleDockerCompose.md` | 「Git Bushを起動」→「Git Bashを起動」（概要では「Git Bash」と表記） |
+| `DNET_ApacheFlume.md` | 戻るの並びの「Logsatsh」→「Logstash」 |
+| `DNET_APIGateway.md` | 「★の数が多いモノをビックアップ。」→「ピックアップ。」 |
+| `DNET_CDN.md` | さくらのナレッジの連載で「第5回」が 2 つ並んでいたため後者を「第6回」に修正 |
+| `DNET_ServiceConstruction.md` | 元 Wiki の「概要」は空だったため位置付けの 1 行を補った。`[[Apacheのインストール]]` はリンク先が元 Wiki 側に存在しない（リンク切れ）ためプレーン・テキストとした |
+| `DNET_Storage.md` / `DNET_NoSQLGraph.md` | 本文の無い見出しは、その旨を明示するか箇条書きにまとめた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_MongoDB.md` / `DNET_RedisCache.md` の「実行」「参考」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Visual Studio Tools for Docker](MS_VSToolsForDocker) /
+  [Oracle11gXE + ODP.NET Managed Driver](MS_Oracle11gXEODPNET) /
+  [XML](MS_XML) / [JSON](MS_JSON) / [RPC](MS_RPC) / [REST](MS_REST) / [gRPC](MS_gRPC) /
+  [Azure API Management](MS_AzureAPIManagement) /
+  [HTTP/2について調べてみた。](MS_HTTP2) / [AzureのCDN](MS_AzureCDN) /
+  [キャッシュ・コントロールのHTTPヘッダ](MS_HTTPCacheControlHeaders) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 20 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 26 箇所を Markdown リンクに張り替えた
+  （`DNET_NoSQL.md` / `DNET_NoSQLDocument.md` / `DNET_NoSQLKVS.md` /
+  `DNET_NoSQLDockerCompose.md` / `DNET_RDBMSDockerCompose.md` /
+  `DNET_ApacheNiFi.md` / `DNET_ApacheKafka.md` / `DNET_DistributedProcessing.md` /
+  `DNET_DistributedProcessingCollect.md` / `DNET_SparkStreaming.md` /
+  `DNET_BigData.md` / `DNET_Hadoop.md` / `DNET_FaaS.md` / `DNET_Serverless.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_Service.md` /
+  `DNET_CloudAutomationTools.md` / `MS_CDN.md` ほか）。
+  あわせて `DNET_ApacheNiFi.md` の移行メモにあった「予約ファイル名で示し
+  TODO.md に登録した」という記述を、実リンクに張り替えた旨に更新した。
+
+- 本フェーズで新たに参照された 1 ページ（「Kong」）を TODO.md に予約した。
+
+### フェーズ42（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+IDE / ツールキット（Eclipse / IntelliJ IDEA / AppCode / GTK+）、ライブラリ
+（OpenCV / PyTorch）、設計まわりの読み物（オレオレ・フレームワーク / なんとか原則 /
+クリーン・アーキテクチャ / 技術的負債）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Eclipse | [`DNET_Eclipse.md`](DNET_Eclipse) | `dotnetdevinfra/` | 2020-05-04 |
+| IntelliJ IDEA | [`DNET_IntelliJIDEA.md`](DNET_IntelliJIDEA) | `dotnetdevinfra/` | 2020-02-25 |
+| AppCode | [`DNET_AppCode.md`](DNET_AppCode) | `dotnetdevinfra/` | 2020-02-25 |
+| GTK+ | [`DNET_GTKPlus.md`](DNET_GTKPlus) | `dotnetdevinfra/` | 2020-09-02 |
+| OpenCV | [`DNET_OpenCV.md`](DNET_OpenCV) | `dotnetdevinfra/` | 2023-06-20 |
+| PyTorch | [`DNET_PyTorch.md`](DNET_PyTorch) | `dotnetdevinfra/` | 2025-07-21 |
+| オレオレ・フレームワーク | [`DNET_OreOreFramework.md`](DNET_OreOreFramework) | `dotnetdevinfra/` | 2020-11-27 |
+| なんとか原則 | [`DNET_VariousPrinciples.md`](DNET_VariousPrinciples) | `dotnetdevinfra/` | 2020-03-13 |
+| クリーン・アーキテクチャ | [`DNET_CleanArchitecture.md`](DNET_CleanArchitecture) | `dotnetdevinfra/` | 2021-06-14 |
+| 技術的負債 | [`DNET_TechnicalDebt.md`](DNET_TechnicalDebt) | `dotnetdevinfra/` | 2020-06-24 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_TechnicalDebt.md` | 「概要」直下の見出し「期限」は、内容（1992年ウォード・カニンガムによる）から「起源」の誤記と判断して修正。「ファクタリングにとどまらず、リアーキテクティングも含まれる。」→「リファクタリングにとどまらず、〜」（直前が「より深い洞察へ向かうリファクタリング」であるため）。「開発ールの営業に使われる可能性がある。」→「開発ツールの営業〜」 |
+| `DNET_CleanArchitecture.md` | 「Controller」を指すページ内リンクのアンカ（`#bc3fe389`）が実際の見出しのアンカ（`#m1c9b02b`）と一致しておらず元 Wiki 上でリンク切れになっていたため、正しい見出しへのリンクとした |
+| `DNET_IntelliJIDEA.md` | 「以下の製品の基盤」の直後が空だったため、後続の節を指すよう「以下のプラグインの製品の基盤」とした |
+| `DNET_OpenCV.md` | ラッパーライブラリの「Python」の節が空だったため、同一ページ内で言及されている opencv-python への参照を補った。`Mat` クラスの表の `at<T>(x, y)` は HTML タグとして解釈されるため実体参照で記述 |
+| `DNET_AppCode.md` | AppCode は 2022 年 12 月に開発終了が発表され 2023 年末でサポート終了である旨を補足 |
+| `DNET_PyTorch.md` | 2022 年 9 月に PyTorch Foundation へ移管された点、影響元の Chainer が 2019 年 12 月に開発を終了している点を補足 |
+| `DNET_GTKPlus.md` | GTK はバージョン 4 以降、名称から「+」が外れている旨を補足 |
+| `DNET_AppCode.md` / `DNET_PyTorch.md` | 元 Wiki で「詳細」が見出しのみだったため、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_OreOreFramework.md` の「車輪の再開発」「低品質なプロダクト」「ニッチ プロダクト」、
+  `DNET_CleanArchitecture.md` の「概要」「参考」、
+  `DNET_TechnicalDebt.md` の「その他」、
+  `DNET_VariousPrinciples.md` の「参考」、
+  `DNET_Eclipse.md` の「Android開発」）。
+
+- `DNET_CleanArchitecture.md` では、元 Wiki が「DI」「DI + IoC」
+  「最小構成の依存性反転原則」について逐一 `依存性反転原則` ページのアンカへ
+  リンクを張っていたが、当該ページが未移行であり、かつ GitHub Wiki では
+  アンカを再現できないため、冒頭にまとめて参照を置き本文中はプレーン・テキストとした。
+
+- `DNET_VariousPrinciples.md` の「技術的負債」は、元 Wiki では
+  [技術](DNET_Technology) ページの該当節を指していたが、
+  独立したページ [技術的負債](DNET_TechnicalDebt) があるためそちらに張り替えた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [C#](MS_CSharp) / [Gtk#](MS_GtkSharp) /
+  [デザイン・パターン](MS_DesignPatterns) に張り替えた。
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）へのリンク（`DNET_OreOreFramework.md` の
+  「ランタイム・フレームワーク」「開発基盤」）は、当該サイトが未移行のため URL のままとした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 17 ファイルの
+  予約ファイル名表記（`` `DNET_Xxx.md` ``）計 30 箇所を Markdown リンクに張り替えた
+  （`DNET_AndroidDevelopment.md` / `DNET_AndroidStudio.md` /
+  `DNET_ArchitectureAstronaut.md` / `DNET_DataMiningPythonCNN.md` /
+  `DNET_DeepLearning.md` / `DNET_IDE.md` / `DNET_ImageProcessingCV.md` /
+  `DNET_LinuxDesktopEnv.md` / `DNET_ProductionEngineering.md` /
+  `DNET_Technology.md` / `DNET_TensorFlowKeras.md` / `DNET_TryJava.md` /
+  `DNET_iOSDevelopment.md` / `MS_DevelopmentSupportTools.md` /
+  `MS_FrameworkFeatures.md` / `MS_GtkSharp.md` / `MS_Windows10IoTCore.md`）。
+
+- 本フェーズで新たに参照された 8 ページ（「Eclipse Theia」「YAGNI(You ain't gonna need it)」
+  「KISS(Keep it simple stupid)」「コンポーネントの原則」
+  「Method Chain と Fluent Interface」「SOLID(SRP, OCP, LSP, ISP, DIP)」
+  「GRASP(General Responsibility Assignment Software Pattern)」
+  「OAOO(Once And Only Once)」）を TODO.md に予約した。
+  あわせて、既存の予約行「Dry (Don't repeat yourself)」を、
+  元ページ名どおりの「Dry(Don't repeat yourself)」に修正した。
+
+### フェーズ43（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+フェーズ42 の「なんとか原則」「Eclipse」から参照される各原則ページ
+（依存性反転原則 / DRY / YAGNI / KISS / OAOO / SOLID / GRASP / コンポーネントの原則 /
+Method Chain と Fluent Interface）と Eclipse Theia の 10 ページ。
+これによりフェーズ42 で予約した 8 件はすべて解消した。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 依存性反転原則 | [`DNET_DependencyInversionPrinciple.md`](DNET_DependencyInversionPrinciple) | `dotnetdevinfra/` | 2020-03-05 |
+| Dry(Don't repeat yourself) | [`DNET_DRY.md`](DNET_DRY) | `dotnetdevinfra/` | 2020-02-09 |
+| YAGNI(You ain't gonna need it) | [`DNET_YAGNI.md`](DNET_YAGNI) | `dotnetdevinfra/` | 2020-02-09 |
+| KISS(Keep it simple stupid) | [`DNET_KISS.md`](DNET_KISS) | `dotnetdevinfra/` | 2020-02-09 |
+| OAOO(Once And Only Once) | [`DNET_OAOO.md`](DNET_OAOO) | `dotnetdevinfra/` | 2020-03-13 |
+| SOLID(SRP, OCP, LSP, ISP, DIP) | [`DNET_SOLID.md`](DNET_SOLID) | `dotnetdevinfra/` | 2020-02-09 |
+| GRASP(General Responsibility Assignment Software Pattern) | [`DNET_GRASP.md`](DNET_GRASP) | `dotnetdevinfra/` | 2020-03-11 |
+| コンポーネントの原則 | [`DNET_ComponentPrinciples.md`](DNET_ComponentPrinciples) | `dotnetdevinfra/` | 2020-03-10 |
+| Method Chain と Fluent Interface | [`DNET_MethodChainFluentInterface.md`](DNET_MethodChainFluentInterface) | `dotnetdevinfra/` | 2020-03-13 |
+| Eclipse Theia | [`DNET_EclipseTheia.md`](DNET_EclipseTheia) | `dotnetdevinfra/` | 2020-11-11 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SOLID.md` | 見出し「開放閉鎖の原則（Open–closed principle」の閉じ括弧を補った。「よりメンテナナンス性を」→「よりメンテナンス性を」、「インターフェイスに実装るとアレ」→「〜に実装するとアレ」、「必要に応じてにインターフェース継承する」→「必要に応じてインターフェースを継承する」 |
+| `DNET_GRASP.md` | 「大幅な設計変更が合っても」→「大幅な設計変更があっても」 |
+| `DNET_ComponentPrinciples.md` | 「SAP:Stable Absstractions Principle」→「Stable Abstractions Principle」。「（netではビルドエラーになる）」→「（.NET ではビルドエラーになる）」 |
+| `DNET_DRY.md` | 「こちらは本来は“OAOO(Once And Only Once)原則と呼ばれるものである。」の閉じられていない開き二重引用符（“）を除去 |
+| `DNET_EclipseTheia.md` | 「が、翌々 考えると」→「が、よくよく考えると」。本文で言及されている Atom が 2022 年 12 月にアーカイブ済みである旨を補足 |
+| `DNET_DependencyInversionPrinciple.md` | マイクロソフト系技術情報 Wiki 側の同名ページ [依存性反転原則](MS_DependencyInversionPrinciple) は本ページへの案内のみで、実体は本ページ側にある旨を明記 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 元 Wiki が「参考」節のマイクロソフト系技術情報 Wiki リンクにページ内アンカを振り、
+  本文からそのアンカを参照していた箇所は、参照先の実ページへ直接張り替えた
+  （`DNET_DependencyInversionPrinciple.md` の「DI」「IoC」→ [DI](MS_DI) / [IoC](MS_IoC)、
+  `DNET_SOLID.md` の「依存性逆転」→
+  [IoC、AOP → DI → 依存性反転原則](MS_IoCAOPDI)）。
+  `DNET_SOLID.md` にはあわせて本 Wiki の
+  [依存性反転原則](DNET_DependencyInversionPrinciple) への参照を補った。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [DI](MS_DI) / [IoC](MS_IoC) /
+  [IoC、AOP → DI → 依存性反転原則](MS_IoCAOPDI) /
+  [デザイン・パターン](MS_DesignPatterns) /
+  [Visual Studio Code](MS_VisualStudioCode) に張り替えた。
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）へのリンク（`DNET_DRY.md` の「Open棟梁」）は、
+  当該サイトが未移行のため URL のままとした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 6 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 14 箇所を Markdown リンクに張り替えた
+  （`DNET_VariousPrinciples.md` / `DNET_CleanArchitecture.md` /
+  `DNET_OreOreFramework.md` / `DNET_Eclipse.md` / `MS_FrameworkFeatures.md`）。
+  あわせて、これらの移行メモから「未移行のため予約ファイル名で示した」旨の記述を削除し、
+  リダイレクト専用ページ `MS_DependencyInversionPrinciple.md` の移行メモも、
+  移動先が移行済みである旨に更新した。
+
+- 本フェーズで新たに参照されたページ（`DNET_EclipseTheia.md` の「Atom」）は、
+  既に TODO.md に予約済みのため追加は行っていない。
+
+### フェーズ44（10ページ・添付2点）
+
+配置先: `dotnetdevinfra/`
+
+JavaScript の言語まわり（宣言とデータ型 / 比較 / イベント / JSON / スレッド / エフェクト /
+デバッグ）と、非同期処理（Promise / async/await）、開発者ツールによるデバッグの 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| JavaScriptの宣言とデータ型 | [`DNET_JavaScriptDeclarationAndTypes.md`](DNET_JavaScriptDeclarationAndTypes) | `dotnetdevinfra/` | 2018-03-01 |
+| JavaScriptの比較処理 | [`DNET_JavaScriptComparison.md`](DNET_JavaScriptComparison) | `dotnetdevinfra/` | 2018-03-01 |
+| JavaScriptのイベント処理 | [`DNET_JavaScriptEvents.md`](DNET_JavaScriptEvents) | `dotnetdevinfra/` | 2018-02-01 |
+| JavaScriptのJSON処理 | [`DNET_JavaScriptJSON.md`](DNET_JavaScriptJSON) | `dotnetdevinfra/` | 2018-03-01 |
+| JavaScriptのスレッド処理 | [`DNET_JavaScriptThreading.md`](DNET_JavaScriptThreading) | `dotnetdevinfra/` | 2021-04-14 |
+| JavaScriptのエフェクト処理 | [`DNET_JavaScriptEffects.md`](DNET_JavaScriptEffects) | `dotnetdevinfra/` | 2021-04-14 |
+| JavaScriptのデバッグ | [`DNET_JavaScriptDebug.md`](DNET_JavaScriptDebug) | `dotnetdevinfra/` | 2018-09-10 |
+| Promise (JavaScript) | [`DNET_PromiseJavaScript.md`](DNET_PromiseJavaScript) | `dotnetdevinfra/` | 2021-04-07 |
+| async/await (JavaScript) | [`DNET_AsyncAwaitJavaScript.md`](DNET_AsyncAwaitJavaScript) | `dotnetdevinfra/` | 2021-04-05 |
+| 開発者ツールによるデバッグ | [`DNET_DevToolsDebugging.md`](DNET_DevToolsDebugging) | `dotnetdevinfra/` | 2018-07-19 |
+
+添付ファイル（2 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| 開発者ツールによるデバッグ | CSSdebug1.png | `DNET_DevToolsDebugging_1.png` |
+| 開発者ツールによるデバッグ | CSSdebug2.png | `DNET_DevToolsDebugging_2.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_JavaScriptJSON.md` | 「正当なJavaScriptコードであるとは限りらないため。」→「〜限らないため。」。「JSON オブジェクトは古いブラウザで使用できなので」→「〜使用できないので」 |
+| `DNET_AsyncAwaitJavaScript.md` | 「便宜所、非同期処理を含まない。」→「便宜上、〜」（2 箇所） |
+| `DNET_JavaScriptThreading.md` | 概要の「setTimeout」「setInterval」「Web Workers」へのページ内リンクは、アンカ ID が実際の見出しのものと一致しておらず元 Wiki 上でリンク切れになっていたため、正しい見出しへのリンクとした |
+| `DNET_JavaScriptDeclarationAndTypes.md` | 「特殊文字」の表は、元 Wiki では先頭に見出しのみで中身が空の列（`#`）があったため落とし、エスケープ文字はコード表記に統一した |
+| `DNET_JavaScriptDebug.md` | IE11 が 2022 年 6 月にサポート終了し Edge の IE モードに置き換えられた点、Edge が 2020 年 1 月に Chromium ベースへ移行した点を補足 |
+| `DNET_JavaScriptDebug.md` / `DNET_JavaScriptDeclarationAndTypes.md` | 本文の無い見出し（「例外処理」「ログ出力」「エスケープ」）は、その旨を明示した |
+| `DNET_DevToolsDebugging.md` | 末尾の「参考」が見出しのみだったため、[JavaScriptのデバッグ](DNET_JavaScriptDebug) への参照を置いた |
+| `DNET_JavaScriptEffects.md` | 「HTML5のcanvas要素とAPI」が見出しのみだったため 1 行を補った |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  言語を指定したフェンス付きコードブロックにした。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_JavaScriptComparison.md` の「参考」）。
+
+- `DNET_JavaScriptThreading.md` の「非同期」節は、元 Wiki では本文の無い見出し 3 つが
+  リンクとして並んでいるだけだったため、「非同期の実装方式」の箇条書きにまとめた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [async/await](MS_AsyncAwait) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 6 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 14 箇所を Markdown リンクに張り替えた
+  （`DNET_JavaScript.md` / `DNET_HTML5JavaScriptAPI.md` / `DNET_HTMLCSSJavaScript.md` /
+  `DNET_JavaScriptHTTPClient.md` / `DNET_NodeJs.md` / `DNET_Dart.md`）。
+
+- 本フェーズで新たに参照された 1 ページ（「Web Workers (JavaScript)」）を TODO.md に予約した。
+  「jQuery」「Polyfill (JavaScript)」は既に予約済みのため追加は行っていない。
+
+### フェーズ45（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+JavaScript のツール・パッケージ管理まわり（Deno / Polyfill / bower / Yarn /
+Gulp / Grunt / jQuery / npm パッケージの開発と公開・プライベート・リポジトリ・
+トラブルシュート）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Deno | [`DNET_Deno.md`](DNET_Deno) | `dotnetdevinfra/` | 2020-07-03 |
+| Polyfill (JavaScript) | [`DNET_PolyfillJavaScript.md`](DNET_PolyfillJavaScript) | `dotnetdevinfra/` | 2018-03-01 |
+| bower | [`DNET_bower.md`](DNET_bower) | `dotnetdevinfra/` | 2020-01-27 |
+| Yarn | [`DNET_Yarn.md`](DNET_Yarn) | `dotnetdevinfra/` | 2019-09-12 |
+| Gulp | [`DNET_Gulp.md`](DNET_Gulp) | `dotnetdevinfra/` | 2018-07-30 |
+| Grunt | [`DNET_Grunt.md`](DNET_Grunt) | `dotnetdevinfra/` | 2018-08-02 |
+| jQuery | [`DNET_jQuery.md`](DNET_jQuery) | `dotnetdevinfra/` | 2018-05-07 |
+| npmパッケージの開発と公開 | [`DNET_NpmPackagePublish.md`](DNET_NpmPackagePublish) | `dotnetdevinfra/` | 2020-08-25 |
+| npmプライベート・リポジトリ | [`DNET_NpmPrivateRepository.md`](DNET_NpmPrivateRepository) | `dotnetdevinfra/` | 2020-02-04 |
+| npmのトラブルシュート | [`DNET_NpmTroubleshooting.md`](DNET_NpmTroubleshooting) | `dotnetdevinfra/` | 2020-01-31 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Deno.md` | 「概要」末尾にあった空の箇条書き（`-` のみの行）を削除。「プロトタイプモードであり、実際の作業にまだ使用すべきではない。」は発表当時の記述であり、Deno 1.0（2020-05）・2.0（2024-10）が公開済みである旨を補足 |
+| `DNET_Yarn.md` | 元 Wiki は見出しの骨組みのみでほとんどの節に本文が無いため、その旨を各節に明示。Yarn 2 以降（Berry）で機能が拡張されている旨を補足 |
+| `DNET_Grunt.md` | 本文の無い見出し（`grunt-contrib-cssmin` / `grunt-contrib-uglify`）はその旨を明示。引用元の「pacage.json」は原文ママとし、その旨を注記 |
+| `DNET_NpmPrivateRepository.md` | GitHub Package Registry が現在は GitHub Packages という名称である旨を補足 |
+| `DNET_NpmTroubleshooting.md` | `david` が現在メンテナンスされておらず、`npm outdated` / `npm update` や [GitHub Dependabot](DNET_GitHubDependabot) を使うのが一般的である旨を補足 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- `DNET_bower.md` / `DNET_Yarn.md` の「基本的なコマンド」は、元 Wiki では
+  本文の無い見出しがページ内リンクとして 3 つ並んでいるだけだったため、
+  箇条書きにまとめた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Deno.md` の「概要」、`DNET_bower.md` の「インストール」「参考」、
+  `DNET_Yarn.md` の「インストール」、`DNET_Grunt.md` の「プラグイン」）。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [FIDO](MS_FIDO) / [Web Authentication API](MS_WebAuthenticationAPI) /
+  [NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment) /
+  [NuGetプライベート・リポジトリ](MS_NuGetPrivateRepository) /
+  [TypeScript](MS_TypeScript) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 5 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 19 箇所を Markdown リンクに張り替えた
+  （`DNET_JavaScript.md` / `DNET_npm.md` / `DNET_JavaScriptLibraryDevelopment.md` /
+  `DNET_JavaScriptEvents.md` / `DNET_JavaScriptEffects.md`）。
+  あわせて、フェーズ44 で作成した 3 ファイルの移行メモから
+  「未移行のため予約ファイル名で示した」旨の記述を削除した。
+
+- 本フェーズで新たに TODO.md に予約したページは無い。
+
+### フェーズ46（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+スマホ開発まわり（位置情報 / センサー類 / アプリケーション間通信 / デプロイ /
+エミュレータ / 実機開発 / 自己署名証明書）と、Cordova のビルドとデプロイ・Plugin、
+React Native for Web の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 位置情報 | [`DNET_Geolocation.md`](DNET_Geolocation) | `dotnetdevinfra/` | 2019-02-19 |
+| スマホのセンサー類 | [`DNET_SmartphoneSensors.md`](DNET_SmartphoneSensors) | `dotnetdevinfra/` | 2018-12-21 |
+| アプリケーション間通信 | [`DNET_InterAppCommunication.md`](DNET_InterAppCommunication) | `dotnetdevinfra/` | 2021-06-05 |
+| スマホネイティブのデプロイ | [`DNET_SmartphoneNativeDeploy.md`](DNET_SmartphoneNativeDeploy) | `dotnetdevinfra/` | 2020-02-25 |
+| スマホのエミュレータ | [`DNET_SmartphoneEmulator.md`](DNET_SmartphoneEmulator) | `dotnetdevinfra/` | 2021-03-30 |
+| スマホの実機開発 | [`DNET_SmartphoneRealDevice.md`](DNET_SmartphoneRealDevice) | `dotnetdevinfra/` | 2021-03-30 |
+| スマホの自己署名証明書の許容 | [`DNET_SmartphoneSelfSignedCert.md`](DNET_SmartphoneSelfSignedCert) | `dotnetdevinfra/` | 2021-06-02 |
+| Cordova - ビルドとデプロイ | [`DNET_CordovaBuildDeploy.md`](DNET_CordovaBuildDeploy) | `dotnetdevinfra/` | 2020-03-10 |
+| Cordova - Plugin | [`DNET_CordovaPlugin.md`](DNET_CordovaPlugin) | `dotnetdevinfra/` | 2020-02-27 |
+| React Native for Web | [`DNET_ReactNativeForWeb.md`](DNET_ReactNativeForWeb) | `dotnetdevinfra/` | 2020-09-02 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SmartphoneSelfSignedCert.md` | 「user：/system/etc/security/cacerts以下に追加した証明書」は原文ママとしつつ、Android の user CA ストアが実際には `/data/misc/user/0/cacerts-added` であり `/system/etc/security/cacerts` はシステム CA 側のパスである旨を注記 |
+| `DNET_CordovaPlugin.md` | 表中の `git-wip-us.apache.org` が現在は使われておらず GitHub 管理である旨、`cordova-plugin-whitelist` が Cordova Android 10 以降コアに統合された旨を補足。「Messeaging」は原文ママとして注記 |
+| `DNET_SmartphoneNativeDeploy.md` | Windows Store が現在は Microsoft Store という名称である旨を補足 |
+| `DNET_SmartphoneEmulator.md` | Microsoft 提供の Android エミュレータ（Visual Studio Emulator for Android）は提供終了であり、現在は Android Studio 同梱の Android Emulator が標準である旨を補足 |
+| `DNET_ReactNativeForWeb.md` | 元 Wiki は「情報、殆ど無い。」のみのため、React Native の API を Web（DOM）上で動かすライブラリで Expo for Web の基盤である旨を補足 |
+| 各ページ | 本文の無い見出し（「軍事用途」「Windowsのデプロイ」「iOS」ほか多数）は、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_CordovaBuildDeploy.md` の「Android」「iOS」「ビルド」「インストール」「起動」、
+  `DNET_CordovaPlugin.md` の「Androidの場合、」「iOSの場合、」「既定で有効」
+  「各種プラグインの追加」「プラグイン」「参考」、
+  `DNET_SmartphoneSelfSignedCert.md` の「iOS」「Android」）。
+
+- `<widget>` / `<successFunction>` などの山括弧は、そのままでは HTML タグとして
+  解釈されるため、実体参照（`&lt;` / `&gt;`）で記述した。
+
+- `DNET_CordovaPlugin.md` の表の縦方向のセル結合（`|~|`）は「〃」に置き換えた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [OAuth 2.0 for Native Apps](MS_OAuthForNativeApps) /
+  [OAuth PKCE](MS_OAuthPKCE) / [CodePush](MS_CodePush) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 11 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 22 箇所を Markdown リンクに張り替えた
+  （`DNET_Smartphone.md` / `DNET_SmartphoneNative.md` / `DNET_mBaaS.md` /
+  `DNET_Cordova.md` / `DNET_CordovaConfigXml.md` / `DNET_ReactNative.md` /
+  `DNET_Flutter.md` / `DNET_AndroidDeployment.md` / `DNET_iOSDeployment.md` /
+  `DNET_iOSDebugging.md` ほか）。
+
+- 本フェーズで新たに参照された 1 ページ（「Claimed Https Scheme URI Redirection」）を
+  TODO.md に予約した。「Private-Use URI Scheme Redirection」
+  「Lets’s Encrypt」「Dynamic DO!.jp」は既に予約済みのため追加は行っていない。
+
+### フェーズ47（10ページ・添付2点）
+
+配置先: `dotnetdevinfra/`
+
+Android / iOS のエミュレータ・実機・adb、React Native と Flutter のビルドとデプロイ、
+Flutter の step by step（其の一〜其の三）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Androidのエミュレータ | [`DNET_AndroidEmulator.md`](DNET_AndroidEmulator) | `dotnetdevinfra/` | 2021-06-02 |
+| Androidの実機 | [`DNET_AndroidRealDevice.md`](DNET_AndroidRealDevice) | `dotnetdevinfra/` | 2020-10-13 |
+| Android Debug Bridge (adb) | [`DNET_ADB.md`](DNET_ADB) | `dotnetdevinfra/` | 2022-08-04 |
+| iOSのエミュレータ | [`DNET_iOSEmulator.md`](DNET_iOSEmulator) | `dotnetdevinfra/` | 2020-02-26 |
+| iOSの実機 | [`DNET_iOSRealDevice.md`](DNET_iOSRealDevice) | `dotnetdevinfra/` | 2020-02-26 |
+| ReactNative - ビルドとデプロイ | [`DNET_ReactNativeBuildDeploy.md`](DNET_ReactNativeBuildDeploy) | `dotnetdevinfra/` | 2020-09-02 |
+| Flutter - ビルドとデプロイ | [`DNET_FlutterBuildDeploy.md`](DNET_FlutterBuildDeploy) | `dotnetdevinfra/` | 2021-04-09 |
+| Flutterのファースト・ステップ | [`DNET_FlutterFirstStep.md`](DNET_FlutterFirstStep) | `dotnetdevinfra/` | 2026-04-24 |
+| Flutterのセカンド・ステップ | [`DNET_FlutterSecondStep.md`](DNET_FlutterSecondStep) | `dotnetdevinfra/` | 2026-04-24 |
+| Flutterのサード・ステップ | [`DNET_FlutterThirdStep.md`](DNET_FlutterThirdStep) | `dotnetdevinfra/` | 2026-04-24 |
+
+添付ファイル（2 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Flutter - ビルドとデプロイ | device.png | `DNET_FlutterBuildDeploy_1.png` |
+| Flutterのファースト・ステップ | FlutterInspector.png | `DNET_FlutterFirstStep_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_FlutterFirstStep.md` | `sendRequest()` の async/await 版の `on Exception caach (error)` は `catch` の誤記のため修正。元 Wiki で「チェック（１）」「チェック（２）」に同一のアンカ ID が振られていた点は、見出しから生成されるアンカで解消 |
+| `DNET_FlutterBuildDeploy.md` | 「署名」節のページ内リンク「デバッグ」のアンカ（`#pa7c976e`）は [Cordova - ビルドとデプロイ](DNET_CordovaBuildDeploy) 側のアンカで本ページには存在せず、元 Wiki 上でリンク切れになっていたため、本ページの「デバッグ」節へのリンクとした |
+| `DNET_AndroidEmulator.md` | Visual Studio Emulator for Android が提供終了である旨、Intel HAXM が 2023 年に非推奨となり AEHD / WHPX が用いられる旨を補足 |
+| `DNET_iOSEmulator.md` | iOS には公式のエミュレータが無く Xcode 同梱の iOS Simulator を使用する（Mac が必須）旨を補足。「戻る」の 2 つ目が元 Wiki で「Androidのデプロイ」を指しており内容と対応していない点は元 Wiki のまま残した |
+| `DNET_iOSRealDevice.md` / `DNET_ReactNativeBuildDeploy.md` / `DNET_iOSEmulator.md` | 元 Wiki が見出しの骨組みのみで本文がほとんど無いため、その旨を各節に明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_AndroidEmulator.md` の「Android Virtual Device (AVD)」
+  「Visual Studio Emulator for Android」「参考」、
+  `DNET_FlutterBuildDeploy.md` / `DNET_ReactNativeBuildDeploy.md` の
+  「Android」「iOS」「ビルド」「インストール」「起動」、
+  Flutter 各ステップの「参考」「Qiita」「その他」「パッケージの追加」「パッケージの利用」）。
+
+- `Map<String, String>` などの山括弧は、そのままでは HTML タグとして
+  解釈される箇所があるため、本文中では実体参照（`&lt;` / `&gt;`）で記述した。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  言語（dart / kotlin / swift / xml / yaml / groovy / powershell）を指定した
+  フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Hyper-V](MS_HyperV) / [Docker for Windows](MS_DockerForWindows) /
+  [WSL → WSL2](MS_WSLToWSL2) / [Visual Studio Code](MS_VisualStudioCode) /
+  [AppAuth](MS_AppAuth) / [IISのSSL設定](MS_IISSSLSettings) /
+  [HttpClientの類の使い方](MS_HttpClientUsage) /
+  [CIBA(Client Initiated Backchannel Authentication)](MS_CIBA) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 8 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 22 箇所を Markdown リンクに張り替えた
+  （`DNET_SmartphoneEmulator.md` / `DNET_SmartphoneRealDevice.md` /
+  `DNET_AndroidDebugging.md` / `DNET_AndroidDeployment.md` /
+  `DNET_iOSDeployment.md` / `DNET_Flutter.md` / `DNET_ReactNative.md` /
+  `DNET_FlutterSecondStep.md`）。
+
+- 本フェーズで新たに参照された 2 ページ（「Bluestacks」「Flutterの5thステップ」）を
+  TODO.md に予約した。
+
+### フェーズ48（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+Flutter / React の step by step 続き（Flutterの4thステップ / ファースト・ステップ２ /
+Reactのサード・ステップ２）と、Web 系（Web Workers / WebRTC / WWWブラウザ /
+セッション分離 / CSP / Private-Use URI Scheme / HTTPキャッシュ）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Flutterの4thステップ | [`DNET_Flutter4thStep.md`](DNET_Flutter4thStep) | `dotnetdevinfra/` | 2026-04-24 |
+| Flutterのファースト・ステップ２ | [`DNET_FlutterFirstStep2.md`](DNET_FlutterFirstStep2) | `dotnetdevinfra/` | 2026-04-23 |
+| Reactのサード・ステップ２ | [`DNET_ReactThirdStep2.md`](DNET_ReactThirdStep2) | `dotnetdevinfra/` | 2026-04-20 |
+| Web Workers (JavaScript) | [`DNET_WebWorkersJavaScript.md`](DNET_WebWorkersJavaScript) | `dotnetdevinfra/` | 2021-04-14 |
+| WebRTC | [`DNET_WebRTC.md`](DNET_WebRTC) | `dotnetdevinfra/` | 2021-04-14 |
+| WWWブラウザ | [`DNET_WWWBrowser.md`](DNET_WWWBrowser) | `dotnetdevinfra/` | 2020-02-10 |
+| WWWブラウザのセッション等を別にする。 | [`DNET_BrowserSessionSeparation.md`](DNET_BrowserSessionSeparation) | `dotnetdevinfra/` | 2019-11-25 |
+| Content-Security-Policy | [`DNET_ContentSecurityPolicy.md`](DNET_ContentSecurityPolicy) | `dotnetdevinfra/` | 2019-05-16 |
+| Private-Use URI Scheme Redirection | [`DNET_PrivateUseURIScheme.md`](DNET_PrivateUseURIScheme) | `dotnetdevinfra/` | 2022-03-28 |
+| HTTPキャッシュのコントロール | [`DNET_HTTPCacheControl.md`](DNET_HTTPCacheControl) | `dotnetdevinfra/` | 2021-04-01 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_BrowserSessionSeparation.md` | 「不明（モダンブラウザではサポートされていない可能性が高い」（3 箇所）の閉じ括弧を補った。現在の Chrome / Edge はブラウザ内の「プロファイル」機能でセッションを分離できる旨を補足 |
+| `DNET_WWWBrowser.md` | Internet Explorer が 2022 年 6 月にサポート終了し Trident も役目を終えた旨、User-Agent Client Hints が Chromium 系で利用可能になり UA Reduction も進行中である旨を補足 |
+| `DNET_WebRTC.md` | WebRTC が 2021 年 1 月に W3C 勧告（WebRTC 1.0）となり標準化が完了している旨を補足 |
+| `DNET_FlutterFirstStep2.md` | 引用されている生成コードの `colorScheme: .fromSeed(...)` / `mainAxisAlignment: .center` は原文（AI 出力の貼り付け）ママとし、Dart としての正しい記法を注記 |
+| `DNET_ReactThirdStep2.md` | 「修正内容」で `crudSample2Slice.ts` と `crudSampleSlice` の表記が混在している点は原文ママとして注記 |
+| `DNET_ContentSecurityPolicy.md` | 原文は本文を持たずリダイレクトのみ。マイクロソフト系技術情報 Wiki 側にも同名ページ（[Content-Security-Policy](MS_ContentSecurityPolicy)）が移行済みである旨を明記 |
+| `DNET_WebWorkersJavaScript.md` | 概要の「前述の」は [JavaScriptのスレッド処理](DNET_JavaScriptThreading) から本文を引き写した名残であり、原文ママとした |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_BrowserSessionSeparation.md` の「IE」「Edge」「Chrome」「Firefox」、
+  `DNET_WWWBrowser.md` の「参考」、`DNET_Flutter4thStep.md` の
+  「参考」「Qiita」「, etc.」、`DNET_FlutterFirstStep2.md` の「Layout」「pages」）。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、フェンス付きコードブロックにした。
+  `DNET_FlutterFirstStep2.md` / `DNET_ReactThirdStep2.md` の
+  「プロンプト」中にコードブロックが入れ子になっている箇所は、
+  外側を 4 個のバッククォートで囲んだ。
+
+- `GlobalKey<FormState>` / `<meta>` などの山括弧は、そのままでは HTML タグとして
+  解釈されるため、本文中では実体参照（`&lt;` / `&gt;`）で記述した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [.NETコントロールのカスタマイズ方法](MS_DotNetControlCustomization) /
+  [セキュリティ強化のHTTPヘッダ](MS_SecurityHTTPHeaders) /
+  [IEバージョンアップ情報](MS_IEUpgradeInfo) / [つながらない！](MS_ConnectionFailure) /
+  [AzureのCDN](MS_AzureCDN) /
+  [キャッシュ・コントロールのHTTPヘッダ](MS_HTTPCacheControlHeaders) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 20 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 26 箇所を Markdown リンクに張り替えた
+  （`DNET_Flutter.md` / `DNET_FlutterSecondStep.md` / `DNET_FlutterThirdStep.md` /
+  `DNET_React.md` / `DNET_ReactFirstStep2.md` / `DNET_ReactSecondStep2.md` /
+  `DNET_JavaScriptThreading.md` / `DNET_HTML5JavaScriptAPI.md` /
+  `DNET_HTMLCSSJavaScript.md` / `DNET_Share.md` / `DNET_QRCode.md` /
+  `DNET_WebView.md` / `DNET_InterAppCommunication.md` /
+  `DNET_SaaSDesignPoints.md` / `MS_AzureADTenantCreation.md` ほか）。
+
+- 本フェーズで新たに参照された 3 ページ
+  （「WWWブラウザの［×］ボタンのイベントをハンドルする。」
+  「Flutterのセカンド・ステップ２」「Flutterのサード・ステップ２」）を
+  TODO.md に予約した。
+
+### フェーズ49（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+Flutter の step by step 残り（セカンド／サード・ステップ２・5thステップ）と、
+ブラウザ／アプリ間連携の残り（Claimed Https Scheme URI Redirection、［×］ボタン）、
+Bluestacks / Atom / Unity / Let's Encrypt / Dynamic DO!.jp の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Flutterのセカンド・ステップ２ | [`DNET_FlutterSecondStep2.md`](DNET_FlutterSecondStep2) | `dotnetdevinfra/` | 2026-05-08 |
+| Flutterのサード・ステップ２ | [`DNET_FlutterThirdStep2.md`](DNET_FlutterThirdStep2) | `dotnetdevinfra/` | 2026-05-12 |
+| Flutterの5thステップ | [`DNET_Flutter5thStep.md`](DNET_Flutter5thStep) | `dotnetdevinfra/` | 2026-04-24 |
+| Claimed Https Scheme URI Redirection | [`DNET_ClaimedHttpsSchemeURI.md`](DNET_ClaimedHttpsSchemeURI) | `dotnetdevinfra/` | 2022-03-28 |
+| WWWブラウザの［×］ボタンのイベントをハンドルする。 | [`DNET_BrowserCloseButtonEvent.md`](DNET_BrowserCloseButtonEvent) | `dotnetdevinfra/` | 2019-12-20 |
+| Bluestacks | [`DNET_Bluestacks.md`](DNET_Bluestacks) | `dotnetdevinfra/` | 2020-02-21 |
+| Atom | [`DNET_Atom.md`](DNET_Atom) | `dotnetdevinfra/` | 2020-06-26 |
+| Unity | [`DNET_Unity.md`](DNET_Unity) | `dotnetdevinfra/` | 2018-12-28 |
+| Lets’s Encrypt | [`DNET_LetsEncrypt.md`](DNET_LetsEncrypt) | `dotnetdevinfra/` | 2021-05-29 |
+| Dynamic DO!.jp | [`DNET_DynamicDOjp.md`](DNET_DynamicDOjp) | `dotnetdevinfra/` | 2021-06-14 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| WWWブラウザの［×］ボタンのイベントをハンドルする。 | 無題.png | `DNET_BrowserCloseButtonEvent_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_LetsEncrypt.md` | ページ名の「Lets’s Encrypt」は元 Wiki のページ名ママ（正しくは「Let's Encrypt」）である旨を注記。EV インジケータ（アドレスバーの組織名表示）は Chrome 77 / Firefox 70（2019 年）以降削除されている旨、2025 年から有効期間 6 日のオプションもある旨を補足 |
+| `DNET_Atom.md` | 「Atom自体は継続される模様。」は 2018 年当時の記述であり、GitHub が 2022 年 6 月に開発終了を発表し同年 12 月にアーカイブした（後継はコミュニティ・フォークの Pulsar）旨を補足 |
+| `DNET_BrowserCloseButtonEvent.md` | 本文の「こように」は原文ママ（「このように」の脱字と思われる）。`event.returnValue` への代入は現在非推奨であり、ユーザ操作の無いページではダイアログ自体が抑制される旨を補足 |
+| `DNET_FlutterThirdStep2.md` | 本文の「変更したたタメ」は原文ママ |
+| `DNET_FlutterSecondStep2.md` | 「AppConfig」の「使用」のコード先頭にある `dartimport 'package:...` は原文ママ（生成 AI の出力を貼った際に言語名 `dart` が混入したものと思われる）である旨を注記 |
+| `DNET_Unity.md` | 元 Wiki は「概要」1 行のみのため、AR/VR・映像制作・シミュレーション等でも使われる点、C# をスクリプト言語とする点を補足 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Bluestacks.md` の「HTTP Debug Proxy」「参考」、
+  `DNET_Flutter5thStep.md` の「概要」「参考」「Qiita」、
+  `DNET_FlutterThirdStep2.md` の「インストール」）。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、フェンス付きコードブロックにした。
+  ブロックの中に ``` を含むプロンプト（`DNET_FlutterSecondStep2.md`）は、
+  外側を 4 個のバッククォートで囲んだ。
+
+- `DNET_Bluestacks.md` の Visual Studio ビルド出力（229 行）は、
+  途中の「・・・ここが非常に遅い・・・」の行も含め、原文どおりブロック内に残した。
+
+- `DNET_Flutter5thStep.md` の打ち消し線は、`~~…~~` だと行末の `~` が
+  PukiWiki の改行記法と紛らわしいため `<del>…</del>` に置き換えた。
+
+- `DNET_LetsEncrypt.md` の `&color(red){...};` による赤字強調は、太字に置き換えた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Visual Studio Code](MS_VisualStudioCode) /
+  [CIBA(Client Initiated Backchannel Authentication)](MS_CIBA) /
+  [ASP.NET Coreのデプロイ](MS_ASPNETCoreDeployment) /
+  [IISのSSL設定](MS_IISSSLSettings) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 18 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 27 箇所を Markdown リンクに張り替えた
+  （`DNET_Flutter.md` / `DNET_FlutterFirstStep.md` / `DNET_FlutterSecondStep.md` /
+  `DNET_FlutterThirdStep.md` / `DNET_Flutter4thStep.md` /
+  `DNET_FlutterFirstStep2.md` / `DNET_FlutterThirdStep2.md` /
+  `DNET_FlutterSecondStep2.md` / `DNET_IDE.md` / `DNET_WWWBrowser.md` /
+  `DNET_InterAppCommunication.md` / `DNET_PrivateUseURIScheme.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_SmartphoneSelfSignedCert.md` /
+  `DNET_AndroidEmulator.md` ほか）。
+
+- 本フェーズで新たに TODO.md に予約したページは無い。
+
+### フェーズ50（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+パブリック・クラウド（AWS / GCP）の主要ページと、
+インフラ自動化ツール（Terraform / Ansible / cloud-init）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Amazon Web Services | [`DNET_AWS.md`](DNET_AWS) | `dotnetdevinfra/` | 2021-04-26 |
+| AWS CLI | [`DNET_AWSCLI.md`](DNET_AWSCLI) | `dotnetdevinfra/` | 2020-10-29 |
+| AWS CloudFormation | [`DNET_AWSCloudFormation.md`](DNET_AWSCloudFormation) | `dotnetdevinfra/` | 2021-04-26 |
+| AWS IAM | [`DNET_AWSIAM.md`](DNET_AWSIAM) | `dotnetdevinfra/` | 2020-10-30 |
+| Amazon EC2 | [`DNET_AmazonEC2.md`](DNET_AmazonEC2) | `dotnetdevinfra/` | 2020-09-16 |
+| Google Cloud Platform | [`DNET_GCP.md`](DNET_GCP) | `dotnetdevinfra/` | 2020-06-12 |
+| Google Compute Engine | [`DNET_GCE.md`](DNET_GCE) | `dotnetdevinfra/` | 2020-02-06 |
+| Terraform | [`DNET_Terraform.md`](DNET_Terraform) | `dotnetdevinfra/` | 2020-04-28 |
+| Ansible | [`DNET_Ansible.md`](DNET_Ansible) | `dotnetdevinfra/` | 2026-07-20 |
+| cloud-init | [`DNET_CloudInit.md`](DNET_CloudInit) | `dotnetdevinfra/` | 2020-03-16 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AWSCLI.md` | `aws --v` は原文ママ（正式には `aws --version`）である旨と、現在は AWS CLI v2 が推奨（v1 は 2024 年以降メンテナンスモード）である旨を補足 |
+| `DNET_AWSIAM.md` | 現在 AWS は長期のアクセスキーを持つ IAM ユーザではなく IAM Identity Center（旧 AWS SSO）や IAM ロールによる一時認証情報の利用を推奨している旨を補足 |
+| `DNET_Terraform.md` | 「ライセンスは、Mozilla Public License 2.0」は当時の記述で、2023 年 8 月に BUSL 1.1 へ変更された旨と、MPL のままのフォーク OpenTofu がある旨を補足 |
+| `DNET_GCP.md` | GCP が 2022 年以降ブランド名として Google Cloud に統一された旨、「Container Engine」が現 GKE、「Cloud Datastore」が現 Firestore in Datastore mode である旨を補足 |
+| `DNET_Ansible.md` | Ansible 2.10 以降モジュール群がコレクションとして `ansible-core` から分離された旨を補足 |
+| `DNET_CloudInit.md` | cloud-init は主要ディストリビューションのクラウド・イメージに標準搭載されており、本文の「下火」は独立したツールとして話題に上る機会が少ないという趣旨と読める旨を補足 |
+| `DNET_AWSCloudFormation.md` | 元 Wiki は「戻る」と「参考」以外に本文が無いため、IaC サービスである旨と [Terraform](DNET_Terraform) が同種である旨を補足 |
+| `DNET_GCP.md` / `DNET_AWS.md` ほか | 本文の無い見出し（サービス名の並び）は、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+  本文の無い見出しがリンクとして並ぶだけの節（`DNET_AWS.md` の「その他」、
+  `DNET_AmazonEC2.md` の「開発環境」）は、箇条書きにまとめた。
+
+- 同名の見出し（`DNET_AWS.md` の「その他」）が衝突するため、
+  括弧で文脈を補って一意にした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Azure CLI](MS_AzureCLI) /
+  [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth) /
+  [Azure サービス プリンシパル](MS_AzureServicePrincipal) に張り替えた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 5 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 11 箇所を Markdown リンクに張り替えた
+  （`DNET_Cloud.md` / `DNET_CloudAutomationTools.md` / `DNET_AWSQuickSetup.md` /
+  `DNET_AWSTrialEnvironment.md` / `DNET_GCEDevEnvironment.md`）。
+
+- 本フェーズで新たに参照された 2 ページ（「Amazon WorkSpaces」「AWSのIAMユーザの作成」）を
+  TODO.md に予約した。
+
+### フェーズ51（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+構成管理ツール（Chef / Puppet / Packer）、コンテナ（Podman）、LINEのPaaS、
+開発者向けユーティリティ集（十徳ナイフ系 / CyberChef / DevToys / DevUtils /
+Notepad++のプラグイン群）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Chef | [`DNET_Chef.md`](DNET_Chef) | `dotnetdevinfra/` | 2026-07-20 |
+| Puppet | [`DNET_Puppet.md`](DNET_Puppet) | `dotnetdevinfra/` | 2026-07-20 |
+| Packer | [`DNET_Packer.md`](DNET_Packer) | `dotnetdevinfra/` | 2020-03-16 |
+| LINEのPaaS | [`DNET_LINEPaaS.md`](DNET_LINEPaaS) | `dotnetdevinfra/` | 2021-09-29 |
+| Podman | [`DNET_Podman.md`](DNET_Podman) | `dotnetdevinfra/` | 2025-12-10 |
+| CyberChef | [`DNET_CyberChef.md`](DNET_CyberChef) | `dotnetdevinfra/` | 2025-09-09 |
+| DevToys | [`DNET_DevToys.md`](DNET_DevToys) | `dotnetdevinfra/` | 2025-09-09 |
+| DevUtils | [`DNET_DevUtils.md`](DNET_DevUtils) | `dotnetdevinfra/` | 2025-09-09 |
+| Notepad++のプラグイン群 | [`DNET_NotepadPlusPlugins.md`](DNET_NotepadPlusPlugins) | `dotnetdevinfra/` | 2025-09-09 |
+| 十徳ナイフ系 | [`DNET_SwissArmyKnifeTools.md`](DNET_SwissArmyKnifeTools) | `dotnetdevinfra/` | 2025-09-09 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Podman.md` | 元 Wiki には「Rootless の質が違う」節（およびその下の「Docker Rootless」）が 2 箇所あり、同一のアンカ ID（`#k5b5d52a` / `#u0277a17`）が重複して振られていた。2 つ目は内容が途中で切れた重複と思われるが、本文はそのまま残し見出しに「（再掲）」を補って一意にした |
+| `DNET_NotepadPlusPlugins.md` | 参考の公式サイト URL 末尾の余分な閉じ括弧（`https://notepad-plus-plus.org/)`）を除去 |
+| `DNET_Chef.md` | Chef が 2020 年に Progress Software に買収され現在は Progress Chef である旨、コミュニティ・フォークの Cinc がある旨を補足 |
+| `DNET_Puppet.md` | Puppet が 2022 年に Perforce に買収された旨、OSS 版の扱いが 2025 年以降変更されコミュニティ・フォークの OpenVox がある旨を補足 |
+| `DNET_Packer.md` | 「ライセンスは、Mozilla Public License 2.0」は当時の記述で、2023 年 8 月に BUSL 1.1 へ変更された旨を補足 |
+| `DNET_DevToys.md` | DevToys 2.0 以降クロスプラットフォーム化されている旨を補足 |
+| `DNET_LINEPaaS.md` | 運営会社が LINEヤフー株式会社となっている旨、LINE CLOVA が 2023 年にサービス終了している旨を補足 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページへのリンクになっていた箇所
+  （`DNET_SwissArmyKnifeTools.md` の全節ほか）は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- 「戻る」の並びに自ページが含まれる箇所は、その旨を補ってプレーン・テキストとした。
+  `DNET_CyberChef.md` / `DNET_DevToys.md` / `DNET_DevUtils.md` では、
+  元 Wiki が自動リンクを避けるために HTML 実体参照
+  （`&#67;yberChef` / `&#68;evToys` / `&#68;evUtils`）で書いていた箇所である。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_Podman.md` の「Docker」「Podman」「Docker Rootless」）。
+
+- 元 Wiki の表は GitHub の表に変換した（`DNET_Podman.md` の比較表・共存可否表）。
+
+- PukiWiki の `+` による番号付きリストは Markdown の番号付きリストに、
+  `*XXX*` による強調は `**XXX**`（太字）にした。行末の余分な半角空白は除去した。
+
+- 元 Wiki の見出しに振られていた独自アンカ（`DNET_DevToys.md` の `[#features]` など）は、
+  GitHub Wiki では見出しからアンカが生成されるため落とした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 7 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 14 箇所を Markdown リンクに張り替えた
+  （`DNET_CloudAutomationTools.md` / `DNET_GeneralDevTools.md` / `DNET_Cloud.md` /
+  `DNET_Docker.md` / `DNET_Ansible.md` / `DNET_Chef.md` / `DNET_Puppet.md`）。
+
+- 本フェーズで新たに参照された 1 ページ（「LINE」）を TODO.md に予約した。
+
+### フェーズ52（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+Hadoop / ビッグデータ・エコシステム（Hadoop Streaming / Sqoop / Fluentd/Embulk /
+Asakusa Framework / ZooKeeper / Tez / Impala / Pig）と、
+Spark・Kafka のチュートリアルの 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Hadoop Streaming | [`DNET_HadoopStreaming.md`](DNET_HadoopStreaming) | `dotnetdevinfra/` | 2020-11-29 |
+| Apache Sparkチュートリアル | [`DNET_ApacheSparkTutorial.md`](DNET_ApacheSparkTutorial) | `dotnetdevinfra/` | 2021-10-15 |
+| Apache Sqoop | [`DNET_ApacheSqoop.md`](DNET_ApacheSqoop) | `dotnetdevinfra/` | 2020-11-29 |
+| Fluentd/Embulk | [`DNET_FluentdEmbulk.md`](DNET_FluentdEmbulk) | `dotnetdevinfra/` | 2021-12-27 |
+| Asakusa Framework | [`DNET_AsakusaFramework.md`](DNET_AsakusaFramework) | `dotnetdevinfra/` | 2020-05-29 |
+| Apache ZooKeeper | [`DNET_ApacheZooKeeper.md`](DNET_ApacheZooKeeper) | `dotnetdevinfra/` | 2020-10-27 |
+| Apache Tez | [`DNET_ApacheTez.md`](DNET_ApacheTez) | `dotnetdevinfra/` | 2020-10-27 |
+| Apache Impala | [`DNET_ApacheImpala.md`](DNET_ApacheImpala) | `dotnetdevinfra/` | 2020-10-27 |
+| Kafkaチュートリアル | [`DNET_KafkaTutorial.md`](DNET_KafkaTutorial) | `dotnetdevinfra/` | 2021-10-20 |
+| Apache Pig | [`DNET_ApachePig.md`](DNET_ApachePig) | `dotnetdevinfra/` | 2020-11-13 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_ApacheImpala.md` | 「Catalog Server（catalogd）」と「Impala Daemon（impalad）」の説明が入れ替わっている（正しくは impalad が各 DataNode 上で起動される SQL 処理の中核、catalogd がクラスタ上で 1 つだけ起動されるメタデータ管理デーモン）。原文はそのまま残し注記した。Apache Sentry が 2020 年に Apache Attic 入りしている旨も補足 |
+| `DNET_ApacheSqoop.md` | Apache Sqoop が 2021 年 6 月に Apache Attic 入り（開発終了）である旨を補足。「Logsatsh」は原文ママ |
+| `DNET_ApachePig.md` | Apache Pig が 2025 年に Apache Attic 入り（開発終了）である旨を補足 |
+| `DNET_KafkaTutorial.md` | Kafka 3.x 以降 KRaft モードが標準となり Kafka 4.0（2025 年）で ZooKeeper モードが削除された旨、`--zookeeper` が廃止され `--bootstrap-server` を使う旨を補足 |
+| `DNET_HadoopStreaming.md` | Hadoop Streaming は標準入出力を介して任意の言語で MapReduce を書く仕組みであり、いわゆるストリーム処理系ではない旨を注記（本文の分類は元 Wiki の位置付け） |
+| `DNET_ApacheTez.md` | 「〜記述することが可能）⁠。」の閉じ括弧のみが残っている点と行末の不可視文字（U+2060）は原文ママ |
+| `DNET_AsakusaFramework.md` | 「Aasakusafw/asakusafw」は原文ママ |
+| `DNET_FluentdEmbulk.md` | Fluentd が CNCF の Graduated プロジェクトであり Fluent Bit も広く使われている旨を補足 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・他ページのアンカへのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 「戻る」の並びに自ページが含まれる箇所は、その旨を補ってプレーン・テキストとした。
+
+- `DNET_ApachePig.md` の打ち消し線は、`~~…~~` だと行末の `~` が
+  PukiWiki の改行記法と紛らわしいため `<del>…</del>` に置き換えた。
+  「戻る」の階層表現にある `'>`（PukiWiki の整形無効化）は原文ママとした。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Azure Databricksチュートリアル](MS_AzureDatabricksTutorial) /
+  [Azure Event Hubsチュートリアル](MS_AzureEventHubsTutorial) /
+  [Kafka .NET クライアント](MS_KafkaDotNetClient) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 14 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 27 箇所を Markdown リンクに張り替えた
+  （`DNET_Hadoop.md` / `DNET_ApacheHive.md` / `DNET_ApacheSpark.md` /
+  `DNET_SparkSQL.md` / `DNET_SparkStreaming.md` / `DNET_PySpark.md` /
+  `DNET_JupyterNotebook.md` / `DNET_DistributedProcessing.md` /
+  `DNET_DistributedProcessingBatch.md` / `DNET_DistributedProcessingCollect.md` /
+  `DNET_DistributedProcessingStream.md` ほか）。
+
+- 本フェーズで新たに参照された 1 ページ（「Asakusa Frameworkファースト・ステップ」）を
+  TODO.md に予約した。
+
+### フェーズ53（10ページ・添付28点）
+
+配置先: `dotnetdevinfra/`
+
+Apache NiFi（ファースト／セカンド・ステップ、Processor、ExecuteScript Processor）、
+Cloud Foundry（ファースト／セカンド・ステップ）、OpenShiftの設定画面、
+Amazon S3 / RCFile / Kong の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Apache NiFiファースト・ステップ | [`DNET_ApacheNiFiFirstStep.md`](DNET_ApacheNiFiFirstStep) | `dotnetdevinfra/` | 2020-02-21 |
+| Apache NiFiセカンド・ステップ | [`DNET_ApacheNiFiSecondStep.md`](DNET_ApacheNiFiSecondStep) | `dotnetdevinfra/` | 2021-01-12 |
+| Apache NiFi - Processor | [`DNET_ApacheNiFiProcessor.md`](DNET_ApacheNiFiProcessor) | `dotnetdevinfra/` | 2020-05-04 |
+| Apache NiFi - ExecuteScript Processor | [`DNET_ApacheNiFiExecuteScript.md`](DNET_ApacheNiFiExecuteScript) | `dotnetdevinfra/` | 2018-07-13 |
+| Amazon S3 | [`DNET_AmazonS3.md`](DNET_AmazonS3) | `dotnetdevinfra/` | 2020-09-16 |
+| RCFile | [`DNET_RCFile.md`](DNET_RCFile) | `dotnetdevinfra/` | 2020-09-11 |
+| OpenShiftの設定画面 | [`DNET_OpenShiftSettings.md`](DNET_OpenShiftSettings) | `dotnetdevinfra/` | 2018-06-20 |
+| Cloud Foundryファースト・ステップ | [`DNET_CloudFoundryFirstStep.md`](DNET_CloudFoundryFirstStep) | `dotnetdevinfra/` | 2021-04-05 |
+| Cloud Foundryセカンド・ステップ | [`DNET_CloudFoundrySecondStep.md`](DNET_CloudFoundrySecondStep) | `dotnetdevinfra/` | 2021-04-05 |
+| Kong | [`DNET_Kong.md`](DNET_Kong) | `dotnetdevinfra/` | 2021-06-24 |
+
+添付ファイル（28 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Apache NiFiファースト・ステップ | 1.png / 2-1.png / 2-2.png / 3.png 〜 11.png（12 点） | `DNET_ApacheNiFiFirstStep_1.png` 〜 `DNET_ApacheNiFiFirstStep_12.png` |
+| Apache NiFiセカンド・ステップ | 1-1.png / 1-2.png / 2-2.png / 3-2.png / 3-3.png / 4-1.png / 4-2.png / 5-2.png / 6-2.png（9 点） | `DNET_ApacheNiFiSecondStep_1.png` 〜 `DNET_ApacheNiFiSecondStep_9.png` |
+| Apache NiFiセカンド・ステップ | Lab1/Lab2/Lab3-NiFi-Learn-Ropes.xml、CreateWebAPI.xml、ScrapingImplementation.xml、ExecuteSQLSample.xml、16302-trafficlocs-data-for-simulator.zip（7 点） | `DNET_ApacheNiFiSecondStep_` + 元のファイル名 |
+| Apache NiFi - Processor | SQLFromJSON.xml | `DNET_ApacheNiFiProcessor_SQLFromJSON.xml` |
+| Cloud Foundryファースト・ステップ | 1.png / 2.png / 3.png（3 点） | `DNET_CloudFoundryFirstStep_1.png` 〜 `DNET_CloudFoundryFirstStep_3.png` |
+
+※ 添付画像は本文中に現れる順で `_1` から連番を振り直した
+（見出し・代替テキストの番号は元 Wiki の手順番号のまま）。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_ApacheNiFiSecondStep.md` | 元 Wiki の「RDBMS処理を実装してみる。」で「Processorを追加する。」と「Connectionで接続する。」に同一のアンカ ID（`#t52d0467`）が重複して振られていた点を注記（GitHub Wiki では見出しからアンカが生成されるため問題にならない）。「Controller Serviceとは、コチラを参照。」のリンク先（`ApacheNiFi`）は元 Wiki 側にページの実体が無い（リンク切れ）ため注記に変更 |
+| `DNET_ApacheNiFiProcessor.md` | 本文からは参照されていないが元ページに添付されていた `SQLFromJSON.xml` を「添付ファイル」節として配置 |
+| `DNET_RCFile.md` | 現在の Hadoop / Spark エコシステムでは ORC・Parquet が主流であり RCFile は歴史的な位置付けである旨を補足 |
+| `DNET_OpenShiftSettings.md` | `<application-name>` などの山括弧は HTML タグとして解釈されるため実体参照で記述 |
+| 各ページ | 本文の無い見出し（`DNET_Kong.md` の「キャッシング」「ログ」ほか）は、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした。
+  特に `DNET_ApacheNiFiSecondStep.md` は「準備」「Processorを追加する。」
+  「Connectionで接続する。」「Processorを設定する。」「データフローを実行する。」が
+  章ごとに繰り返されるため、すべての小見出しに章名を補った。
+  `DNET_ApacheNiFiFirstStep.md`（「データフロー」「ポイント」「動作確認」ほか）、
+  `DNET_CloudFoundryFirstStep.md`（「リソースの作成」「アプリケーションの動作確認」）、
+  `DNET_CloudFoundrySecondStep.md`（「ソースコードの取得」ほか）も同様。
+
+- 「戻る」の並びに自ページが含まれる箇所は、その旨を補ってプレーン・テキストとした。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [ASP.NET Coreの開発](MS_ASPNETCoreDevelopment) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 9 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 17 箇所を Markdown リンクに張り替えた
+  （`DNET_ApacheNiFi.md` / `DNET_ApacheHive.md` / `DNET_CloudFoundry.md` /
+  `DNET_CloudFoundrySecondStep.md` / `DNET_OpenShift.md` /
+  `DNET_OpenShiftFirstStep.md` / `DNET_SparkStreaming.md` / `DNET_APIGateway.md` ほか）。
+
+- 本フェーズで新たに参照された 2 ページ
+  （「Apache NiFi - RDBMS系のProcessor」「Apache NiFi - ビッグデータ系のProcessor」）を
+  TODO.md に予約した。
+
+### フェーズ54（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+LangFlow の step by step（ファースト〜4th）、AI コーディング・エージェント
+（OpenAI Codex / Google Antigravity / Cursor）、Kaggle Notebook /
+Google Colaboratory / NoSQL - HTAP の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| LangFlowのファースト・ステップ | [`DNET_LangFlowFirstStep.md`](DNET_LangFlowFirstStep) | `dotnetdevinfra/` | 2025-12-01 |
+| LangFlowのセカンド・ステップ | [`DNET_LangFlowSecondStep.md`](DNET_LangFlowSecondStep) | `dotnetdevinfra/` | 2025-06-25 |
+| LangFlowのサード・ステップ | [`DNET_LangFlowThirdStep.md`](DNET_LangFlowThirdStep) | `dotnetdevinfra/` | 2025-06-24 |
+| LangFlowの4thステップ | [`DNET_LangFlow4thStep.md`](DNET_LangFlow4thStep) | `dotnetdevinfra/` | 2025-06-26 |
+| OpenAI Codex | [`DNET_OpenAICodex.md`](DNET_OpenAICodex) | `dotnetdevinfra/` | 2026-07-21 |
+| Google Antigravity | [`DNET_GoogleAntigravity.md`](DNET_GoogleAntigravity) | `dotnetdevinfra/` | 2026-07-21 |
+| Cursor | [`DNET_Cursor.md`](DNET_Cursor) | `dotnetdevinfra/` | 2026-07-21 |
+| Kaggle - Notebook (Kernel) | [`DNET_KaggleNotebook.md`](DNET_KaggleNotebook) | `dotnetdevinfra/` | 2022-12-19 |
+| Google Colaboratory | [`DNET_GoogleColaboratory.md`](DNET_GoogleColaboratory) | `dotnetdevinfra/` | 2025-10-14 |
+| NoSQL - HTAP | [`DNET_NoSQLHTAP.md`](DNET_NoSQLHTAP) | `dotnetdevinfra/` | 2020-09-08 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Google Colaboratory | mount.png | `DNET_GoogleColaboratory_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_KaggleNotebook.md` | 「使えるメモリが通常16GBから16GBに3GB減る。」は数値が同じで意味を成さない（「16GBから13GBに」の誤記と読める）。見出し「のダウンロードとアップロード」の先頭欠落、「（先頭に[!]が要らない模様。」の閉じ括弧欠落もあわせて注記（本文は原文ママ） |
+| `DNET_GoogleColaboratory.md` | 「ココからコード・ファイルは開けいない」「優先度が低いことある」「CU消費量：… T4 ≒ 2/時間）、…」の閉じ括弧のみが残っている点は原文ママとして注記 |
+| `DNET_LangFlowFirstStep.md` | 元 Wiki の「クイック・スタート２」にあった、リンク先がページではない Markdown リンク（`▶` の行）は、リンクとして機能しないため全角括弧のプレーン・テキストに置き換えた |
+| `DNET_OpenAICodex.md` / `DNET_GoogleAntigravity.md` / `DNET_Cursor.md` | 元 Wiki は見出しの骨組みのみで本文が無いため、その旨を各節に明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・他ページのアンカへのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 「戻る」の並びにある自ページは、元 Wiki では自動リンクを避けるために
+  HTML 実体参照（`&#76;angFlow…`）で書かれていたが、
+  その旨を補ってプレーン・テキストとした。
+
+- 同名の見出しが章ごとに繰り返され GitHub Wiki でアンカが衝突するため、
+  節名・章名を括弧で補って一意にした
+  （`DNET_LangFlowFirstStep.md` の「テンプレート選択」「作成の手順」
+  「[Playground]で実行」、`DNET_LangFlow4thStep.md` の「SSEモード」「Stdioモード」）。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。ブロック内に ``` を含むプロンプトは、
+  外側を 4 個のバッククォートで囲んだ。
+
+- PukiWiki の `+` による番号付きリストは Markdown の番号付きリストに、
+  元 Wiki の表は GitHub の表に変換した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [GitHub Copilot CLI](MS_GitHubCopilotCLI) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 9 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 18 箇所を Markdown リンクに張り替えた
+  （`DNET_LangFlow.md` / `DNET_MCP.md` / `DNET_Python.md` / `DNET_ClaudeCode.md` /
+  `DNET_Kaggle.md` / `DNET_KaggleGettingStarted.md` / `DNET_DataScienceSkill.md` /
+  `DNET_NoSQL.md` ほか）。
+
+- 本フェーズで新たに TODO.md に予約したページは無い。
+
+#### 検査スクリプトの修正（本フェーズ）
+
+`DNET_LangFlowFirstStep.md` には、プロンプトを引用したコードブロックの中に
+Markdown 記法（画像記法やリンク記法）が含まれる。
+検査スクリプト（`verify97.py` / `dnetchk.py`）はコードブロック内も走査していたため
+これらをリンク切れ・画像欠落として誤検出していた。
+アンカ検査（`anch.py`）と同様にフェンス付きコードブロックを読み飛ばすよう修正した
+（入れ子のフェンスに対応するため、開始フェンスのバッククォート数を記憶して
+同じ長さのフェンスで閉じる方式とした）。
+この修正により、リポジトリ全体のリンク切れの計上値は 15 → 10 に減っている
+（減った 5 件はいずれもコードブロック内の記述に対する誤検出）。
+
+### フェーズ55（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+エージェント間プロトコル（A2A / ACP）と拡張機構（Agent Skills / Agent Plugins）、
+推論エージェント製品（Microsoft Scout / OSS系）、
+チャットUI 3 分類（SaaS系 / プロダクト系 / OSS系）、コーディング向けLLM の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| A2A（Agent2Agent Protocol） | [`DNET_A2A.md`](DNET_A2A) | `dotnetdevinfra/` | 2026-06-17 |
+| ACP（Agent Communication Protocol） | [`DNET_ACP.md`](DNET_ACP) | `dotnetdevinfra/` | 2026-06-17 |
+| Agent Plugins | [`DNET_AgentPlugins.md`](DNET_AgentPlugins) | `dotnetdevinfra/` | 2026-06-17 |
+| Agent Skills | [`DNET_AgentSkills.md`](DNET_AgentSkills) | `dotnetdevinfra/` | 2026-06-17 |
+| Microsoft Scout | [`DNET_MicrosoftScout.md`](DNET_MicrosoftScout) | `dotnetdevinfra/` | 2026-07-21 |
+| OSS系：OpenClaw、OpenWork、Zapier | [`DNET_OSSAgentProducts.md`](DNET_OSSAgentProducts) | `dotnetdevinfra/` | 2026-07-21 |
+| OSS系チャットUI | [`DNET_OSSChatUI.md`](DNET_OSSChatUI) | `dotnetdevinfra/` | 2026-06-29 |
+| SaaS系チャットUI | [`DNET_SaaSChatUI.md`](DNET_SaaSChatUI) | `dotnetdevinfra/` | 2026-06-29 |
+| プロダクト系チャットUI | [`DNET_ProductChatUI.md`](DNET_ProductChatUI) | `dotnetdevinfra/` | 2026-06-29 |
+| コーディング向けLLM | [`DNET_CodingLLM.md`](DNET_CodingLLM) | `dotnetdevinfra/` | 2025-07-31 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_A2A.md` | A2A が Google により 2025 年に公開され同年 Linux Foundation に移管されている旨を補足 |
+| `DNET_SaaSChatUI.md` | 「ファイク・ニュース」は原文ママ（「フェイク・ニュース」と思われる）として注記 |
+| 各ページ | 本文の無い見出し（「詳細」「参考」ほか）は、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・他ページのアンカへのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 「戻る」の並びに自ページが含まれる箇所は、その旨を補ってプレーン・テキストとした。
+  `DNET_OSSAgentProducts.md` は、元 Wiki が自動リンクを避けるために
+  HTML 実体参照（`&#79;penClaw` / `&#79;penWork`）で書いていた箇所である。
+
+- 元 Wiki の表は GitHub の表に変換した（`DNET_SaaSChatUI.md` の比較表）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [GitHub Copilot](MS_GitHubCopilot) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 13 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 31 箇所を Markdown リンクに張り替えた
+  （`DNET_LLMAgent.md` / `DNET_MCP.md` / `DNET_ReasoningAgent.md` /
+  `DNET_TextGenerationTransformer.md` / `DNET_ChatGPT.md` / `DNET_OpenAI.md` /
+  `DNET_LLMTools.md` / `DNET_LLMChatTools.md` / `DNET_OSSLLM.md` /
+  `DNET_ClaudeCowork.md` ほか）。
+  あわせて `DNET_LLMAgent.md` のページ内リンク 1 箇所を、
+  張り替え後の見出しに合わせて修正した。
+
+- 同一の元ページに対して 2 通りの予約ファイル名が残っていた 3 件を整理した
+  （「オリジナル・コンテンツ（イキナリLLMコーディング・エージェント）」
+  `DNET_LLMCodingAgentOriginal.md` → `DNET_LLMCodingAgent.md`、
+  「生成AIを活用した設計書のブレークダウン」
+  `DNET_GenAIDesignBreakdown.md` → `DNET_DesignDocBreakdownWithAI.md`、
+  「Master Vibe Coding with AI Coding Agents：Claude Code...」
+  `DNET_UdemyVibeCoding.md` → `DNET_MasterVibeCoding.md`）。
+  参照元 3 ファイルを修正し、TODO.md の重複行 3 行を削除した。
+
+- 本フェーズで新たに TODO.md に予約したページは無い。
+
+### フェーズ56（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+生成AIの活用（プログラミング / システム開発 / 設計書のブレークダウン /
+コーディング・エージェント / 議事録自動作成）、Hugging Face の Trainer 2 種、
+ONNX / AIのアルゴリズム・モデル / BI・AI シミュレーションの 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 生成AIを活用したプログラミング | [`DNET_GenAIProgramming.md`](DNET_GenAIProgramming) | `dotnetdevinfra/` | 2026-07-12 |
+| 生成AIを活用したシステム開発 | [`DNET_GenAISystemDevelopment.md`](DNET_GenAISystemDevelopment) | `dotnetdevinfra/` | 2026-07-27 |
+| 生成AIを活用した設計書のブレークダウン | [`DNET_DesignDocBreakdownWithAI.md`](DNET_DesignDocBreakdownWithAI) | `dotnetdevinfra/` | 2026-07-03 |
+| オリジナル・コンテンツ（イキナリLLMコーディング・エージェント） | [`DNET_LLMCodingAgent.md`](DNET_LLMCodingAgent) | `dotnetdevinfra/` | 2026-07-27 |
+| LLMによる議事録自動作成について | [`DNET_LLMMinutesAutoGeneration.md`](DNET_LLMMinutesAutoGeneration) | `dotnetdevinfra/` | 2025-09-26 |
+| huggingface/transformers Trainer | [`DNET_HFTransformersTrainer.md`](DNET_HFTransformersTrainer) | `dotnetdevinfra/` | 2026-01-19 |
+| huggingface/trl SFTTrainer | [`DNET_HFTRLSFTTrainer.md`](DNET_HFTRLSFTTrainer) | `dotnetdevinfra/` | 2026-01-19 |
+| ONNX | [`DNET_ONNX.md`](DNET_ONNX) | `dotnetdevinfra/` | 2022-06-03 |
+| AIのアルゴリズム・モデル | [`DNET_AIAlgorithmsAndModels.md`](DNET_AIAlgorithmsAndModels) | `dotnetdevinfra/` | 2024-04-10 |
+| BI / AI - シミュレーション | [`DNET_BIAISimulation.md`](DNET_BIAISimulation) | `dotnetdevinfra/` | 2026-05-13 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_ONNX.md` | 元 Wiki の「IR」への PukiWiki リンクは、その名前のページが 3 サイトのダンプいずれにも存在せず（リンク切れ）、文脈から同一ページ内の「IR」節を指すと読めるため同節へのリンクとした。「ai.onnx（Default」の閉じ括弧欠落は原文ママ。ONNX が 2019 年に Linux Foundation 配下となった旨も補足 |
+| `DNET_AIAlgorithmsAndModels.md` | 元ページの本文は「あああ」の 1 行のみ（未記載のプレースホルダ状態）で「戻る」も無いため、その旨を記す構成とした |
+| `DNET_BIAISimulation.md` | 「物造りのから人間活動を含む」は原文ママ |
+| `DNET_LLMCodingAgent.md` | 「自動化スキル」のリンク先（`スキル`）は元 Wiki 側にページの実体が無い（リンク切れ）ため注記に変更 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しの記法を整理し、リンクは本文側に置いた。
+
+- 「戻る」の並びに自ページが含まれる箇所は、その旨を補ってプレーン・テキストとした。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_GenAIProgramming.md` の「Vibe ～」「Vibe Coding」「Vibe Engineering」、
+  `DNET_GenAISystemDevelopment.md` の「CI/CDパイプラインの構築」「Linux構築」
+  「OAuth2/OIDCアーキテクチャ開発」「PaaS、CaaSのIaC」「稼働環境」「開発環境」、
+  `DNET_LLMCodingAgent.md` の「使える機能」「利用の流れ」）。
+
+- PukiWiki の表は GitHub の表に、`&br;` は `<br>` に変換した
+  （`DNET_DesignDocBreakdownWithAI.md` で 11 表・`DNET_HFTRLSFTTrainer.md` で 1 表）。
+  元 Wiki 側でヘッダ行（`|…|h`）が無い表は、ヘッダを空欄として出力した。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 9 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 20 箇所を Markdown リンクに張り替えた
+  （`DNET_LLMUseCases.md` / `DNET_ReasoningAgent.md` / `DNET_MCP.md` /
+  `DNET_LLMFT.md` / `DNET_HuggingFace.md` / `DNET_DeepLearning.md` /
+  `DNET_BIAI.md` / `MS_GitHubCopilotCodingAgent.md` ほか）。
+
+- 本フェーズで新たに参照された 1 ページ
+  （「オリジナル・コンテンツ（イキナリLLMからスタートしたい）」）を TODO.md に予約した。
+
+#### 検査スクリプトの修正（本フェーズ）
+
+`verify97.py` の破損スキャン（`[[` / 行末 `~` / `&br;` / `#contents` / `#ref(`）を、
+リンク検査と同様にフェンス付きコードブロックを読み飛ばす対象に変更した。
+コードやコマンド出力の中に現れる `[[`（例：`tensor([[...`）などを
+PukiWiki 記法の残りとして誤検出していたため。
+あわせて、台帳である TODO.md / DONE.md 自身を破損スキャンの対象外とした
+（移行メモで PukiWiki 記法を引用しているため）。
+これらの修正により、リポジトリ全体の破損スキャンの計上値は 81 → 71 に減っている
+（減った分はいずれもコードブロック内の記述、および台帳の引用に対する誤検出）。
+
+### フェーズ57（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+Linux の各種手順（チューニング / SELinux / ファイアウォール /
+クライアント証明書のオフロード / SHIRASAGI ハンズオン）、OWASP ZAP、
+IoT 系（IFTTT / Webサービス連携ツール / CPUアーキテクチャ / センサー）の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Linuxのチューニング | [`DNET_LinuxTuning.md`](DNET_LinuxTuning) | `dotnetdevinfra/` | 2020-02-27 |
+| SELinuxの無効化 | [`DNET_SELinuxDisable.md`](DNET_SELinuxDisable) | `dotnetdevinfra/` | 2021-01-18 |
+| ファイアウォールの設定方法 | [`DNET_FirewallSettings.md`](DNET_FirewallSettings) | `dotnetdevinfra/` | 2021-01-18 |
+| クライアント証明書の認証を中間層にオフロードする。 | [`DNET_ClientCertOffload.md`](DNET_ClientCertOffload) | `dotnetdevinfra/` | 2019-05-16 |
+| SHIRASAGIハンズオン参加 | [`DNET_ShirasagiHandsOn.md`](DNET_ShirasagiHandsOn) | `dotnetdevinfra/` | 2017-10-27 |
+| OWASP ZAP (Zed Attack Proxy) | [`DNET_OWASPZAP.md`](DNET_OWASPZAP) | `dotnetdevinfra/` | 2020-11-11 |
+| IFTTT | [`DNET_IFTTT.md`](DNET_IFTTT) | `dotnetdevinfra/` | 2021-09-30 |
+| 複数のWebサービスを連携させるツール | [`DNET_WebServiceIntegrationTools.md`](DNET_WebServiceIntegrationTools) | `dotnetdevinfra/` | 2019-05-12 |
+| CPUアーキテクチャ | [`DNET_CPUArchitecture.md`](DNET_CPUArchitecture) | `dotnetdevinfra/` | 2021-04-13 |
+| センサー | [`DNET_Sensor.md`](DNET_Sensor) | `dotnetdevinfra/` | 2020-04-28 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_OWASPZAP.md` | Paros の説明中にある「OWASP ZAP」への PukiWiki リンクは、アンカ ID がページ内のどの見出しにも対応しておらず元 Wiki 上でリンク切れだったため、プレーン・テキストとした。本ツールが 2023 年に OWASP を離れ Checkmarx 支援の ZAP として運営されている旨も補足 |
+| `DNET_WebServiceIntegrationTools.md` | Microsoft Flow が 2019 年に Power Automate へ改称した旨、myThings が 2019 年にサービス終了した旨を補足 |
+| `DNET_IFTTT.md` | IFTTT の「レシピ」が 2016 年の刷新で「アプレット」に改称された旨を補足 |
+| `DNET_ClientCertOffload.md` | 末尾の「X-SSL-Client-\*\*」は Markdown の強調と解釈されないようエスケープした |
+| 各ページ | 本文の無い見出しは、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_FirewallSettings.md` の「無効化」「個別設定」、
+  `DNET_OWASPZAP.md` の「概要」「参考」、
+  `DNET_CPUArchitecture.md` の「x86」「x64」「x86-64」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [ASP.NET＋クライアント証明書](MS_ASPNETClientCert) に張り替えた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 9 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 15 箇所を Markdown リンクに張り替えた
+  （`DNET_IoT.md` / `DNET_LinuxProcedures.md` / `DNET_LinuxBasicTopics.md` /
+  `DNET_TryLinux.md` / `DNET_OSSSecurityTools.md` / `DNET_Raspbian.md` /
+  `DNET_WebServiceIntegrationTools.md` ほか）。
+
+- 本フェーズで新たに参照された 1 ページ
+  （「高度午前 - コンピューター・システム - ハードウェア」）を TODO.md に予約した。
+
+#### 変換ツールの整備（フェーズ56・57）
+
+本フェーズ群では、コード・表・ページ内アンカの多い大きなページが続いたため、
+スクラッチ領域の PukiWiki → Markdown 変換ツールを整備した。
+
+- `pw2md.py`：見出し・箇条書き・行頭空白のプレフォーマット・ブロック・行末 `~` を変換。
+  ブロック内に ``` を含む場合は外側を 4 個のバッククォートで囲む。
+- `fin.py`：`[[…]]` リンクの解決、`#ref` の画像連番化、`&ref` の添付リンク化、
+  継続行のインデント調整。同一ページ内アンカは後段用のマーカーとして残す。
+- `tbl.py`：PukiWiki の表（`|…|` / `|…|h`）を GitHub の表に変換し、`&br;` を `<br>` に置換。
+- `fixhead.py`：見出しそのものがリンクになっている箇所を、
+  プレーン・テキストの見出し＋直下の箇条書きリンクに分解。
+- `selfanc.py`：同一ページ内アンカのマーカーを、見出しから生成される
+  GitHub のアンカへ解決する。元の `[#xxxxxxxx]` は見出しの出現順で対応付けるため、
+  同名見出しの括弧付き一意化を行った後の見出しにも正しく解決できる。
+
+適用順は「変換 → 同名見出しの一意化 → 見出しリンクの分解 → 同一ページ内アンカの解決」。
+この順序でないとアンカがずれるため、本フェーズで作成したページは
+すべてこの順で作り直して整合を確認している。
+
+### フェーズ58（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+IoT デバイス（Wio Node / Wio LTE / Wio Terminal / SORACOM / IoTデバイスの通信）と、
+AWS（Amazon WorkSpaces / IAMユーザの作成 / SaaS Boost）、LINE / OSS-DB の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Wio Node | [`DNET_WioNode.md`](DNET_WioNode) | `dotnetdevinfra/` | 2021-04-28 |
+| Wio LTE | [`DNET_WioLTE.md`](DNET_WioLTE) | `dotnetdevinfra/` | 2021-04-28 |
+| Wio Terminal | [`DNET_WioTerminal.md`](DNET_WioTerminal) | `dotnetdevinfra/` | 2021-04-28 |
+| SORACOM | [`DNET_SORACOM.md`](DNET_SORACOM) | `dotnetdevinfra/` | 2020-04-09 |
+| IoTデバイスの通信 | [`DNET_IoTDeviceCommunication.md`](DNET_IoTDeviceCommunication) | `dotnetdevinfra/` | 2021-07-06 |
+| Amazon WorkSpaces | [`DNET_AmazonWorkSpaces.md`](DNET_AmazonWorkSpaces) | `dotnetdevinfra/` | 2021-04-26 |
+| AWSのIAMユーザの作成 | [`DNET_AWSIAMUserCreation.md`](DNET_AWSIAMUserCreation) | `dotnetdevinfra/` | 2020-10-30 |
+| AWS SaaS Boost | [`DNET_AWSSaaSBoost.md`](DNET_AWSSaaSBoost) | `dotnetdevinfra/` | 2020-12-08 |
+| LINE | [`DNET_LINE.md`](DNET_LINE) | `dotnetdevinfra/` | 2021-09-29 |
+| OSS-DB | [`DNET_OSSDB.md`](DNET_OSSDB) | `dotnetdevinfra/` | 2018-02-05 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_LINE.md` | 「みんな使ってるLINE（メッセージ送受信にしか使ってない。」「（QRコード決済」の閉じ括弧欠落は原文ママ。運営会社が LINEヤフー株式会社となっている旨を補足 |
+| `DNET_SORACOM.md` | 「グローバルeSIMデータ通信サービス（Soracom Mobile」の閉じ括弧欠落は原文ママ |
+| `DNET_AmazonWorkSpaces.md` | 現在は WorkSpaces Personal / WorkSpaces Pools に整理され、ストリーミングプロトコルは PCoIP のほか WSP（DCV）も選択できる旨を補足 |
+| `DNET_AWSIAMUserCreation.md` | 現在 AWS は IAM Identity Center による一時認証情報の利用を推奨している旨を補足 |
+| `DNET_OSSDB.md` | MySQL の全文検索が 5.6 以降 InnoDB でも利用でき、既定のストレージエンジンが 5.5 以降 InnoDB である旨を補足 |
+| 各ページ | 本文の無い見出しは、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・他ページのアンカへのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 「戻る」の並びに自ページが含まれる箇所は、その旨を補ってプレーン・テキストとした。
+
+- 同名の見出し（`DNET_OSSDB.md` の「概要」）が衝突するため、
+  括弧で文脈を補って一意にした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Azure Bastion](MS_AzureBastion) /
+  [ADO.NETデータプロバイダ](MS_ADONETDataProvider) に張り替えた。
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）へのリンク（`DNET_AWSSaaSBoost.md` の
+  「Open棟梁のV2サービス開発基盤」）は、当該サイトが未移行のため URL のままとした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 8 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 15 箇所を Markdown リンクに張り替えた
+  （`DNET_Wio.md` / `DNET_IoT.md` / `DNET_IoTEdgeComputing.md` / `DNET_IFTTT.md` /
+  `DNET_AWS.md` / `DNET_AWSIAM.md` / `DNET_AWSCLI.md` / `DNET_SaaSDesignPoints.md` /
+  `DNET_LINEPaaS.md`）。
+
+- 本フェーズで新たに参照された 3 ページ
+  （「Grove System」「キャッシュレス決済サービス」「認証サービス」）を TODO.md に予約した。
+
+### フェーズ59（10ページ・添付1点）
+
+配置先: `dotnetdevinfra/`
+
+GitHub の Pull Request 関連 2 ページ、Apache NiFi の Processor 2 分類、
+Asakusa Framework ファースト・ステップ、Glade Interface Designer、
+Spark MLlib、チャット、eKYC、通知プロバイダの 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Pull Requestのコンフリクトの解消 | [`DNET_PullRequestConflict.md`](DNET_PullRequestConflict) | `dotnetdevinfra/` | 2019-10-04 |
+| PublicとPrivate Repository間でPull Requestを送信する。 | [`DNET_PullRequestPublicPrivate.md`](DNET_PullRequestPublicPrivate) | `dotnetdevinfra/` | 2019-10-04 |
+| Apache NiFi - RDBMS系のProcessor | [`DNET_ApacheNiFiRDBMSProcessor.md`](DNET_ApacheNiFiRDBMSProcessor) | `dotnetdevinfra/` | 2018-07-13 |
+| Apache NiFi - ビッグデータ系のProcessor | [`DNET_ApacheNiFiBigDataProcessor.md`](DNET_ApacheNiFiBigDataProcessor) | `dotnetdevinfra/` | 2021-03-19 |
+| Asakusa Frameworkファースト・ステップ | [`DNET_AsakusaFrameworkFirstStep.md`](DNET_AsakusaFrameworkFirstStep) | `dotnetdevinfra/` | 2021-04-05 |
+| Glade Interface Designer | [`DNET_GladeInterfaceDesigner.md`](DNET_GladeInterfaceDesigner) | `dotnetdevinfra/` | 2020-10-01 |
+| Spark MLlib | [`DNET_SparkMLlib.md`](DNET_SparkMLlib) | `dotnetdevinfra/` | 2022-11-10 |
+| チャット | [`DNET_Chat.md`](DNET_Chat) | `dotnetdevinfra/` | 2017-10-20 |
+| eKYC（electronic Know Your Customer） | [`DNET_eKYC.md`](DNET_eKYC) | `dotnetdevinfra/` | 2021-02-10 |
+| 通知プロバイダ | [`DNET_NotificationProvider.md`](DNET_NotificationProvider) | `dotnetdevinfra/` | 2020-05-28 |
+
+添付ファイル（1 点）
+
+| 元ページ名 | 元の添付ファイル名 | 出力ファイル |
+| --- | --- | --- |
+| Apache NiFi - RDBMS系のProcessor | SQLFromJSON.xml | `DNET_ApacheNiFiRDBMSProcessor_SQLFromJSON.xml` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SparkMLlib.md` | 「Redge回帰」は原文ママ（正しくは Ridge 回帰） |
+| `DNET_eKYC.md` | 概要の「eKYC（Know Your Customer）」は原文ママ（ページ名のとおり electronic Know Your Customer の略） |
+| `DNET_AsakusaFrameworkFirstStep.md` | さくらのナレッジの連載で「（2）」が 2 つ並んでいるのは原文ママ |
+| `DNET_GladeInterfaceDesigner.md` | 現在の WSL2 は WSLg により GUI アプリケーションを直接実行できる旨を補足 |
+| 各ページ | 本文の無い見出しは、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_PullRequestConflict.md` の「方法」「特徴」、`DNET_Chat.md` の「参考」）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Microsoft Bot Framework](MS_BotFramework) /
+  [Microsoft Cognitive Services](MS_MicrosoftCognitiveServices) /
+  [Azure Functions](MS_AzureFunctions) / [WSL → WSL2](MS_WSLToWSL2) /
+  [Mono Develop](MS_MonoDevelop) /
+  [OpenID Connect for Identity Assurance](MS_OIDCIdentityAssurance) に張り替えた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 11 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 16 箇所を Markdown リンクに張り替えた
+  （`DNET_GithubPullRequest.md` / `DNET_ApacheNiFiProcessor.md` /
+  `DNET_ApacheNiFiSecondStep.md` / `DNET_AsakusaFramework.md` / `DNET_GTKPlus.md` /
+  `DNET_ApacheSpark.md` / `DNET_SaaSDesignPoints.md` / `DNET_PushNotification.md` /
+  `DNET_mBaaS.md` / `MS_BotFramework.md` ほか）。
+
+- 本フェーズで新たに参照された 4 ページ
+  （「Asakusa Frameworkセカンド・ステップ」「次世代認証基盤」「メール送信」「SMS送信」）を
+  TODO.md に予約した。
+
+#### 変換ツールの修正（本フェーズ）
+
+`pw2md.py` が、空白だけの行を含むプレフォーマット・ブロックで
+無限ループする不具合があったため、ブロックが空になった場合は
+その行をそのまま出力して次へ進むよう修正した。
+
+### フェーズ60（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+IPA 高度試験の 3 区分（SC / SM / ST）と、SC の「脆弱性」「対策技術 - 防御・侵入検知」
+「法制度 - 知的財産権を保護するための法律」、ST の「BSCとKPI・KGI」「CSF・KPI・KGI」、
+データサイエンス系の「テスト分野の理論体系（DS）」、
+部会運営の「施策の訴求ポイント（例）」の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC | [`DNET_SC.md`](DNET_SC) | `dotnetdevinfra/` | 2024-10-07 |
+| SM | [`DNET_SM.md`](DNET_SM) | `dotnetdevinfra/` | 2021-02-13 |
+| ST | [`DNET_ST.md`](DNET_ST) | `dotnetdevinfra/` | 2021-02-04 |
+| SC：脆弱性 | [`DNET_SecurityVulnerabilities.md`](DNET_SecurityVulnerabilities) | `dotnetdevinfra/` | 2021-01-14 |
+| SC：対策技術 - 防御・侵入検知 | [`DNET_SCDefenseIDS.md`](DNET_SCDefenseIDS) | `dotnetdevinfra/` | 2022-08-25 |
+| SC：法制度 - 知的財産権を保護するための法律 | [`DNET_SCIPLaw.md`](DNET_SCIPLaw) | `dotnetdevinfra/` | 2020-02-12 |
+| ST：BSCとKPI・KGI | [`DNET_STBSCKPIKGI.md`](DNET_STBSCKPIKGI) | `dotnetdevinfra/` | 2022-06-01 |
+| ST：CSF・KPI・KGI | [`DNET_STCSFKPIKGI.md`](DNET_STCSFKPIKGI) | `dotnetdevinfra/` | 2022-04-25 |
+| テスト分野の理論体系（DS） | [`DNET_TestTheoryDS.md`](DNET_TestTheoryDS) | `dotnetdevinfra/` | 2022-05-17 |
+| 施策の訴求ポイント（例） | [`DNET_PolicyAppealPoints.md`](DNET_PolicyAppealPoints) | `dotnetdevinfra/` | 2021-11-25 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SC.md` | 「登録セキスぺ」→「登録セキスペ」（片仮名の「ペ」） |
+| `DNET_ST.md` | 書き掛けの「科目免除又」→「科目免除」 |
+| `DNET_SecurityVulnerabilities.md` | 書き掛けの「踏み台利」→「踏み台利用」。「外部DNSには内部のソーン情報を登録しない。」→「ゾーン情報」。書き掛けの見出し「脆弱性の」は、配下が脆弱性そのものの説明であるため「脆弱性の詳細」とした |
+| `DNET_SCDefenseIDS.md` | パケット・フィルタリング型ファイアウォールの「特徴」の「フィルタリング機能が原始的であるため、…ACLの設定ミスも発生し難い。」は、直前の「結果的にACLの設定が難しい。」および「その他、様々なファイアウォール」の「特徴」（高機能なので設定し易く、設定ミスも発生し難い）との対比から「発生し易い。」の誤記と判断して正した。「検証する見たいな話しッポイ。」→「検証する、みたいな話ッポイ。」 |
+| `DNET_SCIPLaw.md` | 「平成14/7/3 工業所有権 → 工業所有権、」→「工業所有権 → 産業財産権」。特許法の法改正の見出し「2017年」は本文の「（平成27年）度特許法改正」と一致しないため「2015年」に正した。著作権法の 2019/1/1 施行分の「2012/5/18成立」→「2018/5/18成立」。あわせて、著作権の保護期間が 2018/12/30 から原則「死後70年」であること、意匠権の存続期間が 2020/4/1 施行の改正で「出願日から25年」になったこと、特許権の「医薬品は5年」が延長登録による最大 5 年の延長を指すことを補足した |
+| `DNET_TestTheoryDS.md` | 「NEAP（全米学力調査）」→「NAEP（全米学力調査）」。「企業名と商品　サービス名」（全角空白区切り）→「企業名と商品・サービス名」。ブランドジャパン BtoC の「際立った構成がある」は原文ママ（調査項目としては「際立った個性がある」の可能性がある旨を注記） |
+| `DNET_SM.md` / `DNET_ST.md` / `DNET_STBSCKPIKGI.md` / `DNET_PolicyAppealPoints.md` | 本文の無い見出しは、その旨を明示するか適宜まとめた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_SC.md` の「概要（ISMS）」、
+  `DNET_SecurityVulnerabilities.md` の「脆弱性（ネットワーク）」「対策（DNS）」など、
+  `DNET_SCDefenseIDS.md` の「種類（F/W）」「設定項目（その他のF/W）」
+  「限界・課題（IDS）」など、
+  `DNET_SCIPLaw.md` の「概要（特許法）」「法改正（著作権法）」「2019年（特許法）」など）。
+  `DNET_SCDefenseIDS.md` では「トラステッドOS」の見出しが 2 階層で重複していたため、
+  上位を「トラステッドOS / セキュアOS」とした。
+
+- `DNET_SCDefenseIDS.md` の「NIDSとHIDSの比較」「検知の分類と対応するアクション」は、
+  元 Wiki が結合セル（`>` / `~`）を多用した表だったが、
+  GitHub Wiki では再現できないため、セルの内容を展開し、
+  番号列を「1-1」のような表記に直して平坦な表にした。
+  あわせて「NIDSとHIDSの比較」は、基本項目と「検知可能な攻撃」の 2 つの表に分割した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [VPN](MS_VPN) / [メール](MS_Mail) / [DNSサーバ](MS_DNSServer) /
+  [認証基盤](MS_AuthenticationInfrastructure) /
+  [ネットワークの基礎編](MS_NetworkBasics) /
+  [ネットワーク機器一覧](MS_NetworkDeviceList) /
+  [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、既存 12 ファイルの
+  予約ファイル名表記（`` `DNET_○○.md` ``）計 19 箇所を Markdown リンクに張り替えた
+  （`DNET_Qualification.md` / `DNET_FrontPage.md` / `DNET_DS.md` /
+  `DNET_DataAnalysis.md` / `DNET_DataScientist.md` / `DNET_StatisticalAnalysis.md` /
+  `DNET_MachineLearning.md` / `DNET_AIProjectManagement.md` / `DNET_OSSLicense.md` /
+  `DNET_OSSSecurityTools.md` / `DNET_ProjectSelectionCommittee.md` /
+  `MS_AzureWAFSecurity.md`）。
+  あわせて `DNET_Qualification.md` の見出しになっていたリンク（「データアナリスト」）を
+  プレーン・テキストの見出し＋直下のリンクに直した。
+
+- 本フェーズで新たに参照された 15 ページ
+  （「SC：試験」「SC：登録」「SC：基礎」「SC：法制度」「SC：対策技術」
+  「SC：システム開発」「SC：マネジメント」「SC：対策技術 - ホストの要塞化」
+  「SC：対策技術 - 認証・アクセス制御」「SM：試験」「ST：試験」「ST：基礎」
+  「ST：経営戦略立案プロセス」「ST：投資効果」
+  「高度午前 - サービス・マネジメント - サービス・マネジメント」）を TODO.md に予約した。
+
+- あわせて、同一の元ページに対して 2 通りの予約ファイル名が残っていた 3 件を整理した。
+  - 「SC：対策技術 - 防御・侵入検知」`DNET_SecurityCountermeasureDefense.md`
+    → 本フェーズで移行した [SC：対策技術 - 防御・侵入検知](DNET_SCDefenseIDS)
+  - 「SC（セキュリティ管理／ISMS）」`DNET_SecurityManagement.md` → [SC](DNET_SC)
+  - 「SM（サービス管理／ITIL）」`DNET_ServiceManagement.md` → [SM](DNET_SM)
+
+  参照元 3 箇所（`DNET_AIProjectManagement.md` / `MS_AzureWAFSecurity.md` の 2 箇所）を
+  実リンクに張り替え、TODO.md の重複行 3 行を削除した。
+
+### フェーズ61（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+情報処理安全確保支援士（SC）の試験・登録と、基礎・法制度・対策技術・システム開発、
+対策技術のホストの要塞化、および SM / ST の試験・基礎の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：試験 | [`DNET_SCExam.md`](DNET_SCExam) | `dotnetdevinfra/` | 2023-06-02 |
+| SC：登録 | [`DNET_SCRegistration.md`](DNET_SCRegistration) | `dotnetdevinfra/` | 2022-11-29 |
+| SC：基礎 | [`DNET_SCBasics.md`](DNET_SCBasics) | `dotnetdevinfra/` | 2021-02-13 |
+| SC：法制度 | [`DNET_SCLaw.md`](DNET_SCLaw) | `dotnetdevinfra/` | 2021-01-14 |
+| SC：対策技術 | [`DNET_SCCountermeasures.md`](DNET_SCCountermeasures) | `dotnetdevinfra/` | 2021-01-14 |
+| SC：システム開発 | [`DNET_SCSystemDevelopment.md`](DNET_SCSystemDevelopment) | `dotnetdevinfra/` | 2021-01-14 |
+| SC：対策技術 - ホストの要塞化 | [`DNET_SCHostHardening.md`](DNET_SCHostHardening) | `dotnetdevinfra/` | 2020-10-14 |
+| SM：試験 | [`DNET_SMExam.md`](DNET_SMExam) | `dotnetdevinfra/` | 2021-02-13 |
+| ST：試験 | [`DNET_STExam.md`](DNET_STExam) | `dotnetdevinfra/` | 2022-04-25 |
+| ST：基礎 | [`DNET_STBasics.md`](DNET_STBasics) | `dotnetdevinfra/` | 2022-04-25 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCExam.md` | 勉強方法の１年計画の 2 つ目「午前Ⅰ対策に３ヶ月」は、リンク先が午前Ⅱ対策のアンカだったため「午前Ⅱ対策」に正した。「設問を呼んでから」→「設問を読んでから」 |
+| `DNET_SCRegistration.md` | 「登録セキスぺ」→「登録セキスペ」（片仮名の「ペ」） |
+| `DNET_SCBasics.md` | 「BCMはBPC策定のためのマネジメント」→「BCP策定のための」。「債務分離」→「職務分離」。「サーバで実行し画面の未転送する」→「画面のみを転送する」。リモートデスクトップ サービスの略号「RSD」→「RDS」（2 箇所） |
+| `DNET_SCLaw.md` | 「情報セキュリティ・マネジメント・システム - 般概要及び用語」→「一般概要及び用語」。「認定するための国内企画」→「国内規格」。ISO/IEC 27000:2018 のリンク先が「SM：法制度 - ISO/IEC 20000 及び ITIL」になっていたが、ISMS 側の規格であるため [SC](DNET_SC) の該当節への参照に改めた |
+| `DNET_SCHostHardening.md` | 「複数文字種をしようしていない。」→「使用していない。」。「推測困難なパスワードの設定」の箇条書きは、見出しと内容が逆に読めるため「弾くべきパスワードの例」である旨を補った |
+| `DNET_SCSystemDevelopment.md` | 「運用・保守」の「実施」が「テスト」と同じ「本番前の脆弱性検査 / 診断」になっているのは原文ママ（運用・保守では定期的な実施を指すものと思われる旨を注記） |
+| `DNET_STBasics.md` | 「「経営戦略」に剃った戦略」→「沿った戦略」 |
+| `DNET_SMExam.md` / `DNET_STExam.md` ほか | 本文の無い見出しは、その旨を明示するか適宜まとめた。特に `DNET_SMExam.md` は「午前」配下に「Ⅰ対策」の見出しが 2 つ並んでおり、GitHub Wiki でアンカが衝突するためまとめて注記に置き換えた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+  特に `DNET_SCExam.md` の「対策書籍」配下は、
+  元 Wiki が他ページの節構成を見出しリンクで列挙していたため、
+  見出し＋直下の箇条書き（節の一覧）という形に整理した。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_SCExam.md` / `DNET_STExam.md` の「Ⅰ対策（午前）」「Ⅱ対策（午後）」
+  「対策（午後）」「対策書籍（対策）」「対策書籍（参考）」、
+  `DNET_SCRegistration.md` の「登録（費用）」「維持（手順）」、
+  `DNET_SCCountermeasures.md` の「予防（機能）」「予防（機密性・完全性）」
+  「予防（可用性）」など計 12 箇所、
+  `DNET_SCSystemDevelopment.md` の工程毎の「工程」「実施」各 6 箇所と
+  「その他（Java）」「その他（ECMAScript）」）。
+
+- `DNET_SCLaw.md` の規格・制度の表は、元 Wiki が結合セル（`~`）を含み、
+  セル内に他ページへのリンクを埋め込んでいたため、
+  セルの内容を展開して平坦な表にし、参照は表の直後にまとめた。
+
+- `DNET_SCRegistration.md` で元 Wiki が打ち消し線（`%%…%%`）を付けていた箇所は
+  `<del>` で表現した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [ネットワークの基礎編](MS_NetworkBasics) / [DNSサーバ](MS_DNSServer) /
+  [仮想化アーキテクチャ](MS_VirtualizationArchitecture) / [クラウド](MS_Cloud) /
+  [クラウド利用時の注意事項](MS_CloudUsageConsiderations) /
+  [コード・アクセス・セキュリティ](MS_CodeAccessSecurity) /
+  [クロス ドメイン接続](MS_CrossDomainConnection) / [JSON](MS_JSON) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、
+  既存・新規あわせて 17 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 38 箇所を Markdown リンクに張り替えた
+  （`DNET_SC.md` / `DNET_SM.md` / `DNET_ST.md` /
+  `DNET_SecurityVulnerabilities.md` / `DNET_SCDefenseIDS.md` / `DNET_SCIPLaw.md` /
+  `DNET_STBSCKPIKGI.md` / `DNET_STCSFKPIKGI.md` ほか）。
+
+- 本フェーズで新たに参照された 16 ページ
+  （「SC：試験 - 午後 - パターン＆プラクティス」「高度情報処理技術者試験の午前対策」
+  「SC：試験 - 午前Ⅱ / 午後 - 情報処理安全確保支援士の過去問」
+  「SC：対策技術 - 暗号 / 電子文書の長期保存 / ログの分析・管理 / 可用性対策」
+  「SC：法制度 - 情報セキュリティ（法律とガイドライン） / 電子文書（法令、タイムビジネス関連制度）」
+  「SC：システム開発 - プログラミングによるBOF対策」
+  「高度午前 - 技術要素 - セキュリティ」「SM：法制度」
+  「ST：試験 - 午前Ⅱ / 午後 - ITストラテジストの過去問」「ST：試験 - 午後 - 解法フロー」）を
+  TODO.md に予約した。
+
+### フェーズ62（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+SC のマネジメントと対策技術（認証・アクセス制御）、ST の経営戦略立案プロセス・投資効果、
+高度午前のサービス・マネジメント 2 ページ、および Grove System、
+キャッシュレス決済サービス、認証サービス、
+Asakusa Framework セカンド・ステップの 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：マネジメント | [`DNET_SCManagement.md`](DNET_SCManagement) | `dotnetdevinfra/` | 2021-01-14 |
+| SC：対策技術 - 認証・アクセス制御 | [`DNET_SCAuthAccessControl.md`](DNET_SCAuthAccessControl) | `dotnetdevinfra/` | 2020-10-14 |
+| ST：経営戦略立案プロセス | [`DNET_STStrategyPlanningProcess.md`](DNET_STStrategyPlanningProcess) | `dotnetdevinfra/` | 2022-04-25 |
+| ST：投資効果 | [`DNET_STInvestmentEffect.md`](DNET_STInvestmentEffect) | `dotnetdevinfra/` | 2022-04-25 |
+| 高度午前 - サービス・マネジメント | [`DNET_AdvancedAMServiceManagement.md`](DNET_AdvancedAMServiceManagement) | `dotnetdevinfra/` | 2019-09-01 |
+| 高度午前 - サービス・マネジメント - サービス・マネジメント | [`DNET_AdvancedAMServiceManagementSM.md`](DNET_AdvancedAMServiceManagementSM) | `dotnetdevinfra/` | 2019-12-03 |
+| Grove System | [`DNET_GroveSystem.md`](DNET_GroveSystem) | `dotnetdevinfra/` | 2021-04-28 |
+| キャッシュレス決済サービス | [`DNET_CashlessPaymentService.md`](DNET_CashlessPaymentService) | `dotnetdevinfra/` | 2021-09-29 |
+| 認証サービス | [`DNET_AuthenticationService.md`](DNET_AuthenticationService) | `dotnetdevinfra/` | 2021-09-29 |
+| Asakusa Frameworkセカンド・ステップ | [`DNET_AsakusaFrameworkSecondStep.md`](DNET_AsakusaFrameworkSecondStep) | `dotnetdevinfra/` | 2021-04-05 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCManagement.md` | 「セキュリティ対策瀬品の購入費用」→「セキュリティ対策製品」。「詳細リスク分析」はメリット／デメリットの内容が逆に置かれていたため、見出しを「コスト」「効果」に改めた。「各種明確化」で「情報資産」が 4 回繰り返されていたため 1 つに整理した。iDC の比較表の項番が「10」の行が 4 つ続いていたため 10 - 13 に振り直し、「消化設備」→「消火設備」に正した |
+| `DNET_SCAuthAccessControl.md` | 「高い耐タンパ製」→「耐タンパ性」。EAP の認証方式の表の「EPA-TLS」「EPA-TTLS」「PEPA」「EPA-MD5」→「EAP-TLS」「EAP-TTLS」「PEAP」「EAP-MD5」。MLS のアクセス制御ルール例の最終行（一般 / 一般）は関係が「ユーザ＞情報」でありながら全項目が「〇」であったため「ユーザ＝情報」に正した。「SAMLの使用の外」→「仕様の外」。リスクベース認証の「2FA」はリンク先アンカがページ内に存在しなかったためリンクを外し「2FA（2要素認証）」とした |
+| `DNET_AdvancedAMServiceManagementSM.md` | 「システム改善案の評価」のリスク側の評価項目が 2 行とも「作業コスト削減」なのは原文ママ（2 行目は別項目の書き掛けと思われる旨を注記） |
+| `DNET_STStrategyPlanningProcess.md` / `DNET_STInvestmentEffect.md` / `DNET_CashlessPaymentService.md` ほか | 本文の無い見出しは、その旨を明示するか箇条書きにまとめた。あわせて、参照元での位置付けを補った |
+
+#### 移行メモ
+
+- `DNET_SCManagement.md` の元 Wiki の「概要」は、
+  以降の各章と同じ見出しをリンクとして並べた目次であり、
+  そのままでは GitHub Wiki でアンカが全て衝突するため、本文（箇条書き）に組み替えた。
+  なお元 Wiki では「リスク分析評価手法」の 2 箇所が
+  同一のアンカ（`#r5212fb6`）を持っていた。
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_SCManagement.md` の「ISMSの要求（情報資産管理）」「ISMSの要求（人的）」
+  「CSIRT（組織体制）」「CSIRT（インシデント管理）」「BCM の要点」「BCP の要点」
+  「リスク・アセスメント（規格）」など 20 箇所超、
+  `DNET_SCAuthAccessControl.md` の「基礎（認証）」「基礎（認可）」
+  「特徴（固定式パスワード）」「特徴（OTP）」「特徴（ICカード）」
+  「実施（場所）」「実施（PDCA）」など）。
+
+- 元 Wiki の結合セル（`>` / `~`）を含む表は、GitHub Wiki では再現できないため、
+  セルの内容を展開し、番号列は「1-1」のような表記に直して平坦な表にした
+  （`DNET_SCAuthAccessControl.md` の ICカードの攻撃手段・対策方法、
+  EAP の認証方式、MLS のアクセス制御ルール例、
+  `DNET_SCManagement.md` の「リスクの大きさの評価」の定性の表、
+  `DNET_AdvancedAMServiceManagementSM.md` の稼働品質率・システム改善案の評価）。
+  また `DNET_SCAuthAccessControl.md` の EAP のプロトコル・スタックの図表は、
+  表では再現しきれないため層ごとの一覧に整理した。
+
+- `&color(red){...};` による強調は太字にした（`DNET_SCManagement.md`）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [認証基盤](MS_AuthenticationInfrastructure) /
+  [ワンタイム・パスワード](MS_OneTimePassword) /
+  [生体認証](MS_BiometricAuthentication) /
+  [ディレクトリ サービス](MS_DirectoryService) /
+  [ネットワークの基礎編](MS_NetworkBasics) /
+  [ケルベロス認証](MS_KerberosAuthentication) /
+  [SQL Server の障害復旧](MS_SQLServerDisasterRecovery) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、
+  既存・新規あわせて 18 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 32 箇所を Markdown リンクに張り替えた
+  （`DNET_Qualification.md` / `DNET_LINE.md` /
+  `DNET_WioNode.md` / `DNET_WioLTE.md` / `DNET_WioTerminal.md` /
+  `DNET_AsakusaFrameworkFirstStep.md` /
+  `DNET_SCExam.md` / `DNET_SCBasics.md` / `DNET_SCLaw.md` /
+  `DNET_SCCountermeasures.md` / `DNET_SCSystemDevelopment.md` /
+  `DNET_SCDefenseIDS.md` / `DNET_SecurityVulnerabilities.md` /
+  `DNET_STExam.md` / `DNET_STBasics.md` /
+  `DNET_STBSCKPIKGI.md` / `DNET_STCSFKPIKGI.md` ほか）。
+
+- 本フェーズで新たに参照された 3 ページ
+  （「高度午前 - サービス・マネジメント - システム監査」
+  「SM：法制度 - ISO/IEC 20000 及び ITIL」「決済サービス」）を TODO.md に予約した。
+
+### フェーズ63（10ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+通知プロバイダ配下のメール送信・SMS送信、認証基盤と次世代認証基盤、
+マネジメント・システム、SaaS 設計のポイント配下の SaaS活用 / その他の技術 /
+連携OSS確認項目、オンライン決済サービス、SI事業と見積の関連の 10 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| メール送信 | [`DNET_MailSending.md`](DNET_MailSending) | `dotnetdevinfra/` | 2020-09-16 |
+| SMS送信 | [`DNET_SMSSending.md`](DNET_SMSSending) | `dotnetdevinfra/` | 2020-02-12 |
+| 次世代認証基盤 | [`DNET_NextGenAuthInfrastructure.md`](DNET_NextGenAuthInfrastructure) | `dotnetdevinfra/` | 2021-02-10 |
+| 認証基盤 | [`DNET_AuthenticationInfrastructure.md`](DNET_AuthenticationInfrastructure) | `dotnetdevinfra/` | 2022-07-26 |
+| マネジメント・システム | [`DNET_ManagementSystem.md`](DNET_ManagementSystem) | `dotnetdevinfra/` | 2019-12-15 |
+| SaaS活用 | [`DNET_SaaSUtilization.md`](DNET_SaaSUtilization) | `dotnetdevinfra/` | 2021-09-29 |
+| その他の技術 | [`DNET_OtherTechnologies.md`](DNET_OtherTechnologies) | `dotnetdevinfra/` | 2020-08-22 |
+| オンライン決済サービス | [`DNET_OnlinePaymentService.md`](DNET_OnlinePaymentService) | `dotnetdevinfra/` | 2021-09-29 |
+| 連携OSS確認項目 | [`DNET_OSSIntegrationChecklist.md`](DNET_OSSIntegrationChecklist) | `dotnetdevinfra/` | 2017-11-27 |
+| SI事業と見積の関連 | [`DNET_SIBusinessAndEstimation.md`](DNET_SIBusinessAndEstimation) | `dotnetdevinfra/` | 2020-03-15 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AuthenticationInfrastructure.md` | 「マルチテナント化が難しので」→「難しいので」。「#idcon vol.27」直下の行は、見出し記号が無いまま PukiWiki のアンカ（`[#rec504f3]`）が付いていたため本文として扱った |
+| `DNET_SIBusinessAndEstimation.md` | 「リスクは確立程度の問題」→「確率程度の問題」 |
+| `DNET_SaaSUtilization.md` / `DNET_OtherTechnologies.md` / `DNET_ManagementSystem.md` ほか | 本文の無い見出しは、その旨を明示するか箇条書きにまとめた |
+
+#### 移行メモ
+
+- ページ名と同じ見出しがあり GitHub Wiki でアンカが衝突する箇所は、見出しを改めた。
+  - `DNET_ManagementSystem.md` の「概要 > マネジメント・システム」
+    →「マネジメント・システムとは」
+  - `DNET_OnlinePaymentService.md` の「参考 > オンライン決済サービス」→「主なサービス」
+  - `DNET_AuthenticationInfrastructure.md` の
+    「参考 > マイクロソフト系技術情報 Wiki > 認証基盤」は、
+    上位見出しの直下の本文にまとめた。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+  本文の無い見出しが並ぶだけの箇所（`DNET_SaaSUtilization.md` の参考、
+  `DNET_OtherTechnologies.md` の詳細、`DNET_OnlinePaymentService.md` の主なサービス、
+  `DNET_ManagementSystem.md` の CSR / その他）は箇条書きにまとめた。
+
+- `DNET_SMSSending.md` にあった .NET 開発基盤部会 Wiki
+  （dotnetdevelopmentinfrastructure.osscons.jp）への URL リンクは、
+  当リポジトリの該当ページ（SC：法制度 - 情報セキュリティ、ITサービス（規格と制度））への
+  参照に置き換えた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [メール](MS_Mail) /
+  [認証基盤](MS_AuthenticationInfrastructure) に張り替えた。
+
+- 本フェーズの 10 ページが移行されたことにより、
+  既存・新規あわせて 16 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 26 箇所を Markdown リンクに張り替えた
+  （`DNET_SaaSDesignPoints.md` / `DNET_Service.md` / `DNET_ServiceEstimation.md` /
+  `DNET_NotificationProvider.md` / `DNET_LINE.md` / `DNET_mBaaS.md` /
+  `DNET_eKYC.md` / `DNET_QRCode.md` / `DNET_NoCodeLowCode.md` /
+  `DNET_AuthenticationService.md` / `DNET_CashlessPaymentService.md` /
+  `DNET_AdvancedAMServiceManagement.md` / `DNET_PMPQualityManagement.md` /
+  `DNET_SC.md` / `DNET_SCManagement.md` ほか）。
+  あわせて、箇条書きの直後に見出しが続いて空行が無くなっていた 4 ファイルを整えた。
+
+- 本フェーズで新たに参照された 7 ページ
+  （「自己主権型アイデンティティ（SSI）」「分散型アイデンティティ（DID）」
+  「Keycloak」「Stripe」「WebPay」「PAY.JP」、および
+  Open 棟梁 Wiki 側の「汎用認証サイト（Multi-purpose Authentication Site）」）を
+  TODO.md に予約した。
+
+### フェーズ64（17ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+以降のフェーズは、ページ数ではなく元コンテンツの分量で区切る。
+本フェーズは 1 ページあたりが小さい 17 ページ（元コンテンツ計 約 55KB）。
+
+SC の対策技術の残り 4 ページとシステム開発の BOF 対策、SM：法制度、
+ST：試験の午前Ⅱ / 午後の各ページ、高度情報処理技術者試験の午前対策、
+決済サービス、SSI / DID、ゼロトラスト、PAY.JP、WebPay。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：対策技術 - 暗号 | [`DNET_SCCryptography.md`](DNET_SCCryptography) | `dotnetdevinfra/` | 2019-10-30 |
+| SC：対策技術 - 電子文書の長期保存 | [`DNET_SCLongTermDocPreservation.md`](DNET_SCLongTermDocPreservation) | `dotnetdevinfra/` | 2020-10-09 |
+| SC：対策技術 - ログの分析・管理 | [`DNET_SCLogAnalysisManagement.md`](DNET_SCLogAnalysisManagement) | `dotnetdevinfra/` | 2020-10-15 |
+| SC：対策技術 - 可用性対策 | [`DNET_SCAvailabilityMeasures.md`](DNET_SCAvailabilityMeasures) | `dotnetdevinfra/` | 2020-10-09 |
+| SC：システム開発 - プログラミングによるBOF対策 | [`DNET_SCBOFCountermeasures.md`](DNET_SCBOFCountermeasures) | `dotnetdevinfra/` | 2020-09-22 |
+| SM：法制度 | [`DNET_SMLaw.md`](DNET_SMLaw) | `dotnetdevinfra/` | 2021-02-13 |
+| ST：試験 - 午後 - 解法フロー | [`DNET_STExamAfternoonSolutionFlow.md`](DNET_STExamAfternoonSolutionFlow) | `dotnetdevinfra/` | 2021-01-13 |
+| ST：試験 - 午前Ⅱ - ITストラテジストの過去問 | [`DNET_STExamAM2PastExams.md`](DNET_STExamAM2PastExams) | `dotnetdevinfra/` | 2021-01-06 |
+| ST：試験 - 午後 - ITストラテジストの過去問 | [`DNET_STExamAfternoonPastExams.md`](DNET_STExamAfternoonPastExams) | `dotnetdevinfra/` | 2021-01-13 |
+| ST：試験 - 午後 - 用語一覧 | [`DNET_STExamAfternoonGlossary.md`](DNET_STExamAfternoonGlossary) | `dotnetdevinfra/` | 2021-01-06 |
+| 高度情報処理技術者試験の午前対策 | [`DNET_AdvancedExamAMPrep.md`](DNET_AdvancedExamAMPrep) | `dotnetdevinfra/` | 2019-10-19 |
+| 決済サービス | [`DNET_PaymentService.md`](DNET_PaymentService) | `dotnetdevinfra/` | 2021-09-29 |
+| 自己主権型アイデンティティ（SSI） | [`DNET_SelfSovereignIdentity.md`](DNET_SelfSovereignIdentity) | `dotnetdevinfra/` | 2021-02-10 |
+| 分散型アイデンティティ（DID） | [`DNET_DecentralizedIdentity.md`](DNET_DecentralizedIdentity) | `dotnetdevinfra/` | 2021-02-10 |
+| ゼロトラスト | [`DNET_ZeroTrust.md`](DNET_ZeroTrust) | `dotnetdevinfra/` | 2022-07-26 |
+| PAY.JP | [`DNET_PayJP.md`](DNET_PayJP) | `dotnetdevinfra/` | 2021-09-29 |
+| WebPay | [`DNET_WebPay.md`](DNET_WebPay) | `dotnetdevinfra/` | 2021-09-29 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCCryptography.md` | CRYPTREC 暗号リストの抜粋の表で、公開鍵暗号の「署名 / DSA」の行が 2 行重複していたため 1 行にまとめた。「鍵交共有」→「鍵共有」 |
+| `DNET_SCLongTermDocPreservation.md` | 「XSLでプレゼンテーション可能。、活用から…」の余分な読点を除いた |
+| `DNET_SCLogAnalysisManagement.md` | 「CSERT」→「CSIRT」。主なログの表の「IDP/IPS」は、リンク先が IDS のアンカだったため「IDS / IPS」に正した |
+| `DNET_SCBOFCountermeasures.md` | 「言語使用として」→「言語仕様として」。関数一覧の scanf / sscanf / fscanf の「処理し格納可変個引数に格納」→「処理し可変個引数に格納」。概要の「以下の様に…関数が多い。」は直後に一覧が続かないため「後述のように」とした |
+| `DNET_SelfSovereignIdentity.md` | 「名寄せ、追跡が可能なることがある」→「可能になることがある」 |
+| `DNET_DecentralizedIdentity.md` | 「チャンレジ」→「チャレンジ」（3 箇所）。「検証するのために使用される」→「検証するために」（2 箇所） |
+| `DNET_WebPay.md` | 「以下を読み進めるを解りそうだが」→「読み進めると解りそうだが」。「チャプチャ」→「キャプチャ」（2 箇所）。戻るの並びの「Web Pay」はページ名に合わせて「WebPay」とした |
+| `DNET_PayJP.md` | 「認証方法」のリンク先は日本語のフラグメント（`#認証`）を含む URL のため、ページの URL に置き換えた |
+| `DNET_STExamAM2PastExams.md` ほか | 「ツボ」など「...」のみの書き掛けは原文ママ。本文の無い見出しは、その旨を明示するか箇条書きにまとめた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文（箇条書き）に置いた。
+  本文の無い見出し（他ページへのリンク）が並ぶだけの箇所
+  （`DNET_AdvancedExamAMPrep.md` の詳細、`DNET_PaymentService.md` の詳細、
+  `DNET_SCAvailabilityMeasures.md` の冗長化、`DNET_ZeroTrust.md` の
+  マイクロソフト系技術情報 Wiki）は箇条書きにまとめた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_SCBOFCountermeasures.md` の「コンパイラに依る対策（まとめ）」、
+  `DNET_STExamAfternoonSolutionFlow.md` の「解法フロー（午後Ⅰ）」「解法フロー（午後Ⅱ）」）。
+
+- 元 Wiki の結合セル（`>` / `~`）を含む表は、GitHub Wiki では再現できないため、
+  セルの内容を展開して平坦な表にした
+  （`DNET_SCCryptography.md` の CRYPTREC 暗号リスト、
+  `DNET_SCLogAnalysisManagement.md` の主なログ、
+  `DNET_SCBOFCountermeasures.md` の関数一覧、
+  `DNET_SMLaw.md` の ITSMS / BCMS の規格の表）。
+  セル内に埋め込まれていた他ページへのリンクは表の直後にまとめた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [暗号化アルゴリズム](MS_EncryptionAlgorithms) / [VPN](MS_VPN) /
+  [IPsec](MS_IPsec) / [SSL/TLS](MS_SSLTLS) / [メール](MS_Mail) /
+  [無線LAN](MS_WirelessLAN) / [PKI（公開鍵暗号基盤）](MS_PKI) /
+  [サーバ信頼セキュリティ モデル](MS_ServerTrustSecurityModel) /
+  [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols) /
+  [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis) /
+  [バックアップのいろいろ](MS_BackupVariations) /
+  [冗長化アーキテクチャ](MS_RedundancyArchitecture) /
+  [VC++バージョンアップ](MS_VCPlusPlusUpgrade) /
+  [スレッドのスタック](MS_ThreadStack) / [ヒープ](MS_Heap) /
+  [FgCF (Financial-grade Cloud Fundamentals)](MS_FgCF) /
+  [Azure Bastion](MS_AzureBastion) /
+  [Windows Virtual Desktop（WVD）](MS_WindowsVirtualDesktop) /
+  [Microsoft Azure Active Directory](MS_AzureActiveDirectory) /
+  [cURLコマンド](MS_CurlCommand) に張り替えた。
+
+- 本フェーズの 17 ページが移行されたことにより、
+  既存・新規あわせて 18 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 36 箇所を Markdown リンクに張り替えた
+  （`DNET_SCExam.md` / `DNET_SCCountermeasures.md` / `DNET_SCSystemDevelopment.md` /
+  `DNET_SCLaw.md` / `DNET_SMExam.md` / `DNET_STExam.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_SaaSUtilization.md` / `DNET_DXPoints.md` /
+  `DNET_AuthenticationInfrastructure.md` / `DNET_NextGenAuthInfrastructure.md` /
+  `DNET_OnlinePaymentService.md` / `DNET_CashlessPaymentService.md` /
+  `DNET_AdvancedAMServiceManagement.md` / `MS_FgCF.md` ほか）。
+  あわせて、箇条書きの直後に本文が続いて空行が無くなっていた 4 ファイルを整えた。
+
+- 本フェーズで新たに参照された 5 ページ
+  （「高度午前 - コンピューター・システム」「高度午前 - コンピューター・システム - システム」
+  「高度午前 - 技術要素」「高度午前 - 開発技術」「高度午前 - 企業と法務」）を
+  TODO.md に予約した。
+
+### フェーズ65（6ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+1 ページあたりが大きい 6 ページ（元コンテンツ計 約 78KB）。
+SC：法制度の規格・制度／GDPR／電子文書と、高度午前の技術要素 - セキュリティ 3 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：法制度 - 情報セキュリティ、ITサービス（規格と制度） | [`DNET_SCLawInfoSecITService.md`](DNET_SCLawInfoSecITService) | `dotnetdevinfra/` | 2020-10-14 |
+| SC：法制度 - GDPR | [`DNET_SCLawGDPR.md`](DNET_SCLawGDPR) | `dotnetdevinfra/` | 2019-12-16 |
+| SC：法制度 - 電子文書（法令、タイムビジネス関連制度） | [`DNET_SCLawElectronicDocuments.md`](DNET_SCLawElectronicDocuments) | `dotnetdevinfra/` | 2019-12-28 |
+| 高度午前 - 技術要素 - セキュリティ | [`DNET_AdvancedAMSecurity.md`](DNET_AdvancedAMSecurity) | `dotnetdevinfra/` | 2020-10-05 |
+| 高度午前 - 技術要素 - セキュリティ - 暗号・認証 | [`DNET_AdvancedAMSecurityCryptoAuth.md`](DNET_AdvancedAMSecurityCryptoAuth) | `dotnetdevinfra/` | 2020-10-12 |
+| 高度午前 - 技術要素 - セキュリティ - 各種攻撃手法 | [`DNET_AdvancedAMSecurityAttacks.md`](DNET_AdvancedAMSecurityAttacks) | `dotnetdevinfra/` | 2019-08-25 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCLawInfoSecITService.md` | 「（TOE : Target Of Evaluate）」→「Target Of Evaluation」。ST の内容の「SE概説」→「ST概説」。機能クラス FCO「通信の参加者の識別の保証する」→「識別を保証する」、FPR「他社によるID」→「他者による」。PCI DSS 12 要件の「マルウェアにしてすべてのシステムを保護し」→「マルウェアに対して」。NIST CSF ティア1「（Partical）」→「（Partial）」 |
+| `DNET_SCLawGDPR.md` | 欧州経済領域の略号「EAA」→「EEA」（3 箇所、他の箇所では EEA 表記）。「以下のいずれかの要件を満たしに行く必要がある」→「満たす必要がある」。制裁「１」の「1000万ユーロ（1ユーロ125円とすると25億円）」は換算が合わないため「12.5億円」に正した。「透明性とプライバシを改善は」→「プライバシの改善は」。あわせて GDPR が 2018/5/25 に施行済みである旨を補足 |
+| `DNET_SCLawElectronicDocuments.md` | 「2016年：上j機の金額基準」→「上記の金額基準」 |
+
+#### 移行メモ
+
+- `DNET_SCLawInfoSecITService.md` の CMMI-DEV のプロセス領域の表は、
+  元 Wiki が成熟度レベルを 4 列（2 / 3 / 4 / 5）で表す形式だったが、
+  値の置かれた列と値そのもの（2 - 5）が一致しない行が複数あったため、
+  値のほうを採用して 1 列にまとめた。
+  同ページの EAL の表も、結合セルを展開して平坦な表にした。
+
+- `DNET_SCLawInfoSecITService.md` の行頭空白による図
+  （CSF / ISMS / CIS Controls / PCI DSS の 4 象限）は、
+  フェンス付きコードブロックにした。
+
+- 元 Wiki の `[[SMS]]` は、リンク先が元 Wiki 側に存在しない（リンク切れ）ため
+  プレーン・テキストとした。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_SCLawInfoSecITService.md` の「概要（ISO/IEC 15408）」「概要（FIPS 140）」
+  「概要（PCI DSS）」「概要（CMMI）」「国内対応状況（ISO/IEC 15408）」
+  「国内対応状況（FIPS 140）」、
+  `DNET_AdvancedAMSecurity.md` の「各種攻撃手法（対策）」）。
+
+- `DNET_AdvancedAMSecurityAttacks.md` は、元 Wiki がほぼ全て
+  「SC：脅威」の各節への見出しリンクで構成されていたため、
+  リンク先を概要にまとめて記載したうえで、各項目は箇条書きに整理した。
+  `DNET_AdvancedAMSecurityCryptoAuth.md` の「その他の認証」配下も同様に
+  箇条書きにまとめた（ページ内から参照される「多要素認証（2FA）」は見出しとして残した）。
+
+- 元 Wiki の「自己証明型身分証明」は
+  「自己主権型アイデンティティ（SSI）」への転送のみのページだったため、
+  [自己主権型アイデンティティ（SSI）](DNET_SelfSovereignIdentity) を直接参照した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [Azure Kubernetes Service (AKS)](MS_AKS) / [無線LAN](MS_WirelessLAN) /
+  [SSL/TLS](MS_SSLTLS) / [SSH](MS_SSH) / [RDP](MS_RDP) / [VPN](MS_VPN) /
+  [暗号化アルゴリズム](MS_EncryptionAlgorithms) / [証明書](MS_Certificate) /
+  [TPM（Trusted Platform Module）](MS_TPM) /
+  [認証基盤](MS_AuthenticationInfrastructure) に張り替えた。
+
+- 本フェーズの 6 ページが移行されたことにより、
+  既存・新規あわせて 11 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 19 箇所を Markdown リンクに張り替えた
+  （`DNET_SCLaw.md` / `DNET_SCExam.md` / `DNET_SCBasics.md` /
+  `DNET_SCDefenseIDS.md` / `DNET_SCSystemDevelopment.md` /
+  `DNET_SCAuthAccessControl.md` / `DNET_SCLogAnalysisManagement.md` /
+  `DNET_SMSSending.md` / `DNET_PMPQualityManagement.md` /
+  `DNET_OpenArchitecture.md` ほか）。
+
+- 本フェーズで新たに参照された 1 ページ（「マルチシグ」）を TODO.md に予約した。
+
+### フェーズ66（4ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+1 ページあたりが大きい 4 ページ（元コンテンツ計 約 64KB）。
+SC：法制度の個人情報・マイナンバー／情報セキュリティ（法律とガイドライン）／
+内部統制と、SC：脅威 - DoS攻撃。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：法制度 - 個人情報、マイナンバー（法律と制度） | [`DNET_SCLawPersonalInfoMyNumber.md`](DNET_SCLawPersonalInfoMyNumber) | `dotnetdevinfra/` | 2023-03-04 |
+| SC：法制度 - 情報セキュリティ（法律とガイドライン） | [`DNET_SCLawInfoSecGuidelines.md`](DNET_SCLawInfoSecGuidelines) | `dotnetdevinfra/` | 2020-01-11 |
+| SC：法制度 - 内部統制に関する法制度 | [`DNET_SCInternalControlLaw.md`](DNET_SCInternalControlLaw) | `dotnetdevinfra/` | 2021-12-14 |
+| SC：脅威 - DoS攻撃 | [`DNET_SecurityThreatsDoS.md`](DNET_SecurityThreatsDoS) | `dotnetdevinfra/` | 2020-08-25 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCLawPersonalInfoMyNumber.md` | 「電子計算機を使用た個人情報を含む情報の集合体」→「使用した」。「内容を糧に変えられる。」→「勝手に変えられる。」。「国政庁長官」→「国税庁長官」。マイナンバーのガイドライン（事業者編）の表で「(A)事務範囲の明確化」と「(D)事務範囲の明確化」が同一名称なのは原文ママ |
+| `DNET_SCLawInfoSecGuidelines.md` | 電子署名法の骨子の「申請に成立したものと推定する。」→「真正に成立したものと推定する。」。通信傍受法の対象犯罪の「集団密航、」の末尾の読点を除いた。特定電子メール法の「（法律第137号）」は通信傍受法と同じ番号になっているが原文ママ |
+| `DNET_SCInternalControlLaw.md` | 米SOX法の経緯の「会計不祥事に向けて、-米国政府が制定」の余分なハイフンを除いた。「有力情報の完全性・正確性・正当性等」→「入力情報の」。「近年、増加、多様化　複雑化」の全角空白を「・」に改めた。なお IT事務処理統制と IT全般統制の評価内容は一般的な区分と入れ替わっている可能性があるため、原文ママとしたうえで注記した |
+| `DNET_SecurityThreatsDoS.md` | 行末に残っていた全角空白を除いた |
+
+#### 移行メモ
+
+- 同名の見出しが多数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした。
+  - `DNET_SCLawPersonalInfoMyNumber.md`：
+    「概要（マイナンバー法）」「概要（プライバシー・マーク制度）」「JIS Q 15001（規格）」
+  - `DNET_SCLawInfoSecGuidelines.md`：
+    「概要（コンピュータ犯罪）」「概要（サイバーセキュリティ基本法）」
+    「概要（経営ガイドライン）」「概要（電子署名法）」「概要（通信傍受法）」
+    「概要（特定電子メール法）」「法改正（サイバーセキュリティ基本法）」
+    「改正（通信傍受法）」「改正（特定電子メール法）」
+  - `DNET_SCInternalControlLaw.md`：
+    「概要（内部統制）」「概要（米SOX法）」「概要（日本版SOX法）」「概要（COBIT）」
+    「経緯（米SOX法）」「経緯（日本版SOX法）」
+  - `DNET_SecurityThreatsDoS.md`：
+    「影響（DoS）／（DDoS）／（DRDoS）／（EDoS）」「攻撃手法（〜）」「対策（〜）」
+    および各 Flood 攻撃の「（対策）」側（計 20 箇所超）
+
+- 元 Wiki の結合セル（`>` / `~`）を含む表は、GitHub Wiki では再現できないため、
+  セルの内容を展開して平坦な表にした
+  （個人情報保護法関連五法の構成、マイナンバーのガイドライン（事業者編）、
+  個人にまつわる情報の区別）。
+
+- `DNET_SCInternalControlLaw.md` の東芝事件の手口にあった行頭空白の 1 行（原価の式）は、
+  フェンス付きコードブロックにした。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+  本文の無い見出しは、その旨を明示した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [暗号化アルゴリズム](MS_EncryptionAlgorithms) / [証明書](MS_Certificate) /
+  [DNSサーバ](MS_DNSServer) に張り替えた。
+
+- 本フェーズの 4 ページが移行されたことにより、
+  既存・新規あわせて 11 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 17 箇所を Markdown リンクに張り替えた
+  （`DNET_SCLaw.md` / `DNET_SCExam.md` / `DNET_SCLawGDPR.md` /
+  `DNET_SecurityVulnerabilities.md` / `DNET_SCAvailabilityMeasures.md` /
+  `DNET_AdvancedAMSecurity.md` / `DNET_AdvancedAMSecurityAttacks.md` /
+  `DNET_AIProjectManagement.md` / `DNET_MachineLearning.md` /
+  `MS_AzureDDoSProtection.md` ほか）。
+
+### フェーズ67（9ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 58KB。高度午前の目次 3 ページ
+（コンピューター・システム / 技術要素 / 開発技術）と、
+その配下のシステム・ソフトウェア・ハードウェア、
+技術要素の MMI・マルチメディア・ネットワーク。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 高度午前 - コンピューター・システム | [`DNET_AdvancedAMComputerSystem.md`](DNET_AdvancedAMComputerSystem) | `dotnetdevinfra/` | 2019-08-12 |
+| 高度午前 - 技術要素 | [`DNET_AdvancedAMTechElements.md`](DNET_AdvancedAMTechElements) | `dotnetdevinfra/` | 2019-08-12 |
+| 高度午前 - 開発技術 | [`DNET_AdvancedAMDevTech.md`](DNET_AdvancedAMDevTech) | `dotnetdevinfra/` | 2019-08-12 |
+| 高度午前 - コンピューター・システム - システム | [`DNET_AdvancedAMSystem.md`](DNET_AdvancedAMSystem) | `dotnetdevinfra/` | 2020-08-25 |
+| 高度午前 - コンピューター・システム - ソフトウェア | [`DNET_AdvancedAMSoftware.md`](DNET_AdvancedAMSoftware) | `dotnetdevinfra/` | 2019-08-12 |
+| 高度午前 - コンピューター・システム - ハードウェア | [`DNET_AdvancedAMHardware.md`](DNET_AdvancedAMHardware) | `dotnetdevinfra/` | 2021-05-01 |
+| 高度午前 - 技術要素 - MMI（マンマシンインターフェイス） | [`DNET_AdvancedAMMMI.md`](DNET_AdvancedAMMMI) | `dotnetdevinfra/` | 2019-08-12 |
+| 高度午前 - 技術要素 - マルチメディア | [`DNET_AdvancedAMMultimedia.md`](DNET_AdvancedAMMultimedia) | `dotnetdevinfra/` | 2021-11-30 |
+| 高度午前 - 技術要素 - ネットワーク | [`DNET_AdvancedAMNetwork.md`](DNET_AdvancedAMNetwork) | `dotnetdevinfra/` | 2020-10-13 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AdvancedAMSystem.md` | アムダールの法則の式が「(1 - R) * R/A」と積になっていたが、改善対象外と改善対象の処理時間の和であるため「(1 - R) + R/A」に正した。「MTBFとMTTRの両方がX倍になった場合の故障率」は式が稼働率のものであるため「稼働率」に正した。「8 * 10~7 bit」などの `~` による指数表記は `^` に改めた |
+| `DNET_AdvancedAMSoftware.md` | 「断片化しためもりのデフラグメンテーション」→「メモリ」。「プログラマの明示的に指定が必要」→「明示的な指定が必要」 |
+| `DNET_AdvancedAMHardware.md` | 熱電変換素子の「ベーゼック効果」→「ゼーベック効果」。チャタリング除去の「RS型フリップフロップ（SRラッチ）」は元 Wiki のページ内アンカ（`#qea864c5`）がページ内に存在しなかったため、同ページの「RSフリップ・フロップ回路」へのリンクに直した |
+| `DNET_AdvancedAMMMI.md` | 見出し「二モニックコード」の「二」が漢数字だったため片仮名の「ニモニックコード」に正した |
+| `DNET_AdvancedAMMultimedia.md` | 「別名ギャギ : ジャギーノッチバック」の「ギャギ」→「ジャギー」。「ある点のの方向において」→「ある点の方向において」 |
+| `DNET_AdvancedAMNetwork.md` | 「Qos(Quality Of Service)」→「QoS」。CDM の「OCode Division Multiplexing」→「Code Division Multiplexing」。「単位時間に謝るビット数」→「誤るビット数」。「通信速度を約束しないさらに安価なサービスをと呼ぶ。」は直後の「ベストエフォート型」を指すため、その旨を補った |
+
+#### 移行メモ
+
+- 目次 3 ページ（コンピューター・システム / 技術要素 / 開発技術）は、
+  元 Wiki では本文の無い見出し（他ページへのリンク）が並ぶだけだったため、
+  箇条書きにまとめた。
+  同様に `DNET_AdvancedAMNetwork.md` の「プロトコル」「管理」配下、
+  `DNET_AdvancedAMHardware.md` の「メモリ」配下も箇条書きにまとめた。
+
+- 元 Wiki の行頭空白による図・式は、フェンス付きコードブロックにした
+  （`DNET_AdvancedAMSystem.md` のアムダールの法則・稼働率の式、
+  `DNET_AdvancedAMSoftware.md` のタスクのガント・チャートと領域割当、
+  `DNET_AdvancedAMHardware.md` のクロック構成図、
+  `DNET_AdvancedAMNetwork.md` の伝送時間の構成図と連立方程式）。
+
+- 元 Wiki の結合セル（`>`）を含む表は、GitHub Wiki では再現できないため、
+  セルの内容を展開して平坦な表にした
+  （`DNET_AdvancedAMNetwork.md` の「伝送時間」の選択肢の表）。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [通信技術](MS_CommunicationTechnologies) /
+  [ASP.NETで考慮すべきタイムアウト値](MS_ASPNETTimeoutValues) / [RAID](MS_RAID) /
+  [マルチタスク](MS_Multitasking) / [デザイン・パターン](MS_DesignPatterns) /
+  [SQL Server でのデッドロック](MS_SQLServerDeadlock) /
+  [物理メモリ管理](MS_PhysicalMemoryManagement) / [JavaScript](MS_JavaScript) /
+  [無線LAN](MS_WirelessLAN) / [IPv4, v6](MS_IPv4v6) / [TCP, UDP](MS_TCPUDP) /
+  [ネットワーク機器一覧](MS_NetworkDeviceList) / [DNSサーバ](MS_DNSServer) /
+  [ネットワークの基礎編](MS_NetworkBasics) / [スイッチの冗長化](MS_SwitchRedundancy) /
+  [ICMP](MS_ICMP) / [ルーティング プロトコル](MS_RoutingProtocols) /
+  [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols) /
+  [OSI参照モデル](MS_OSIReferenceModel) /
+  [Windowsネットワーク編](MS_WindowsNetworking) /
+  [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis) に張り替えた。
+
+- 本フェーズの 9 ページが移行されたことにより、
+  既存 4 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 10 箇所を
+  Markdown リンクに張り替えた
+  （`DNET_AdvancedExamAMPrep.md` / `DNET_AdvancedAMSecurity.md` /
+  `DNET_SCAvailabilityMeasures.md` / `DNET_Sensor.md`）。
+
+- 本フェーズで新たに参照された 1 ページ
+  （「高度午前 - 開発技術 - システム開発技術」）を TODO.md に予約した。
+
+### フェーズ68（5ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 77KB。高度午前のコンピュータ、基礎理論、
+技術要素 - データベース、開発技術 - ソフトウェア開発管理技術、
+プロジェクト・マネジメント。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 高度午前 - コンピューター・システム - コンピュータ | [`DNET_AdvancedAMComputer.md`](DNET_AdvancedAMComputer) | `dotnetdevinfra/` | 2021-04-28 |
+| 高度午前 - 基礎理論 | [`DNET_AdvancedAMBasicTheory.md`](DNET_AdvancedAMBasicTheory) | `dotnetdevinfra/` | 2022-07-27 |
+| 高度午前 - 技術要素 - データベース | [`DNET_AdvancedAMDatabase.md`](DNET_AdvancedAMDatabase) | `dotnetdevinfra/` | 2023-03-03 |
+| 高度午前 - 開発技術 - ソフトウェア開発管理技術 | [`DNET_AdvancedAMSoftwareDevMgmt.md`](DNET_AdvancedAMSoftwareDevMgmt) | `dotnetdevinfra/` | 2019-12-02 |
+| 高度午前 - プロジェクト・マネジメント | [`DNET_AdvancedAMProjectManagement.md`](DNET_AdvancedAMProjectManagement) | `dotnetdevinfra/` | 2019-08-12 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AdvancedAMComputer.md` | 見出し「省力電力機能」→「省電力機能」。フリンの分類の参考リンクが「SISD」の 3 回繰り返しになっていたため、本文に合わせて SISD / SIMD / MISD / MIMD に正した。「都度、ディスクを増設が必要。」→「ディスクの増設が必要。」 |
+| `DNET_AdvancedAMBasicTheory.md` | 「ル-プには、終了条件を記載する。」の「-」を長音記号に改めた。「探索手法」の「線形探索」「二分探索」に付いた説明文はそれぞれ「二分探索」「内挿探索」の性質と思われるが、原文ママとしたうえで注記した |
+| `DNET_AdvancedAMDatabase.md` | 元 Wiki では「制約と操作」と「関係演算」の 2 つの見出しが同一のアンカ（`#b2b075d7`）を持っていたが、GitHub Wiki では別々のアンカが生成される |
+| `DNET_AdvancedAMSoftwareDevMgmt.md` | 「変化駆手法」→「変化駆動型手法」。アジャイルの「Scram」→「Scrum」（3 箇所）。「日本で生産性して海外に輸出する」→「生産して」。「同党の技術」→「同等の技術」。ツール名の「Restyboard」「Scrumsiwe」は原文ママ |
+| `DNET_AdvancedAMProjectManagement.md` | 見出し「要因割当」および表の「要因」→「要員割当」「要員」。IFPUG法の「EI : 外部出力」は EO と重複するため「EI : 外部入力」に正した（「EQ : 外部参照」は原文ママ）。「構成管理の対象」は元 Wiki に「コチラが参考になる。」とあるだけでリンク先の記載が無いため、その旨を明示した |
+
+#### 移行メモ
+
+- 元 Wiki の結合セル（`>` / `~`）を含む表は、GitHub Wiki では再現できないため、
+  セルの内容を展開して平坦な表にした
+  （`DNET_AdvancedAMBasicTheory.md` の 26進数の対応表とカルノー図、
+  `DNET_AdvancedAMProjectManagement.md` の割当プラン A / B と開発要員投入計画）。
+  26進数の対応表はコードブロック、カルノー図は値のみの 5 列の表に整理し、
+  各軸の変数ラベルは表の直後に注記した。
+
+- 元 Wiki の行頭空白による筆算・論理式・図・擬似コードは、
+  フェンス付きコードブロックにした
+  （`DNET_AdvancedAMComputer.md` の CPI・パイプライン・平均アクセス時間の式、
+  `DNET_AdvancedAMBasicTheory.md` の基数変換・カルノー図の論理式・BNF・
+  逆ポーランド記法・再帰関数・近似計算、
+  `DNET_AdvancedAMDatabase.md` の関連エンティティ・関数従属の図、
+  `DNET_AdvancedAMProjectManagement.md` のソフトウェアの評価指標）。
+
+- `&color(red){DISTINCT};` による強調は太字にした（`DNET_AdvancedAMDatabase.md`）。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+  本文の無い見出しは、その旨を明示した。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [数値の計算方法](MS_NumericCalculation) /
+  [SQL Server 結合方式の問題を監視する](MS_SQLServerJoinMethodMonitoring) /
+  [DBMSのロック・分離戦略と同時実行制御](MS_DBMSLockingAndIsolation) /
+  [SQL Server の障害復旧](MS_SQLServerDisasterRecovery) /
+  [構成管理ツール](MS_ConfigurationManagementTools) に張り替えた。
+
+- 本フェーズの 5 ページが移行されたことにより、
+  既存・新規あわせて 13 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 19 箇所を Markdown リンクに張り替えた
+  （`DNET_AdvancedExamAMPrep.md` / `DNET_AdvancedAMComputerSystem.md` /
+  `DNET_AdvancedAMTechElements.md` / `DNET_AdvancedAMDevTech.md` /
+  `DNET_AdvancedAMHardware.md` / `DNET_Qualification.md` /
+  `DNET_ArtificialIntelligence.md` / `DNET_MachineLearning.md` /
+  `DNET_Pandas.md` / `DNET_Electronics.md` /
+  `DNET_IoTDeviceCommunication.md` / `DNET_TestToolsHistory.md` ほか）。
+
+### フェーズ69（4ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 74KB。高度午前の開発技術 - システム開発技術、
+システム戦略、経営戦略、企業と法務。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 高度午前 - 開発技術 - システム開発技術 | [`DNET_AdvancedAMSystemDevTech.md`](DNET_AdvancedAMSystemDevTech) | `dotnetdevinfra/` | 2022-04-15 |
+| 高度午前 - システム戦略 | [`DNET_AdvancedAMSystemStrategy.md`](DNET_AdvancedAMSystemStrategy) | `dotnetdevinfra/` | 2020-03-07 |
+| 高度午前 - 経営戦略 | [`DNET_AdvancedAMBusinessStrategy.md`](DNET_AdvancedAMBusinessStrategy) | `dotnetdevinfra/` | 2022-04-25 |
+| 高度午前 - 企業と法務 | [`DNET_AdvancedAMCorporateLegal.md`](DNET_AdvancedAMCorporateLegal) | `dotnetdevinfra/` | 2020-05-01 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AdvancedAMSystemDevTech.md` | INVEST の「Negotiatable」→「Negotiable」。「出荷前の修理費：50万/個」と「出荷前の修理費：200万/個」が同名になっていたが、前提と計算式の対応から後者を「出荷後の修理費」に正した |
+| `DNET_AdvancedAMSystemStrategy.md` | 「Requset For Informattion」→「Request For Information」。「ｼｽﾃﾑ化構想」の半角カタカナを全角に改めた。「IIBA（International Institute of Business Analysis」の閉じ括弧を補った。BABOK の「七つの知識エリア」、PMBOK の「九つの知識エリア」は原文ママ |
+| `DNET_AdvancedAMBusinessStrategy.md` | 「必用部品」→「必要部品」、「ソフトウェアウェア資産」→「ソフトウェア資産」。「アンゾフの成長戦略, 」の末尾の読点を除いた。「大学の研究活動」の特許に関する記述は原文ママとし、[SC：法制度 - 知的財産権を保護するための法律](DNET_SCIPLaw)への参照を補った |
+| `DNET_AdvancedAMCorporateLegal.md` | 変形労働時間制の「紙業終業時間」→「始業終業時間」。「商取引に関する法律」の「特別商取引法」→「特定商取引法」（同ページの他の記載に合わせた）。損益分岐点の式の「変動比"率"」の引用符を除いた |
+
+#### 移行メモ
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_AdvancedAMSystemStrategy.md` の
+  「情報戦略（全体最適化計画）」「情報戦略（事業継続計画）」、
+  「投資対効果の評価」「投資対効果の評価（参照）」）。
+
+- 元 Wiki の結合セル（`>` / `~`）とセル内改行による縦書きを含む表は、
+  GitHub Wiki では再現できないため、平坦な表にした
+  （`DNET_AdvancedAMSystemDevTech.md` のシステム開発におけるテスト、
+  `DNET_AdvancedAMBusinessStrategy.md` の開発スピードの向上、
+  `DNET_AdvancedAMCorporateLegal.md` の製品の部品表・投資の意思決定・
+  利益確保の販売量の算出）。
+
+- 元 Wiki の行頭空白による図・式は、フェンス付きコードブロックにした
+  （`DNET_AdvancedAMSystemDevTech.md` のデマルコのライフサイクル図と
+  エラー埋め込み法・全数検査の計算、
+  `DNET_AdvancedAMBusinessStrategy.md` の顧客生涯価値の計算式）。
+
+- `&color(red){...};` による強調は太字にした。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+  本文の無い見出し（他ページへのリンク）が並ぶだけの箇所
+  （`DNET_AdvancedAMCorporateLegal.md` の「知的財産権」「セキュリティ関連法規」配下）は
+  箇条書きにまとめた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への URL リンクは、
+  移行済みの [デザイン・パターン](MS_DesignPatterns) /
+  [スレッドのスタック](MS_ThreadStack) に張り替えた。
+
+- 本フェーズの 4 ページが移行されたことにより、
+  既存・新規あわせて 19 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）
+  計 31 箇所を Markdown リンクに張り替えた
+  （`DNET_AdvancedExamAMPrep.md` / `DNET_AdvancedAMDevTech.md` /
+  `DNET_PMPCommon.md` / `DNET_PMPQualityManagement.md` /
+  `DNET_PMPOPMPortfolioManagement.md` / `DNET_PMPOPMProgramLifecycle.md` /
+  `DNET_DataAnalysis.md` / `DNET_DataScientist.md` / `DNET_DXPoints.md` /
+  `DNET_Marketing.md` / `DNET_ProductionEngineering.md` /
+  `DNET_ProjectSelectionCommittee.md` / `DNET_PolicyAppealPoints.md` /
+  `DNET_ServiceOperationMaintenance.md` / `DNET_STBasics.md` /
+  `DNET_STBSCKPIKGI.md` / `DNET_SCLawInfoSecGuidelines.md` /
+  `DNET_SCLawInfoSecITService.md` ほか）。
+
+これで「高度午前」シリーズは、
+残り「高度午前 - サービス・マネジメント - システム監査」と
+「高度午前Ⅰ - 応用情報の過去問（３年分）」の 2 ページとなった。
+
+### フェーズ70（7ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 84KB。PMP：試験シリーズ（テクニックを除く全ページ）。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP：試験 - ガイダンス | [`DNET_PMPExamGuidance.md`](DNET_PMPExamGuidance) | `dotnetdevinfra/` | 2019-03-03 |
+| PMP：試験 - 共通、環境、役割 | [`DNET_PMPExamCommon.md`](DNET_PMPExamCommon) | `dotnetdevinfra/` | 2019-03-10 |
+| PMP：試験 - 立上 | [`DNET_PMPExamInitiating.md`](DNET_PMPExamInitiating) | `dotnetdevinfra/` | 2022-12-01 |
+| PMP：試験 - 計画 | [`DNET_PMPExamPlanning.md`](DNET_PMPExamPlanning) | `dotnetdevinfra/` | 2019-06-30 |
+| PMP：試験 - 実行 | [`DNET_PMPExamExecuting.md`](DNET_PMPExamExecuting) | `dotnetdevinfra/` | 2022-07-22 |
+| PMP：試験 - 監視・制御 | [`DNET_PMPExamMonitoring.md`](DNET_PMPExamMonitoring) | `dotnetdevinfra/` | 2020-08-25 |
+| PMP：試験 - 終結 | [`DNET_PMPExamClosing.md`](DNET_PMPExamClosing) | `dotnetdevinfra/` | 2019-03-08 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMPExamGuidance.md` | プロジェクト経験の表のヘッダ「PJ名 \ プロセス群」は Markdown の表で紛らわしいため「PJ名 / プロセス群」とした |
+| `DNET_PMPExamCommon.md` | 「カバナンス・レベル」→「ガバナンス・レベル」、「イテレーディブ」→「イテレーティブ」、「変化駆手法」→「変化駆動型手法」 |
+| `DNET_PMPExamInitiating.md` | 「アプトプット」→「アウトプット」。「（突出していなくても影響度あるステークホルダーは居る？」の閉じ括弧を補った |
+| `DNET_PMPExamPlanning.md` | 「フィードバッグ・応答」→「フィードバック・応答」、「Requset For Informattion」→「Request For Information」、「PMがコントール可能」→「コントロール」、「経済価格調査つき定額契約」→「経済価格調整つき定額契約」。「Q : Quality（品質」等の閉じ括弧を補った |
+| `DNET_PMPExamExecuting.md` | 「納入者（サプライヤ、ベンダー、コンストラクター」の閉じ括弧を補った |
+| `DNET_PMPExamMonitoring.md` | 「PBM」→「PMB（パフォーマンス測定ベースライン）」（同ページ内の他の記載および `DNET_PMPPlanning.md` に合わせた）。「計画書、文書の更新（PMB変更など」の閉じ括弧を補った |
+| `DNET_PMPExamClosing.md` | 「教訓の特定・収取」→「教訓の特定・収集」。「調達文書入札文書」は列挙と判断し「調達文書、入札文書」とした |
+
+#### 移行メモ
+
+- `&color(red){...};` による強調は太字にした。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 元 Wiki 側にも存在しないページ内アンカを指していたリンクは、
+  内容から妥当な参照先に置き換えた
+  （`DNET_PMPExamPlanning.md` の「前提条件・制約条件」→ [PMP：試験 - 立上](DNET_PMPExamInitiating)、
+  「CV, CPIの差異」→ [PMP：アーンド・バリュー（EV）](DNET_PMPEarnedValue)）。
+
+- `DNET_PMPExamMonitoring.md` には「その他」という見出しが 2 箇所あり
+  GitHub Wiki でアンカが衝突するため、基礎知識側を「その他（基礎知識）」とした。
+
+- `DNET_PMPExamExecuting.md` の「統合系」節から自節へ張られていたリンクは
+  自己参照になるためプレーン・テキストとした。
+
+- 表（`DNET_PMPExamGuidance.md` のプロジェクト経験、
+  `DNET_PMPExamMonitoring.md` の XXX委員会、
+  `DNET_PMPExamPlanning.md` のクラッシング／ファスト・トラッキングと脅威／好機）は
+  GitHub の表に変換した。
+
+- 本フェーズの 7 ページが移行されたことにより、
+  既存 6 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 18 箇所を
+  Markdown リンクに張り替えた
+  （`DNET_PMPExam.md` / `DNET_PMPTeamManagement.md` /
+  `DNET_PMPGroupDecision.md` / `DNET_AdvancedAMProjectManagement.md` /
+  `DNET_AdvancedAMSoftwareDevMgmt.md` / `DNET_ProductionEngineering.md`）。
+
+これで「PMP：試験」シリーズは、残り「PMP：試験 - テクニック」の 1 ページとなった。
+
+### フェーズ71（7ページ・添付1件）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 74KB。PMP：試験 - テクニック、PMP：PDU の 2 ページ、
+および技術・ブロックチェーン系の小ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP：試験 - テクニック | [`DNET_PMPExamTechniques.md`](DNET_PMPExamTechniques) | `dotnetdevinfra/` | 2020-02-05 |
+| PMP：PDU - コンピテンシー | [`DNET_PMPPDUCompetency.md`](DNET_PMPPDUCompetency) | `dotnetdevinfra/` | 2024-09-20 |
+| PMP：PDU - PMプラクティス | [`DNET_PMPPDUPractice.md`](DNET_PMPPDUPractice) | `dotnetdevinfra/` | 2022-08-26 |
+| マルチシグ | [`DNET_MultiSig.md`](DNET_MultiSig) | `dotnetdevinfra/` | 2018-02-15 |
+| 足を引っ張る進歩主義者 | [`DNET_ObstructiveProgressive.md`](DNET_ObstructiveProgressive) | `dotnetdevinfra/` | 2023-12-04 |
+| SVGとVue | [`DNET_SVGAndVue.md`](DNET_SVGAndVue) | `dotnetdevinfra/` | 2018-03-12 |
+| LangFlowのURLComponentのテスト | [`DNET_LangFlowURLComponentTest.md`](DNET_LangFlowURLComponentTest) | `dotnetdevinfra/` | 2025-06-17 |
+
+添付ファイル
+
+| 元ページ名 | 元の添付ファイル | 配置ファイル |
+| --- | --- | --- |
+| 足を引っ張る進歩主義者 | project_comedy_l.gif | `DNET_ObstructiveProgressive_1.gif` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMPExamTechniques.md` | 「リクス・ブレークダウン・ストラクチャ」→「リスク〜」。「(c) クロスビー（フィリップ・B・クロスビー」等の閉じ括弧を補った。「何を問っているか？」→「問うているか？」 |
+| `DNET_PMPPDUCompetency.md` | 「情報にリチーチする方法」→「リサーチ」。「（OSSC加入」「（反感耐性」等の閉じ括弧を補った。末尾に `~` が付いていた URL（`jomll8aro-537`）を正した |
+| `DNET_PMPPDUPractice.md` | SMART の「Result-based」は原文ママ（一般には Relevant / Result-oriented とも表記される）とし、その旨を移行メモに記した |
+| `DNET_MultiSig.md` | 参考リンクの「orangeitems’s diary」の全角アポストロフィを半角にした。本ページが 2018 年時点の情報である旨を移行メモに補った |
+| `DNET_SVGAndVue.md` | 元ページは見出しのみで本文が無いスタブ・ページのため、その旨を明記して移行した |
+| `DNET_LangFlowURLComponentTest.md` | 元ページは見出しも「戻る」も無く 2 行だけのため、取得対象コンテンツはそのまま残し、タイトル・戻る・概要を補った |
+
+#### 移行メモ
+
+- `&color(red){...};` による強調は太字にした。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_PMPExamTechniques.md` の「概要（ITTO）」、
+  `DNET_PMPPDUCompetency.md` の「参考（PMCDF）」「参考（PM-CFW）」、
+  `DNET_MultiSig.md` の「メリット（マルチシグ）」「メリット（ホット・ウォレット）」
+  「メリット（コールド・ウォレット）」など）。
+  また、`DNET_PMPExamTechniques.md` で内容が無く見出しだけだった「プロジェクトの」は
+  「プロジェクトの判断材料」とし、`DNET_PMPPDUCompetency.md` の「技術 > 生産技術系」は
+  アンカに `>` を含めないため「技術、生産技術系」とした。
+
+- `DNET_PMPPDUCompetency.md` の PMCDF / PM-CFW の図は、元 Wiki ではセル結合
+  （`>` / `~`）を使った表で階層を表現していたが、GitHub Wiki ではセル結合を
+  再現できないため、結合していた内容を展開したフラットな表にした。
+
+- `DNET_PMPExamTechniques.md` の行頭空白による計算式は、
+  フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの 12 ページ（[.NETバージョンアップ](MS_DotNetVersionUpgrade) /
+  [.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform) /
+  [.NET Coreバージョンアップ](MS_DotNetCoreUpgrade) /
+  [.NETの署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms) /
+  [OAuth / OpenID Connectによる課題解決](MS_OAuthOIDCProblemSolving) /
+  [SameSite属性の件](MS_SameSiteAttribute) /
+  [WSL上での.NET Core開発](MS_DotNetCoreOnWSL) /
+  [コンテナのチェーン](MS_ContainerChain) /
+  [AKSをセキュアに利用する構築デモ](MS_AKSSecureDemo) / [CI/CD](MS_CICD) /
+  [DevOps](MS_DevOps) / [開発支援ツール](MS_DevelopmentSupportTools)）へのリンクに
+  張り替えた。Open棟梁 Wiki（opentouryo.osscons.jp）は未移行のため URL のまま残した。
+
+- 「マルチシグ」の「戻る」先である「ブロックチェーン」は未移行のため、
+  予約ファイル名表記（`` `DNET_Blockchain.md` ``）のままとした。
+
+- 本フェーズの 7 ページが移行されたことにより、
+  既存 14 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 33 箇所を
+  Markdown リンクに張り替えた
+  （`DNET_PMPExam.md` / `DNET_PMPCommon.md` / `DNET_PMPPDU.md` / `DNET_PMPOPM.md` /
+  `DNET_PMPPlanningRisk.md` / `DNET_PMPPlanningTime.md` /
+  `DNET_AdvancedAMCorporateLegal.md` / `DNET_AdvancedAMProjectManagement.md` /
+  `DNET_AdvancedAMSystemStrategy.md` / `DNET_AdvancedAMSecurityCryptoAuth.md` /
+  `DNET_ArchitectureAstronaut.md` / `DNET_Technology.md` / `DNET_DXPoints.md` /
+  `DNET_ServiceValue.md` ほか、本フェーズで作成した PMP：試験シリーズを含む）。
+
+これで「PMP：試験」シリーズは完了し、「PMP：PDU」シリーズは
+残り「PMセミナー」「アジャイル関連」の 2 ページとなった。
+
+### フェーズ72（7ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 80KB。PMP：PDU の残り 2 ページ、高度午前の最後のシステム監査、
+および企画・生産技術・Android 系のページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| PMP：PDU - PMセミナー | [`DNET_PMPPDUSeminar.md`](DNET_PMPPDUSeminar) | `dotnetdevinfra/` | 2022-08-26 |
+| PMP：PDU - アジャイル関連 | [`DNET_PMPPDUAgile.md`](DNET_PMPPDUAgile) | `dotnetdevinfra/` | 2024-09-20 |
+| 高度午前 - サービス・マネジメント - システム監査 | [`DNET_AdvancedAMSystemAudit.md`](DNET_AdvancedAMSystemAudit) | `dotnetdevinfra/` | 2020-08-25 |
+| ビジネスモデル・キャンバス | [`DNET_BusinessModelCanvas.md`](DNET_BusinessModelCanvas) | `dotnetdevinfra/` | 2021-02-27 |
+| マルチサイド・プラットフォーム | [`DNET_MultiSidedPlatform.md`](DNET_MultiSidedPlatform) | `dotnetdevinfra/` | 2020-03-19 |
+| 生産性事例収集項目例 | [`DNET_ProductivityDataItems.md`](DNET_ProductivityDataItems) | `dotnetdevinfra/` | 2020-03-12 |
+| Androidのデバッグ - トラブルシュート | [`DNET_AndroidDebuggingTroubleshoot.md`](DNET_AndroidDebuggingTroubleshoot) | `dotnetdevinfra/` | 2018-03-28 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_PMPPDUSeminar.md` | 「リクス評価表」→「リスク評価表」、「COCOM」→「COCOMO」、「権利の貴族」→「権利の帰属」、「当前の品質」→「当然の品質」 |
+| `DNET_PMPPDUAgile.md` | 「Redyな状態」→「Readyな状態」、「優先慎位付き」→「優先順位付き」、「チーム感依存関係」→「チーム間依存関係」、「リクスの対応」→「リスクの対応」、「価値駆動形開発」→「価値駆動型開発」。財務指標の「NPN」は「NPV（正味現在価値）」の誤記と判断し修正した |
+| `DNET_AdvancedAMSystemAudit.md` | 「予備調」→「予備調査」、「取集」→「収集」、「従てヒアリング」→「従って」、「必用なら」→「必要なら」、「確率論を持ちい」→「用い」、「結果が帰るか」→「返るか」、「発生するすることなく」→「発生することなく」。監査リスクの式は「固有リスク」だが説明が「固定リスク」となっていたため式に合わせて統一した |
+| `DNET_BusinessModelCanvas.md` | 「しなければならなにこと」→「しなければならないこと」、「バリューコレステレーション」→「バリューコンステレーション」。差別価格の「バージョニング（バージョニング）」は原文ママ |
+| `DNET_MultiSidedPlatform.md` | 「Idp」表記を「IdP」に統一した |
+| `DNET_ProductivityDataItems.md` | 「Webリッチクライアント」の参照先表記を、リンク先の見出し名に合わせて「C/S物理 n 層」とした |
+
+#### 移行メモ
+
+- `&color(red){...};` による強調は太字にした。
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 元 Wiki 側にも存在しないページ内アンカを指していたリンク
+  （`DNET_AdvancedAMSystemAudit.md` の「システム監査人」）はプレーン・テキストとした。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （`DNET_PMPPDUSeminar.md` の「概要（品質管理）」、
+  `DNET_BusinessModelCanvas.md` の「概要（ジョブ理論）」、
+  `DNET_MultiSidedPlatform.md` の「User・Client（連携方式）」
+  「外部サービス（連携方式）」「認証サイト（ユースケース）」など、
+  `DNET_AndroidDebuggingTroubleshoot.md` の「エラー・メッセージ（〜）」
+  「解決（〜）」「参考（〜）」）。
+
+- セル結合（`>` / `~`）を使った表は GitHub Wiki では再現できないため、
+  結合していた内容を展開したフラットな表または箇条書きにした
+  （`DNET_ProductivityDataItems.md` の工数・見積／実績比較・業種分類例、
+  `DNET_PMPPDUAgile.md` の KPT）。
+  `DNET_PMPPDUAgile.md` のスクラム・イベント参加者の表は、末尾の見出しセルが
+  「プロダクト・バックログ・リファインメント（最終日」で切れていたため
+  「（最終日の最後）」と補った。
+
+- 元 Wiki の行頭空白によるエラー・メッセージやコマンドは、
+  フェンス付きコードブロックにした（`DNET_AndroidDebuggingTroubleshoot.md`）。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの [.NET言語](MS_DotNetLanguages) / [C Sharp](MS_CSharp) /
+  [VB.NET](MS_VBNET) / [Visual Basic for Applications (VBA)](MS_VBA) /
+  [Cordova Tools Extension](MS_CordovaToolsExtension) / [OAuth](MS_OAuth) への
+  リンクに張り替えた。
+
+- 「ビジネスモデル・キャンバス」の「戻る」先である「スタートアップ」、
+  「Stripe」、`DNET_PMPPDUSeminar.md` が参照する「ISO/IEC 20000 及び ITIL」は
+  未移行のため、予約ファイル名表記（`` `DNET_○○.md` ``）のままとした。
+
+- 本フェーズの 7 ページが移行されたことにより、
+  既存 13 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 23 箇所を
+  Markdown リンクに張り替えた
+  （`DNET_PMPPDU.md` / `DNET_PMPOPM.md` / `DNET_PMPPDUPractice.md` /
+  `DNET_PMPPDUCompetency.md` / `DNET_AdvancedAMServiceManagement.md` /
+  `DNET_AdvancedAMSystemStrategy.md` / `DNET_SCManagement.md` /
+  `DNET_SCInternalControlLaw.md` / `DNET_ServiceEstimation.md` /
+  `DNET_ServicePlanning.md` / `DNET_ServiceOperationMaintenance.md` /
+  `DNET_SaaSDesignPoints.md` / `DNET_SIBusinessAndEstimation.md` /
+  `DNET_EngineerVsManager.md`）。
+
+これで「PMP」シリーズ（試験・PDU）は完了し、
+「高度午前」シリーズは残り「高度午前Ⅰ - 応用情報の過去問（３年分）」の 1 ページとなった。
+
+### フェーズ73（1ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ 約 78KB。SC（情報処理安全確保支援士）午後試験の
+パターン＆プラクティスの単一・大ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：試験 - 午後 - パターン＆プラクティス | [`DNET_SCExamAfternoonPatterns.md`](DNET_SCExamAfternoonPatterns) | `dotnetdevinfra/` | 2020-10-20 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCExamAfternoonPatterns.md` | 「何が別のギミック」→「何か別のギミック」、「攻撃社」→「攻撃者」、「再起クエリ」→「再帰クエリ」、「複合化」→「復号化」、「用語たが」→「用語だが」、「レースコレクション」→「レース・コンディション」、「実現的」→「現実的」、「バーション」→「バージョン」、「Hideden」→「Hidden」、「ISAP」→「ISAPI」、「前者都合」→「全社都合」、「観戦情報」→「感染情報」、「有効化予測可能」→「有効か予測可能」、「(CROS)」→「(CORS)」。「抑止・抑制効果抑止・抑制効果」の重複と「申請の事実を確認する」の重複表現を正した |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 本ページは「専門基礎力系」と「専門応用力系」で同名の見出しが多数あり、
+  GitHub Wiki ではアンカが衝突するため、応用側に「（応用）」を付し、
+  その他の重複も括弧で文脈を補って一意にした
+  （「電子メール（経路）」「電子メール（通信）」「電子メール（フィルタリング）」、
+  「サンドボックス（権限）」「サンドボックス（Public Client）」、
+  「可変のIPアドレス（分離）」「可変のIPアドレス（フィルタリング）」、
+  「レース・コンディション（テスト）」「WAF、IPS、IDS（テスト）」、
+  「その他（専門基礎力系）」「その他（情シス・マター系）」「その他（応用）」など、
+  計 30 箇所以上）。
+
+- 元 Wiki の行頭空白によるコマンド・コード・設定例（bash ShellShock のテスト結果、
+  SPF の TXT レコード、CONNECT メソッド、ディレクトリ・トラバーサルなど）は、
+  フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの 20 ページ
+  （[サーバ信頼セキュリティ モデル](MS_ServerTrustSecurityModel) /
+  [暗号化アルゴリズム](MS_EncryptionAlgorithms) /
+  [LDAPプロトコルでのディレクトリ・エントリ検索処理](MS_LDAPDirectorySearch) /
+  [HTTP](MS_HTTP) / [セキュリティ強化のHTTPヘッダ](MS_SecurityHTTPHeaders) /
+  [SSL/TLS](MS_SSLTLS) / [SSH](MS_SSH) / [無線LAN](MS_WirelessLAN) /
+  [ASP.NET Identity](MS_ASPNETIdentity) / [LoA(Level of Assurance)](MS_LoA) /
+  [証明書](MS_Certificate) / [SAML](MS_SAML) /
+  [OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth) /
+  [認証基盤](MS_AuthenticationInfrastructure) /
+  [コード・アクセス・セキュリティ](MS_CodeAccessSecurity) / [メール](MS_Mail) /
+  [CORS (Cross-Origin Resource Sharing)](MS_CORS) / [DNSサーバ](MS_DNSServer) /
+  [Azure上でのテスト](MS_TestingOnAzure) /
+  [CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures)）へのリンクに張り替えた。
+
+- 未移行の「SC：試験 - 午後 - 情報処理安全確保支援士の過去問」「SC：脅威」、
+  および本フェーズで新たに参照された「SC：試験 - 午後 - 用語一覧」
+  （`DNET_SCExamAfternoonGlossary.md` として TODO.md に予約）は、
+  予約ファイル名表記（`` `DNET_○○.md` ``）のままとした。
+
+- 本ページが移行されたことにより、`DNET_SCExam.md` の予約ファイル名表記
+  1 箇所を Markdown リンクに張り替えた。
+
+### フェーズ74（2ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 70KB。SC の脅威（大ページ）とブロックチェーン。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：脅威 | [`DNET_SecurityThreats.md`](DNET_SecurityThreats) | `dotnetdevinfra/` | 2021-01-14 |
+| ブロックチェーン | [`DNET_Blockchain.md`](DNET_Blockchain) | `dotnetdevinfra/` | 2021-02-10 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SecurityThreats.md` | 「所得を試みる」→「取得を試みる」、「データの複合」→「データの復号」、「事項制限」→「実行制限」、「セションID固定攻撃」→「セッションID固定攻撃」、「不完パケット」→「不完全パケット」、「認識ししてしまう」→「認識してしまう」、「攻撃一般的」→「攻撃一般」、「プロシキ」→「プロキシ」、「現状評価基準 (Temporary Metrics)」→「(Temporal Metrics)」。TCP FINスキャンの「RSTが返ったら標的サービスは稼働している。」は同節の他のステルス・スキャンの記述と整合しないため「稼働していない。」に正した。人的脅威の対策の表の「#」列が 1, 2, 2 となっていたため 1, 2, 3 に正した |
+| `DNET_Blockchain.md` | 本ページは 2021 年時点の情報であり、参考リンクの一部は現在アクセスできない可能性がある旨を移行メモに補った |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_SecurityThreats.md` は「種類」「対策」「影響」「攻撃手法」「対応」「分類」
+  といった見出しが複数の節で繰り返されており GitHub Wiki ではアンカが衝突するため、
+  括弧で親の文脈を補って一意にした
+  （「種類（災害）」「対策（障害）」「影響（ポート・スキャン）」「攻撃手法（BOF）」など、
+  計 20 箇所以上）。「ウィルス検出」「サイドチャネル攻撃」も同名の見出しが 2 箇所
+  あったため、それぞれ「ウィルス検出（対策）」「サイドチャネル攻撃（暗号化・復号化）」とした。
+
+- `DNET_Blockchain.md` も「参考」「分散型台帳技術」「コンセンサス・アルゴリズム」の
+  見出しがそれぞれ複数あったため、括弧で文脈を補って一意にした。
+
+- 元 Wiki の表のセル内改行の記法は、HTML の改行タグに置き換えた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの [メール](MS_Mail) / [DNSサーバ](MS_DNSServer) /
+  [XSS対策の実装方針](MS_XSSCountermeasures) / [HTTPヘッダ](MS_HTTPHeader) /
+  [CSRF(XSRF)対策の実装方針](MS_CSRFCountermeasures) に張り替えた。
+
+- 本フェーズの 2 ページが移行されたことにより、
+  既存 24 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 52 箇所を
+  Markdown リンクに張り替えた。マイクロソフト系技術情報 Wiki 側の 3 ファイル
+  （`MS_AzureWAFSecurity.md` / `MS_CSRFCountermeasures.md` / `MS_FgCF.md`）も
+  同様に張り替えた。
+
+これで「SC」シリーズは、残り「SC：試験 - 午後 - 情報処理安全確保支援士の過去問」
+「SC：試験 - 午前Ⅱ - 情報処理安全確保支援士の過去問」「SC：試験 - 午後 - 用語一覧」の
+3 ページとなった。
+
+### フェーズ75（2ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 75KB。SC（情報処理安全確保支援士）試験の過去問 2 ページ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SC：試験 - 午後 - 情報処理安全確保支援士の過去問 | [`DNET_SCExamAfternoonPastExams.md`](DNET_SCExamAfternoonPastExams) | `dotnetdevinfra/` | 2021-05-17 |
+| SC：試験 - 午前Ⅱ - 情報処理安全確保支援士の過去問 | [`DNET_SCExamAM2PastExams.md`](DNET_SCExamAM2PastExams) | `dotnetdevinfra/` | 2020-12-27 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SCExamAfternoonPastExams.md` | 「エンベロープFrom書き換えないと」→「エンベロープFromを書き換えないと」、「改ざんれないよう」→「改ざんされないよう」、「ディテイール」→「ディテール」、「DEPが聞いている」→「DEPが効いている」、「モヤモヤが感ある」→「モヤモヤ感がある」、「じゃくて」→「じゃなくて」、「クラアント認証」→「クライアント認証」、「テストフェース」→「テストフェーズ」、「WPA-PKS」→「WPA-PSK」、「フィードバッグ」→「フィードバック」、「攻撃社」→「攻撃者」、「日経xTEXH」→「日経xTECH」 |
+| `DNET_SCExamAM2PastExams.md` | 「Cカードによる認証」→「ICカードによる認証」、「DNSの再起クエリ」→「再帰クエリ」、「漢字が降ってない」→「漢字が振ってない」、「識的に考えて」→「常識的に考えて」。「JVE識別子」は `SC：脅威` の記載に合わせて「JVN識別子」とした |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_SCExamAfternoonPastExams.md` は「午後Ⅰ」「午後Ⅱ」の下に同じ年度・季節の
+  見出しが並び GitHub Wiki ではアンカが衝突するため、年度は午後Ⅱ側に「（午後Ⅱ）」を付し、
+  季節は「秋（午後Ⅰ・平成31年）」のように区分と年度を補って一意にした。
+  内容が無く「...」だけだった見出しも、対象年度を補って一意にした。
+  「問に適切に対応する系」から「理詰め系」へのリンクは、元 Wiki 側に存在しない
+  ページ内アンカを指していたため、「理詰め系（理系）」に張り替えた。
+
+- `DNET_SCExamAM2PastExams.md` は「対策」「その他」「DNS関連」「電子メール関連」
+  「マルウェア関連」「基礎」といった見出しが複数の節で繰り返されており
+  GitHub Wiki ではアンカが衝突するため、括弧で親の文脈を補って一意にした
+  （「DNS関連（脆弱性）」「電子メール関連（対策技術）」「その他（他区分）」など）。
+
+- 元 Wiki の行頭空白によるコード・計算例・SQL は、
+  フェンス付きコードブロックにした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの 22 ページ（[メール](MS_Mail) /
+  [CORS (Cross-Origin Resource Sharing)](MS_CORS) /
+  [Web Authentication API](MS_WebAuthenticationAPI) / [SSL/TLS](MS_SSLTLS) /
+  [ワンタイム・パスワード](MS_OneTimePassword) /
+  [TPM（Trusted Platform Module）](MS_TPM) / [TCP, UDP](MS_TCPUDP) /
+  [ネットワークの基礎編](MS_NetworkBasics) / [DNSサーバ](MS_DNSServer) /
+  [証明書失効リスト (CRL)](MS_CertificateRevocationList) /
+  [暗号化アルゴリズム](MS_EncryptionAlgorithms) /
+  [クレームベース認証](MS_ClaimsBasedAuthentication) / [証明書](MS_Certificate) /
+  [バックアップの基礎知識](MS_BackupBasics) / [SAML](MS_SAML) /
+  [HTTPヘッダ](MS_HTTPHeader) / [XSS対策の実装方針](MS_XSSCountermeasures) /
+  [SSH](MS_SSH) / [XML署名・暗号](MS_XMLSignatureEncryption) / [IPsec](MS_IPsec) /
+  [VPN](MS_VPN) / [無線LAN](MS_WirelessLAN)）へのリンクに張り替えた。
+
+- 未移行の「SC：試験 - 午後 - 用語一覧」「高度午前Ⅰ - 応用情報の過去問（３年分）」は、
+  予約ファイル名表記（`` `DNET_○○.md` ``）のままとした。
+
+- 本フェーズの 2 ページが移行されたことにより、
+  既存 3 ファイル（`DNET_SCExam.md` / `DNET_SCExamAfternoonPatterns.md` /
+  本フェーズで作成した `DNET_SCExamAfternoonPastExams.md`）の
+  予約ファイル名表記 計 15 箇所を Markdown リンクに張り替えた。
+
+これで「SC」シリーズは、残り「SC：試験 - 午後 - 用語一覧」の 1 ページとなった。
+
+### フェーズ76（2ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 84KB。SM の法制度（ISO/IEC 20000 及び ITIL）と
+SC 午後の用語一覧。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| SM：法制度 - ISO/IEC 20000 及び ITIL | [`DNET_SMLawISO20000ITIL.md`](DNET_SMLawISO20000ITIL) | `dotnetdevinfra/` | 2021-02-13 |
+| SC：試験 - 午後 - 用語一覧 | [`DNET_SCExamAfternoonGlossary.md`](DNET_SCExamAfternoonGlossary) | `dotnetdevinfra/` | 2020-10-14 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_SMLawISO20000ITIL.md` | 「Measureable」→「Measurable」、「日本工業規格」→現行名称の「日本産業規格」、「検討中開発中で」→「検討中・開発中で」。「コンポーネント障害インパクト分析（SFA）」は同じ節のサービス障害分析（SFA）と略号が重複しており、一般的な略号である「CFIA」の誤記と判断し修正した。サービス継続計画の「可用性の目標c)復旧の要求事項」は規格の項番が混入していたため 2 項目に分けた。見出し「サービス・サポート（統合的制御プロセス」の閉じ括弧を補った |
+| `DNET_SCExamAfternoonGlossary.md` | 「もう２つのメッセージ（第二原像）」→第二原像計算困難性の定義から「もう１つのメッセージ（第二原像）」。「NIPS・NIPS」→「NIDS・NIPS」、「PEPA」→「PEAP」、「Refer」→「Referer」、「POSでも」→「POSTでも」、「AjaX系」→「Ajax系」、「プロシキ」→「プロキシ」、「IPD/IDS」→「IPS/IDS」、「動的IPアドレスにも対応していない」→「動的IPアドレスには対応していない」、AES の鍵長「128/198/256」→「128/192/256」 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_SMLawISO20000ITIL.md` は「概要」「目次」の見出しが複数あり
+  GitHub Wiki でアンカが衝突するため、括弧で文脈を補って一意にした
+  （「概要（ISO/IEC 20000）」「概要（JIS Q 20000）」「目次（JIS Q 20000）」）。
+
+- `DNET_SCExamAfternoonGlossary.md` は「某書チェック・シート」と「サプリ」で
+  同名の見出し（経路系／分離系／集約系／権限系／暗号系／通信系／認証系／テスト系／
+  Public Client系／マルウェア系／フィルタリング系／セキュア・コーディング系／
+  情シス・マター系／その他）が並び GitHub Wiki ではアンカが衝突するため、
+  それぞれ「（チェック・シート）」「（サプリ）」を付して一意にした（計 28 箇所）。
+
+- `%%…%%` による打ち消しは `<del>` タグに置き換えた。
+
+- JIS Q 20000 の引用部分は、元 Wiki のとおり全角カンマ（，）を用いた
+  規格本文の表記のままとした。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの [暗号化アルゴリズム](MS_EncryptionAlgorithms) /
+  [証明書失効リスト (CRL)](MS_CertificateRevocationList) / [IPsec](MS_IPsec) /
+  [SSL/TLS](MS_SSLTLS) / [認証基盤](MS_AuthenticationInfrastructure) に張り替えた。
+
+- 本フェーズの 2 ページが移行されたことにより、
+  既存 6 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 9 箇所を
+  Markdown リンクに張り替えた
+  （`DNET_SMLaw.md` / `DNET_SCManagement.md` / `DNET_SCLawInfoSecITService.md` /
+  `DNET_AdvancedAMServiceManagementSM.md` / `DNET_PMPPDUSeminar.md` /
+  `DNET_SCExamAfternoonPatterns.md` / `DNET_SCExamAfternoonPastExams.md`）。
+  あわせて、これらのページの移行メモにあった「未移行のため予約ファイル名表記のまま」
+  という記述のうち、本フェーズで解消したものを削除・更新した。
+
+これで「SC」シリーズおよび「SM」シリーズは完了した。
+
+### フェーズ77（2ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 83KB。高度午前Ⅰの過去問まとめと E資格の試験対策。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 高度午前Ⅰ - 応用情報の過去問（３年分） | [`DNET_AdvancedAM1AppliedInfoPastExams.md`](DNET_AdvancedAM1AppliedInfoPastExams) | `dotnetdevinfra/` | 2022-04-25 |
+| E資格：試験対策 | [`DNET_EExamPrep.md`](DNET_EExamPrep) | `dotnetdevinfra/` | 2025-05-28 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_AdvancedAM1AppliedInfoPastExams.md` | 稼働率の式「MTTR / (MTBF MTTR)」は演算子が欠落し分子も誤っていたため「MTBF / (MTBF + MTTR)」に正した。ページフォールトの式「P = Z-ｙ/x-y」は括弧を補って「P = (Z-y)/(x-y)」とした（値は原文どおり 0.75）。「SRAM（フリップフロップ回路の不揮発性メモリ）」は SRAM が揮発性メモリであるため「揮発性メモリ」に正した。「クラスC：先頭ビットが1110」→「クラスD」。「ランザクション証跡」→「トランザクション証跡」、「非常複雑」→「非常に複雑」、「言的利用」→「限定的利用」、「サンプルリング」→「サンプリング」、「幅射」→「輻射」、「VLIW(Very Long Instruction word)」→「Word」。重複記載されていた「パイプライン処理」の 2 ブロックは 1 つにまとめた |
+| `DNET_EExamPrep.md` | 「技術進歩が活発では頻繁に変更」→「活発で頻繁に変更」、「言語モデルはの確率的に」→「言語モデルは確率的に」、「暗記するのは難い」→「暗記するのは難しい」、「なんとなかる」→「なんとかなる」、「得に」→「特に」、「黒本チャレンジしても」→「黒本にチャレンジしても」 |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 同名の見出しが複数あり GitHub Wiki でアンカが衝突するため、
+  括弧で文脈を補って一意にした
+  （`DNET_AdvancedAM1AppliedInfoPastExams.md` の
+  「メモリ（コンピュータ構成要素）」「メモリ（ハードウェア）」
+  「入出力デバイス（コンピュータ構成要素）」「入出力デバイス（ハードウェア）」
+  「システム監査（詳細）」、
+  `DNET_EExamPrep.md` の「E資格（Qiita）」「E資格（zenn）」「その他（試験対策）」
+  「その他（DNN）」「その他（詳細）」「認定プログラム（参考）」
+  「基礎（数学）」「応用（数学）」「高度なモデル（数学）」）。
+
+- `DNET_AdvancedAM1AppliedInfoPastExams.md` の PM理論の表は、元 Wiki では
+  2×2 のマトリックスを見出し行なしで表現していたため、
+  縦軸（P機能）・横軸（M機能）の見出しを補ったフラットな表にした。
+
+- 元 Wiki の行頭空白によるコード・図・シラバス抜粋は、
+  フェンス付きコードブロックにした。
+
+- `%%…%%` による打ち消しは `<del>` タグに置き換えた。
+
+- マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
+  URL リンクは、移行済みの [IPv4, v6](MS_IPv4v6) / [RAID](MS_RAID) /
+  [証明書失効リスト (CRL)](MS_CertificateRevocationList) に張り替えた。
+
+- 本フェーズの 2 ページが移行されたことにより、
+  既存 13 ファイルの予約ファイル名表記（`` `DNET_○○.md` ``）計 14 箇所を
+  Markdown リンクに張り替えた
+  （`DNET_AdvancedExamAMPrep.md` / `DNET_DS.md` / `DNET_IoT.md` /
+  `DNET_SCExam.md` / `DNET_STExam.md` / `DNET_Sensor.md` /
+  `DNET_SCExamAM2PastExams.md` / `DNET_SCExamAfternoonPastExams.md` /
+  `DNET_STExamAM2PastExams.md` / `DNET_DataMiningCRISPDM.md` /
+  `DNET_DeepLearningBackpropagation.md` / `DNET_LLMUseCases.md` /
+  `DNET_MachineLearningTheory.md` / `DNET_StatisticalAnalysis.md`）。
+  あわせて、これらのページの移行メモにあった「未移行のため予約ファイル名表記のまま」
+  という記述のうち、本フェーズで解消したものを削除した。
+
+- 「G検定：試験対策」は未移行のため、
+  予約ファイル名表記（`` `DNET_GExamPrep.md` ``）のままとした。
+
+これで「高度午前」シリーズは完了した。
+
+### フェーズ78（2ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 76KB。マーケティング系の Google Digital Workshop と
+企画系のスタートアップ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Google Digital Workshop | [`DNET_GoogleDigitalWorkshop.md`](DNET_GoogleDigitalWorkshop) | `dotnetdevinfra/` | 2020-10-13 |
+| スタートアップ | [`DNET_Startup.md`](DNET_Startup) | `dotnetdevinfra/` | 2021-11-15 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_GoogleDigitalWorkshop.md` | 「見ている人の集中力がれて」→「集中力が切れて」、「登録を催すま」→「登録を促す」、「Pintarest」→「Pinterest」、「食ベログ」→「食べログ」、「eコーマス」→「eコマース」、「客様リスト」→「お客様リスト」、「アクセスができかった」→「アクセスができなかった」、「キャンペーンの中Adに」→「キャンペーンの中に」、「速度をテストは」→「速度のテストは」、「得られ。」→「得られる。」。動画の指標に「コメント」が 2 回記載されていたため 1 つにまとめた |
+| `DNET_Startup.md` | 「湾曲して眺めている」→「歪曲して眺めている」、「成長いていく」→「成長していく」、「リツィート」→「リツイート」、「no-bording」→「on-boarding」、「コホート分析で図り」→「測り」、「次のフィードバッグする」→「次にフィードバックする」、「ユーザーと話しして」→「ユーザーと話をして」、「外部委費用」→「外部委託費用」、「デーブマクルーア」→「デーブ・マクルーア」、「-100万人がそこそこ好き。」→「100万人が…」、「少数に熱狂的に愛する」→「愛される」。モチベーションの表の項番が 1,2,3,4,6,7,8（5 が欠番）となっていたため 1〜7 に振り直した。「捨てるべき習慣」に見出し文が混入していた行を整理し、カスタマージャーニーの重複例を 1 つにまとめた |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものが他ページ・同ページ内へのリンクになっていた箇所は多数あるが、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の本文に置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_GoogleDigitalWorkshop.md` は同名の見出しが多数あり
+  GitHub Wiki ではアンカが衝突するため、括弧で文脈を補って一意にした
+  （「無料（Webサービス）」「有料（Webサービス）」「無料（ツール）」「有料（ツール）」、
+  「機能（携帯電話）」「機能（EC サイト）」、「時間（指標）」「時間（携帯電話）」、
+  「その他（ソーシャル メディア）」「その他（eコマース）」、
+  「検索エンジン（実店舗型）」「Webサイト（実店舗型）」
+  「携帯電話（スマホ）（実店舗型）」「e コマース（海外）」など、計 15 箇所）。
+  見出し「有料機能」は、本文から参照されている内容に合わせて「絞り込み機能」とした。
+
+- 元 Wiki の赤字強調は太字にした。
+
+- 本フェーズの 2 ページが移行されたことにより、
+  既存 2 ファイル（`DNET_ServicePlanning.md` / `DNET_BusinessModelCanvas.md`）の
+  予約ファイル名表記 計 3 箇所を Markdown リンクに張り替えた。
+  あわせて `DNET_BusinessModelCanvas.md` の移行メモにあった
+  「未移行のため予約ファイル名表記のまま」という記述を削除した。
+
+- 「Google Digital Workshop」は TODO.md に未登録だったため、
+  `DNET_GoogleDigitalWorkshop.md` として新規に移行した。
+
+- いずれも 2020〜2021 年時点の情報であり、
+  Google AdWords（現 Google 広告）などサービス名称が現在は変更されているものがある。
+
+### フェーズ79（1ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ 約 71KB の単一ページ。SaaS 設計のポイントから辿る UI/UX の大部。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| UI/UX | [`DNET_UIUX.md`](DNET_UIUX) | `dotnetdevinfra/` | 2026-01-08 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_UIUX.md` | 「重要が変化する」→「重要度が変化する」、「身体的の負担」→「身体的な負担」、「Ulzard」→「Uizard」、「フループルーフ」→「フールプルーフ」、「意思決定に称される」→「意思決定に供される」、「負担増加に成っている」→「負担増加になっている」。ダークパターンの名称を一般的な表記に修正（「ロッチ・モーテル」→「ローチ・モーテル」、「スネーキング」→「スニーキング」、「フェイク・サージェンシー」→「フェイク・アージェンシー」、「ディスガイズ・サブスクリプション / Disguised Ads」→「ディスガイズド・サブスクリプション / Disguised Subscription」） |
+
+#### 移行メモ
+
+- 元 Wiki で見出しそのものがページ内アンカへのリンクになっていた箇所
+  （「UIデザインと基本ルール」「UIとの違い」「ユーザビリティとの違い」）は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の箇条書きに置いた。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は、
+  見出しから生成される GitHub Wiki のアンカに張り替えた（計 30 箇所）。
+
+- 同名の見出しが複数あり GitHub Wiki ではアンカが衝突するため、
+  括弧で文脈を補って一意にした
+  （「定義と本質（UX）」「定義と本質（ユーザビリティ）」、
+  「概要（ユーザビリティ・テスト）」「概要（テスト結果の分析）」、
+  「実施（ユーザビリティ・テスト）」「実施（テスト結果の分析）」、
+  「その他（詳細）」「その他（基本ルール）」「その他（進め方）」）。
+
+- 他サイト（techinfoofmicrosofttech）へのリンク
+  「OSのシェル」は `MS_Shell` に張り替えた。
+
+- 「G検定：試験対策」は未移行のため、
+  「AIの公平性・包括性（`DNET_GExamPrep.md` の該当節）」の形で残した。
+
+- 「UI/UX」が移行されたことにより、
+  `DNET_SaaSDesignPoints.md` の予約ファイル名表記 1 箇所を Markdown リンクに張り替えた。
+
+### フェーズ80（1ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ 約 76KB の単一ページ。Udemy の LLM エンジニアリング講座（全8週）の受講メモ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| LLM Engineering：Master AI、Large Language Models＆Agents | [`DNET_UdemyLLMEngineering.md`](DNET_UdemyLLMEngineering) | `dotnetdevinfra/` | 2026-06-29 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_UdemyLLMEngineering.md` | 「ML/DN/LM」→「ML/DL/LLM」、「そのとファインチューニング」→「そのファインチューニング」、「文字単語の中間」→「文字と単語の中間」、「以降コレラをまとめた」→「以降これらをまとめた」、「LLMをのタスクに対する」→「LLM のタスクに対する」、「チャンキング戦略の見直、」→「チャンキング戦略の見直し、」、「価格を推定を人間による予測」→「価格の推定を、人間による予測」。Week6 Day4 の「[Day3>#pe1f8ba1]]」は PukiWiki のリンク記法が壊れていたため同ページ内リンクとして復旧した。Week8 の「分類木」は、実際に用いているのが RandomForestRegressor（回帰）であり表題も「ランダムフォレスト回帰」であることから「回帰木」に修正した |
+
+#### 移行メモ
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- Week1〜Week8 に「Day1」〜「Day5」の見出しが重複し
+  GitHub Wiki ではアンカが衝突するため、
+  「Day1（Week1）」のように括弧で週を補って一意にした（計 41 見出し）。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロック（`requirements.txt`）は、
+  フェンス付きコードブロックにした。
+
+- 未移行の兄弟ページ（`DNET_UdemyAgenticAI.md` / `DNET_LLMStartHere.md` /
+  `DNET_MasterVibeCoding.md`）は予約ファイル名表記のままとした。
+
+- 本ページが移行されたことにより、既存 4 ファイル
+  （`DNET_LLMChatTools.md` / `DNET_LLMCodingAgent.md` / `DNET_LangChain.md` /
+  `DNET_TextGenerationTransformer.md`）の予約ファイル名表記 計 4 箇所を
+  Markdown リンクに張り替えた。
+
+### フェーズ81（2ページ・添付なし）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 79KB。Udemy のエージェント講座と、
+LLM から学習を始めたい人向けのオリジナル・ロードマップ。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| The Complete Agentic AI Engineering Course (2025) | [`DNET_UdemyAgenticAI.md`](DNET_UdemyAgenticAI) | `dotnetdevinfra/` | 2026-06-29 |
+| オリジナル・コンテンツ（イキナリLLMからスタートしたい） | [`DNET_LLMStartHere.md`](DNET_LLMStartHere) | `dotnetdevinfra/` | 2026-06-29 |
+
+添付ファイルは無し。
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_UdemyAgenticAI.md` | 「明示的制御が必要とが確認された」→「明示的制御が必要であることが確認された」、「実験的な試として」→「実験的な試みとして」、「機能に付いて説明」→「機能について説明」、「Magenta One」→「Magentic-One」。Week1 Day1 の「[OpenAI API]]を使った」は PukiWiki のリンク記法が壊れていたため復旧した。Week3 Day4 の「5つのメモリタイプ」は実際に列挙されているのが 4 種類（長期・短期・実体・文脈）であるため「4つのメモリタイプ」に修正した。「スライド」の節は元 Wiki が「...」のみで内容が無いため、その旨を注記した |
+| `DNET_LLMStartHere.md` | LlamaIndex 節の「LangChainの概要」→「LlamaIndexの概要」、「構築構造化データ抽出」→「構造化データ抽出」、「スクリプト系特融の互換性」→「スクリプト系特有の互換性」、「利用例、P実装例」→「利用例、実装例」、「Spacesの用なUIは無し」→「Spaces のような UI は無し」、「LoRA/QLORA fine-tuning」→「LoRA/QLoRA fine-tuning」 |
+
+#### 移行メモ
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_UdemyAgenticAI.md` は Week1〜Week6 に「Day1」〜「Day5」の見出しが重複し
+  GitHub Wiki ではアンカが衝突するため、
+  「Day1（Week1）」のように括弧で週を補って一意にした（計 30 見出し）。
+
+- `DNET_LLMStartHere.md` は見出しそのものが他ページへのリンクになっていた箇所が
+  多数あるため、見出しをプレーン・テキストとし、
+  リンクは直下の箇条書きに置いた（計 11 箇所）。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  フェンス付きコードブロックにした。
+  取り消し線（`%%…%%`）は `<del>` に置き換えた。
+
+- 元 Wiki が `[[LangGraph>LangChain]]` のように
+  LangGraph の表記で LangChain ページを指していた箇所は、
+  元の指定どおり [LangChain](DNET_LangChain) に張り替えた
+  （`DNET_LangGraph.md` は別に存在するが、元 Wiki の指定を尊重した）。
+
+- 「G検定：試験対策」「Master Vibe Coding with AI Coding Agents：Claude Code...」は
+  未移行のため、予約ファイル名表記のままとした。
+
+- 本フェーズの 2 ページが移行されたことにより、既存 13 ファイルの
+  予約ファイル名表記 計 40 箇所を Markdown リンクに張り替えた
+  （`DNET_AutoGen.md` / `DNET_CrewAI.md` / `DNET_Cursor.md` / `DNET_LangGraph.md` /
+  `DNET_LLMChatTools.md` / `DNET_LLMCodingAgent.md` / `DNET_MCP.md` /
+  `DNET_OpenAIAgentsSDK.md` / `DNET_Python.md` /
+  `DNET_TextGenerationTransformer.md` / `DNET_UdemyLLMEngineering.md` ほか）。
+
+### フェーズ82（3ページ・添付1件）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 66KB。部会活動の記録、G検定の試験対策、ページ雛形。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| 部会メモ | [`DNET_MeetingMemo.md`](DNET_MeetingMemo) | `dotnetdevinfra/` | 2025-04-16 |
+| G検定：試験対策 | [`DNET_GExamPrep.md`](DNET_GExamPrep) | `dotnetdevinfra/` | 2026-06-23 |
+| テンプレ | [`DNET_Template.md`](DNET_Template) | `dotnetdevinfra/` | 2020-04-01 |
+
+添付ファイル
+
+| 元ページ名 | 元ファイル名 | 配置先ファイル |
+| --- | --- | --- |
+| 部会メモ | `PV_Graph.png` | `dotnetdevinfra/DNET_MeetingMemo_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_MeetingMemo.md` | 「そいう意味で」→「そういう意味で」、「MultiPurposeMobileBackend（IdP/STS）」→「（mBaaS）」（本文の説明が mBaaS のテンプレートであるため）、「Docker On Rasbian」→「Docker On Raspbian」 |
+| `DNET_GExamPrep.md` | 「MINST」→「MNIST」、「制限付きボルツマンマシン（RBN）」→「（RBM）」、「大脳基底核の働きを模倣の働きを模倣」／「大脳皮質の働きを模倣の働きを模倣」の重複を解消、「ドロニー・ブルックス」→「ロドニー・ブルックス」、「エリック・ブリィニョルフソン」→「エリック・ブリニョルフソン」、「湯科技」→「商湯科技」、「アポロン」→「アポロ」、「ソフトバン」→「ソフトバンク」、見出し「学習データの」→「学習データの取り扱い」。CB Insights のユニコーン企業数（2018）が「計278／米132／中79／他1」で合計と一致しないため「他：67社」に修正した |
+| `DNET_Template.md` | 元 Wiki のページ雛形であり内容は骨組みのみ。本文の無い下位見出し「概要yyy」は同列の見出しとして並べた |
+
+#### 移行メモ
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_MeetingMemo.md` は年ごとに同名の見出しが重複し
+  GitHub Wiki ではアンカが衝突するため、
+  括弧で年を補って一意にした（計 27 見出し）。
+  `DNET_GExamPrep.md` も「自動運転」「その他」が重複するため
+  括弧で文脈を補った。
+
+- 元 Wiki で見出しそのものがリンクになっていた箇所は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の箇条書きに置いた。
+
+- 元 Wiki の赤字強調（`&color(red){…};`）は太字に、
+  取り消し線（`%%…%%`）は `<del>` に置き換えた。
+  行頭空白によるプレフォーマット・ブロックはフェンス付きコードブロックにした。
+
+- Open 棟梁 Wiki（opentouryo.osscons.jp）は未移行のため、
+  「リリース情報」「営業コンテンツ」「部会メモ（2021〜2023年）」は
+  予約ファイル名表記のままとし、TODO.md に 4 行を追加した
+  （`OTR_SalesContents.md` / `OTR_MeetingMemo2021.md` /
+  `OTR_MeetingMemo2022.md` / `OTR_MeetingMemo2023.md`）。
+  「棟梁（トップページ）」は移行済みの `OTR_FrontPage.md` に張り替えた。
+
+- 「部会メモ」「テンプレ」は TODO.md に未登録だったため、
+  それぞれ `DNET_MeetingMemo.md` / `DNET_Template.md` として新規に移行した。
+
+- 「G検定：試験対策」が移行されたことにより、既存 9 ファイル
+  （`DNET_CNN.md` / `DNET_ChatGPT.md` / `DNET_DS.md` / `DNET_DeepLearning.md` /
+  `DNET_EExamPrep.md` / `DNET_LLMStartHere.md` / `DNET_OpenAI.md` /
+  `DNET_UIUX.md` ほか）の予約ファイル名表記 計 9 箇所を
+  Markdown リンクに張り替え、`DNET_EExamPrep.md` / `DNET_LLMStartHere.md` の
+  移行メモにあった「未移行のため予約ファイル名表記のまま」という記述を削除した。
+
+- `DNET_MeetingMemo.md` は 2018〜2022 年、`DNET_GExamPrep.md` は
+  2023 年 3 月受験時点の記録であり、内容は当時のものである。
+
+### フェーズ83（2ページ・添付1件）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ計 約 52KB。オンライン決済サービスの Stripe と、認証基盤の Keycloak。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Stripe | [`DNET_Stripe.md`](DNET_Stripe) | `dotnetdevinfra/` | 2021-09-30 |
+| Keycloak | [`DNET_Keycloak.md`](DNET_Keycloak) | `dotnetdevinfra/` | 2025-05-23 |
+
+添付ファイル
+
+| 元ページ名 | 元ファイル名 | 配置先ファイル |
+| --- | --- | --- |
+| Keycloak | `login.png` | `dotnetdevinfra/DNET_Keycloak_1.png` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_Stripe.md` | 「紛争の原因となるの詐欺行為」→「紛争の原因となる詐欺行為」、「PDF添付ファイルを証拠として」→「PDF添付ファイルとして証拠として」、「顧客が撤退したとしても」→「顧客が撤回したとしても」、「表示エクスポート可能」→「表示・エクスポート可能」、「現在の価格を取得。。」→「現在の価格を取得。」、「Subscriptionactivity自動的に」→「Subscription activity は自動的に」、「希望の検証動作に対応するDIを渡す」→「…対応するIDを渡す」 |
+| `DNET_Keycloak.md` | 「MVC_sample」→「MVC_Sample」（他の箇所の表記に合わせた）、「HttpUtility.HtmlEncodeでエンコをする」→「…エンコードをする」 |
+
+#### 移行メモ
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- `DNET_Stripe.md` は同名の見出しが複数あり GitHub Wiki ではアンカが衝突するため、
+  括弧で文脈を補って一意にした
+  （「次のステップ（トークン化 / 請求 / 定期購読）」「参考（概要）」
+  「概要（チャージバック）」「その他（参考）」）。
+
+- 元 Wiki で見出しそのものがリンクになっていた箇所
+  （`DNET_Stripe.md` の「チャージバックへの対応」「紛争のテスト用のカード番号」
+  「API keys」「Webhook」）は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の箇条書きに置いた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロックは、
+  言語を指定したフェンス付きコードブロックにした
+  （`DNET_Keycloak.md` は json / yaml / xml / javascript / shell）。
+  赤字強調（`&color(red){…};`）は太字にした。
+
+- `DNET_Keycloak.md` の JWKS の `x5c` と SAML メタデータの `X509Certificate` は
+  同一の証明書が繰り返し掲載され極端に長いため、
+  本文中の 1 箇所（`SHA256RSA_Keycloak.cer` の例）を残し、
+  他は「...（中略）...」に短縮した。
+
+- 本フェーズの 2 ページが移行されたことにより、既存 5 ファイル
+  （`DNET_AuthenticationInfrastructure.md` / `DNET_MultiSidedPlatform.md` /
+  `DNET_OnlinePaymentService.md` / `DNET_PayJP.md` / `DNET_WebPay.md`）の
+  予約ファイル名表記 計 6 箇所を Markdown リンクに張り替え、
+  未移行ページが無くなった 3 ファイルの移行メモから
+  「未移行のページはファイル名を予約し…」の記述を削除した。
+
+- いずれも当時の記録であり、Stripe の API（Checkout / Orders / Relay など）や
+  Keycloak の `jboss/keycloak` イメージ・`/auth` パスを含む URL 体系は
+  現在では大きく変更されている点に注意。
+
+### フェーズ84（1ページ・添付6件）
+
+配置先: `dotnetdevinfra/`
+
+元コンテンツ 約 329KB。ダンプ中で最大級の単一ページで、
+Udemy の 3 週間コース（Week 1〜3 × Day 1〜5）の受講メモと実践手順。
+
+| 元ページ名 | 移行先ファイル | 配置先 | 元の更新日 |
+| --- | --- | --- | --- |
+| Master Vibe Coding with AI Coding Agents：Claude Code... | [`DNET_MasterVibeCoding.md`](DNET_MasterVibeCoding) | `dotnetdevinfra/` | 2026-07-13 |
+
+添付ファイル
+
+| 元ファイル名 | 配置先ファイル |
+| --- | --- |
+| `1.png` | `dotnetdevinfra/DNET_MasterVibeCoding_1.png` |
+| `2.png` | `dotnetdevinfra/DNET_MasterVibeCoding_2.png` |
+| `3.png` | `dotnetdevinfra/DNET_MasterVibeCoding_3.png` |
+| `4.png` | `dotnetdevinfra/DNET_MasterVibeCoding_4.png` |
+| `log1.txt` | `dotnetdevinfra/DNET_MasterVibeCoding_log1.txt` |
+| `log2.txt` | `dotnetdevinfra/DNET_MasterVibeCoding_log2.txt` |
+
+#### 正誤・補足
+
+| ページ | 内容 |
+| --- | --- |
+| `DNET_MasterVibeCoding.md` | 「第三週の内容に従いをClaude Codeで処理した結果」→「…従いClaude Codeで処理した結果」、スライド名の「Al Coder Week n」→「AI Coder Week n」。引用しているコードブロック内の綴り（`root fause` など）は引用元の記述をそのまま残した |
+
+#### 移行メモ
+
+- Week 1〜3 に「Day 1」〜「Day 5」の見出しが重複し
+  GitHub Wiki ではアンカが衝突するため、
+  「Day 1（Week 1）」のように括弧で週を補って一意にした（計 15 見出し）。
+  また「VS Code + GitHub Copilot」が
+  「様々なツールのYOLOを試す」と「10段階計画」の双方にあるため、
+  それぞれ「（YOLO）」「（10段階計画）」を補った。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は GitHub Wiki では再現できないため、
+  - 同一ページ内のアンカは、見出しから生成されるアンカに張り替え、
+  - 他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 元 Wiki で見出しそのものが他サイトへのリンクになっていた
+  「VS+GHC：Northwind WinForms / WebForms」は、
+  GitHub Wiki では見出しからアンカが生成されるため、
+  見出しをプレーン・テキストとし、リンクは直下の箇条書きに置いた。
+
+- 元 Wiki の行頭空白によるプレフォーマット・ブロック（プロンプト例、
+  AGENTS.md / CLAUDE.md / SKILL.md の内容、エージェントの出力ログなど）は、
+  フェンス付きコードブロックにした。ブロック内にコードフェンスを含むものは、
+  4 個以上のバックティックで囲んでいる。
+
+- 本ページが移行されたことにより、既存 13 ファイルの
+  予約ファイル名表記 計 16 箇所を Markdown リンクに張り替えた
+  （`DNET_Cursor.md` / `DNET_GenAIProgramming.md` / `DNET_GoogleAntigravity.md` /
+  `DNET_LLMCodingAgent.md` / `DNET_LLMStartHere.md` / `DNET_MCP.md` /
+  `DNET_OpenAICodex.md` / `DNET_TextGenerationTransformer.md` /
+  `DNET_UdemyAgenticAI.md` / `DNET_UdemyLLMEngineering.md` ほか）。
+  あわせて、予約表記が無くなった 6 ファイルの移行メモから
+  「未移行のため予約ファイル名表記のまま」という記述を削除した。
+
+- 本ページは 2026 年 2 月頃までの受講・検証記録であり、
+  ツール名・モデル名・料金プランは執筆時点のものである。
+
+### dotnetdevinfra/ のフォルダ振り分け（2026-09-10）
+
+`dotnetdevinfra/` 直下にあった移行済みファイル
+（ページ 717 件と添付 297 件。`DNET_FrontPage.md` / `_Header.md` / `_Readme.txt` を除く）を、
+フォルダ階層に振り分けた。
+
+- 2026-09-10：人手で作成済みのフォルダ構成に、エージェントが初回の振り分けを行った。
+  各ページの「戻る」リンク（親ページ）を辿り、`DNET_FrontPage.md` と
+  `DNET_Service.md` / `DNET_SaaSDesignPoints.md` の構成に対応付けた主要ページに
+  最初に行き着いたフォルダとした。
+  Git 管理外（未追跡）のファイルのため `git mv` ではなく通常の移動で行った。
+- 2026-09-11：人手でフォルダの追加・統廃合と再配置を行い、下表の構成になった。
+- 添付ファイルは、ファイル名の接頭辞（`ページ名_`）が一致するページと同じフォルダに置いている。
+
+#### 現在の構成
+
+| フォルダ | md | 添付 | 主な内容 |
+| --- | --- | --- | --- |
+| `devenv/` | 1 | 0 | 開発環境 |
+| `devenv/caas/` | 18 | 13 | CaaS（Open PaaS）、Kubernetes、OpenShift、Cloud Foundry、Helm |
+| `devenv/cloud/` | 19 | 3 | クラウド、AWS / GCP、VM 起動後のセットアップ、WSL2 / Azure Bastion の Ubuntu 環境 |
+| `devenv/container/` | 14 | 0 | Docker、Dockerfile、Docker Compose（ASP.NET Core / RDBMS / NoSQL 等） |
+| `devenv/javascript/` | 16 | 0 | JavaScript、ECMAScript、Node.js、Deno |
+| `devenv/python/` | 7 | 6 | Python、NumPy、Pandas、Matplotlib |
+| `devenv/tool/` | 4 | 0 | セキュリティ脆弱性対策ツール、OWASP ZAP、テスト・ツール類の歴史、ノーコード・ローコード |
+| `devenv/tool/general/` | 6 | 0 | 汎用開発支援ツール |
+| `devenv/tool/git/` | 9 | 0 | Git、Git の GUI ツール（SourceTree / TortoiseGit / GitHub Desktop 等） |
+| `devenv/tool/iac/` | 8 | 0 | クラウド・インフラ自動化ツール（Terraform / Ansible / Chef 等） |
+| `devenv/tool/ide/` | 9 | 2 | 統合開発環境（IDE）、Jupyter、Google Colaboratory |
+| `devenv/tool/pkgmgr/` | 8 | 0 | パッケージ管理システム（npm / Yarn / bower） |
+| `devenv/tool/xplat/` | 14 | 2 | クロスプラットフォーム開発ツール（Flutter / Dart / Unity） |
+| `else/` | 12 | 1 | その他（成果物、用語集、リモワ、動画、子供向け、部会メモ、テンプレ） |
+| `else/da/` | 24 | 10 | 各種データ分析の例（宇露戦争シリーズを含む） |
+| `else/translation/` | 5 | 3 | 翻訳関連 |
+| `oss/` | 5 | 0 | OSS（ライセンス、開発方法論、ビジネスモデル、導入事例） |
+| `oss/ghs/` | 16 | 0 | GitHub、GitLab、GitBucket、プルリクエスト |
+| `oss/java/` | 5 | 3 | Java |
+| `oss/linux/` | 35 | 89 | Linux、Linux の基礎・手順、.NET on Linux、Linux 上で動く Windows |
+| `service/` | 5 | 0 | サービス、構築、運用・保守、価値、マネジメント・システム |
+| `service/dx/` | 4 | 0 | DX のポイント、DX 設計のポイント、ユースケース検証、ビッグデータ |
+| `service/dx/aibi/` | 24 | 3 | BI / AI、人工知能（AI）、データ・マイニング、データ分析、Kaggle |
+| `service/dx/aibi/cognitive/` | 11 | 21 | 画像処理とコンピュータビジョン、音声処理、言語処理、OpenCV |
+| `service/dx/aibi/dl/` | 18 | 44 | 深層学習、生成系 AI、ニューラルネットワーク各種 |
+| `service/dx/aibi/dl/llm/` | 58 | 38 | テキスト生成系（Transformer系）、LLM の PE / RAG / FT / エージェント、推論エージェント |
+| `service/dx/aibi/ml/` | 7 | 1 | 機械学習、強化学習 |
+| `service/dx/hadoop/` | 23 | 0 | 分散処理、Hadoop、Spark、Asakusa Framework |
+| `service/dx/iot/` | 24 | 0 | IoT、Raspberry Pi、Wio、Node-RED |
+| `service/dx/nosql/` | 15 | 0 | NoSQL、MongoDB、Cassandra、Elasticsearch、Redis |
+| `service/dx/pipeline/` | 14 | 34 | データパイプライン、EAI / ETL、Apache NiFi、Kafka |
+| `service/estimation/` | 3 | 0 | 見積 |
+| `service/planning/` | 10 | 1 | 企画 |
+| `service/qualification/` | 1 | 0 | 資格 |
+| `service/qualification/aam/` | 26 | 0 | 高度午前 |
+| `service/qualification/ds/` | 12 | 7 | DS（データアナリスト）、DS の数学、統計、E資格、G検定 |
+| `service/qualification/pmp/` | 48 | 0 | PMP、PfMP、PgMP |
+| `service/qualification/sc/` | 30 | 0 | SC（情報処理安全確保支援士） |
+| `service/qualification/sm/` | 4 | 0 | SM（IT サービスマネージャ） |
+| `service/qualification/st/` | 11 | 0 | ST（IT ストラテジスト） |
+| `service/saas/` | 4 | 0 | SaaS設計のポイント、その他の技術、連携OSS確認項目、AWS SaaS Boost |
+| `service/saas/auth/` | 10 | 1 | 認証基盤、ゼロトラスト、Keycloak、自己主権型アイデンティティ、マルチサイド・プラットフォーム |
+| `service/saas/coretech/` | 4 | 1 | 要素技術、ブロックチェーン、QRコード |
+| `service/saas/extservices/` | 17 | 0 | 外部サービス（オンライン決済、通知、チャット、mBaaS、サーバレス） |
+| `service/saas/infra/` | 13 | 2 | インフラ（Apache / nginx、SSL、OSS-DB、DNS、HTTPキャッシュ、CDN、API ゲートウェイ） |
+| `service/saas/ui/` | 1 | 0 | UI/UX |
+| `service/saas/ui/hybrid/` | 8 | 0 | ハイブリッドアプリ（Cordova / Electron / PWA / WebView） |
+| `service/saas/ui/smartphone/` | 29 | 1 | スマホ、スマホネイティブ（Android / iOS） |
+| `service/saas/ui/spa/` | 23 | 2 | (MV*) UIフレームワーク、React、Vue.js、ビルドツール、WebAssembly |
+| `service/saas/ui/web/` | 16 | 3 | HTML / CSS / JavaScript、ブラウザ、Bootstrap、jQuery、数値実体参照 |
+| `service/technology/` | 6 | 1 | 技術、技術的負債 等 |
+| `service/technology/indiv/` | 3 | 0 | 個別の技術トピック（CPU アーキテクチャ、ストレージ、アプリ間連携） |
+| `service/technology/principles/` | 10 | 0 | 設計原則（SOLID / DRY / KISS / YAGNI、クリーン・アーキテクチャ 等） |
+| `service/technology/seigi/` | 8 | 7 | 生産技術 |
+| 合計 | 735 | 299 | |
+
+※ 表の件数は、フェーズ85・86（2026-09-11）で追加した 18 ページ・添付 2 件を含む。
+
+`DNET_FrontPage.md` / `_Header.md` / `_Readme.txt`（Git 管理済み）は `dotnetdevinfra/` 直下のまま。
+
+#### 初回の振り分けからの主な変更
+
+- 「資格」を `service/saas/` 配下ではなく `service/qualification/` とし、
+  試験ごとのサブフォルダ（`aam/` / `ds/` / `pmp/` / `sc/` / `sm/` / `st/`）に分けた。
+- 初回の `service/implementation/` / `o_m/` / `value/` / `practice/` と
+  `service/saas/license/` / `multitenancy/` は廃止した。
+  構築・運用・保守・価値は各 1 ページのため `service/` 直下とした。
+- Docker と CaaS（Kubernetes 等）は `oss/linux/` から `devenv/container/` / `devenv/caas/` に移した。
+  JavaScript と Python の言語・ライブラリも `devenv/` 配下に分けた。
+- `devenv/tool/` を用途別（`general/` / `git/` / `iac/` / `ide/` / `pkgmgr/` / `xplat/`）に、
+  `service/dx/` を領域別（`hadoop/` / `iot/` / `nosql/` / `pipeline/`）に、
+  `service/saas/ui/` を種類別（`hybrid/` / `smartphone/` / `spa/` / `web/`）に、
+  `service/technology/` を内容別（`indiv/` / `principles/` / `seigi/`）に分けた。
+- GitHub 関連を `oss/ghs/` に、翻訳関連を `else/translation/` に分けた。
+- 初回に `service/saas/coretech/` に置いていた活用系（mBaaS、SaaS活用、サーバレス 等）は
+  `extservices/` に、API ゲートウェイは `infra/` に、認証サービスは `auth/` に移した。
+
+#### 配置の判断メモ
+
+- 画像・音声・言語処理は、同格の分野として `service/dx/aibi/cognitive/` にまとめた。
+  まとめページの `DNET_ElementalTechnologies`（要素技術）は、
+  SaaS設計のポイントの「要素技術」節の起点として `service/saas/coretech/` に置いている。
+- パッケージ管理ツール（npm / Yarn / bower）は `devenv/tool/pkgmgr/` に集約した。
+- `DNET_MultiSidedPlatform` は、内容の大半が認証サイト（IdP + STS）の話であるため `service/saas/auth/` とした。
+- DS（データアナリスト）とその子ページ（DS の数学、E資格、G検定）、統計系のページは、
+  資格の一つとして `service/qualification/ds/` とした。
+- 「戻る」の書式から親を自動抽出できなかった 6 ページは、個別に判断した
+  （`DNET_ApachePig` → `service/dx/hadoop/`、`DNET_HelmCharts` → `devenv/caas/`、
+  `DNET_PMPOPM` → `service/qualification/pmp/`、`DNET_TestTheoryDS` → `service/qualification/ds/`、
+  `DNET_AIAlgorithmsAndModels` → `service/dx/aibi/`、
+  `DNET_ContentSecurityPolicy`（移動済みの案内ページ）→ `service/saas/auth/`）。
+
+#### 確認結果（2026-09-11）
+
+- ページ 717 件と添付 297 件がすべていずれかのフォルダに在り、同名ファイルの重複は無い。
+- 添付ファイルはすべて持ち主のページと同じフォルダに在り、
+  本文からの画像・添付の参照（296 件）はすべて解決する。
+- リンク・プレースホルダ・アンカの検査結果は、振り分け前と変わらない。
+
+### フェーズ85（10ページ・添付2件）
+
+配置先: `dotnetdevinfra/else/da/`（シリーズの親 `DNET_DataAnalysisUkraine.md` と同じフォルダ）、
+`dotnetdevinfra/service/saas/ui/web/`（数値実体参照）
+
+「データ分析例 - 宇露戦争」シリーズのうち中小規模のページと、単独で残っていた小ページ。
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 移行後 |
+| --- | --- | --- | --- |
+| データ分析例 - 宇露戦争 - CIA activities in Japan | [`DNET_DataAnalysisUkraineCIAInJapan.md`](DNET_DataAnalysisUkraineCIAInJapan) | 2025-08-20 | 93 KB |
+| データ分析例 - 宇露戦争 - Extending Russia \| RAND | [`DNET_DataAnalysisUkraineExtendingRussia.md`](DNET_DataAnalysisUkraineExtendingRussia) | 2025-08-20 | 48 KB |
+| データ分析例 - 宇露戦争 - Gen. Wesley Clark, Democracy Now! interview, 2007 | [`DNET_DataAnalysisUkraineWesleyClark.md`](DNET_DataAnalysisUkraineWesleyClark) | 2025-08-20 | 49 KB |
+| データ分析例 - 宇露戦争 - The Twitter Files | [`DNET_DataAnalysisUkraineTwitterFiles.md`](DNET_DataAnalysisUkraineTwitterFiles) | 2025-08-20 | 440 KB |
+| データ分析例 - 宇露戦争 - We didn't start the fire | [`DNET_DataAnalysisUkraineWeDidntStartTheFire.md`](DNET_DataAnalysisUkraineWeDidntStartTheFire) | 2025-08-24 | 46 KB |
+| データ分析例 - 宇露戦争 - アメリカは日本の国民性を精神的に去勢したのか？ - Zhihu | [`DNET_DataAnalysisUkraineZhihu.md`](DNET_DataAnalysisUkraineZhihu) | 2025-08-20 | 65 KB |
+| データ分析例 - 宇露戦争 - イベント2 | [`DNET_DataAnalysisUkraineEvents2.md`](DNET_DataAnalysisUkraineEvents2) | 2025-08-20 | 34 KB |
+| データ分析例 - 宇露戦争 - エピローグ2 | [`DNET_DataAnalysisUkraineEpilogue2.md`](DNET_DataAnalysisUkraineEpilogue2) | 2026-07-28 | 139 KB |
+| データ分析例 - 宇露戦争 - バイオ・ラボとコロ＆ワク騒動 | [`DNET_DataAnalysisUkraineBioLab.md`](DNET_DataAnalysisUkraineBioLab) | 2025-08-20 | 185 KB |
+| 数値実体参照 | [`DNET_NumericCharacterReference.md`](DNET_NumericCharacterReference) | 2025-05-23 | 1 KB |
+
+添付ファイル
+
+| 元ページ名 | 元ファイル名 | 配置先ファイル |
+| --- | --- | --- |
+| データ分析例 - 宇露戦争 - Extending Russia \| RAND | `20220528_222244.jpg` | `else/da/DNET_DataAnalysisUkraineExtendingRussia_1.jpg` |
+| データ分析例 - 宇露戦争 - The Twitter Files | `タイトルなし.png` | `else/da/DNET_DataAnalysisUkraineTwitterFiles_1.png` |
+
+### フェーズ86（8ページ・添付なし）
+
+配置先: `dotnetdevinfra/else/da/`
+
+「データ分析例 - 宇露戦争」シリーズのうち大規模なページ（元ページ 1 つあたり 0.45〜1.4 MB）。
+
+| 元ページ名 | 移行先ファイル | 元の更新日 | 移行後 |
+| --- | --- | --- | --- |
+| データ分析例 - 宇露戦争 - イベント | [`DNET_DataAnalysisUkraineEvents1.md`](DNET_DataAnalysisUkraineEvents1) | 2025-08-20 | 969 KB |
+| データ分析例 - 宇露戦争 - イベント1.5 | [`DNET_DataAnalysisUkraineEvents15.md`](DNET_DataAnalysisUkraineEvents15) | 2025-08-20 | 1,220 KB |
+| データ分析例 - 宇露戦争 - イベント2.3 | [`DNET_DataAnalysisUkraineEvents23.md`](DNET_DataAnalysisUkraineEvents23) | 2026-02-10 | 718 KB |
+| データ分析例 - 宇露戦争 - イベント2.6 | [`DNET_DataAnalysisUkraineEvents26.md`](DNET_DataAnalysisUkraineEvents26) | 2025-08-20 | 1,071 KB |
+| データ分析例 - 宇露戦争 - イベント2.9 | [`DNET_DataAnalysisUkraineEvents29.md`](DNET_DataAnalysisUkraineEvents29) | 2025-08-20 | 454 KB |
+| データ分析例 - 宇露戦争 - イベント3 | [`DNET_DataAnalysisUkraineEvents3.md`](DNET_DataAnalysisUkraineEvents3) | 2025-08-20 | 1,066 KB |
+| データ分析例 - 宇露戦争 - エピローグ | [`DNET_DataAnalysisUkraineEpilogue.md`](DNET_DataAnalysisUkraineEpilogue) | 2026-06-15 | 1,410 KB |
+| データ分析例 - 宇露戦争 - エンディング | [`DNET_DataAnalysisUkraineEnding.md`](DNET_DataAnalysisUkraineEnding) | 2025-08-20 | 1,026 KB |
+
+#### 移行メモ（フェーズ85・86 共通）
+
+- シリーズ全 17 ページ（元ページ計 約 9.2 MB）は分量が極めて多いため、
+  このシリーズ専用の変換スクリプトで一括変換し、機械的な検査と抜き取り確認を行った。
+  内容は作者が当時収集したニュース・SNS 投稿・論考の記録（スクラップ）と考察であり、
+  **個々の記述の事実確認や最新化は行っていない**（各ページの移行メモにも明記）。
+
+- PukiWiki のページ内アンカ（`#xxxxxxxx`）は、見出しから生成される GitHub Wiki のアンカに張り替えた。
+  同じ見出しが多数ある（例：イベント3 の「北朝鮮」34 か所）ため、括弧での一意化はせず、
+  GitHub Wiki の採番（`-1`、`-2` …）に合わせてアンカを求めた。
+  他ページの節を指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
+
+- 元ページ内に存在しない節（シリーズの別ページや親ページへ移された節）を指していたリンク
+  （イベント 12 件、エンディング 4 件）は、その節が現在ある他ページへの参照に置き換えた。
+
+- 旧 Wiki の URL のうち、検索ハイライト付きのページ URL（`&word=`）は通常のページ参照に、
+  検索画面の URL（We didn't start the fire の 1 件）は移行先が無いためリンクを外した。
+
+- 見出し「最後は弾劾＆債務不履行」（イベント2）は、元 Wiki のリンク記法の開始記号が重複していたため 1 つにした。
+
+- 見出しそのものがリンクになっていた箇所は、見出しをプレーン・テキストとし、リンクは直下の箇条書きに置いた。
+  行頭空白のプレフォーマット・ブロック（The Twitter Files の原文ツイート等）はフェンス付きコードブロックにした。
+  地の文の行頭の「1. 」は番号付きリストに化けないようエスケープした。
+
+- シリーズの移行により、既存 3 ファイル（`DNET_DataAnalysisUkraine.md` / `DNET_DataAnalysisMoney.md` /
+  `DNET_DataAnalysisConspiracy.md`）の予約ファイル名表記 計 36 箇所を Markdown リンクに張り替え、
+  TODO.md から 17 行を削除した。
+
+- 「数値実体参照」は他ページからのリンクが無く、元 Wiki に「戻る」も無かったため、
+  HTML の文字参照に関するページとして [HTML / CSS / JavaScript](DNET_HTMLCSSJavaScript) を親に補い、
+  `service/saas/ui/web/` に置いた。
+
+- **大容量ページについての注意**：移行後の 8 ページが 450 KB〜1.4 MB ある。
+  GitHub は大きな Markdown ファイルの表示・レンダリングを省略する場合があるため、
+  push 後に表示を確認し、表示されない場合は年・テーマ単位でのページ分割を検討する。
+
+## dotnetdevelopmentinfrastructure の移行完了
+
+フェーズ86 をもって、**dotnetdevelopmentinfrastructure の実コンテンツ 736 ページ
+（`DNET_FrontPage.md` を含む）をすべて移行した**（ダンプ全 756 ページ）。
+
+残る 20 ページは、以下のとおり PukiWiki のシステム ページ、または転送・空のページであり、
+GitHub Wiki のページとしては移行対象外とする。
+
+### PukiWiki の設定ページ（12 件）
+
+`:RenameLog`、`:config`、`:config/PageReading`、`:config/PageReading/dict`、
+`:config/plugin`、`:config/plugin/attach/mime-type`、
+`:config/plugin/referer/config`、`:config/plugin/tracker`、
+`:config/plugin/tracker/default`、`:config/plugin/tracker/default/form`、
+`:config/plugin/tracker/default/list`、`:config/plugin/tracker/default/page`
+
+### その他のシステム ページ（4 件）
+
+| ページ | 内容 | 本リポジトリでの対応 |
+| --- | --- | --- |
+| `RecentChanges` | 更新履歴（プラグインが自動生成） | Git の履歴が代替 |
+| `RecentDeleted` | 削除履歴（同上） | 同上 |
+| `MenuBar` | 最近の更新一覧のみ | `_Sidebar.md` が代替 |
+| `InterWikiName` | 0 バイト | — |
+
+### 転送・空のページ（4 件）
+
+| ページ | 内容 | 本リポジトリでの対応 |
+| --- | --- | --- |
+| `GitHub Actions` | マイクロソフト系技術情報 Wiki の同名ページへの URL のみ | 移行済みの [GitHub Actions](MS_GitHubActions) を参照（他ページからのリンクも無し） |
+| `自己証明型身分証明` | 「自己主権型アイデンティティ（SSI）」への転送のみ | [自己主権型アイデンティティ（SSI）](DNET_SelfSovereignIdentity) を直接参照（既存の記録どおり） |
+| `自己証明型身分証明（SSI）` | 1 文字のみの空ページ | — |
+| `データ分析例 - 宇露戦争 - バイオ・ラボ` | 1 文字のみの空ページ（内容は「バイオ・ラボとコロ＆ワク騒動」に集約） | — |

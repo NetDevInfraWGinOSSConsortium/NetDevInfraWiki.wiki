@@ -76,7 +76,7 @@
 - Azure での Elastic 統合の概要\
   https://learn.microsoft.com/ja-jp/azure/partner-solutions/elastic/overview
 
-### Elasticsearch（`DNET_Elasticsearch.md`）
+### [Elasticsearch](DNET_Elasticsearch)
 
 ---
 

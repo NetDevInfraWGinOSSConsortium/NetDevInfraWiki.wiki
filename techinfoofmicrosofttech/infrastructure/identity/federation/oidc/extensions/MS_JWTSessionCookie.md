@@ -73,7 +73,7 @@
 
 #### LocalStorage
 
-- LocalStorage とは Web Storage の LocalStorage（`DNET_HTML5JavaScriptAPI.md`）を指す。
+- LocalStorage とは Web Storage の [LocalStorage](DNET_HTML5JavaScriptAPI)を指す。
 
 - コチラは、「`Authorization: Bearer JWT`」に限定された場合の話。
 

@@ -78,7 +78,7 @@ https://github.com/alterbooth/hol-github-foundations/tree/main
 - コミットを説明する
 - ブランチを説明する
 - Git 用語でリモートを定義する
-- GitHub フローを説明する（`DNET_GithubFlow.md`）
+- GitHub フローを説明する（[Github - フロー関連](DNET_GithubFlow)）
 
 - 機能階層\
   Git を修飾する各種機能が実装されている。
@@ -105,8 +105,8 @@ https://github.com/alterbooth/hol-github-foundations/tree/main
     - Enterprise
 
 - 参考
-  - Git（`DNET_Git.md`）
-  - GitHub（`DNET_GitHub.md`）
+  - [Git](DNET_Git)
+  - [GitHub](DNET_GitHub)
 
 #### GitHub Entities
 
@@ -311,7 +311,7 @@ Issue、Pull request、Discussion の違い
   - シンプルなタスクを登録し、管理する。
   - Pull requests や Projects と組み合わせ複雑なタスク管理に対応。
 
-- Pull request（`DNET_GitBasics.md`）
+- Pull request（[Gitの基本](DNET_GitBasics)）
   - Git のブランチ間の差分から作成
   - 変更内容をレビューするために利用
 

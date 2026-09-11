@@ -87,7 +87,7 @@ az aks create -g MyResourceGroup -n MyManagedCluster --enable-aad
 
 - 当該方式では、ユーザ認証ができるので、
 
-  - [RBAC](MS_RBAC) のロールに、下記の K8s 権限（`DNET_Kubernetes.md`）を指定する。
+  - [RBAC](MS_RBAC) のロールに、下記の [K8s 権限](DNET_Kubernetes)を指定する。
     - AKS クラスタ 管理者権限
     - AKS クラスタ ユーザ権限
 

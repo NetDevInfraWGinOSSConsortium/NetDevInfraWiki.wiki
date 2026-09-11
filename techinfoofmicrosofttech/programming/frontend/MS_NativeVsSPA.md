@@ -44,7 +44,7 @@
 
 ### 選択肢
 
-#### ネイティブ（`DNET_SmartphoneNative.md`）
+#### [ネイティブ](DNET_SmartphoneNative)
 
 #### [SPA（Single-page Application）](MS_SinglePageApplication)
 
@@ -57,12 +57,12 @@
 | 1 | | クロスプラットフォーム性 | △（[クロスプラットフォーム系](MS_NativeVsCrossPlatform)なら可能） | ○ |
 | 2 | | コスト | ✕ | ○ |
 | 2-1 | ・ | エンジニア人数 | ✕（Platform 毎に必要） | ○ |
-| 2-2 | ・ | Web 技術のノウハウの流用 | △（[ハイブリッド系](MS_NativeVsCrossPlatform)なら可能） | ○（とは言え、SPA は Node.js（`DNET_NodeJs.md`）系の文化） |
+| 2-2 | ・ | Web 技術のノウハウの流用 | △（[ハイブリッド系](MS_NativeVsCrossPlatform)なら可能） | ○（とは言え、SPA は [Node.js](DNET_NodeJs)系の文化） |
 | 3 | | コンテンツの同期 | ✕（要更新※１） | ○ |
 | 4 | | パフォーマンス | ○ | ✕ |
 | 5 | | 描画速度 | ○ | ✕ |
 | 6 | | デバイスの機能 | ○ | ✕ |
-| 7 | | オフライン対応 | ○ | ✕（PWA（`DNET_PWA.md`）同様、Service Worker などを使えば可能） |
+| 7 | | オフライン対応 | ○ | ✕（[PWA](DNET_PWA)同様、Service Worker などを使えば可能） |
 
 ※１ OTA アップデートで迅速化可能。
 
@@ -108,7 +108,7 @@
 > **「iOS の Safari で何ができるか」が実質的な上限**になる、\
 > というのが現在の実務的な理解である。
 
-#### ネイティブ（`DNET_SmartphoneNative.md`）
+#### [ネイティブ](DNET_SmartphoneNative)
 
 - ネイティブ・レベルの機能が必要な場合に使用する。
 - その他、ネイティブ実装のほうが性能が良い。
@@ -119,7 +119,7 @@
 
   - デバイス機能にアクセスできない。
 
-  - 一部、HTML5 JavaScript API（`DNET_HTML5JavaScriptAPI.md`）でサポートされる。
+  - 一部、[HTML5 JavaScript API](DNET_HTML5JavaScriptAPI)でサポートされる。
     - WebRTC：カメラ
     - WebAuthn：認証器
     - Geolocation：位置情報
@@ -178,7 +178,7 @@
 
 ## 参考
 
-### ネイティブ（`DNET_SmartphoneNative.md`）
+### [ネイティブ](DNET_SmartphoneNative)
 
 ### [SPA（Single-page Application）](MS_SinglePageApplication)
 
@@ -187,7 +187,7 @@
 >
 > | 手段 | 位置付け |
 > | --- | --- |
-> | **PWA** | **Web でありながらインストールでき、オフラインも可**（`DNET_PWA.md`） |
+> | **PWA** | [**Web でありながらインストールでき、オフラインも可**](DNET_PWA) |
 > | **[Blazor](MS_Blazor) WebAssembly + PWA** | **C# だけでオフライン対応アプリ**（[WebAssembly](MS_WebAssembly)） |
 > | **.NET MAUI** | **C# でネイティブ**（[Xamarin](MS_Xamarin) の後継） |
 > | **[Uno Platform](MS_UnoPlatform)** | XAML で Web / ネイティブ双方 |

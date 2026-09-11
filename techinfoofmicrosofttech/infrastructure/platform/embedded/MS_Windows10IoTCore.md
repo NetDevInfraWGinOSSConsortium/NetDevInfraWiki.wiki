@@ -117,7 +117,7 @@ shutdown /r /t 0
 - 以下のケースでは、安全に DMAP ドライバを使用できる。
   - 信頼できるアプリケーションのみのマシン上で使用する。
   - Lightning プロバイダ(Microsoft.IoT.Lightning.Providers.*) 経由でのみ使用する。
-  - または、「Arduino Wiring sketches（`DNET_ArduinoWiringSketches.md`）」のみ使用する。
+  - または、「[Arduino Wiring sketches](DNET_ArduinoWiringSketches)」のみ使用する。
     - Arduino Wiring for Windows 10 IoT Core | Windows IoT\
       https://developer.microsoft.com/en-us/windows/iot/Docs/ArduinoWiring
 
@@ -725,7 +725,7 @@ iotstartup add headed IoTCoreDefaultApp
 
 #### デバイス
 
-Apple Pi（`DNET_ApplePi.md`）の LED の GPIO number については、下記を参照のこと。
+[Apple Pi](DNET_ApplePi)の LED の GPIO number については、下記を参照のこと。
 
 - Yahoo!ブログ > ボクにもわかる電子工作 > 5分で動作確認。\
   本日発売のRaspberry Pi用 IoT拡張ボードApple Pi ( Linux )\
@@ -867,7 +867,7 @@ namespace App1
 #### デバイス
 
 - 電子工作 - 開発基盤部会 Wiki > 周辺機器 > LCD（液晶ディスプレイ）> I2C LCD AQM0802\
-  （電子工作（`DNET_Electronics.md`）の該当節）
+  （[電子工作](DNET_Electronics)の該当節）
 
 #### MainPage.xaml.cs
 
@@ -1051,7 +1051,7 @@ namespace App1
 #### デバイス
 
 - 電子工作 - 開発基盤部会 Wiki > 周辺機器 > センサー類 > BME280\
-  （電子工作（`DNET_Electronics.md`）の該当節）
+  （[電子工作](DNET_Electronics)の該当節）
 
 #### MainPage.xaml
 
@@ -2178,7 +2178,7 @@ using CoreTweet;
 
 ### Wio Nodeを使用する。
 
-（Wio Node については 電子工作（`DNET_Electronics.md`）の該当節を参照）
+（Wio Node については [電子工作](DNET_Electronics)の該当節を参照）
 
 #### Wio Nodeのデバイスのデータを RESTで取得する。
 
@@ -2224,7 +2224,7 @@ using CoreTweet;
 ### OpenCVを利用する。
 
 - 画像処理とコンピュータビジョン - 開発基盤部会 Wiki
-  - OpenCV（`DNET_OpenCV.md`）
+  - [OpenCV](DNET_OpenCV)
 
 > OpenCvSharp が、.NET Core / Mono に対応しているようなので、\
 > OpenCvSharp + Windows10 IoT Core ができたら良さそ気。
@@ -2467,11 +2467,11 @@ http://www.denshi.club/make/raspberrypi/
 
 ### 開発基盤部会 Wiki
 
-#### 電子工作（`DNET_Electronics.md`）
+#### [電子工作](DNET_Electronics)
 
-#### Raspberry Pi（`DNET_RaspberryPi.md`）
+#### [Raspberry Pi](DNET_RaspberryPi)
 
-#### Apple Pi（`DNET_ApplePi.md`）
+#### [Apple Pi](DNET_ApplePi)
 
 ---
 

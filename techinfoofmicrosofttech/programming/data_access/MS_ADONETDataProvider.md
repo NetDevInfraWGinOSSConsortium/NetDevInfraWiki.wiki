@@ -310,7 +310,7 @@ dotConnect 系（実績は聞いたこと無し）
 
 ### GPLライセンス
 
-OSS のライセンス（`DNET_OSSLicense.md`）に移動しました。
+[OSS のライセンス](DNET_OSSLicense)に移動しました。
 
 ### コネクション・プーリング
 

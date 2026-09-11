@@ -92,17 +92,17 @@
 
 #### 断念
 
-Open PaaS（`DNET_OpenPaaS.md`）は、ちょっと難しいなぁと思い断念していた。
+[Open PaaS](DNET_OpenPaaS)は、ちょっと難しいなぁと思い断念していた。
 
-- OpenShift（`DNET_OpenShift.md`）
-- Cloud Foundry（`DNET_CloudFoundry.md`）
-- Kubernetes(K8s)（`DNET_Kubernetes.md`）
+- [OpenShift](DNET_OpenShift)
+- [Cloud Foundry](DNET_CloudFoundry)
+- [Kubernetes(K8s)](DNET_Kubernetes)
 
 #### 再起
 
-しかし、Compose on Kubernetes（`DNET_ComposeOnKubernetes.md`）がリリースされ、\
-これによって、Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を\
-Open PaaS（`DNET_OpenPaaS.md`）で扱えるようになったらしいため、\
+しかし、[Compose on Kubernetes](DNET_ComposeOnKubernetes)がリリースされ、\
+これによって、Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を\
+[Open PaaS](DNET_OpenPaaS)で扱えるようになったらしいため、\
 評価をリスタートしてみる気になった。
 
 > **補足（Compose on Kubernetes は終了した）**: 「再起」のきっかけとなった\
@@ -149,7 +149,7 @@ Open PaaS（`DNET_OpenPaaS.md`）で扱えるようになったらしいため�
   - Kubernetes/Helm を追加しても、[Azure Dev Spaces](MS_AzureDevSpaces) に行ってしまい、\
     [Azure Kubernetes Service (AKS)](MS_AKS) の launchSettings などは構成されない。
 
-  - また、Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））で、\
+  - また、Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）で、\
     そのまま、[AKS](MS_AKS) にデプロイできない。
 
 #### 再び再起
@@ -158,13 +158,13 @@ Open PaaS（`DNET_OpenPaaS.md`）で扱えるようになったらしいため�
 ※ ただし、CLI でやっているので、Visual Studio Kubernetes Tools はあまり関係ない。
 
 - 手順４で
-  - ネットの上の Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を\
+  - ネットの上の Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を\
     CLI で動かす事が出来た。
   - また、[AKS](MS_AKS) で動かす事が出来た。
 
 - 手順５で
   - [Visual Studio Tools for Docker](MS_VSToolsForDocker)の\
-    Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を CLI で動かす事が出来た。
+    Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を CLI で動かす事が出来た。
   - また、[AKS](MS_AKS) で動かす事が出来た。
 
 - 手順６ : 手順５の K8s マニュフェストに Nginx を追加する。
@@ -199,7 +199,7 @@ Open PaaS（`DNET_OpenPaaS.md`）で扱えるようになったらしいため�
 #### CaaSのトレンド変化
 
 「将来的には...」からの変化としては、\
-Open PaaS（`DNET_OpenPaaS.md`）系の CaaS だけではなく、\
+[Open PaaS](DNET_OpenPaaS)系の CaaS だけではなく、\
 クラウド系の CaaS も歓迎されてきた\
 （OSS 系がセルフ・ホストするには公開されている技術情報がショボ過ぎて、\
 結局クラウド・サポートが必要になっているのが現状であるため）。
@@ -452,7 +452,7 @@ AKS の voting-app チュートリアル（[Azure Kubernetes Service (AKS)](MS_A
 
 ## 手順５
 
-- 手順５では、複雑な構成の Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を\
+- 手順５では、複雑な構成の Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を\
   [AKS](MS_AKS) で使ってみる。
 
 - 具体的には、手順４で、docker-compose で作成したイメージを\
@@ -817,7 +817,7 @@ K8s で実行。
 - 「その文字は使えない」とか「ファイルをマウントしろ」とか、\
   メッセージが表示され、そのままの Docker Compose では上手く動かない。
 
-- なので、やれるとしても、Kompose（`DNET_Kompose.md`）の convert 機能を\
+- なので、やれるとしても、[Kompose](DNET_Kompose)の convert 機能を\
   マイグレーション・ツールのように使用して、マニフェスト・ファイルを\
   新規作成する位しか、K8s へチェーンさせる方法は無さそう。
 
@@ -899,7 +899,7 @@ K8s で実行。
 ## 手順11
 
 [Visual Studio](MS_VisualStudio) 2022 で\
-Docker Compose（Dockerコンポーズ（`DNET_DockerCompose.md`））を試してみる。
+Docker Compose（[Dockerコンポーズ](DNET_DockerCompose)）を試してみる。
 
 ### 前提条件
 
@@ -1040,10 +1040,10 @@ https://github.com/daisukenishino2/EvaluateAspNetCoreOnK8s/tree/master/MVC_Sampl
   - [Azure Kubernetes Service (AKS)](MS_AKS)
 
 - 開発基盤部会 Wiki
-  - Kubernetes (K8s)（`DNET_Kubernetes.md`）
-    - Helm Charts（`DNET_HelmCharts.md`）
-    - Compose on Kubernetes（`DNET_ComposeOnKubernetes.md`）
-    - Kompose（`DNET_Kompose.md`）
+  - [Kubernetes (K8s)](DNET_Kubernetes)
+    - [Helm Charts](DNET_HelmCharts)
+    - [Compose on Kubernetes](DNET_ComposeOnKubernetes)
+    - [Kompose](DNET_Kompose)
 
 ---
 

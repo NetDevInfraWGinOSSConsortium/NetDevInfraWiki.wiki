@@ -87,11 +87,11 @@
 
 ### 選択肢
 
-#### ネイティブ（`DNET_SmartphoneNative.md`）
+#### [ネイティブ](DNET_SmartphoneNative)
 
 #### [SPA（Single-page Application）](MS_SinglePageApplication)
 
-#### クロスプラットフォーム開発ツール（`DNET_CrossPlatformDevTools.md`）
+#### [クロスプラットフォーム開発ツール](DNET_CrossPlatformDevTools)
 
 ### [比較](MS_VisualStudioContents)
 
@@ -138,11 +138,11 @@
 
 #### 開発基盤部会 Wiki
 
-- スマホ（`DNET_Smartphone.md`）
+- [スマホ](DNET_Smartphone)
 
-- JavaScript（`DNET_JavaScript.md`）
+- [JavaScript](DNET_JavaScript)
 
-- クロスプラットフォーム開発ツール（`DNET_CrossPlatformDevTools.md`）
+- [クロスプラットフォーム開発ツール](DNET_CrossPlatformDevTools)
 
 #### 開発基盤部会 Blog
 

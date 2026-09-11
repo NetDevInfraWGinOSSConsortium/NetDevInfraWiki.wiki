@@ -10,7 +10,7 @@
 
 下記リンクを、ご参照下さい。
 
-### Git（開発基盤部会 Wiki）（`DNET_Git.md`）
+### [Git（開発基盤部会 Wiki）](DNET_Git)
 
 ### [OSSホスティング・サービス](MS_OSSHostingService)
 
@@ -75,7 +75,7 @@
 
 プロジェクトで使用している利用ノウハウをまとめています。
 
-- Git（`DNET_Git.md`）
+- [Git](DNET_Git)
 
 ---
 

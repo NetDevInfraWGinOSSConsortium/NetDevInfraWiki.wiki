@@ -77,7 +77,7 @@
 
 #### モデル、モデルレジストリ
 
-- TensorFlow、PyTorch、Scikit-learn（`DNET_ScikitLearn.md`）、Chainer\
+- TensorFlow、PyTorch、[Scikit-learn](DNET_ScikitLearn)、Chainer\
   のような、外部のフレームワークを使うことができる。
 
 - ワークスペース内の学習モデルは、モデルレジストリで追跡可能
@@ -146,7 +146,7 @@
 
 - （自動機械学習）
 
-  - 所謂一つの Auto ML（`DNET_MachineLearning.md`）
+  - 所謂一つの Auto ML（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）
 
   - データから最高のモデルを探索
 
@@ -255,7 +255,7 @@
 
   - 以下のファイルの管理\
     （ストレージにホストされる）
-    - Jupyter Notebook（`DNET_PySpark.md`）
+    - Jupyter Notebook（[PySpark](DNET_PySpark)の該当節を参照）
     - [Python](MS_VisualStudioCode)、R、スクリプト
 
   - ファイルを作成 or 選択して
@@ -297,7 +297,7 @@
 - Compute Instance\
   ≒ ローカル環境（開発・学習・推論で利用可能）
   - R Studio
-  - Jupyter/JupyterLab（`DNET_IDE.md`）（Web ブラウザ上で開く）
+  - Jupyter/JupyterLab（[統合開発環境 (IDE)](DNET_IDE)の該当節を参照）（Web ブラウザ上で開く）
   - [Visual Studio Code](MS_VisualStudioCode)（ローカルで開く）
 
   > ※ [Notebooks（コーディング環境）](#notebooks)管理下のファイルを使う。\
@@ -398,7 +398,7 @@
 
 #### モデルの他環境への展開
 
-ONNX（`DNET_DeepLearning.md`）、RevoScaleR でエッジなどへ展開できる。
+ONNX（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）、RevoScaleR でエッジなどへ展開できる。
 
 - エッジ
 - [SQL Server](MS_SQLServer)（PREDICT 関数）

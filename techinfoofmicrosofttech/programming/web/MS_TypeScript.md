@@ -30,7 +30,7 @@
 ### その他
 
 - 拡張子は \*.ts、\*.tsx
-- 仕組は、npm（`DNET_npm.md`）などの Node.js 系ツールと同じ。
+- 仕組は、[npm](DNET_npm)などの Node.js 系ツールと同じ。
 
 > **補足（AltJS 競争の勝者になった）**: 原文が書かれた頃、\
 > **TypeScript は「AltJS の 1 つ」**という位置付けだった。\
@@ -361,7 +361,7 @@ https://gist.github.com/vvakame/c50ddbe213cfa758593c
 #### インストール
 
 - npm\
-  npm（`DNET_npm.md`）を参考にする。
+  [npm](DNET_npm)を参考にする。
 
 - typescript
 
@@ -399,7 +399,7 @@ https://gist.github.com/vvakame/c50ddbe213cfa758593c
 
 #### JavaScriptライブラリの取り込み
 
-- npm（`DNET_npm.md`）を使用する。
+- [npm](DNET_npm)を使用する。
 
   ```powershell
   npm install --save @types/jquery

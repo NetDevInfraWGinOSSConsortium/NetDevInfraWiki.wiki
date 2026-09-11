@@ -20,9 +20,9 @@
 
 ### 選択肢
 
-#### ネイティブ（`DNET_SmartphoneNative.md`）
+#### [ネイティブ](DNET_SmartphoneNative)
 
-#### クロスプラットフォーム（`DNET_CrossPlatformDevTools.md`）
+#### [クロスプラットフォーム](DNET_CrossPlatformDevTools)
 
 - HTML5 ハイブリッド型
   - Cordova (PhoneGap)
@@ -34,7 +34,7 @@
   - React Native
 
 - 独自レンダラ型
-  - Unity（`DNET_Unity.md`）
+  - [Unity](DNET_Unity)
   - Flutter
   - その他
 
@@ -273,11 +273,11 @@
 
 ## 参考
 
-### スマホ - 開発基盤部会 Wiki（`DNET_Smartphone.md`）
+### [スマホ - 開発基盤部会 Wiki](DNET_Smartphone)
 
-#### スマホネイティブ（`DNET_SmartphoneNative.md`）
+#### [スマホネイティブ](DNET_SmartphoneNative)
 
-#### クロスプラットフォーム開発ツール（`DNET_CrossPlatformDevTools.md`）
+#### [クロスプラットフォーム開発ツール](DNET_CrossPlatformDevTools)
 
 ### Microsoft Learn
 

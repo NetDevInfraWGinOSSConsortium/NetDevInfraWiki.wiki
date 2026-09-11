@@ -45,7 +45,7 @@ DC 側（各データセンタの入り口）での対策。
 
 ### 開発基盤部会 Wiki
 
-- SC：脅威 - DoS攻撃（`DNET_SecurityThreatsDoS.md`）
+- [SC：脅威 - DoS攻撃](DNET_SecurityThreatsDoS)
 
 ### Microsoft Learn
 

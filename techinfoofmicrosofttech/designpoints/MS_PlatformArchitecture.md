@@ -40,8 +40,8 @@ OS / Web・AP / データベース / クラウド / Windows ネットワーク�
 
 - [Web/APの分離](MS_WebAPSeparation)
 - [IIS](MS_IIS)
-- Apache（`DNET_Apache.md`）
-- nginx（`DNET_nginx.md`）
+- [Apache](DNET_Apache)
+- [nginx](DNET_nginx)
 
 > **補足（最新化：.NET のホスティング）**: [.NET Core](MS_DotNetCore)以降の\
 > ASP.NET Core は、**Kestrel** という自前の Web サーバをアプリ内に持つ。\

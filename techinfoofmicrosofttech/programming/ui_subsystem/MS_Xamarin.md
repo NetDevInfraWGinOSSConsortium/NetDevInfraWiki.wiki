@@ -26,16 +26,16 @@
 - [UWPと同様の理由](MS_UWP)で、あまり流行っていないように思う。
 
 - 今後、主流は、「[Visual Studio Code](MS_VisualStudioCode)」+\
-  「npm（`DNET_npm.md`） ,etc.の Node.js（JavaScript：`DNET_JavaScript.md`）系のツール」\
+  「[npm](DNET_npm) ,etc.の Node.js（[JavaScript](DNET_JavaScript)）系のツール」\
   になる可能性がある。
 
 - 2020年 現在の\
-  「ネイティブUI型 or 独自レンダラ型のクロスプラットフォーム開発ツール\
-  （`DNET_CrossPlatformDevTools.md`）」のトレンドは、
-  - Xamarin が落ちて、Flutter（`DNET_Flutter.md`）と\
-    React Native（`DNET_ReactNative.md`）の2強になっている。
+  「ネイティブUI型 or 独自レンダラ型の\
+  [クロスプラットフォーム開発ツール](DNET_CrossPlatformDevTools)」のトレンドは、
+  - Xamarin が落ちて、[Flutter](DNET_Flutter)と\
+    [React Native](DNET_ReactNative)の2強になっている。
   - Flutter の言語は、Java と似た文法を採用した\
-    AltJS の Dart（JavaScript：`DNET_JavaScript.md`）
+    AltJS の Dart（[JavaScript](DNET_JavaScript)）
 
 > ※ ≒ 予想したとおり。
 
@@ -67,7 +67,7 @@ UIサブシステムを
 
 - XAML化（すると、流行らなくなる）
 
-- React Native（`DNET_ReactNative.md`）と同じアプローチで、\
+- [React Native](DNET_ReactNative)と同じアプローチで、\
   共通の画面定義体から、各種プラットフォーム向けの画面を生成
 
 している。
@@ -118,8 +118,8 @@ UIサブシステムを
 
 ### 開発基盤部会 Wiki
 
-- Flutter（`DNET_Flutter.md`）
-- ReactNative（`DNET_ReactNative.md`）
+- [Flutter](DNET_Flutter)
+- [ReactNative](DNET_ReactNative)
 
 ### COCOA
 

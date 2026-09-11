@@ -26,12 +26,7 @@ Notebook ってなに？
 
 ### Jupyter Notebook
 
-Jupyter Notebook（`DNET_PySpark.md` の Jupyter Notebook の節）
-
-> **移行メモ（リンク先）**: 元ページのリンク先は\
-> 開発基盤部会 Wiki（dotnetdevelopmentinfrastructure）の\
-> 「PySpark」ページ内のアンカーだった。\
-> 当該サイトは未移行のため、予約ファイル名で示している。
+[PySpark](DNET_PySpark) の Jupyter Notebook の節を参照。
 
 > **補足（Jupyter Notebook とは）**: ブラウザ上で\
 > **コードのセルと、その実行結果と、説明文（Markdown）を\

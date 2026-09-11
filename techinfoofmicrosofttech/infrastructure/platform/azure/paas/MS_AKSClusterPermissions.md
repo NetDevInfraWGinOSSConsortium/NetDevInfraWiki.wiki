@@ -144,7 +144,7 @@ Owner ロール ＋ [AzAD のアプリ ID 作成権限](#azure-active-directory-
   - 実行手順\
     [コチラのチュートリアル](MS_AKS)での方式
 
-- [Managed ID 方式](#managed-id-方式azure-managed-idms_azuremanagedidmd)
+- [Managed ID 方式](#managed-id-方式azure-managed-id)
   - 以下の２つの SPN の AppID が自動的に生成される。
     - `<clustername>`\
       [Contributor ロールが付与される。](MS_AzureServicePrincipal)
@@ -187,7 +187,7 @@ Owner ロール ＋ [AzAD のアプリ ID 作成権限](#azure-active-directory-
   - 実行手順\
     ~~コチラのチュートリアルでの方式~~
 
-- [Managed ID 方式](#managed-id-方式azure-managed-idms_azuremanagedidmd)
+- [Managed ID 方式](#managed-id-方式azure-managed-id)
   - 概要\
     ...
 
@@ -216,7 +216,7 @@ Owner ロール ＋ [AzAD のアプリ ID 作成権限](#azure-active-directory-
 
 #### ...
 
-- 基本的に、[上記](#予め作成した-vnet-上に-aks-クラスタを作成ms_azureserviceprincipal)と同じ。
+- 基本的に、[上記](#予め作成した-vnet-上に-aks-クラスタを作成)と同じ。
 - AcrPull ＋ [Managed ID](MS_AzureManagedID)のような場合は、\
   専用コマンドが用意されているケースはありそう。
 

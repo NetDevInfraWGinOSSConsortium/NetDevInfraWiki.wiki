@@ -235,7 +235,7 @@
 - [CBOR](MS_CBOR)
 - CDDL（[CBOR](MS_CBOR)を参照）
 - [COSE](MS_COSE)
-- ArrayBuffer（`DNET_ECMAScript.md`）
+- [ArrayBuffer](DNET_ECMAScript)
 
 #### その他
 

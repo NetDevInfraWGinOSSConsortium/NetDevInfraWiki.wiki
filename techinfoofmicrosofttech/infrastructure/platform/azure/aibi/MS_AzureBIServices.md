@@ -59,7 +59,7 @@
 
 ## 参考
 
-### ビジネス インテリジェンス（BI）（`DNET_BusinessIntelligence.md`）
+### [ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence)
 
 ### Microsoft Learn
 

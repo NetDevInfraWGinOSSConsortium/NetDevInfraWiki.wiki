@@ -68,7 +68,7 @@
 
 ### 経緯
 
-- Apache Spark 用のバインディングである PySpark（Python）（`DNET_PySpark.md`）や SparkR（R）と、\
+- Apache Spark 用のバインディングである [PySpark（Python）](DNET_PySpark)や SparkR（R）と、\
   同じ方式で実装された、Mobius と言う C# と F# の言語バインディングを起点に開発された。
 
 - Apache Arrow や Pyrolite によって JVM と .NET CLR の間の相互運用性を高めている。
@@ -86,11 +86,11 @@
 
 ### 機能
 
-#### Spark DataFrame と Spark SQL（`DNET_SparkSQL.md`）のサポート
+#### [Spark DataFrame と Spark SQL](DNET_SparkSQL)のサポート
 
 #### ユーザー定義関数（UDF）作成
 
-- Spark SQL や DataFrame API（`DNET_SparkSQL.md`）を使用した、\
+- [Spark SQL や DataFrame API](DNET_SparkSQL)を使用した、\
   分散データ操作に、ユーザが定義した関数を使用できる。
 
 - 参考
@@ -101,7 +101,7 @@
 
 - Linux Foundation Delta Lake
 - Microsoft OSS Hyperspace
-- Spark MLlib（`DNET_SparkMLlib.md`）、[ML.NET](MS_MLNET)
+- [Spark MLlib](DNET_SparkMLlib)、[ML.NET](MS_MLNET)
 
 ### 使用方法
 
@@ -198,19 +198,19 @@
 
 ### 開発基盤部会 Wiki & Blog
 
-#### ビッグデータ（`DNET_BigData.md`）
+#### [ビッグデータ](DNET_BigData)
 
-#### 分散処理（`DNET_DistributedProcessing.md`）
+#### [分散処理](DNET_DistributedProcessing)
 
-- 分散（バッチ）系（`DNET_DistributedProcessing.md`）
-- ストリーム系（`DNET_DistributedProcessing.md`）
-- データ収集・格納系（`DNET_DistributedProcessing.md`）
+- 分散（バッチ）系（[分散処理](DNET_DistributedProcessing)の該当節を参照）
+- ストリーム系（[分散処理](DNET_DistributedProcessing)の該当節を参照）
+- データ収集・格納系（[分散処理](DNET_DistributedProcessing)の該当節を参照）
 
 #### プロダクト
 
-- Hadoop（`DNET_Hadoop.md`）
-- Apache Spark（`DNET_ApacheSpark.md`）
-- Apache Kafka（`DNET_ApacheKafka.md`）
+- [Hadoop](DNET_Hadoop)
+- [Apache Spark](DNET_ApacheSpark)
+- [Apache Kafka](DNET_ApacheKafka)
 
 #### Blog
 

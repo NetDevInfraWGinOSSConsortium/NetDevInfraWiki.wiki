@@ -42,8 +42,8 @@
 
 以下に合致するケースに適合する。
 
-- Linux がサポートする、nginx（`DNET_nginx.md`） +\
-  Docker（`DNET_Docker.md`）などのクロスプラットフォームで、\
+- Linux がサポートする、[nginx](DNET_nginx) +\
+  [Docker](DNET_Docker)などのクロスプラットフォームで、\
   ハイパフォーマンスを実現するマイクロサービスなどの\
   新しいアーキテクチャに対応させたい場合。
 

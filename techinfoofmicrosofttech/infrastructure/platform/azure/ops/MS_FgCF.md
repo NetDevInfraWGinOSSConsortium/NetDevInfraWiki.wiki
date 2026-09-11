@@ -190,7 +190,7 @@ FgCF は、MSKK がコンサル内容を、汎化して一般公開している�
   - [ラテラル・ムーブメントを防ぐ](#ラテラルムーブメントの防止)リバレッジ（増幅効果）を得る。
   - これは、詳細なエンフォースメント（法執行）により実行される。
 
-- 参考：ゼロトラスト - 開発基盤部会 Wiki（`DNET_ZeroTrust.md`）
+- [参考：ゼロトラスト - 開発基盤部会 Wiki](DNET_ZeroTrust)
 
 #### トラストのベースは、主体（ID）の信頼性（正当性）
 
@@ -369,7 +369,7 @@ FgCF は、MSKK がコンサル内容を、汎化して一般公開している�
 BYOD は危ない。
 
 - ハードニング\
-  EDR & TVM（Endpoint Protection、マルウェア対策（`DNET_SecurityThreats.md`）的な。
+  EDR & TVM（Endpoint Protection、[マルウェア対策](DNET_SecurityThreats)的な。
   - Endpoint Detection & Response
   - Threat Vulnerability Management
 
@@ -433,8 +433,9 @@ http://nakama.azurewebsites.net/?p=78
 
 - https://github.com/nakamacchi/fgcf
 
-#### おうちゼロトラストから学ぶ実践的セキュリティ強化（`DNET_ZeroTrust.md`）
+#### おうちゼロトラストから学ぶ実践的セキュリティ強化
 
+- [おうちゼロトラストから学ぶ実践的セキュリティ強化](DNET_ZeroTrust)
 ### [シン・クライアント](MS_OALANAndAzureVNet)
 
 - VDI や DaaS 等のソリューションがある。

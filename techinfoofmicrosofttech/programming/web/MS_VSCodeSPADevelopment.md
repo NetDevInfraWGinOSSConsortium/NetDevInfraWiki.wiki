@@ -10,7 +10,7 @@
 ## 概要
 
 - 今後、主流は、「[Visual Studio Code](MS_VisualStudioCode)」＋\
-  「npm（`DNET_npm.md`）, etc. の Node.js（`DNET_JavaScript.md`）系のツール」に\
+  「[npm](DNET_npm), etc. の [Node.js](DNET_JavaScript)系のツール」に\
   なる可能性がある。
 
 - 「[Visual Studio Code](MS_VisualStudioCode)」を使用した SPA では、\
@@ -65,7 +65,7 @@
 
 - しかし、[フロントエンドとバックエンドは切り離した方が良いという説が有力](MS_ASPNETCoreSPATemplate)。
 
-- Node.js（`DNET_JavaScript.md`）系のツールでフロントエンドのプロジェクトを生成し、\
+- [Node.js](DNET_JavaScript)系のツールでフロントエンドのプロジェクトを生成し、\
   WebAPI のみでバックエンドと連携する。
 
 > **補足（2 つの選択肢の現在の評価）**: 原文が示す 2 択のうち、\
@@ -113,7 +113,7 @@
 
 ### SPA側
 
-#### React（`DNET_ReactFirstStep.md`）
+#### [React](DNET_ReactFirstStep)
 
 #### , etc.
 

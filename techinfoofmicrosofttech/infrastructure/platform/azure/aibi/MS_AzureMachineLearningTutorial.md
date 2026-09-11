@@ -346,7 +346,7 @@ https://aka.ms/titanic0611
 
 #### 糖尿病データセット
 
-糖尿病データセット（`DNET_DataMiningDataSet.md`）
+[糖尿病データセット](DNET_DataMiningDataSet)
 
 https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?plugin=attach&pcmd=open&file=diabetes.csv&refer=FrontPage
 
@@ -442,7 +442,7 @@ Automobile price prediction サンプルを選択
 
     - Jupyter Notebook
 
-    - JupyterLab（`DNET_JupyterLab.md`）
+    - [JupyterLab](DNET_JupyterLab)
 
     - [VS Code](#vs-code)
 

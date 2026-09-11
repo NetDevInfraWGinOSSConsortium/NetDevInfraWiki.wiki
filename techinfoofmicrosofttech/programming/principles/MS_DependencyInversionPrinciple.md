@@ -11,9 +11,8 @@
 > **移行メモ（移動先の扱い）**: 原文は本文を持たず、\
 > 「.NET開発基盤部会 Wiki」の同名ページへのリダイレクトのみである。\
 > 移動先の「依存性反転原則」は\
-> **`dotnetdevelopmentinfrastructure` サイト側の未移行ページ**のため、\
-> 当該サイトの移行時に `DNET_DependencyInversionPrinciple.md` として\
-> 作成する（TODO.md に登録済み）。
+> `dotnetdevelopmentinfrastructure` サイト側のページで、\
+> [依存性反転原則](DNET_DependencyInversionPrinciple) として移行済みである。
 >
 > 本ページは、[IoC](MS_IoC) / [AOP](MS_AOP) / [DI](MS_DI) からの\
 > 参照先として成立させるため、要点のみを以下に補って残す。

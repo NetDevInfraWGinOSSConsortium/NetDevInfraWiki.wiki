@@ -162,7 +162,9 @@ B2B 招待（O365 テナントから B2B 招待したアカウントを利用す
 
 そもそも別物なので。
 
-#### WWW ブラウザのセッション等を別にする。（`DNET_BrowserSessionSeparation.md`）
+#### WWW ブラウザのセッション等を別にする。
+
+- [WWWブラウザのセッション等を別にする。](DNET_BrowserSessionSeparation)
 
 ユーザ・プロファイルも別になる。
 

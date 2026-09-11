@@ -140,7 +140,7 @@
 - Hub（[Azure IoT Hub](MS_AzureIoTHub)）
 - [Edge](MS_AzureIoTEdge)
 
-### ビッグデータ（`DNET_BigData.md`）
+### [ビッグデータ](DNET_BigData)
 
 - [Azureのデータ・ストア](MS_AzureDataStore)
 - [Azureのメッセージング・サービス](MS_AzureMessagingServices)

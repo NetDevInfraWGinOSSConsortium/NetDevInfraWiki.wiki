@@ -16,9 +16,9 @@ SQL Server の標準機能として搭載されている、"データ分析" の
 
 - 下記ビジネス インテリジェンス（BI）アプリケーション用の機能が用意されている。
 
-  - オンライン分析処理 (OLAP) 機能（ビジネス インテリジェンス（BI）（`DNET_BusinessIntelligence.md`））
+  - オンライン分析処理 (OLAP) 機能（[ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence)）
 
-  - データ マイニング機能（ビジネス インテリジェンス（BI）（`DNET_BusinessIntelligence.md`））
+  - データ マイニング機能（[ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence)）
 
 - [Excel のピボットテーブル](MS_ExcelPivotTable)のデータソースとして利用できる。
 

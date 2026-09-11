@@ -14,11 +14,11 @@
 
 #### Auto ML で簡単にカスタム ML を作成
 
-Auto ML（`DNET_MachineLearning.md`）と生産性の高いツールを提供
+Auto ML（[機械学習（machine learning）](DNET_MachineLearning) の該当節を参照）と生産性の高いツールを提供
 
 #### TensorFlow で拡張
 
-Infer.NET、TensorFlow（`DNET_DeepLearning.md`）、ONNX（`DNET_DeepLearning.md`）などの\
+Infer.NET、TensorFlow（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）、ONNX（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）などの\
 他の一般的な ML ライブラリを利用して、追加の ML シナリオを作成できる。
 
 #### 信頼と実績のあるスケール
@@ -121,7 +121,7 @@ https://github.com/dotnet/machinelearning-samples/tree/main/samples/csharp/getti
 
 #### オブジェクトの検出
 
-ONNX（`DNET_DeepLearning.md`）の深層学習モデルを用いて画像中の物体を認識。
+ONNX（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）の深層学習モデルを用いて画像中の物体を認識。
 
 https://github.com/dotnet/machinelearning-samples/tree/main/samples/csharp/getting-started/DeepLearning_ObjectDetection_Onnx
 
@@ -140,7 +140,7 @@ https://github.com/dotnet/machinelearning-samples/tree/main/samples/csharp/end-t
 
 #### 画像分類
 
-TensorFlow（`DNET_DeepLearning.md`）ディープラーニングモデルを使用して\
+TensorFlow（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）ディープラーニングモデルを使用して\
 画像を分類（例：ブロッコリー対ピザ）。
 
 https://github.com/dotnet/machinelearning-samples/tree/main/samples/csharp/getting-started/DeepLearning_ImageClassification_TensorFlow
@@ -269,14 +269,16 @@ https://github.com/dotnet/machinelearning-samples/blob/main/README.md
     - 自転車レンタル需要の予測 (API & SQL Server)
     - 映画の推奨機能を構築する (API)
 
-### 開発基盤部会 Wiki > 人工知能（AI）（`DNET_AI.md`）
+### 開発基盤部会 Wiki > 人工知能（AI）
 
-#### 機械学習（machine learning）（`DNET_MachineLearning.md`）
+[人工知能（AI）](DNET_ArtificialIntelligence)
 
-#### 深層学習（deep learning）（`DNET_DeepLearning.md`）
+#### [機械学習（machine learning）](DNET_MachineLearning)
 
-- TensorFlow（`DNET_DeepLearning.md`）
-- ONNX（`DNET_DeepLearning.md`）
+#### [深層学習（deep learning）](DNET_DeepLearning)
+
+- TensorFlow（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）
+- ONNX（[深層学習（deep learning）](DNET_DeepLearning) の該当節を参照）
 
 ---
 
