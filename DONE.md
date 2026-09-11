@@ -3,6 +3,17 @@
 元 Wiki のページ名と、移行先 Markdown ファイルの対応表。\
 「元の更新日」は PukiWiki ダンプ（`_dump/`）上のページ更新日時で、更新チェック時の基準にする。
 
+## 移行状況
+
+| サイト | 状況 | 移行ページ | ダンプ全体 | 移行対象外 | 詳細 |
+| --- | --- | --- | --- | --- | --- |
+| techinfoofmicrosofttech（`MS_`） | 完了（フェーズ121） | 1,192 | 1,296 | 104 | 「techinfoofmicrosofttech の移行完了」 |
+| opentouryo（`OTR_`） | 未着手 | 0 | — | — | 予約ファイル名は TODO.md の「opentouryo」 |
+| dotnetdevelopmentinfrastructure（`DNET_`） | 完了（フェーズ86） | 736 | 756 | 20 | 「dotnetdevelopmentinfrastructure の移行完了」 |
+
+- 移行ページ数は各サイトの `*_FrontPage.md` を含む。
+- 移行対象外は、PukiWiki のカテゴリ・設定・システム ページと、転送・空のページである。
+
 ## 添付ファイルの命名規則
 
 | 種別 | 命名 | 例 |
@@ -25,7 +36,8 @@ AGENTS.md の改訂により、**名称の重複が無くてもサイト別プ�
 | opentouryo | `OTR_` | `opentouryo/` |
 | dotnetdevelopmentinfrastructure | `DNET_` | `dotnetdevinfra/` |
 
-- 本表以下の各フェーズの「移行先ファイル」は、この改訂を反映済み（全ページが `MS_` 付き）。
+- 本表以下の各フェーズの「移行先ファイル」は、この改訂を反映済み
+  （techinfoofmicrosofttech は `MS_`、dotnetdevelopmentinfrastructure は `DNET_` 付き）。
 - 添付ファイル（図・ZIP 等）も、命名の基準となる `*.md` 名に追随して `MS_` 付きに改名した。
 - 各フェーズに残る「※ …に同名ページが存在するため `MS_` プレフィックスを付与」という注記は、
   **改訂前の、衝突時のみ付与していた時期の記録**である。実際に衝突していた事実の記録として残す。
@@ -41,6 +53,10 @@ AGENTS.md の改訂により、**名称の重複が無くてもサイト別プ�
 GitHub Wiki はファイル名で解決し、リンクにパスを使用しないため、\
 フォルダを移動しても**リンクの張り替えは不要**である（AGENTS.md）。\
 移動時に必要なのは「**添付ファイルを対応する `*.md` と同じフォルダへ一緒に動かす**」ことだけである。
+
+- `techinfoofmicrosofttech/` の再編：下記「infrastructure/identity/ の分割」ほか。
+- `dotnetdevinfra/` の構成：dotnetdevelopmentinfrastructure の節末尾の
+  「dotnetdevinfra/ のフォルダ振り分け（2026-09-10）」を参照。
 
 ### infrastructure/identity/ の分割（2026-08-04）
 
@@ -12610,3 +12626,20 @@ GitHub Wiki のページとしては移行対象外とする。
 | `自己証明型身分証明` | 「自己主権型アイデンティティ（SSI）」への転送のみ | [自己主権型アイデンティティ（SSI）](DNET_SelfSovereignIdentity) を直接参照（既存の記録どおり） |
 | `自己証明型身分証明（SSI）` | 1 文字のみの空ページ | — |
 | `データ分析例 - 宇露戦争 - バイオ・ラボ` | 1 文字のみの空ページ（内容は「バイオ・ラボとコロ＆ワク騒動」に集約） | — |
+
+### 移行完了後の導線の補完（2026-09-11）
+
+元 Wiki でも親ページから子への導線が無く、FrontPage からリンクを辿って到達できなかった
+葉ページ 5 件について、親ページに子へのリンクを 1 行補った（各親ページの移行メモにも記載）。
+
+| 子ページ | リンクを補った親ページ | 補った場所 |
+| --- | --- | --- |
+| [`DNET_AndroidDebuggingTroubleshoot.md`](DNET_AndroidDebuggingTroubleshoot) | [`DNET_AndroidDebugging.md`](DNET_AndroidDebugging) | 「詳細」に「トラブルシュート」節を追加 |
+| [`DNET_GoogleDigitalWorkshop.md`](DNET_GoogleDigitalWorkshop) | [`DNET_Marketing.md`](DNET_Marketing) | 「参考」の「内部リンク」 |
+| [`DNET_LangFlowURLComponentTest.md`](DNET_LangFlowURLComponentTest) | [`DNET_LangFlow.md`](DNET_LangFlow) | コンポーネント一覧の「URL」 |
+| [`DNET_NumericCharacterReference.md`](DNET_NumericCharacterReference) | [`DNET_HTMLCSSJavaScript.md`](DNET_HTMLCSSJavaScript) | 「その他」 |
+| [`DNET_SVGAndVue.md`](DNET_SVGAndVue) | [`DNET_JavaScript.md`](DNET_JavaScript) | 「Vue.js」 |
+
+- これにより、`DNET_FrontPage.md` から辿れないページは、転送のみの `DNET_ContentSecurityPolicy.md`
+  （マイクロソフト系技術情報 Wiki の `MS_VSApacheCordova.md` から参照）だけになった。
+- あわせて `Home.md` の移行状況（マイクロソフト系技術情報 Wiki・開発基盤部会 Wiki とも「移行完了」）を更新した。

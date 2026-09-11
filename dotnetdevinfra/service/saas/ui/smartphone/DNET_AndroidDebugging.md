@@ -26,6 +26,10 @@ SaaS開発で調べた[スマホネイティブ](DNET_SmartphoneNative)/Android�
 
 .NET Core の DebugAdapterHost（[WSL上での.NET Core開発](MS_DotNetCoreOnWSL)の該当節を参照）的な
 
+### トラブルシュート
+
+- [Androidのデバッグ - トラブルシュート](DNET_AndroidDebuggingTroubleshoot)
+
 ## 参考
 
 - Android での Apache Cordova アプリの実行\
@@ -49,6 +53,8 @@ SaaS開発で調べた[スマホネイティブ](DNET_SmartphoneNative)/Android�
 >   他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
 > - 本フェーズで新たに参照された「Androidのエミュレータ」「Androidの実機」
 >   「Android Debug Bridge (adb)」を TODO.md に予約した。
+> - 元 Wiki では子ページ「Androidのデバッグ - トラブルシュート」への導線が無かった（子ページ側の「戻る」だけが当ページを指していた）ため、
+>   移行後に当ページからのリンクを補った。
 
 ---
 

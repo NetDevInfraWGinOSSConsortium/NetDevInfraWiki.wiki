@@ -803,6 +803,8 @@
 
 #### [顧客事業/ 自社事業 / 技術](DNET_CustomerAndOwnBusiness)
 
+#### [Google Digital Workshop](DNET_GoogleDigitalWorkshop)
+
 ### 開発基盤部会 Blog - OSSコンソーシアム
 
 #### ポートフォリオを読みプログラムを造り込む準備をする。
@@ -812,6 +814,11 @@ https://www.osscons.jp/jo6hgeb0j-537
 #### セグメンテーション（マーケティング）のプラクティスをしてみた。
 
 https://www.osscons.jp/joia5y22a-537
+
+> **移行メモ**
+>
+> - 元 Wiki では子ページ「Google Digital Workshop」への導線が無かった（子ページ側の「戻る」だけが当ページを指していた）ため、
+>   移行後に当ページからのリンクを補った。
 
 ---
 

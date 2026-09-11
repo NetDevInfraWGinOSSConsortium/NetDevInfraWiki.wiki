@@ -37,58 +37,44 @@
 
 （未着手）
 
-ただし、techinfoofmicrosofttech 側の移行済みページからリンクされているものがあるため、\
-当該サイトの移行を再開する際は、これらのファイル名で作成すること。
+ただし、techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側の移行済みページから\
+リンクされているページがあるため、当該サイトの移行を開始する際は、これらのファイル名で作成すること。\
+「参照元」は、そのファイル名を決めたサイトとフェーズ。
 
-| 元ページ名 | 予約ファイル名 | リンク元 |
+| 元ページ名 | 予約ファイル名 | 参照元 |
 | --- | --- | --- |
-| 例外処理方式 | `OTR_ExceptionHandling.md` | フェーズ89 |
-| 開発基盤とは | `OTR_WhatIsDevelopmentInfrastructure.md` | フェーズ93 |
-| ランタイム・フレームワーク | `OTR_RuntimeFramework.md` | フェーズ93 |
-| プロジェクト・テンプレート | `OTR_ProjectTemplate.md` | フェーズ93 |
-| 開発基盤のKPIとKGI | `OTR_DevInfraKPIandKGI.md` | フェーズ93 |
-| Jenkins構築 | `OTR_JenkinsSetup.md` | フェーズ93 |
-| 汎用認証サイト（Multi-purpose Authentication Site） | `OTR_MultiPurposeAuthSite.md` | フェーズ63 |
+| 区間偽装のサンプル | `OTR_IntervalImpersonationSample.md` | techinfoofmicrosofttech フェーズ39 |
+| 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | techinfoofmicrosofttech フェーズ43 |
+| 脆弱性対策のポイント | `OTR_VulnerabilityCountermeasurePoints.md` | techinfoofmicrosofttech フェーズ46 |
+| 動的パラメタライズド・クエリ | `OTR_DynamicParameterizedQuery.md` | techinfoofmicrosofttech フェーズ50 |
+| 汎用認証サイト（Multi-purpose Authentication Site） | `OTR_MultiPurposeAuthSite.md` | techinfoofmicrosofttech フェーズ63 |
+| Docker対応 | `OTR_DockerSupport.md` | techinfoofmicrosofttech フェーズ74 |
+| .NET Core版の初期化処理 | `OTR_DotNetCoreInitialization.md` | techinfoofmicrosofttech フェーズ74 |
+| 部会メモ（2025年） | `OTR_MeetingMemo2025.md` | techinfoofmicrosofttech フェーズ74 |
+| NuGet導入、NuGet登録 | `OTR_NuGetIntroduction.md` | techinfoofmicrosofttech フェーズ78 |
+| Open棟梁のバージョン番号付与ポリシー | `OTR_VersioningPolicy.md` | techinfoofmicrosofttech フェーズ78 |
+| ファイルのアップロード | `OTR_FileUpload.md` | techinfoofmicrosofttech フェーズ86 |
+| ファイルのダウンロード | `OTR_FileDownload.md` | techinfoofmicrosofttech フェーズ86 |
+| ログ出力方式 (lon4net) | `OTR_LoggingLog4net.md` | techinfoofmicrosofttech フェーズ87 |
+| ログ出力方式 (NLog) | `OTR_LoggingNLog.md` | techinfoofmicrosofttech フェーズ87 |
+| 例外処理方式 | `OTR_ExceptionHandling.md` | techinfoofmicrosofttech フェーズ89 |
+| 開発基盤とは | `OTR_WhatIsDevelopmentInfrastructure.md` | techinfoofmicrosofttech フェーズ93 |
+| ランタイム・フレームワーク | `OTR_RuntimeFramework.md` | techinfoofmicrosofttech フェーズ93 |
+| プロジェクト・テンプレート | `OTR_ProjectTemplate.md` | techinfoofmicrosofttech フェーズ93 |
+| 開発基盤のKPIとKGI | `OTR_DevInfraKPIandKGI.md` | techinfoofmicrosofttech フェーズ93 |
+| Jenkins構築 | `OTR_JenkinsSetup.md` | techinfoofmicrosofttech フェーズ93 |
+| 開発基盤のプログラム・マネジメント | `OTR_DevInfraProgramManagement.md` | dotnetdevelopmentinfrastructure フェーズ20 |
+| 部会メモ（Open棟梁 Wiki） | `OTR_MeetingMemo.md` | dotnetdevelopmentinfrastructure フェーズ21 |
+| リリース情報 | `OTR_ReleaseInfo.md` | dotnetdevelopmentinfrastructure フェーズ33 |
+| IE11対応（ダイアログ表示機能）の差分取込の方法 | `OTR_IE11DialogDiffImport.md` | dotnetdevelopmentinfrastructure フェーズ33 |
+| 営業コンテンツ | `OTR_SalesContents.md` | dotnetdevelopmentinfrastructure フェーズ82 |
+| 部会メモ（2021年） | `OTR_MeetingMemo2021.md` | dotnetdevelopmentinfrastructure フェーズ82 |
+| 部会メモ（2022年） | `OTR_MeetingMemo2022.md` | dotnetdevelopmentinfrastructure フェーズ82 |
+| 部会メモ（2023年） | `OTR_MeetingMemo2023.md` | dotnetdevelopmentinfrastructure フェーズ82 |
 
 ## dotnetdevelopmentinfrastructure
 
 数フェーズ移行を実施したが、低性能のLLMで実施した結果、精度が低かったため一度、ロールバックした。
 
-**移行完了**（フェーズ86 時点）。未移行の dotnetdevelopmentinfrastructure ページは無い（移行対象外のシステム ページ等は DONE.md の「dotnetdevelopmentinfrastructure の移行完了」を参照）。\n以下の表に残るのは、いずれも opentouryo（`OTR_`）の未移行ページである。
-
-### 他サイトから参照される未移行ページ
-
-techinfoofmicrosofttech 側の移行済みページからリンクされているもの。\
-当該サイトの移行を再開する際は、これらのファイル名で作成すること。
-
-| 元ページ名 | 予約ファイル名 | リンク元 |
-| --- | --- | --- |
-| 脆弱性対策のポイント | `OTR_VulnerabilityCountermeasurePoints.md` | フェーズ46 |
-| ファイルのアップロード | `OTR_FileUpload.md` | フェーズ86 |
-| ファイルのダウンロード | `OTR_FileDownload.md` | フェーズ86 |
-| ログ出力方式 (lon4net) | `OTR_LoggingLog4net.md` | フェーズ87 |
-| ログ出力方式 (NLog) | `OTR_LoggingNLog.md` | フェーズ87 |
-| 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | フェーズ43 |
-| Docker対応 | `OTR_DockerSupport.md` | フェーズ74 |
-| NuGet導入、NuGet登録 | `OTR_NuGetIntroduction.md` | フェーズ78 |
-| Open棟梁のバージョン番号付与ポリシー | `OTR_VersioningPolicy.md` | フェーズ78 |
-| .NET Core版の初期化処理 | `OTR_DotNetCoreInitialization.md` | フェーズ74 |
-| 部会メモ（2025年） | `OTR_MeetingMemo2025.md` | フェーズ74 |
-| 区間偽装のサンプル | `OTR_IntervalImpersonationSample.md` | フェーズ39 |
-| 動的パラメタライズド・クエリ | `OTR_DynamicParameterizedQuery.md` | フェーズ50 |
-
-### 当サイト内の移行済みページから参照される未移行ページ
-
-dotnetdevelopmentinfrastructure 側の移行済みページからリンクされているもの。\
-「参照元」は、そのファイル名を決めたフェーズ。
-
-| 元ページ名 | 予約ファイル名 | 参照元 |
-| --- | --- | --- |
-| 開発基盤のプログラム・マネジメント | `OTR_DevInfraProgramManagement.md` | フェーズ20 |
-| 部会メモ（Open棟梁 Wiki） | `OTR_MeetingMemo.md` | フェーズ21 |
-| リリース情報 | `OTR_ReleaseInfo.md` | フェーズ33 |
-| IE11対応（ダイアログ表示機能）の差分取込の方法 | `OTR_IE11DialogDiffImport.md` | フェーズ33 |
-| 営業コンテンツ | `OTR_SalesContents.md` | フェーズ82 |
-| 部会メモ（2021年） | `OTR_MeetingMemo2021.md` | フェーズ82 |
-| 部会メモ（2022年） | `OTR_MeetingMemo2022.md` | フェーズ82 |
-| 部会メモ（2023年） | `OTR_MeetingMemo2023.md` | フェーズ82 |
+**移行完了**（フェーズ86 時点）。未移行の dotnetdevelopmentinfrastructure ページは無い（移行対象外のシステム ページ等は DONE.md の「dotnetdevelopmentinfrastructure の移行完了」を参照）。\
+当サイトから参照される opentouryo（`OTR_`）の未移行ページは、「opentouryo」節にまとめた。

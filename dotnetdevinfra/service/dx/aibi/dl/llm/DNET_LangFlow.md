@@ -277,7 +277,7 @@ APIのChat Widget HTML からスニペットを取得できる。
   - Load CSV
   - Load JSON
   - SQL Query
-  - URL
+  - URL（動作確認用のページ：[LangFlowのURLComponentのテスト](DNET_LangFlowURLComponentTest)）
   - Webhook
 
 - Loaders\
@@ -567,6 +567,8 @@ Agentにツールを接続して処理することが多い（便利だが）。
 >   他ページのアンカを指すリンクは「〜（`ページ名` の該当節を参照）」の形に置き換えた。
 > - 本フェーズで新たに参照された「LangFlowのセカンド・ステップ」
 >   「LangFlowのサード・ステップ」「LangFlowの4thステップ」を TODO.md に予約した。
+> - 元 Wiki では子ページ「LangFlowのURLComponentのテスト」への導線が無かった（子ページ側の「戻る」だけが当ページを指していた）ため、
+>   移行後に当ページからのリンクを補った。
 
 ---
 

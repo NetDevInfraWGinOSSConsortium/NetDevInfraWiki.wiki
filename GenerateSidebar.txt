@@ -10,7 +10,9 @@ description:
 
 対象読者: このリポジトリで移行作業を行う人／エージェント
 関連: AGENTS.md（プロジェクト ポリシー）, _Template.md（ページ体裁）, DONE.md, TODO.md
-最終更新: 2026-08-03
+最終更新: 2026-09-11
+  - 開発基盤部会 Wiki（`dotnetdevinfra/`）の移行完了（フェーズ86）後の構成で再生成。
+    FrontPage の入れ子の箇条書きを出さないよう [階層 3] を明確化し、MAX_CHILDREN を 4 に変更
   - フェーズ27 完了＋サイト別プレフィックス一括付与後の構成で検証済み
   - 開発基盤部会 Wiki（`dotnetdevinfra/`）の稼働開始を反映
 
@@ -92,12 +94,17 @@ description:
     大分類の子を次の優先順で決める。
       (1) FrontPage 側で当該 `###` 節の直後に箇条書きが書かれていれば、それを使う
           （＝ FrontPage の手による取捨選択を尊重する）
+          ただし拾うのは**節直下（インデント無し）の項目だけ**とし、入れ子の項目は
+          階層 4 以降として出さない。例外として、リンクを持たない見出し的な項目
+          （例:「障害関連」「ネットワーク」）に限り、その 1 段下の項目を拾う。
+          ※ FrontPage が入れ子で詳しく書かれるようになったため（2026-08 以降）、
+            入れ子まで拾うと先頭の枝の子孫ばかりが並び、兄弟の中分類が畳まれてしまう。
       (2) 無ければ、リンク先の大分類ページを開き、
           `## 詳細` / `## 内部リンク` / `## コンテンツ` / `## トピック` 節の中の
           リンク、および `### [ラベル](Stem)` 見出しのリンクを取得する
     ※ 大分類ページごとに書式が揺れている（`###` 見出し型と `-` 箇条書き型が混在）ため、
       「見出しリンク」と「本文セクション内のリンク」の**両方**を拾う必要がある。
-    子が MAX_CHILDREN（既定 8）を超えたら、超過分は
+    子が MAX_CHILDREN（既定 4）を超えたら、超過分は
     `…ほか（[大分類名](Stem)）` の 1 行に畳む。
 
 [階層 4 以降]
@@ -131,7 +138,7 @@ description:
   （当初は 1 サイトのみ稼働で「90 行以内」としていたが、
   　移行が複数サイトに広がったため、サイト数に比例する形に改めた。）
 
-  ▼ フェーズ27 完了＋プレフィックス一括付与後の実際の生成結果
+  ▼ 2026-09-11（マイクロソフト系技術情報 Wiki・開発基盤部会 Wiki の移行完了後）の実際の生成結果
     （＝期待出力。差異が出たら収録ルールか元ページ側の書式を疑うこと）
 
     **[NetDevInfraWiki](Home)**
@@ -144,55 +151,52 @@ description:
       - [アーキテクチャ設計](MS_ArchitectureDesign)
       - [高信頼性設計のポイント](MS_HighReliabilityDesignPoints)
       - [性能問題のポイント](MS_PerformanceProblemPoints)
+      - [クラウド設計パターン](MS_CloudDesignPatterns)
+      - …ほか（[設計のポイント](MS_DesignPoints)）
     - [トラブルシュート](MS_Troubleshooting)
       - [あるある](MS_CommonPitfalls)
       - [障害発生時の分析](MS_FailureAnalysis)
-      - [初回が遅い！](MS_SlowFirstRequest)
-      - [Windowsネットワークの基礎知識、設定・トラブルシュート](MS_WindowsNetworkTroubleshooting)
-      - [ネットワークの基礎編](MS_NetworkBasics)
-      - [Windowsネットワーク編](MS_WindowsNetworking)
-      - [監視・パケット解析編](MS_NetworkMonitoringAndPacketAnalysis)
+      - [ダンプの概要](MS_DumpOverview)
+      - [ログの収集](MS_LogCollection)
+      - …ほか（[トラブルシュート](MS_Troubleshooting)）
     - [インフラストラクチャ](MS_Infrastructure)
       - [Windows](MS_Windows)
       - [Linux](MS_Linux)
-      - [通信技術](MS_CommunicationTechnologies)
-      - [プロダクト](MS_Products)
-      - [クラウド](MS_Cloud)
-      - [仮想化アーキテクチャ](MS_VirtualizationArchitecture)
-      - [ディレクトリ サービス](MS_DirectoryService)
-      - [ドメイン サービス (AD DS)](MS_ADDS)
+      - [リモートデスクトップサービス（旧ターミナルサービス）](MS_RemoteDesktopServices)
+      - [RDP](MS_RDP)
       - …ほか（[インフラストラクチャ](MS_Infrastructure)）
     - [プログラミング](MS_Programming)
+      - [リーダブルコード](MS_ReadableCode)
       - [Visual Basic](MS_VisualBasic)
       - [.NET開発](MS_DotNetDevelopment)
-      - [.NET言語](MS_DotNetLanguages)
+      - [.NET Framework](MS_DotNetFramework)
+      - …ほか（[プログラミング](MS_Programming)）
     - [テスト](MS_Testing)
       - [単体・結合テスト方式](MS_UnitAndIntegrationTestMethods)
       - [使用APIの一覧、関数コールグラフ、単体テストのエビデンス](MS_ApiListCallGraphAndTestEvidence)
       - [負荷テストのポイント](MS_LoadTestingPoints)
       - [脆弱性対策のポイント](MS_VulnerabilityCountermeasurePoints)
-      - [Azure上でのテスト](MS_TestingOnAzure)
-      - [異種環境への移行時のテスト・ポリシー](MS_CrossPlatformMigrationTestPolicy)
-      - [クラスライブラリのバージョンアップ時のライブラリ利用者側のテスト](MS_LibraryUpgradeConsumerTesting)
-      - [テスト自動化](MS_TestAutomation)
       - …ほか（[テスト](MS_Testing)）
     - [ドキュメンテーション](MS_Documentation)
       - [設計書作成と作業形骸化](MS_DesignDocumentsAndFormalism)
       - [リエンジ用途でリバース・ツールを利用](MS_ReverseEngineeringToolsForReengineering)
+      - [自習書シリーズとステップ バイ ステップ評価ガイド](MS_SelfStudyGuides)
+      - [ドキュメンテーション・ツール](MS_DocumentationTools)
     - [移行・マイグレーション](MS_Migration)
       - [移行・コンバージョン方式](MS_MigrationAndConversionMethods)
       - [各種、技術毎の移行性](MS_MigratabilityByTechnology)
       - [移行見積もりの概要](MS_MigrationEstimationOverview)
+      - [Windows, IE移行](MS_WindowsAndIEMigration)
+      - …ほか（[移行・マイグレーション](MS_Migration)）
     - [事務とかOfficeとかのトピック](MS_OfficeAndClericalTopics)
       - [事務作業系](MS_ClericalWork)
       - [Microsoft Office](MS_MicrosoftOffice)
       - [Copilot](MS_Copilot)
     - その他
+      - [セキュリティ（インデックス）](MS_Security)
       - [ツール類（インデックス）](MS_ToolsIndex)
-      - [End User Computing (EUC)](MS_EndUserComputing)
-      - [検索サイトで効率的に情報を得る方法](MS_EfficientWebSearch)
-      - [問合せ時、入力頂きたい情報](MS_SupportInquiryChecklist)
-      - [ビジネス・アプリケーション](MS_BusinessApplications)
+      - [PowerToys](MS_PowerToys)
+      - [Test Studio](MS_TestStudio)
     - [カテゴリ一覧](MS_CategoryList)
 
     </details>
@@ -213,14 +217,45 @@ description:
     - [サービス](DNET_Service)
       - [企画](DNET_ServicePlanning)
       - [価値](DNET_ServiceValue)
-      - [技術](DNET_ServiceTechnology)
+      - [技術](DNET_Technology)
       - [見積](DNET_ServiceEstimation)
-      - [運用・保守](DNET_ServiceOperationMaintenance)
-      - [資格](DNET_Qualification)
-      - [SaaS設計のポイント](DNET_SaaSDesignPoints)
-      - [DXのポイント](DNET_DXPoints)
+      - …ほか（[サービス](DNET_Service)）
     - DX
-      - [ユースケース検証（DX系）](DNET_DXUseCases)
+      - [ユースケース検証（DX系）](DNET_UseCaseVerificationDX)
+      - [DX設計のポイント](DNET_DXDesignPoints)
+      - [IoT](DNET_IoT)
+      - [ビッグデータ](DNET_BigData)
+    - BI / AI
+      - [ビジネス インテリジェンス（BI）](DNET_BusinessIntelligence)
+      - [人工知能（AI）](DNET_ArtificialIntelligence)
+      - [機械学習（machine learning）](DNET_MachineLearning)
+      - [深層学習（deep learning）](DNET_DeepLearning)
+    - [Linux](DNET_Linux)
+      - [Linuxのディストリビューション](DNET_LinuxDistributions)
+      - [Linuxを触ってみる。](DNET_TryLinux)
+      - [Docker](DNET_Docker)
+      - [CaaS (Open PaaS)](DNET_OpenPaaS)
+      - …ほか（[Linux](DNET_Linux)）
+    - [Java](DNET_Java)
+      - [Javaを書いてみる。](DNET_TryJava)
+      - [Java有償化について調べてみた。](DNET_JavaLicensing)
+    - [OSS](DNET_OSS)
+      - [ライセンス](DNET_OSSLicense)
+      - [開発方法論](DNET_OSSMethodology)
+      - [ビジネスモデル](DNET_OSSBusinessModel)
+      - [導入事例](DNET_OSSCaseStudy)
+      - …ほか（[OSS](DNET_OSS)）
+    - [開発環境](DNET_DevelopmentEnvironment)
+      - [Azureの評価環境を入手する](MS_AzureTrialEnvironment)
+      - [Azure上に素早く環境を構築する](MS_AzureQuickSetup)
+      - [AWSの評価環境を入手する](DNET_AWSTrialEnvironment)
+      - [AWS上に素早く環境を構築する](DNET_AWSQuickSetup)
+      - …ほか（[開発環境](DNET_DevelopmentEnvironment)）
+    - その他
+      - [Github上の成果物](DNET_GitHubAchievements)
+      - [某承用語集](DNET_ApprovalGlossary)
+      - [リモワ関連](DNET_RemoteWork)
+      - [翻訳関連](DNET_Translation)
 
     </details>
 
@@ -228,7 +263,7 @@ description:
 
     移行管理: [DONE](DONE) ／ [TODO](TODO)
 
-  （全 93 行）
+  （全 121 行。固定の見出し行・空行を含むため、目安の 120 行をわずかに超える）
 
 
 --------------------------------------------------------------------------------
@@ -254,7 +289,7 @@ SITES = [
     ("開発基盤部会 Wiki",            "DNET_FrontPage", "DNET_CategoryList", False),
 ]
 BODY_SECTIONS = ("詳細", "内部リンク", "コンテンツ", "トピック")
-MAX_CHILDREN = 8          # 階層3 の上限。超過分は「…ほか」に畳む
+MAX_CHILDREN = 4          # 階層3 の上限。超過分は「…ほか」に畳む
 
 # stem -> path（Wiki はフラット名前空間なので stem で一意）
 index = {}
@@ -310,7 +345,7 @@ def front_sections(front):
     if not path:
         return []
     seen = {front}
-    secs, cur = [], None
+    secs, cur, grp = [], None, False
     for line in io.open(path, encoding="utf-8").read().split("\n"):
         if line.startswith("### "):
             ls = links_in(line, seen)
@@ -319,7 +354,13 @@ def front_sections(front):
             else:                                    # リンク無し／未作成／既出
                 cur = (plain(re.sub(r"^###\s*", "", line)), None, [])
             secs.append(cur)
-        elif cur is not None and line.lstrip().startswith("- "):
+        elif cur is not None and line.startswith("- "):
+            # 階層3：節直下（インデント無し）の箇条書き
+            ls = links_in(line, seen)
+            cur[2].extend(ls)
+            grp = not ls          # リンクを持たない見出し的な項目（例:「障害関連」）
+        elif cur is not None and grp and re.match(r"^  - ", line):
+            # 見出し的な項目の直下（1 段下）だけは中分類として拾う。それより深い段は出さない
             cur[2].extend(links_in(line, seen))
     # ### [ラベル](Stem) 形式で子が書かれていなければ、リンク先ページ側から引く
     out = []
@@ -382,8 +423,9 @@ else:
     techinfoofmicrosofttech 配下だけを見ていると、
     OTR_FrontPage / DNET_FrontPage / DONE / TODO（いずれも実在する）が
     リンク切れとして誤検出される。
-    2026-08-03 時点で Wiki 全体の真のリンク切れは次の 1 件のみ:
-      MS_FrontPage → HOME（正しくは `Home`。_Sidebar.md とは無関係の既存不具合）
+    2026-08-03 時点で Wiki 全体の真のリンク切れとして挙げていた
+      MS_FrontPage → HOME（正しくは `Home`）
+    は、その後修正済み（MS_FrontPage / DNET_FrontPage とも `[TOP](Home)`）。
     ※ 生成スクリプトは実在 stem のみ出力するので、通常はここで落ちない。
       落ちるとしたら手で編集した箇所である。
 

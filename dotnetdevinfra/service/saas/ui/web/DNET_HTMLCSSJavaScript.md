@@ -17,6 +17,7 @@ SaaS開発で調べた HTML / CSS / JavaScript についてのメモ。
 
 - [WWWブラウザ](DNET_WWWBrowser)
 - [WebAssembly](DNET_WebAssembly)
+- [数値実体参照](DNET_NumericCharacterReference)
 
 ### HTMLのテストサーバ
 
@@ -61,6 +62,8 @@ Web関係はMozillaが一番まとまっている気がする。
 >
 > - 「Mobile Backend as a Service（MBaas）」の略記は「mBaaS」が正しいため修正した。
 > - 「詳細」「その他」配下の本文の無い見出しは箇条書きにまとめた。
+> - 元 Wiki では子ページ「数値実体参照」への導線が無かった（子ページ側の「戻る」だけが当ページを指していた）ため、
+>   移行後に当ページからのリンクを補った。
 
 ---
 

@@ -275,6 +275,8 @@ JavaScriptの静的検証ツール
 
 [Vue.js](DNET_VueJs)
 
+- [SVGとVue](DNET_SVGAndVue)
+
 ### UIライブラリ
 
 #### scheduler and events calendar
@@ -373,6 +375,9 @@ JavaScriptの静的検証ツール
 
 > 移行メモ：マイクロソフト系技術情報 Wiki（techinfoofmicrosofttech.osscons.jp）への
 > リンクは、移行済みの `MS_ASPNETModernization` / `MS_TypeScript` に張り替えた。
+>
+> - 元 Wiki では子ページ「SVGとVue」への導線が無かった（子ページ側の「戻る」だけが当ページを指していた）ため、
+>   移行後に当ページからのリンクを補った。
 
 ---
 
