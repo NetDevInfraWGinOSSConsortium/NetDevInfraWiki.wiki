@@ -628,7 +628,7 @@ https://github.com/OpenTouryoProject/OpenTouryo/blob/develop/root/programs/CS/Sa
 - Microsoft Edge キオスク モード\
   https://docs.microsoft.com/ja-jp/DeployEdge/microsoft-edge-kiosk-mode
 - 専用端末化 - .NET 開発基盤部会 Wiki > Windows\
-  https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E5%B0%82%E7%94%A8%E7%AB%AF%E6%9C%AB%E5%8C%96#o1e7f60e
+  [専用端末化](DNET_KioskMode)の該当節
 
 > **補足（キオスク モードは前節の要件への「正しい答え」）**: 前掲の\
 > 「×ボタンを押させたくない」「拡大縮小させたくない」という要件は、\
@@ -905,9 +905,9 @@ IE のバージョンが変更され、
 
 ### WWWブラウザ - .NET 開発基盤部会 Wiki
 
-- [WWWブラウザ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?WWW%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
-  - [WWWブラウザのセッション等を別にする。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?WWW%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%AE%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E7%AD%89%E3%82%92%E5%88%A5%E3%81%AB%E3%81%99%E3%82%8B%E3%80%82)
-  - [WWWブラウザの［×］ボタンのイベントをハンドルする。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?WWW%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%AE%EF%BC%BB%C3%97%EF%BC%BD%E3%83%9C%E3%82%BF%E3%83%B3%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%92%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AB%E3%81%99%E3%82%8B%E3%80%82)
+- [WWWブラウザ](DNET_WWWBrowser)
+  - [WWWブラウザのセッション等を別にする。](DNET_BrowserSessionSeparation)
+  - [WWWブラウザの［×］ボタンのイベントをハンドルする。](DNET_BrowserCloseButtonEvent)
 
 ---
 

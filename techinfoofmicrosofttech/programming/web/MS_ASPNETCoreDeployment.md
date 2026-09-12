@@ -175,12 +175,12 @@
 
 #### [証明書](MS_Certificate)の設定
 
-[Lets's Encrypt で証明書発行](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Lets%E2%80%99s%20Encrypt)
+[Lets's Encrypt で証明書発行](DNET_LetsEncrypt)
 
 - IP アドレスの証明書は作成できない。
 
 - 故に、スマホからのアクセスを\
-  テストする場合、[DNS も必要になる。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Dynamic%20DO%21.jp)
+  テストする場合、[DNS も必要になる。](DNET_DynamicDOjp)
 
 > **補足（開発時の HTTPS）**: 本番の証明書とは別に、\
 > **開発用の自己署名証明書**が .NET SDK に同梱されている。
@@ -252,7 +252,7 @@ dotnet MVC_Sample.dll
 > **.NET 8 以降、既定のポートが 80 → 8080 に変更**され、\
 > 既定で**非 root ユーザー**で動くようになった点にも注意する。
 
-### [on Linux](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ASP.NET%20Core%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A8%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4)
+### [on Linux](DNET_ASPNETCoreInstallDeploy)
 
 > **補足（Linux での常駐）**: Linux では **systemd のサービス**として\
 > 登録するのが定石である（IIS のアプリ プールに相当）。

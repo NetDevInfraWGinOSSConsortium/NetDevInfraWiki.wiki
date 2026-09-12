@@ -8,7 +8,7 @@
 ## 概要
 
 → 開発基盤部会 Wiki の GitBucket\
-http://dotnetdevelopmentinfrastructure.osscons.jp/index.php?GitBucket
+[GitBucket](DNET_GitBucket)
 
 > **移行メモ（転送用ページ）**: 元ページの本文は、\
 > 開発基盤部会 Wiki（`dotnetdevelopmentinfrastructure`）への\

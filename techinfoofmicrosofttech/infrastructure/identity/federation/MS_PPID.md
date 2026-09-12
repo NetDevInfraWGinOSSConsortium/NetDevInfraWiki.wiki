@@ -58,7 +58,7 @@ Pairwise Pseudonymous Identifier (PPID) の方がセキュア。
 | public | Twitter | 認証ではなく認可目的のため PPID にするモチベーションは無さそう |
 | public | Google | 昔、Pairwise だったものを OIDC 対応時に public に変更した |
 | public | Yahoo | アプリ横断の共通 ID（Yahoo ID とは異なる） |
-| pairwise | [Apple](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Sign%20in%20with%20Apple) | Sign in with Apple |
+| pairwise | [Apple](DNET_SignInWithApple) | Sign in with Apple |
 | pairwise | Facebook | － |
 | pairwise | LINE | － |
 

@@ -7,7 +7,7 @@
 ## 概要
 
 - ≒ クロス集計分析のデータ解析\
-  （https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%87%E3%83%BC%E3%82%BF%E8%A7%A3%E6%9E%90 ）
+  （[データ解析](DNET_DataAnalytics)）
 
 - Excel 上では、
   - リボンの「ピボットテーブルツール」、「フィールドリスト」で\
@@ -90,7 +90,7 @@
 
 ### クロス集計分析
 
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%82%AF%E3%83%AD%E3%82%B9%E9%9B%86%E8%A8%88%E5%88%86%E6%9E%90
+[クロス集計分析](DNET_CrossTabulationAnalysis)
 
 ### 本 Wiki 内
 

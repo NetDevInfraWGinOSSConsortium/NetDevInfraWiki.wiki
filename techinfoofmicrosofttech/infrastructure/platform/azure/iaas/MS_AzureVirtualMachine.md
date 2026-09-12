@@ -271,7 +271,7 @@ Azure の仮想マシン
 
 #### OSの日本語化
 
-- [日本語化作業](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%EF%BC%88Windows%EF%BC%89)は面倒なため、
+- [日本語化作業](DNET_DevEnvSetupWindows)は面倒なため、
 - 極力、英語版のまま利用することを推奨
 
 #### ミドルの日本語化

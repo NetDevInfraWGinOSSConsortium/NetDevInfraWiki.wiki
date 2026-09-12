@@ -68,7 +68,7 @@ Microsoft Office。
 
 #### Linux対応
 
-- Linux上でMicrosoft Officeを動作させるには、[Wine](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Wine)が必要
+- Linux上でMicrosoft Officeを動作させるには、[Wine](DNET_Wine)が必要
 - 2016年12月現在、Office 2013(32bit)及びそれ以前のバージョンは概ね動作
 
 ※ 現在は、Web 版（Office for the web）をブラウザから使うのが現実的な選択肢。

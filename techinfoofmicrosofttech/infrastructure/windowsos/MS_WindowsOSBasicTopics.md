@@ -149,7 +149,7 @@ Advanced Windowsでも読んだ方が良いと思います。
 
 ## 参考
 
-- [Linux OSの基礎的トピック - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%20OS%E3%81%AE%E5%9F%BA%E7%A4%8E%E7%9A%84%E3%83%88%E3%83%94%E3%83%83%E3%82%AF)
+- [Linux OSの基礎的トピック - 開発基盤部会 Wiki](DNET_LinuxBasicTopics)
 
 ---
 

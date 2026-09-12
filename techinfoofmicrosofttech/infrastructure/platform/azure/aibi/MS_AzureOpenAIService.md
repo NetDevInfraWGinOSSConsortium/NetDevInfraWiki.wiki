@@ -161,7 +161,7 @@ Azure AI Foundry ポータルで、使用可能ないくつかのモデルから
 #### WebAPI の動作確認
 
 - 上記で取得したコードに API キーを組込み\
-  「[コチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?WSL2%20Ubuntu%2024.04%20LTS%202025%2F1%2F21)」の\
+  「[コチラ](DNET_WSL2Ubuntu2404LTS)」の\
   Python 仮想環境を使用して実行すると良い。
 - Jupyter 環境を作るのが面倒だったんで、nano で `x.py` ファイルに\
   上記のテストコードを書き込んで、「`python x.py`」で実行して動作確認できた。
@@ -232,7 +232,7 @@ Azure AI Foundry ポータルで、使用可能ないくつかのモデルから
 ### 開発基盤部会 Wiki
 
 テキスト生成系（Transformer 系）\
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E7%94%9F%E6%88%90%E7%B3%BB%EF%BC%88Transformer%E7%B3%BB%EF%BC%89
+[テキスト生成系（Transformer系）](DNET_TextGenerationTransformer)
 
 ### 本 Wiki 内
 

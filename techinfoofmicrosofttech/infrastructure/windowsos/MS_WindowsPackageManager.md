@@ -6,7 +6,7 @@
 ## 概要
 
 昨今、Linux で言う所の\
-[apt や yum コマンド](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0#sdb5ea95)\
+apt や yum コマンド（[パッケージ管理システム](DNET_PackageManagementSystem)の該当節を参照）\
 と似た機能を提供する、\
 所謂一つのパッケージ・マネージャが開発・提供されているらしい。
 

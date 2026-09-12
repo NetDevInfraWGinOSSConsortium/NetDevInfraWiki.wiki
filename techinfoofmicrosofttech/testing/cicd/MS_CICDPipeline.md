@@ -25,7 +25,7 @@
 - CircleCI — ワークフロー
 - GitLab CI — CI/CD Pipeline（[GitLab](MS_GitLab)）
 - [Jenkins](MS_Jenkins) — Pipeline
-- [GitHub Actions](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?GitHub%20Actions)
+- [GitHub Actions](MS_GitHubActions)
 
 ### クラウド機能
 

@@ -33,7 +33,7 @@
 
 ## 参考
 
-### [Linux上で動くWindows - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E4%B8%8A%E3%81%A7%E5%8B%95%E3%81%8FWindows)
+### [Linux上で動くWindows - 開発基盤部会 Wiki](DNET_WindowsOnLinux)
 
 ### その知識、ホントに正しい？ Windowsにまつわる都市伝説 - ＠IT
 

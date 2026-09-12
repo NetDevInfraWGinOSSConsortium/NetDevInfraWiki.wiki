@@ -64,7 +64,7 @@ JSON とは、
 
 ### エスケープ
 
-[ECMAScript](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ECMAScript) との相違点は以下の 2 点。
+[ECMAScript](DNET_ECMAScript) との相違点は以下の 2 点。
 
 - シングル・クォーテーションが対象外
 - スラッシュが対象

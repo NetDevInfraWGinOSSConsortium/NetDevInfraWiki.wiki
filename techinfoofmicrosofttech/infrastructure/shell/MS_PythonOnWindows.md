@@ -9,7 +9,7 @@
 
 ## 概要
 
-基本的には[コチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Python)を参照。\
+基本的には[コチラ](DNET_Python)を参照。\
 以下は Windows 環境下での差異について。
 
 ## 詳細
@@ -110,7 +110,7 @@ Python 3.9.5
 
 #### Linux(WSL)
 
-- [システム Python：標準でインストール済み。別の Python：ソースをビルドしてインストール](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Python#va75989e)
+- システム Python：標準でインストール済み。別の Python：ソースをビルドしてインストール（[Python](DNET_Python)の該当節を参照）
 - Python 3.3 以降では、標準で[仮想環境ツール](#仮想環境)も使用可能になっている。
 
 #### Windows
@@ -151,8 +151,8 @@ Python 3.9.5
 
 Linux 上での仮想環境の使用方法。
 
-- https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Python#q0c50a8d
-- https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%81%AEFT#l5db1fb1
+- [Python](DNET_Python)の該当節
+- [LLMのFT](DNET_LLMFT)の該当節
 
 #### Windows
 
@@ -195,7 +195,7 @@ Windows 環境限定で使えるモジュールがある。
 
 ### プロキシ設定
 
-- [プロキシ設定](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Python#y9ac7218)
+- プロキシ設定（[Python](DNET_Python)の該当節を参照）
 
 - Windows 発のツールは Windows の設定を使用するようにできている。
 - Python のような Linux 発のツールは Linux 文化に基づいた設定が必要になる。

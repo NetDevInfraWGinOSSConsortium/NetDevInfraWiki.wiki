@@ -101,7 +101,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
   https://www.slideshare.net/daisukenishino/openosc2018hiroshima
 
 - ★ マイクロソフト系サポート、サポート技術文書作成（Wiki）のPVが伸びてる。
-  - https://techinfoofmicrosofttech.osscons.jp/
+  - [マイクロソフト系技術情報 Wiki](MS_FrontPage)
   - [https://analytics.google.com/analytics/...](https://analytics.google.com/analytics/web/#/report/visitors-actives/a66029213w102393518p106417720/_u.date00=20170901&_u.date01=20180831&_u.date10=20160901&_u.date11=20170831/)
 
 - サブ・ワーキング

@@ -169,15 +169,15 @@ API 移植、追加が続いている。
 
 ### npmパッケージ
 
-ASP.NET のビルドシステムに [npm](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?npm) を使用している場合。
+ASP.NET のビルドシステムに [npm](DNET_npm) を使用している場合。
 
 #### バージョンアップ
 
-- [npm > バージョンアップ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?npm#k746a6c7)
+- npm > バージョンアップ（[npm](DNET_npm)の該当節を参照）
 
 #### セキュリティ監査
 
-- [npm > セキュリティ監査](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?npm#w961e02f)
+- npm > セキュリティ監査（[npm](DNET_npm)の該当節を参照）
 
 > **移行メモ**: 元ページでは上記 2 つの見出しに同一のアンカー ID が\
 > 重複して振られていた（PukiWiki 側の入力ミスと思われる）。\

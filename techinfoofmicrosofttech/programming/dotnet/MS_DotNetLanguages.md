@@ -61,7 +61,7 @@
 
 ## 参考
 
-- [シェア - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%82%B7%E3%82%A7%E3%82%A2#od7c604b)
+- シェア - 開発基盤部会 Wiki（[シェア](DNET_Share)の該当節を参照）
 
 ---
 

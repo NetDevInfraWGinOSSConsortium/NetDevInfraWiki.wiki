@@ -59,7 +59,7 @@
 
 #### Cloud Foundry on Azure
 
-- [Cloud Foundry（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Cloud%20Foundry)
+- [Cloud Foundry（.NET開発基盤部会 Wiki）](DNET_CloudFoundry)
 
 ### CaaS
 
@@ -136,7 +136,7 @@
 
 ## 参考
 
-- [Open PaaS（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS)
+- [Open PaaS（.NET開発基盤部会 Wiki）](DNET_OpenPaaS)
 - Azure App Service、Virtual Machines、\
   Service Fabric、Cloud Services の比較 | Microsoft Docs\
   https://docs.microsoft.com/ja-jp/azure/app-service/choose-web-site-cloud-service-vm

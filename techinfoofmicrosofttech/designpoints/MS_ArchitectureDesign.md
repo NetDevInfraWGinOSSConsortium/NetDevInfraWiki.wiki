@@ -59,7 +59,7 @@
 
 やり過ぎると、宇宙（そら）を飛んでしまう YO!
 
-- [アーキテクチャ宇宙飛行士 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E5%AE%87%E5%AE%99%E9%A3%9B%E8%A1%8C%E5%A3%AB)
+- [アーキテクチャ宇宙飛行士 - 開発基盤部会 Wiki](DNET_ArchitectureAstronaut)
 
 ---
 

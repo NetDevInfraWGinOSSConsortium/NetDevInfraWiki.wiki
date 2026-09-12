@@ -14,7 +14,7 @@
 
 ## 詳細
 
-何故、このような[ボトムアップ見積](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E8%A6%8B%E7%A9%8D#tb22c5a1)になるか？と言えば、
+何故、このようなボトムアップ見積（[見積](DNET_ServiceEstimation)の該当節を参照）になるか？と言えば、
 
 ```
 移行ツール開発や網羅的なチェックリストがコスパや再利用性の都合上、作成困難

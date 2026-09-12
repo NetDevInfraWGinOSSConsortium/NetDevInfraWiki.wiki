@@ -162,7 +162,7 @@ Get-CimInstance -ClassName SoftwareLicensingService |
 
 #### ファイルのDiff系
 
-- [WinMerge](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E8%A8%80%E8%AA%9E%E7%AD%89%E3%81%AB%E4%BE%9D%E5%AD%98%E3%81%97%E3%81%AA%E3%81%84%E6%B1%8E%E7%94%A8%E9%96%8B%E7%99%BA%E6%94%AF%E6%8F%B4%E3%83%84%E3%83%BC%E3%83%AB#ecaa5f82)
+- WinMerge（[言語等に依存しない汎用開発支援ツール](DNET_GeneralDevTools)の該当節を参照）
   - 基本的にはテキストファイルが対象
   - プラグインでOffice文書も可能
 - Office文書のDiff
@@ -251,8 +251,8 @@ Get-CimInstance -ClassName SoftwareLicensingService |
 
 ### 開発基盤部会 Wiki
 
-- [開発環境系はコチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
-- [リモワ環境系はコチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%AA%E3%83%A2%E3%83%AF%E9%96%A2%E9%80%A3)
+- [開発環境系はコチラ](DNET_VMSetup)
+- [リモワ環境系はコチラ](DNET_RemoteWork)
 
 ---
 

@@ -13,23 +13,23 @@
 
 ### シェル・スクリプティング
 
-- [シェル・スクリプティング](https://techinfoofmicrosofttech.osscons.jp/index.php?%E3%82%B7%E3%82%A7%E3%83%AB)
+- [シェル・スクリプティング](MS_Shell)
 
 #### Bat
 
-- [Bat](https://techinfoofmicrosofttech.osscons.jp/index.php?BAT)
+- [Bat](MS_BAT)
 
 #### PowerShell
 
-- [PowerShell](https://techinfoofmicrosofttech.osscons.jp/index.php?PowerShell)
+- [PowerShell](MS_PowerShell)
 
 #### Bash
 
-- [Bash](https://techinfoofmicrosofttech.osscons.jp:443/index.php?Bash)
+- [Bash](MS_Bash)
 
 #### クラウド
 
-- [Azureのシェル](https://techinfoofmicrosofttech.osscons.jp/index.php?Azure%E3%81%AE%E3%82%B7%E3%82%A7%E3%83%AB)
+- [Azureのシェル](MS_AzureShell)
 
 ### IaC：Infrastructure as Code
 
@@ -47,7 +47,7 @@
 
 #### CaaS
 
-- [AzureのCaaS](https://techinfoofmicrosofttech.osscons.jp/index.php?Azure%E3%81%AEPaaS#i19a4534)
+- AzureのCaaS（[AzureのPaaS](MS_AzurePaaS)の該当節を参照）
 
 ### CI/CD：Continuous Integration/Delivery
 
@@ -120,7 +120,7 @@ Azure Pipelines とか Azure DevOps とか。
 
 #### 実行
 
-- [Docker Desktop](https://techinfoofmicrosofttech.osscons.jp/index.php?Docker%20Desktop%20for%20Windows)が無くてもPowerShellで記述してWSL2に入らずDockerコマンドを実行できる。
+- [Docker Desktop](MS_DockerDesktopForWindows)が無くてもPowerShellで記述してWSL2に入らずDockerコマンドを実行できる。
 - ただし、Desktop系プロダクトを活用した方が、PowerShell依存を軽減できるため保守性は良くなる。
 
 ### PaaS、CaaSのIaC（概要）
@@ -199,7 +199,7 @@ WSL2のコンテナ起動停止まわりは特に「叩いてみないと分か�
 
 #### Desktopナシ
 
-- [Docker Desktop](https://techinfoofmicrosofttech.osscons.jp/index.php?Docker%20Desktop%20for%20Windows)有償化で企業内利用が廃れたのが普及の足枷としては大きかった。
+- [Docker Desktop](MS_DockerDesktopForWindows)有償化で企業内利用が廃れたのが普及の足枷としては大きかった。
 
 - WSL2からDockerを利用できるようになったが、BATで気軽に実行できなくなった。PowerShellで実装すればWSL2に入らず実行できる。
   - コーディング・エージェントで、トラブルシュートしながらPowerShellを記述している所を観測したが人手では難しそうだった。
@@ -213,7 +213,7 @@ WSL2のコンテナ起動停止まわりは特に「叩いてみないと分か�
 
 #### どちら？
 
-生成AIは[Rancher Desktop](https://techinfoofmicrosofttech.osscons.jp/index.php?Rancher%20Desktop%20for%20Windows)ような実績のあるOSSツールを会社として検証・標準化するのがコスパが良いと提案。
+生成AIは[Rancher Desktop](MS_RancherDesktop)ような実績のあるOSSツールを会社として検証・標準化するのがコスパが良いと提案。
 
 ### PaaS、CaaSのIaC（詳細）
 

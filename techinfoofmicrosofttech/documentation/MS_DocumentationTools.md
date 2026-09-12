@@ -23,7 +23,7 @@
 
 - [GitHub Copilot](MS_GitHubCopilot)
 - [Copilot](MS_Copilot)
-- [ChatGPT - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ChatGPT)
+- [ChatGPT - 開発基盤部会 Wiki](DNET_ChatGPT)
 
 ## 納品、保守用のマニュアル生成
 

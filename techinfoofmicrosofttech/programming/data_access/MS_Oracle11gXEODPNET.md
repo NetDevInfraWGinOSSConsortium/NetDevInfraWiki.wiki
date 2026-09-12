@@ -366,7 +366,7 @@ https://groups.google.com/forum/#!topic/opentouryoproject/iDxTplIdWVs
 - Oracle Database 18c Express Edition の紹介 - Qiita\
   https://qiita.com/nakaie/items/2e383d4916530dce6a4f
 
-- [Oracle を Docker コンポーズ化する。 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Oracle%E3%82%92Docker%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BA%E5%8C%96%E3%81%99%E3%82%8B%E3%80%82)
+- [Oracle を Docker コンポーズ化する。 - 開発基盤部会 Wiki](DNET_OracleDockerCompose)
 
 > **補足（最新化：現在の XE）**: Express Edition はその後も継続しており、\
 > **21c XE** が提供されている。制限は、

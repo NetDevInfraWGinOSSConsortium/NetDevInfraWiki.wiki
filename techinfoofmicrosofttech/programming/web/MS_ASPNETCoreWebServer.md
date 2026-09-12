@@ -299,7 +299,7 @@
 
 ### nginx
 
-[コチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?nginx%E3%81%A7ASP.NET%20Core%E3%82%92%E3%83%9B%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B)を参照。
+[コチラ](DNET_NginxHostASPNETCore)を参照。
 
 > **補足（リバース プロキシ配下で必須の設定）**: nginx / Apache /\
 > ロード バランサーの配下に置く場合、\
@@ -380,7 +380,7 @@
 ### .NET 開発基盤部会 Wiki
 
 - nginxでASP.NET Coreをホストする\
-  https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?nginx%E3%81%A7ASP.NET%20Core%E3%82%92%E3%83%9B%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B
+  [nginxでASP.NET Coreをホストする](DNET_NginxHostASPNETCore)
 
 ---
 

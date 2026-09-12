@@ -99,12 +99,12 @@ UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれる
 [ASP.NET SPA](MS_ASPNETSPA)以外の JavaScript 系のモノが良く進化した。
 
 - (MV*) UIフレームワーク - 開発基盤部会 Wiki\
-  https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%28MV%2A%29%20UI%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF
+  [(MV*) UIフレームワーク](DNET_MVStarUIFramework)
 
 ### 開発基盤部会 Wiki
 
 - GO/NOGO判定用事例データベース\
-  https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?GO%2FNOGO%E5%88%A4%E5%AE%9A%E7%94%A8%E4%BA%8B%E4%BE%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9
+  [GO/NOGO判定用事例データベース](DNET_GoNoGoCaseDatabase)
 
 ---
 

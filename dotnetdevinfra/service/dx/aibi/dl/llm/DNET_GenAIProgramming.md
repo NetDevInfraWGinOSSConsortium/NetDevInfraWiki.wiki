@@ -99,7 +99,7 @@
 
 - [推論エージェントのブレークスルー](DNET_ReasoningAgent)により[Vibe Coding](#vibe-coding用語)、[Vibe Engineering](#vibe-engineering用語)などを行う様々なプロダクト（[推論エージェント](DNET_ReasoningAgent)の該当節を参照）が誕生。
 - 2025年11月の転換点で、コーディング・エージェントは、ほぼ動くコードを自律的に仕上げてくるようになったと評されている。
-- [昨今の諸事情（クロスプラットフォーム、開発エディタ、LLMチャットの隆盛）](https://techinfoofmicrosofttech.osscons.jp/index.php?%E8%87%AA%E4%BD%9CCUI%EF%BC%88CLI%EF%BC%89%E3%81%AE%E8%A9%B1)で、昨今の操作性の上がったCLIとして提供されている。
+- [昨今の諸事情（クロスプラットフォーム、開発エディタ、LLMチャットの隆盛）](MS_BuildingYourOwnCLI)で、昨今の操作性の上がったCLIとして提供されている。
 
 - 大きなContextウィンドウを持つ推論エージェントによって、
   - 推論生成した実行計画をコンテキストに加え、高度な処理を実行できる。
@@ -153,7 +153,7 @@ YOLOモードのコーディング・エージェント「使い」を[Vibe Codi
 
 ### レガシー・アプリケーション開発
 
-[コチラも処理可能であることは確認した。](https://techinfoofmicrosofttech.osscons.jp/index.php?GitHub%20Copilot%20Coding%20Agent#m435f87c)
+コチラも処理可能であることは確認した。（[GitHub Copilot Coding Agent](MS_GitHubCopilotCodingAgent)の該当節を参照）
 
 ### フロントエンド開発
 
@@ -204,7 +204,7 @@ kanban、pmなどで検索してヒットするカンバンPJ管理アプリの�
 
 #### シェル・スクリプティング
 
-- [シェル・スクリプティング](https://techinfoofmicrosofttech.osscons.jp/index.php?%E3%82%B7%E3%82%A7%E3%83%AB)
+- [シェル・スクリプティング](MS_Shell)
 
 ...については[生成AIを活用したシステム開発](DNET_GenAISystemDevelopment)で。
 

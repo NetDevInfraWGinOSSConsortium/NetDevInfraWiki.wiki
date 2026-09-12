@@ -170,14 +170,14 @@
 - Microsoft Azure IoT（IoT: [IoT](MS_IoT)）
 - [IoT関連の通信プロトコル](MS_IoTCommunicationProtocols)
 - , etc.
-- 参考：[開発基盤部会 Wiki > IoT](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?IoT)
+- 参考：[開発基盤部会 Wiki > IoT](DNET_IoT)
 
 ### ビッグデータ
 
 - [.NET for Apache Spark](MS_DotNetForApacheSpark)
 - [Azure Databricks](MS_AzureDatabricks)
 - , etc.
-- 参考：[開発基盤部会 Wiki > ビッグデータ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%93%E3%83%83%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF)
+- 参考：[開発基盤部会 Wiki > ビッグデータ](DNET_BigData)
 
 ### 人工知能（AI）
 
@@ -185,7 +185,7 @@
 - [Azure Cognitive Services](MS_AzureCognitiveServices)
 - [Azure Machine Learning](MS_AzureMachineLearning)
 - , etc.
-- 参考：[開発基盤部会 Wiki > 人工知能（AI）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD%EF%BC%88AI%EF%BC%89)
+- 参考：[開発基盤部会 Wiki > 人工知能（AI）](DNET_ArtificialIntelligence)
 
 > **補足（最新化）**: Azure Cognitive Services は 2023年に **Azure AI サービス** へ名称変更。
 > 生成 AI 系は Azure OpenAI Service / Azure AI Foundry が中心で、

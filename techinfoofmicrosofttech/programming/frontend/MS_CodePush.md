@@ -10,8 +10,8 @@
 
 - Microsoft 社が開発している
   - OTA アップデートをサポートするためのプラットフォーム
-  - [Cordova](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Cordova%20%28PhoneGap%29) と\
-    [React Native](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ReactNative)を\
+  - [Cordova](DNET_Cordova) と\
+    [React Native](DNET_ReactNative)を\
     サポートしている
 
 > **補足（OTA アップデートの意味）**: OTA（Over The Air）アップデートは、\

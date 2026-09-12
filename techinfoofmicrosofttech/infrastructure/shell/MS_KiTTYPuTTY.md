@@ -193,7 +193,7 @@ Store key in cache? (y/n) y
 公開鍵を、
 
 - （puttygen.exe から、）コピーする。
-- [vi の挿入モードで、ターミナルの機能を使用してペーストを行う。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?vi)
+- [vi の挿入モードで、ターミナルの機能を使用してペーストを行う。](DNET_Vi)
 
 > **補足（この作業でよくある失敗）**: 公開鍵の貼り付けは\
 > 単純に見えて失敗しやすい。原因は 3 つある。
@@ -224,7 +224,7 @@ Store key in cache? (y/n) y
 
 ### パーミッション
 
-ファイル属性のパーミッションについては、[コチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%81%AE%E5%90%84%E7%A8%AE%20%E5%9F%BA%E7%A4%8E)。
+ファイル属性のパーミッションについては、[コチラ](DNET_LinuxBasics)。
 
 #### .sshディレクトリ
 

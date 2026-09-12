@@ -41,7 +41,7 @@
 - 以下のようなものがある。
   - MySQL Workbench
   - phpMyAdmin
-  - [A5:SQL Mk-2](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E8%A8%80%E8%AA%9E%E7%AD%89%E3%81%AB%E4%BE%9D%E5%AD%98%E3%81%97%E3%81%AA%E3%81%84%E6%B1%8E%E7%94%A8%E9%96%8B%E7%99%BA%E6%94%AF%E6%8F%B4%E3%83%84%E3%83%BC%E3%83%AB)
+  - [A5:SQL Mk-2](DNET_GeneralDevTools)
 
 - 上記「本体」に同梱の MySQL Workbench で OK
 - phpMyAdmin は IIS 以下に配置する手順が面倒

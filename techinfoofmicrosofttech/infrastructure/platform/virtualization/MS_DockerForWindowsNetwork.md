@@ -55,7 +55,7 @@
 
 - 「localhost:ポート番号」で接続可能。
 
-- ポート番号は、[docker-compose.yml](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%82%B3%E3%83%B3%E3%83%9D%E3%83%BC%E3%82%BA) ファイルの\
+- ポート番号は、[docker-compose.yml](DNET_DockerCompose) ファイルの\
   `ports` セクションに「ホスト・ポート:コンテナ・ポート」の書式で指定する。
 
 #### 各コンテナ → Windows ホストのローカルサービス
@@ -212,7 +212,7 @@ $ route del 172.17.0.0
 
 ### 開発基盤部会 Wiki
 
-- [Dockerのネットワーク設定](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%81%AE%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E8%A8%AD%E5%AE%9A)
+- [Dockerのネットワーク設定](DNET_DockerNetworking)
 
 ### 本 Wiki 内
 

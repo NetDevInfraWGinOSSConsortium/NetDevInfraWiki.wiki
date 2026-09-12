@@ -10,13 +10,13 @@
 - [Visual Studio](MS_VisualStudio) 2017 の .NET Framework 側の\
   [SPA](MS_ASPNETSPA)のテンプレートと比べると、\
   [ASP.NET Core](MS_ASPNETCore)の[SPA](MS_ASPNETSPA)テンプレートは、\
-  [npm](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?npm),\
-  [webpack](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?webpack),\
+  [npm](DNET_npm),\
+  [webpack](DNET_Webpack),\
   [TypeScript](MS_TypeScript)などが導入され大きく進化している。
 
 - 今後、主流は、「[Visual Studio Code](MS_VisualStudioCode)」+\
-  「[npm](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?npm) ,etc. の\
-  [Node.js](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?JavaScript)系のツール」\
+  「[npm](DNET_npm) ,etc. の\
+  [Node.js](DNET_JavaScript)系のツール」\
   になる可能性があるが、以下の[ASP.NET Core](MS_ASPNETCore)の\
   [SPA](MS_ASPNETSPA)テンプレートの下調べを行った。
 
@@ -110,7 +110,7 @@
 
 - 理由
   - この理由は、例えば、\
-    [create-react-app](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?React)で、\
+    [create-react-app](DNET_React)で、\
     生成した場合、\
     依存関係（Webpack、Babel、ESLint など）が隠蔽されイイ感じになるため。
 
@@ -128,7 +128,7 @@
       ・フロントエンド・エンジニアがバックエンドを追加で覚える。\
       ・バックエンド・エンジニアがフロントエンドを追加で覚える。
 
-    - （[Cordova＋React](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Cordova%20%28PhoneGap%29)など）\
+    - （[Cordova＋React](DNET_Cordova)など）\
       フロントエンドに限定すれば、\
       組み合わせの情報は、割と見つかることがあるがバックエンドは...。
 
@@ -144,7 +144,7 @@
 tsc --noImplicitUseStrict --target es2015
 ```
 
-  - これを、[create-react-app](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?React)で\
+  - これを、[create-react-app](DNET_React)で\
     生成した project に組み込んだらイイ感じになる。\
     ただし、JSX の部分が、React.createElement に変換されるので、\
     ここは元コードを使用する。
@@ -153,7 +153,7 @@ tsc --noImplicitUseStrict --target es2015
   SPA の MV* と Cordova (PhoneGap) を組み合わせる。
 
   - Cordova (PhoneGap) - .NET 開発基盤部会 Wiki\
-    https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Cordova%20%28PhoneGap%29
+    [Cordova (PhoneGap)](DNET_Cordova)
 
 > **補足（分離した場合の繋ぎ方）**: 原文の結論に沿って分離する場合、\
 > **開発時と本番で繋ぎ方が変わる**点が実務上の要点になる。

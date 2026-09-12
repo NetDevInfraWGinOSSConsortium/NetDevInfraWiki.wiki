@@ -14,7 +14,7 @@ Linux 関連のまとめ。
 
 #### 所謂一つのLinux
 
-[Linuxを触ってみる。 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B%E3%80%82) を参照。
+[Linuxを触ってみる。 - 開発基盤部会 Wiki](DNET_TryLinux) を参照。
 
 #### [Windows上で動くLinux](MS_LinuxOnWindows)
 
@@ -39,7 +39,7 @@ Windows Terminal（Windows 11 では既定のターミナル）から `ssh` を�
 
 ### 開発基盤部会 Wiki
 
-- [Linuxを触ってみる。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%82%92%E8%A7%A6%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B%E3%80%82)
+- [Linuxを触ってみる。](DNET_TryLinux)
 
 ---
 

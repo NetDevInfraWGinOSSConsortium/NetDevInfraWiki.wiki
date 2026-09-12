@@ -36,7 +36,7 @@ Azure Batch (HPC) 推しらしい。
 
 #### ビッグ データ
 
-- [ビッグデータ（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%93%E3%83%83%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF)
+- [ビッグデータ（.NET開発基盤部会 Wiki）](DNET_BigData)
 
 #### イベントドリブン アーキテクチャ
 
@@ -246,7 +246,7 @@ SOA っぽい（疎結合）。
   - ドメイン ナレッジをカプセル化
   - オープン インターフェイスを公開
   - 非同期メッセージングを使用
-- [クリーン・アーキテクチャ（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)的な\
+- [クリーン・アーキテクチャ（.NET開発基盤部会 Wiki）](DNET_CleanArchitecture)的な\
   （抽象インフラストラクチャをドメイン ロジックと分離）
 
 #### ビジネス ニーズに合わせた構築
@@ -288,7 +288,7 @@ SOA っぽい（疎結合）。
 適切なモンを使えと。
 
 - RDBMS（[SQL Server](MS_SQLServer)など）
-- [NoSQL（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?NoSQL)
+- [NoSQL（.NET開発基盤部会 Wiki）](DNET_NoSQL)
 - , etc.
 
 ※ [多言語パーシステンス](#多言語パーシステンス)と言うらしい。
@@ -373,7 +373,7 @@ SOA っぽい（疎結合）。
   - [Polly](MS_Polly)
   - クライアント SDK の開発
 - [API Gateway](MS_APIGateway)の利用
-  - [一般的機能（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?API%20Gateway#y4ee7f24)
+  - 一般的機能（.NET開発基盤部会 Wiki）（[API Gateway](DNET_APIGateway)の該当節を参照）
   - 監視
     - [Azure API Management](MS_AzureAPIManagement)
     - ASP.NET Application Insights（[Azureの監視と管理](MS_AzureMonitoring)）
@@ -446,7 +446,7 @@ SOA っぽい（疎結合）。
     - 非常に動的なデータをキャッシュする
     - キャッシュ内のデータの有効期限を管理する
     - クライアント側キャッシュ内のデータを無効にする
-- [Redis Cache（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Redis%20Cache)
+- [Redis Cache（.NET開発基盤部会 Wiki）](DNET_RedisCache)
 
 > **補足（キャッシュの難所は「消し方」）**: 上の注意点が\
 > 有効期限・無効化に集中しているとおり、\

@@ -33,7 +33,7 @@
 ### インストールする。
 
 任意のパスに解凍すればイイらしい。とりあえず、Cドラ直下に解凍。\
-（[JMeterっぽい。ZIP64の可能性があるので解凍ツールに注意する。](https://techinfoofmicrosofttech.osscons.jp/index.php?Apache%20Jmeter)）。
+（[JMeterっぽい。ZIP64の可能性があるので解凍ツールに注意する。](MS_ApacheJMeter)）。
 
 ### 起動する。
 

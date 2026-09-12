@@ -133,7 +133,7 @@
 
 #### 個別にプロキシ設定する。
 
-- [TortoiseGitのGUI例 - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?TortoiseGit#sef692a4)
+- TortoiseGitのGUI例 - 開発基盤部会 Wiki（[TortoiseGit](DNET_TortoiseGit)の該当節を参照）
 - 以下は、GitのCUI例
 
   ```text
@@ -149,7 +149,7 @@
 ## 参考
 
 - [環境変数の設定方法](MS_EnvironmentVariables)
-- [プロキシの設定方法（Linuxの場合） - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%97%E3%83%AD%E3%82%AD%E3%82%B7%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+- [プロキシの設定方法（Linuxの場合） - 開発基盤部会 Wiki](DNET_ProxySettings)
 
 ---
 

@@ -9,7 +9,7 @@
 - [スマホ](DNET_Smartphone)用ではなく、デスクトップ・アプリ用
 
 - Atom用に開発されたが\
-  [Visual Studio Code](https://techinfoofmicrosofttech.osscons.jp/index.php?Visual%20Studio%20Code)でも\
+  [Visual Studio Code](MS_VisualStudioCode)でも\
   採用され有名になった。
 
 - HTML5（[HTML](DNET_HTML)の該当節を参照）なのでネイティブより遅いという問題がある模様。

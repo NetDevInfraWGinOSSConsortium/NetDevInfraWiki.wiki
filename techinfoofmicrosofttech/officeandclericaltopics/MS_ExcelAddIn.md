@@ -49,7 +49,7 @@
 
 ### Node.js
 
-- [Node.js](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Node.js)
+- [Node.js](DNET_NodeJs)
 
 - 最近の MS 公式リファレンスはコレ。
 - ただ、ホントに EUC なのか？と疑問。

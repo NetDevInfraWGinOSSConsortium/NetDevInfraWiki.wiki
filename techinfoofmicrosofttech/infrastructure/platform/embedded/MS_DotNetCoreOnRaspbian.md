@@ -7,7 +7,7 @@
 ## 概要
 
 [Mono と .NET Core の役割分担](MS_DotNetOnRaspbian)と言う事で、\
-以下、[Rasbian](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3#taa02e60)上で、[.NET Core](MS_DotNetCore) の開発を行う。
+以下、Rasbian（[Linuxのディストリビューション](DNET_LinuxDistributions)の該当節を参照）上で、[.NET Core](MS_DotNetCore) の開発を行う。
 
 ## 詳細
 
@@ -21,7 +21,7 @@
 
 #### インストール
 
-以下を参考に、Raspberry Pi 3 MODEL B に [Rasbian](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Rasbian) をインストール。
+以下を参考に、Raspberry Pi 3 MODEL B に [Rasbian](DNET_Raspbian) をインストール。
 
 - Rasbian をインストールする。
 - Raspbian に [Docker](MS_ContainerTechnology) ＆ [Git](MS_Git) をインストールする。
@@ -37,7 +37,7 @@
 - 手順
 
   - インストール\
-    （[Rasbian](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3#taa02e60)は Debian 系）
+    （Rasbian（[Linuxのディストリビューション](DNET_LinuxDistributions)の該当節を参照）は Debian 系）
 
     - ダウンロード
 
@@ -53,11 +53,11 @@ mkdir -p "$HOME/dotnet" && tar zxf dotnet-sdk-5.0.202-linux-arm.tar.gz -C "$HOME
 
   - 環境変数を設定
 
-    - [`~/.profile`](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95#ka3a7ade) を [sudo vi で開いて編集](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?vi)する。
+    - `~/.profile`（[環境変数の設定方法](DNET_EnvVarSettings)の該当節を参照） を [sudo vi で開いて編集](DNET_Vi)する。
 
     - vi 生の利用はハードモードなので、\
       ターミナルの機能のサポートがある\
-      [VNC ではなく、SSH 経由での利用がイイ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Rasbian#qd29bc42)。
+      VNC ではなく、SSH 経由での利用がイイ（[Rasbian](DNET_Raspbian)の該当節を参照）。
 
 ```
 sudo vi ~/.profile
@@ -134,7 +134,7 @@ Rasbian 上の [.NET Core](MS_DotNetCore) の Docker コンテナで、helloworl
 
   - CPU アーキテクチャ、OS 毎に異なる Dockerfile を使用する。
     - ARM32 / 64 イメージを x64 マシンでビルド出来るが、実行は出来ないらしい。
-    - [Raspberry Pi 3 は arm64 だが、Raspbian 上では、armv7 互換モードで動作する。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Rasbian#wb820e65)
+    - Raspberry Pi 3 は arm64 だが、Raspbian 上では、armv7 互換モードで動作する。（[Rasbian](DNET_Raspbian)の該当節を参照）
 
   - `*.csproj` ファイルや Dockerfile があるフォルダに、\
     `bin` や `obj` フォルダがあると原因不明のエラーが発生するので、\
@@ -153,7 +153,7 @@ Rasbian 上の [.NET Core](MS_DotNetCore) の Docker コンテナで、helloworl
     - 変更前: `dotnetapp`
     - 変更後: `helloworld`
 
-  - 以下の [Docker コマンド](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)でビルドする。
+  - 以下の [Docker コマンド](DNET_DockerCommand)でビルドする。
 
 ```
 docker build -t helloworld .
@@ -284,7 +284,7 @@ Hello World!
 
 本格的な開発のため、[Visual Studio Code](MS_VisualStudioCode) 環境を作ってみる。
 
-- [コチラに Linux 上で構築した実績があるので](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%EF%BC%88Linux%EF%BC%89#xa15e19f)、早速、真似てみる。
+- コチラに Linux 上で構築した実績があるので（[VM起動後の開発環境のセットアップ（Linux）](DNET_DevEnvSetupLinux)の該当節を参照）、早速、真似てみる。
 
 - が、ダメ。確かに、ARM32 だしね。... と言う事で、ググると以下が出てくる。
   - Raspberry Pi OS に Visual Studio Code をインストールする - Qiita\
@@ -418,7 +418,7 @@ namespace DotNet_LChika
 
 - [Docker ビルドして、Docker Hub にプッシュする。](#on-docker)
 
-- Rasbian 上でコンテナを実行（[Device アクセスを有効化して起動](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%20On%20Rasbian#y031f6c7)）
+- Rasbian 上でコンテナを実行（Device アクセスを有効化して起動（[Docker On Rasbian](DNET_DockerOnRaspbian)の該当節を参照））
 
 ```
 docker run --device /dev/gpiomem --privileged osscjpdevinfra/dotnet_lchika:net50-debian-arm32
@@ -527,8 +527,8 @@ https://codezine.jp/article/corner/792
 
 ### 開発基盤部会 Wiki
 
-- [Rasbian](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Rasbian)
-- [Docker On Rasbian](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%20On%20Rasbian)
+- [Rasbian](DNET_Raspbian)
+- [Docker On Rasbian](DNET_DockerOnRaspbian)
 
 ### 本 Wiki 内
 

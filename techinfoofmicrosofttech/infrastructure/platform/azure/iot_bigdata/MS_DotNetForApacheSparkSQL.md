@@ -18,7 +18,7 @@ Spark SQL を、.NET for Apache Spark で書く。
 https://github.com/dotnet/spark/blob/main/examples/Microsoft.Spark.CSharp.Examples/Sql/Batch/Basic.cs
 
 （Spark SQL の一般的な説明は\
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Spark%20SQL を参照）
+[Spark SQL](DNET_SparkSQL) を参照）
 
 #### 列の分割
 
@@ -49,7 +49,7 @@ df = df.WithColumn("col3", arrayCol.GetItem(2));
 
 ### Spark SQL - 開発基盤部会 Wiki
 
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Spark%20SQL
+[Spark SQL](DNET_SparkSQL)
 
 ### 本 Wiki 内
 

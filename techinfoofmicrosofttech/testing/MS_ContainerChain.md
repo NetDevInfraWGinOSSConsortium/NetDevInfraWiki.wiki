@@ -183,11 +183,11 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 
 #### コンテナ・イメージ
 
-[Dockerコマンド](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89) が記述された [Dockerファイル](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) で [Dockerイメージ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker#vee01503) をビルドする。
+[Dockerコマンド](DNET_DockerCommand) が記述された [Dockerファイル](DNET_Dockerfile) で Dockerイメージ（[Docker](DNET_Docker)の該当節を参照） をビルドする。
 
 #### コンテナ・レジストリ
 
-[Dockerコマンド](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89) で [Dockerレジストリ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA) に [Dockerイメージ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker#vee01503) を登録する。
+[Dockerコマンド](DNET_DockerCommand) で [Dockerレジストリ](DNET_DockerRegistry) に Dockerイメージ（[Docker](DNET_Docker)の該当節を参照） を登録する。
 
 ### テスト系
 
@@ -209,16 +209,16 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 
 #### 開発基盤部会 Wiki
 
-- [Dockerファイル](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
+- [Dockerファイル](DNET_Dockerfile)
 - ASP.NET Coreを
-  - [コンテナ化する際の設定ポリシー](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ASP.NET%20Core%E3%82%92%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E5%8C%96%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC)
-  - [スクラッチでコンテナ化する際の手順](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ASP.NET%20Core%E3%82%92%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%81%E3%81%A7%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E5%8C%96%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E6%89%8B%E9%A0%86)
-- [Github - CI / CD関連](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Github%20-%20CI%20%2F%20CD%E9%96%A2%E9%80%A3)
-  - [GitHub Actions](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?GitHub%20Actions)
-  - [Docker Hub](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%20Hub)
-- [VM起動後の開発環境のセットアップ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
-  - [Windows](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%EF%BC%88Windows%EF%BC%89)
-  - [Linux](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%EF%BC%88Linux%EF%BC%89)
+  - [コンテナ化する際の設定ポリシー](DNET_ASPNETCoreContainerPolicy)
+  - [スクラッチでコンテナ化する際の手順](DNET_ASPNETCoreContainerSteps)
+- [Github - CI / CD関連](DNET_GithubCICD)
+  - [GitHub Actions](MS_GitHubActions)
+  - [Docker Hub](DNET_DockerHub)
+- [VM起動後の開発環境のセットアップ](DNET_VMSetup)
+  - [Windows](DNET_DevEnvSetupWindows)
+  - [Linux](DNET_DevEnvSetupLinux)
 
 #### 開発基盤部会 Blog
 

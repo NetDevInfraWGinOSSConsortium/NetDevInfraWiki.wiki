@@ -58,7 +58,7 @@ IE バージョンアップ情報 のリンク集です。
 
 移行先を検討する際に参考になるかも。
 
-- [ブラウザ・シェア](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%82%B7%E3%82%A7%E3%82%A2#zf75fea4)
+- ブラウザ・シェア（[シェア](DNET_Share)の該当節を参照）
 
 ## 互換性機能
 

@@ -352,7 +352,7 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
   - プロジェクト・テンプレート（`OTR_ProjectTemplate.md`）
   - 開発基盤とは（`OTR_WhatIsDevelopmentInfrastructure.md`）
 
-- [開発基盤部会](https://dotnetdevelopmentinfrastructure.osscons.jp/)
+- [開発基盤部会](DNET_FrontPage)
   - [オレオレ・フレームワーク](DNET_OreOreFramework)
   - [言語等に依存しない汎用開発支援ツール](DNET_GeneralDevTools)
   - [ノーコード・ローコード](DNET_NoCodeLowCode)

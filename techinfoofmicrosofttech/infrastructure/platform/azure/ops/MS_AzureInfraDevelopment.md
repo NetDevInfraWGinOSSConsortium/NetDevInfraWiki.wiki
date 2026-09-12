@@ -135,7 +135,7 @@ OA 用と運用用のテナントを分離する。
   - 利用者が悪事を働く恐れ\
     開発ベンダに対して貸し出す場合には心配がある。
     - 契約で縛るのが基本
-    - [真正性、責任追跡性、否認防止（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?SC%EF%BC%9A%E5%9F%BA%E7%A4%8E#ta2bca33)を可能にしておく。
+    - 真正性、責任追跡性、否認防止（.NET開発基盤部会 Wiki）（[SC：基礎](DNET_SCBasics)の該当節を参照）を可能にしておく。
 
 > **補足（「定期的な削除＋IaC による再生成」が最も効く）**: 原典の「IoC」は\
 > 文脈から **IaC（Infrastructure as Code）**を指すものと読める\

@@ -42,7 +42,7 @@ OSS の統合アクセス管理製品（旧 Sun OpenSSO）。\
 
 #### Keycloak
 
-[Keycloak（開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Keycloak)
+[Keycloak（開発基盤部会 Wiki）](DNET_Keycloak)
 
 > **補足（最新化）**: Keycloak は Red Hat が主導する OSS の IdP／STS で、
 > 現在この分野の**事実上の標準**である。

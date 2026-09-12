@@ -7,7 +7,7 @@
 
 ## 概要
 
-.NET のプログラムを [Rasbian](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Rasbian) 上で動かしたい。
+.NET のプログラムを [Rasbian](DNET_Raspbian) 上で動かしたい。
 
 > **移行メモ（表記について）**: 正式な名称は **Raspbian**（現 **Raspberry Pi OS**）だが、\
 > 元 Wiki のページ名が「Rasbian」（`p` が欠けている）となっているため、\

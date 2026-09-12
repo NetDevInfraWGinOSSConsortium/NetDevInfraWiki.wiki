@@ -131,7 +131,7 @@ PJマネージャーの作業は、[アーキテクトの作業](#itアーキテ
 
 - GUIとCUIだが、そもそも文字列をプロンプトとして使用するLLMなので、Desktopアプリケーションの様な大きな違いはない。
 - （ただし、IDE組込系チャットやパーソナルRAG系など、入力プロンプト以上にプロンプト・エンジニアリングするDesktopアプリではエンドユーザー領域でGUIの恩恵も大きい）
-- また、[昨今のCUIの隆盛](https://techinfoofmicrosofttech.osscons.jp/index.php?%E8%87%AA%E4%BD%9CCUI%EF%BC%88CLI%EF%BC%89%E3%81%AE%E8%A9%B1#cffc6b44)によって、実はCLIの方が操作性も良い（ChatGUIもプロンプトなので）。
+- また、昨今のCUIの隆盛（[自作CUI（CLI）の話](MS_BuildingYourOwnCLI)の該当節を参照）によって、実はCLIの方が操作性も良い（ChatGUIもプロンプトなので）。
 
 #### ユースケースへの影響
 

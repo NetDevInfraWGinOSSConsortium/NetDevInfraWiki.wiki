@@ -150,7 +150,7 @@ https://learn.microsoft.com/ja-jp/training/modules/explore-models-azure-ai-studi
 
 - モデルカタログからモデルを選択する。
   - GitHub
-  - [Hugging Face](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Hugging%20Face)
+  - [Hugging Face](DNET_HuggingFace)
   - Microsoft Foundry（主要なエンタープライズ要件が満たす）
 
 - LLM系ユースケース
@@ -373,7 +373,7 @@ https://learn.microsoft.com/ja-jp/training/modules/get-started-prompt-flow-ai-st
 
 https://learn.microsoft.com/ja-jp/training/modules/build-copilot-ai-studio/
 
-- RAGとは「[LLMのRAG - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%81%AERAG)」
+- RAGとは「[LLMのRAG - 開発基盤部会 Wiki](DNET_LLMRAG)」
 
 - グラウンディングという単語が使用されるが、コレは、生成を外部の事実に接地させる事。
 
@@ -433,7 +433,7 @@ https://learn.microsoft.com/ja-jp/training/modules/finetune-model-copilot-ai-stu
 
 - ファインチューニング（FT）
 
-- FTとは「[LLMのFT - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%81%AEFT)」
+- FTとは「[LLMのFT - 開発基盤部会 Wiki](DNET_LLMFT)」
 
 - RAG vs FT\
   プロンプト エンジニアリングではダメな場合はFT
@@ -491,7 +491,7 @@ https://learn.microsoft.com/ja-jp/training/modules/finetune-model-copilot-ai-stu
 
 https://learn.microsoft.com/ja-jp/training/modules/responsible-ai-studio/
 
-※ [PMP：計画 - リスク - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?PMP%EF%BC%9A%E8%A8%88%E7%94%BB%20-%20%E3%83%AA%E3%82%B9%E3%82%AF)
+※ [PMP：計画 - リスク - 開発基盤部会 Wiki](DNET_PMPPlanningRisk)
 
 - NIST AI Risk Management Frameworkの機能に密接に対応したリスク計画
   - 生成された出力に存在する「リスクの脅威の損害」を測定
@@ -613,7 +613,7 @@ https://learn.microsoft.com/ja-jp/training/paths/develop-ai-agents-on-azure/
 https://learn.microsoft.com/ja-jp/training/modules/ai-agent-fundamentals/
 
 - シナリオ：単一エージェント、マルチ・エージェント
-- AI エージェントとは：[コチラ](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88)
+- AI エージェントとは：[コチラ](DNET_LLMAgent)
 
 - 例
 
@@ -651,7 +651,7 @@ https://learn.microsoft.com/ja-jp/training/modules/ai-agent-fundamentals/
 
 - エージェント・フレームワーク
 
-  - [LLMエージェント](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88#v6874125)
+  - [LLMエージェント](DNET_LLMAgent)の該当節
     - OpenAI Agents SDK
     - CrewAI
     - LangGraph
@@ -1064,7 +1064,7 @@ https://learn.microsoft.com/ja-jp/training/modules/connect-agent-to-mcp-tools/
 https://learn.microsoft.com/ja-jp/training/modules/develop-ai-agent-with-semantic-kernel/
 
 - オープンソース SDKで、-Azure以外に、OpenAI、Anthropicなどにも対応。
-- Semantic Kernel（ワークフロー）と[AutoGen>](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88#v6874125)（エージェント）の長所を統合
+- Semantic Kernel（ワークフロー）とAutoGen>（[LLMエージェント](DNET_LLMAgent)の該当節を参照）（エージェント）の長所を統合
 
 - ツール開発のベスト プラクティス
   - 明確な説明: AI が目的を理解するのに役立つ関数とパラメーターの明確で詳細な説明を記述
@@ -1376,7 +1376,7 @@ https://learn.microsoft.com/ja-jp/training/modules/orchestrate-semantic-kernel-m
 
 https://learn.microsoft.com/ja-jp/training/modules/discover-agents-with-a2a/
 
-- [ツールのMCPのエージェント版がACP → A2A](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88#n9a368ce)
+- ツールのMCPのエージェント版がACP → A2A（[LLMエージェント](DNET_LLMAgent)の該当節を参照）
 
 - エージェント間 (A2A) プロトコルの利点
   - 強化されたコラボレーション
@@ -3205,7 +3205,7 @@ https://learn.microsoft.com/ja-jp/training/modules/ai-knowldge-mining/
     - クエリ解析（キーワード・フレーズ・プレフィックスなどに分解）
     - 語句解析（小文字化、ストップワード除去、語幹化など）
     - ドキュメント取得（一致する文書を検索）
-    - スコアリング（[TF-IDF](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E8%A8%80%E8%AA%9E%E5%87%A6%E7%90%86%EF%BC%88AI%EF%BC%89#hdbd22d6) に基づく関連度計算）
+    - スコアリング（TF-IDF（[言語処理（AI）](DNET_NLPAI)の該当節を参照） に基づく関連度計算）
 
   - 代表的な検索例
 

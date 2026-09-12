@@ -793,7 +793,7 @@ Azure AI Servicesのデータ損失防止（DLP）を有効化（アウトバウ
 
 #### メトリック系
 
-- 分類問題：[混同行列](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?AI%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88#a6b82222)
+- 分類問題：混同行列（[AIプロジェクトのマネジメント](DNET_AIProjectManagement)の該当節を参照）
 - BLEU（0-100）：Azure Translator で 40 - 60 は、高品質の翻訳を示す。
 
 #### パラメタ系

@@ -26,7 +26,7 @@
 - セルフ・サービス・ポータルによる、\
   アプリケーション実行環境となるコンテナ貸し。的な。
 - 初期の [Azure](MS_Azure)は [.NET](MS_DotNetLanguages)の PaaS しかなかったりした。
-- OSSのPaaSとして、[Open PaaS](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS)というジャンルがある。
+- OSSのPaaSとして、[Open PaaS](DNET_OpenPaaS)というジャンルがある。
 
 #### CaaS
 
@@ -34,14 +34,14 @@
   - CF の BuildPack を Dockerで代替したような感じ。
   - [PaaS](#paas)より下位レイヤ（[IaaS](#iaas)側）に位置付けられる。
 - プロダクト
-  - [OpenShift](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Open%20PaaS#l45b0b87)
-  - [Kubernetes](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Kubernetes)
+  - OpenShift（[Open PaaS](DNET_OpenPaaS)の該当節を参照）
+  - [Kubernetes](DNET_Kubernetes)
   - [Azure Container Instances (ACI)](MS_AzureContainerInstances)
   - Elastic Container Service (ECS)
 
 #### FaaS
 
-[FaaS - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?FaaS)
+[FaaS - 開発基盤部会 Wiki](DNET_FaaS)
 
 #### SaaS
 
@@ -56,7 +56,7 @@
 - IDMaaS
   - [認証基盤](MS_AuthenticationInfrastructure)（IdP＋STS）のマネージドサービス
   - [ディレクトリ サービス](MS_DirectoryService)と、[SAML](MS_SAML)、[OpenID / OAuth / OpenID Connect](MS_OpenIDOAuth)。
-- [mBaaS](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?mBaaS)
+- [mBaaS](DNET_mBaaS)
   - 上記 IDMaaS ＋ Resource Server 的な。
   - モバイル・アプリケーションのバックエンドのマネージドサービス
 

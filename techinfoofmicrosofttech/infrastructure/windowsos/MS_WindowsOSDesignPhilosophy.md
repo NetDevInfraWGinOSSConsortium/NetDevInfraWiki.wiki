@@ -272,8 +272,8 @@ CUIのインターフェイス変更は比較的少なく安定しているよ�
 
 ### 開発基盤部会 Wiki
 
-- [Linux OSの設計思想](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%20OS%E3%81%AE%E8%A8%AD%E8%A8%88%E6%80%9D%E6%83%B3)
-- [WindowsユーザがLinuxに乗り換える際に、知っておくとイイ情報集。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Windows%E3%83%A6%E3%83%BC%E3%82%B6%E3%81%8CLinux%E3%81%AB%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E3%82%8B%E9%9A%9B%E3%81%AB%E3%80%81%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8F%E3%81%A8%E3%82%A4%E3%82%A4%E6%83%85%E5%A0%B1%E9%9B%86%E3%80%82)
+- [Linux OSの設計思想](DNET_LinuxDesignPhilosophy)
+- [WindowsユーザがLinuxに乗り換える際に、知っておくとイイ情報集。](DNET_LinuxForWindowsUsers)
 
 ---
 

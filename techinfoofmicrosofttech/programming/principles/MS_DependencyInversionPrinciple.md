@@ -6,7 +6,7 @@
 
 ## 概要
 
-[移動しました。](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E4%BE%9D%E5%AD%98%E6%80%A7%E5%8F%8D%E8%BB%A2%E5%8E%9F%E5%89%87)
+[移動しました。](DNET_DependencyInversionPrinciple)
 
 > **移行メモ（移動先の扱い）**: 原文は本文を持たず、\
 > 「.NET開発基盤部会 Wiki」の同名ページへのリダイレクトのみである。\

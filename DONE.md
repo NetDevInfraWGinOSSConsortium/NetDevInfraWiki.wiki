@@ -12643,3 +12643,34 @@ GitHub Wiki のページとしては移行対象外とする。
 - これにより、`DNET_FrontPage.md` から辿れないページは、転送のみの `DNET_ContentSecurityPolicy.md`
   （マイクロソフト系技術情報 Wiki の `MS_VSApacheCordova.md` から参照）だけになった。
 - あわせて `Home.md` の移行状況（マイクロソフト系技術情報 Wiki・開発基盤部会 Wiki とも「移行完了」）を更新した。
+
+## 元サイト URL のリンク張り替え（2026-09-12）
+
+移行済みの 2 サイト（`techinfoofmicrosofttech.osscons.jp` /
+`dotnetdevelopmentinfrastructure.osscons.jp`）を指す URL が本文に残っていたため、
+移行先のファイル名によるリンクに張り替えた（AGENTS.md「リンク先のページが 3 サイトに
+該当する場合、URL を移行先のファイル名に置換する」）。
+
+- 対象は 81 ファイル・176 箇所。内訳は Markdown リンク 153、箇条書き等の素の URL 17、文中 6。
+- 形ごとの扱い（下表の例は、検査ツールがリンクとして拾わないよう、丸括弧を全角で表記している）
+
+| 元の形 | 張り替え後 |
+| --- | --- |
+| `[ラベル]（URL）` | `[ラベル]（移行先ファイル名）` |
+| `[ラベル]（URL#アンカ）` | `ラベル（[ページ名]（移行先ファイル名）の該当節を参照）` |
+| 素の URL（箇条書き・文中） | `[ページ名]（移行先ファイル名）`（アンカ付きは「の該当節」を付す） |
+| サイトのルート URL | マイクロソフト系技術情報 Wiki は `MS_FrontPage`、開発基盤部会 Wiki は `DNET_FrontPage` へのリンク |
+
+- 次の 9 箇所は、URL のまま残した。
+
+| ファイル | 理由 |
+| --- | --- |
+| `DNET_ApacheNiFiSecondStep.md`（2 箇所） | ブラウザに打ち込む URL と、GetHTTP プロセッサの設定値（操作対象・入力データ） |
+| `DNET_LangFlowFirstStep.md`（3 箇所） | URL コンポーネントに与える入力 URL と、その実行ログ |
+| `MS_OIDCUserInfoClaims.md` | OIDC 仕様の JSON サンプル（コードブロック内） |
+| `MS_XSSCountermeasures.md` | 「元ページが絶対 URL で書かれていた」という移行メモの説明文 |
+| `MS_AzureMachineLearningTutorial.md` | 添付ファイル（`diabetes.csv`）のダウンロード URL。移行先が無い |
+| `MS_BackupVariations.md` | 旧 Wiki の検索画面（`cmd=search`）。移行先が無い |
+
+- `AGENTS.md`（プロジェクト ポリシー）と `Home.md`（移行元サイトの明示）は、
+  URL そのものが記載の目的であるため対象外とした。

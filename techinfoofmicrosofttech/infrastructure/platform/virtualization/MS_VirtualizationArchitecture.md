@@ -214,7 +214,7 @@ Hyper-Vマネージャまたは SCVMM でサポート。
 
 ### その他
 
-- [SC：基礎 - 開発基盤部会 Wiki > 仮想化、クラウド > 仮想化技術](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?SC%EF%BC%9A%E5%9F%BA%E7%A4%8E#q5afec61)
+- SC：基礎 - 開発基盤部会 Wiki > 仮想化、クラウド > 仮想化技術（[SC：基礎](DNET_SCBasics)の該当節を参照）
 
 ---
 

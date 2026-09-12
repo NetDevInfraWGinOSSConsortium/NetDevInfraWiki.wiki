@@ -19,7 +19,7 @@
 
 皆、
 
-- [テキストベース](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Linux%E3%81%AE%E5%90%84%E7%A8%AE%20%E5%9F%BA%E7%A4%8E#z4c3c029)の[シェル](MS_Shell)と
+- テキストベース（[Linuxの各種 基礎](DNET_LinuxBasics)の該当節を参照）の[シェル](MS_Shell)と
 - オブジェクトベースの[シェル](MS_Shell)の
 
 違いに混乱する。

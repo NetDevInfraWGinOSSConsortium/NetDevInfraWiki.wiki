@@ -21,7 +21,7 @@
 
 #### デザイン
 
-ある意味、[データ・パイプライン](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%83%87%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3)的ではある。
+ある意味、[データ・パイプライン](DNET_DataPipeline)的ではある。
 
 - Data Source
 
@@ -142,7 +142,7 @@
 #### Data connectors
 
 - リリース・プランにチラホラ登場する機能。
-- [NiFi の Processor](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Apache%20NiFi%20-%20Processor)みたいな外部データ ソースへの接続。
+- [NiFi の Processor](DNET_ApacheNiFiProcessor)みたいな外部データ ソースへの接続。
 
 - 参考
   - https://docs.microsoft.com/ja-jp/power-platform-release-plan/2019wave2/cdm-data-integration/connector-platform

@@ -12,7 +12,7 @@
 ## 詳細
 
 [移行・マイグレーション](MS_Migration) の移行見積もりは、見積分類的には、\
-[ボトムアップ見積](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E8%A6%8B%E7%A9%8D#tb22c5a1)的に行う（ → [移行性評価作業の作業内容](#移行性評価作業の作業内容)）。
+ボトムアップ見積（[見積](DNET_ServiceEstimation)の該当節を参照）的に行う（ → [移行性評価作業の作業内容](#移行性評価作業の作業内容)）。
 
 ### 前提条件（工程別の工数比率）
 

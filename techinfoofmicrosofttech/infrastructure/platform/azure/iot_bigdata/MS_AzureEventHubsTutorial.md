@@ -134,7 +134,7 @@ Basic レベル、Standard レベルを選択できるらしい。
 - 参考：https://github.com/Azure/azure-event-hubs-for-kafka/tree/master/quickstart/kafka-cli
 
 （純正 Kafka クライアントの導入は\
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Kafka%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB を参照）
+[Kafkaチュートリアル](DNET_KafkaTutorial) を参照）
 
 #### 環境構築
 

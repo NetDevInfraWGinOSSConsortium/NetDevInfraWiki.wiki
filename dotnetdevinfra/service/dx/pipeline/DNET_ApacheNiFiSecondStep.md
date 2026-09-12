@@ -447,7 +447,7 @@ NiFiのGUIで改行コードを入力するのにshiftが必要ということ�
 
 #### データフローを実行する。（WebAPIを作成してみる。）
 
-- [cURL](https://techinfoofmicrosofttech.osscons.jp/index.php?cURL%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)で以下を実行する。
+- [cURL](MS_CurlCommand)で以下を実行する。
 
   ```
   >curl -i -XPOST -H "Content-type: application/json" -d "{"name": "C", "age": 20}" localhost:9095
@@ -559,7 +559,7 @@ HTTPSアクセスのため、以下の手順を参考にして、Truststore.jks�
 - ExtractText ※ 正規表現（Regular Expression）の結果をフローファイルの属性に保存する
   - Title : page=FrontPage">(.+?)</a> ※ [+]ボタンでプロパティ追加する。
   - Terminate Relationships : unmatched をチェック
-  - 参考 : [Jmeterの正規表現 - マイクロソフト系技術情報 Wiki](https://techinfoofmicrosofttech.osscons.jp/index.php?Jmeter%E3%81%AE%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE)
+  - 参考 : [Jmeterの正規表現 - マイクロソフト系技術情報 Wiki](MS_JMeterRegex)
 
 - AttributesToJSON
   - Destination : flowfile-content

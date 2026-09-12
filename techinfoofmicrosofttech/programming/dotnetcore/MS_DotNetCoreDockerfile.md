@@ -289,8 +289,8 @@ ENTRYPOINT ["dotnet", "WebApplication1.dll"]
 
 ### 開発基盤部会 Wiki
 
-- [Dockerファイル](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Docker%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
-- [ASP.NET Coreのコンテナ化](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?.NET%20Core%20on%20Linux#za605a3a)
+- [Dockerファイル](DNET_Dockerfile)
+- ASP.NET Coreのコンテナ化（[.NET Core on Linux](DNET_DotNetCoreOnLinuxOverview)の該当節を参照）
 
 ### 本 Wiki 内
 

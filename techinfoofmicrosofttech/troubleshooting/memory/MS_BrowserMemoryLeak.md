@@ -64,7 +64,7 @@ Chromium ベースのため、開発者ツールの操作は共通。
 ## 参考
 
 - [メモリ・リーク](MS_MemoryLeak)
-- [JavaScriptのデバッグ - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?JavaScript%E3%81%AE%E3%83%87%E3%83%90%E3%83%83%E3%82%B0)
+- [JavaScriptのデバッグ - 開発基盤部会 Wiki](DNET_JavaScriptDebug)
 
 ---
 

@@ -13,7 +13,7 @@
     - 開発部門
     - IT運用部門
     - 品質保証（QA）部門
-- SI（システムインテグレーション）より[SM（サービスマネジメント）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E9%AB%98%E5%BA%A6%E5%8D%88%E5%89%8D%20-%20%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%20-%20%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88)と親和性が高そう。\
+- SI（システムインテグレーション）より[SM（サービスマネジメント）](DNET_AdvancedAMServiceManagementSM)と親和性が高そう。\
   実際、ソフトウェア/システム開発業よりも実践率が最も高い業種としてサービス業が挙げられている。
 
 ### 目的
@@ -113,7 +113,7 @@ IaC的なマニフェストをGitで管理し、DevOps的に運用する。
 
 #### MLOps
 
-[機械学習（machine learning） - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%EF%BC%88machine%20learning%EF%BC%89#s81c0338)
+機械学習（machine learning） - 開発基盤部会 Wiki（[機械学習（machine learning）](DNET_MachineLearning)の該当節を参照）
 
 ※ 昨今は生成AI を対象にした LLMOps / AIOps という語も使われる。
 

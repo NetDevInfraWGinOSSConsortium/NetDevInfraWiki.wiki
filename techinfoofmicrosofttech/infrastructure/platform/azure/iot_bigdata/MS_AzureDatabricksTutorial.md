@@ -202,7 +202,7 @@ Azure Databricks のチュートリアル。
 
 - Notebook 上でインタラクティブ実行してみる。
   - ハロー・ワールド風\
-    （https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?PySpark を参照）
+    （[PySpark](DNET_PySpark) を参照）
 
 - 参考
   - [Azure DatabricksのNotebook](MS_AzureDatabricksNotebook)
@@ -215,7 +215,7 @@ Azure Databricks のチュートリアル。
   - Python 3.6 以降が必要
 
   - Python のインストール\
-    （https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Python を参照）
+    （[Python](DNET_Python) を参照）
 
   - Databricks CLI のインストール\
     pip3 を使用してインストール
@@ -299,7 +299,7 @@ Notebook のセルに記述可能。
 
 Notebook のセルに記述可能。\
 （PySpark の一般的な説明は\
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?PySpark を参照）
+[PySpark](DNET_PySpark) を参照）
 
 ### Docs のクイック スタート
 
@@ -461,7 +461,7 @@ https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?PySpark を参照�
 
 上記「Docs のクイック スタート」も終わったので、\
 PySpark チュートリアル\
-（https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?PySpark ）を、\
+（[PySpark](DNET_PySpark)）を、\
 Azure Databricks で動かしてみる。
 
 - on Jupyter Notebook on Docker

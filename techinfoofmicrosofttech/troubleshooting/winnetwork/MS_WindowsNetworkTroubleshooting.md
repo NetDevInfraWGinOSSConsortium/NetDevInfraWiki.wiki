@@ -53,7 +53,7 @@ NetBIOSやIPネットワーク上での名前解決など。
 
 ### 開発基盤部会 Wiki
 
-- [高度午前 - 技術要素 - ネットワーク](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E9%AB%98%E5%BA%A6%E5%8D%88%E5%89%8D%20-%20%E6%8A%80%E8%A1%93%E8%A6%81%E7%B4%A0%20-%20%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF)
+- [高度午前 - 技術要素 - ネットワーク](DNET_AdvancedAMNetwork)
 
 ---
 

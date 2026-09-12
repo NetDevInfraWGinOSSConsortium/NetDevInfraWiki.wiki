@@ -172,7 +172,7 @@ WSFC: クラスタ環境でのウィルス スキャンの除外設定につい�
 
 ### Linux（ClamAV）
 
-[ClamAV - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?ClamAV)
+[ClamAV - 開発基盤部会 Wiki](DNET_ClamAV)
 
 ### Windows（Microsoft Defender ウイルス対策）
 

@@ -480,11 +480,11 @@ https://github.com/OpenTouryoProject/DxCommon/blob/master/AzureIaC/SingleVM/Linu
 
 ### VM起動後の開発環境のセットアップ
 
-- [VM起動後の開発環境のセットアップ（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?VM%E8%B5%B7%E5%8B%95%E5%BE%8C%E3%81%AE%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+- [VM起動後の開発環境のセットアップ（.NET開発基盤部会 Wiki）](DNET_VMSetup)
 
 ### AWSの評価環境を入手する
 
-- [AWSの評価環境を入手する（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?AWS%E3%81%AE%E8%A9%95%E4%BE%A1%E7%92%B0%E5%A2%83%E3%82%92%E5%85%A5%E6%89%8B%E3%81%99%E3%82%8B)
+- [AWSの評価環境を入手する（.NET開発基盤部会 Wiki）](DNET_AWSTrialEnvironment)
 
 ---
 

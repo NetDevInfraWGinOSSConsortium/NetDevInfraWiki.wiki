@@ -112,7 +112,7 @@
 
 ## 参考
 
-- [カバレッジ - 開発基盤部会 Wiki](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E9%AB%98%E5%BA%A6%E5%8D%88%E5%89%8D%E2%85%A0%20-%20%E5%BF%9C%E7%94%A8%E6%83%85%E5%A0%B1%E3%81%AE%E9%81%8E%E5%8E%BB%E5%95%8F%EF%BC%88%EF%BC%93%E5%B9%B4%E5%88%86%EF%BC%89#jd86cf07)
+- カバレッジ - 開発基盤部会 Wiki（[高度午前Ⅰ - 応用情報の過去問（３年分）](DNET_AdvancedAM1AppliedInfoPastExams)の該当節を参照）
 
 ---
 

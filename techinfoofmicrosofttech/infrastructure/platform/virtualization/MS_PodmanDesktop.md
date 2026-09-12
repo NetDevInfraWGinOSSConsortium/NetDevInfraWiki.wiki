@@ -78,7 +78,7 @@
 
 #### Podman
 
-- [Podman（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Podman)
+- [Podman（.NET開発基盤部会 Wiki）](DNET_Podman)
 
 ---
 

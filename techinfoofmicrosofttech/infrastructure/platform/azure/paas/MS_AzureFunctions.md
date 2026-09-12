@@ -21,7 +21,7 @@
 
 イベント駆動のアプリケーションを処理するサービス
 
-- [サーバレス・アーキテクチャ（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?%E3%82%B5%E3%83%BC%E3%83%90%E3%83%AC%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)
+- [サーバレス・アーキテクチャ（.NET開発基盤部会 Wiki）](DNET_Serverless)
 - [Azure WebJobs](MS_AzureWebJobs)の後継
 - 非常駐型のプロセスをイベントによってトリガーして実行する。
   - イベント駆動の「機能」実行プラットフォーム

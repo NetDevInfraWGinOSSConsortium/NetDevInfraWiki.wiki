@@ -729,7 +729,7 @@ Read API を呼び出すと、次の階層に配置された結果が返され�
     - ファイン・チューニング（下記参照）
 
     - RAG（グラウンディング）\
-      （https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LLM%E3%81%AERAG ）
+      （[LLMのRAG](DNET_LLMRAG)）
 
     - 組合？
 
@@ -742,7 +742,7 @@ Read API を呼び出すと、次の階層に配置された結果が返され�
     - Indexing and Searching
       - 上記「Azure AI Search」を活用
       - 一般的な話は\
-        https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LlamaIndex が\
+        [LlamaIndex](DNET_LlamaIndex) が\
         参考になる。
 
     - サポートされている Index の種類

@@ -66,7 +66,7 @@ API Gateway を置くことで、これらを 1 箇所に集約できる。
 
 - [WebAPI](MS_WebAPI)
 - [WebAPIの認証](MS_WebAPIAuthentication)
-- [API Gateway（開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?API%20Gateway)
+- [API Gateway（開発基盤部会 Wiki）](DNET_APIGateway)
 - [Azure API Management とは - Microsoft Learn](https://learn.microsoft.com/ja-jp/azure/api-management/api-management-key-concepts)
 - [YARP - Microsoft Learn](https://learn.microsoft.com/ja-jp/aspnet/core/fundamentals/servers/yarp/)
 

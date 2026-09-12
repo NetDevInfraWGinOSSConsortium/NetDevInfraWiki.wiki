@@ -14,11 +14,11 @@
 
 ### AWS
 
-- [Amazon Web Services（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Amazon%20Web%20Services)
+- [Amazon Web Services（.NET開発基盤部会 Wiki）](DNET_AWS)
 
 ### GCP
 
-- [Google Cloud Platform（.NET開発基盤部会 Wiki）](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?Google%20Cloud%20Platform)
+- [Google Cloud Platform（.NET開発基盤部会 Wiki）](DNET_GCP)
 
 > **補足（3 クラウドの主要サービスの対応表）**: 名称が違うだけで\
 > 役割は概ね対応する。移行や比較検討の際の見取り図として挙げておく。

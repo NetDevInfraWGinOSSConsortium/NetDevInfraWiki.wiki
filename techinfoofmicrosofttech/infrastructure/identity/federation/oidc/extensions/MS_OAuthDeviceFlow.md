@@ -19,7 +19,7 @@ http://self-issued.info/?p=1959
 - 別のデバイスで入力を始めるための (C) User Code & Verification URI には、\
   以下が使用できる。
   - QR コード\
-    （https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?QR%E3%82%B3%E3%83%BC%E3%83%89 ）や NFC、
+    （[QRコード](DNET_QRCode)）や NFC、
   - e-mail や SMS（Remote Phishing に注意）
 
 - フロー
