@@ -45,6 +45,7 @@
 | マーケティング | `opentouryo/marketing/` | `OTR_Marketing.md` | フェーズ1・6 で 13 ページ作成（建付けの変更による `OTR_SolutionSupport` を含む。DONE.md 参照） |
 | プロモーション | `opentouryo/promotion/` | `OTR_Promotion.md` | フェーズ2 で 9 ページ作成（DONE.md 参照） |
 | 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | フェーズ3〜9 で 62 ページ作成（FAQ 7 ページを含む。DONE.md 参照） |
+| リリース | `opentouryo/release/` | `OTR_Release.md` | フェーズ10 で 9 ページ作成（利用者向けと、Git のタグ間の差分からの詳細。DONE.md 参照） |
 | 汎用認証サイト | `opentouryo/mpos/` | `OTR_MPOS.md`（予定） | 保留（02-10 リリース以降、開始時期は指示待ち） |
 
 - インデックス ページは、AGENTS.md では各フォルダの `index.md` と記載されているが、\
@@ -54,7 +55,7 @@
 
 フェーズ1 で作成済みの予約名 5 件（開発基盤とは、ランタイム・フレームワーク、プロジェクト・テンプレート、\
 開発基盤のKPIとKGI、開発基盤のプログラム・マネジメント）、フェーズ2 で作成済みの予約名 1 件（営業コンテンツ）、\
-フェーズ3・4 で作成済みの予約名 12 件（howtouse）は、下表から削除し DONE.md に記録した。
+フェーズ3・4 で作成済みの予約名 12 件（howtouse）、フェーズ10 で作成済みの予約名 1 件（リリース情報）は、下表から削除し DONE.md に記録した。
 
 ### 計画（残りのフェーズ）
 
@@ -65,6 +66,7 @@
 | ~~7~~ | ~~howtouse：導入・纏め者向け~~ | 完了（DONE.md 参照） | |
 | ~~8~~ | ~~howtouse：残りの設計事項~~ | 完了（DONE.md 参照） | |
 | ~~9~~ | ~~howtouse：FAQ~~ | 完了（DONE.md 参照）。汎用認証サイトの FAQ は mpos で扱う | |
+| ~~10~~ | ~~release：リリース・エンジニアリングとリリース情報~~ | 完了（DONE.md 参照） | |
 
 - howtouse は、OpenTouryoCodingAgentAssets のスキル（44 件）と `opentouryo-app-design` の設計事項を一通り網羅した。\
   以降は、スキルの追加・更新、旧 Wiki の個別トピック（FAQ 等）の要否を見て、必要に応じてフェーズを起こす。
@@ -96,7 +98,6 @@ techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側の移行済みペ�
 | --- | --- | --- | --- | --- |
 | 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | opentouryo のダンプに実体なし（旧 Open 棟梁 Wiki からも techinfoofmicrosofttech 側へリンクしていた） | MS_CloudApplicationArchitectureGuide, MS_RedundancyArchitecture | `MS_HighReliabilityDesignPoints` へ張替え |
 | Jenkins構築 | `OTR_JenkinsSetup.md` | Open 棟梁自体の CI 環境構築の記録で、プロダクトの利用者向け情報ではない | MS_JenkinsSetup | 注記化（旧 Wiki の URL を残す） |
-| リリース情報 | `OTR_ReleaseInfo.md` | 現時点では対象外とする（リリース履歴は GitHub（Releases）が一次情報。内容は情報源として marketing / howtouse で利用する） | DNET_GithubUseCases | GitHub Releases へのリンクに張替え |
 | IE11対応（ダイアログ表示機能）の差分取込の方法 | `OTR_IE11DialogDiffImport.md` | IE11 サポート終了済みの差分取込手順 | DNET_GithubUseCases | 注記化 |
 | 部会メモ（Open棟梁 Wiki） | `OTR_MeetingMemo.md` | 部会の活動記録で、プロダクト情報ではない | DNET_DockerNetworking, DNET_MeetingMemo | 注記化（旧 Wiki の URL を残す） |
 | 部会メモ（2021年） | `OTR_MeetingMemo2021.md` | 同上 | DNET_MeetingMemo | 同上 |

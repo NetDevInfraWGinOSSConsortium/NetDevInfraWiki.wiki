@@ -18,7 +18,7 @@
 
 例えば、以下のように。
 
-- リリース情報 - Open 棟梁 Wiki（`OTR_ReleaseInfo.md`）
+- [リリース情報 - Open 棟梁 Wiki](OTR_ReleaseInfo)
 
   - Milestones - OpenTouryoProject/OpenTouryo\
     https://github.com/OpenTouryoProject/OpenTouryo/milestones?state=closed

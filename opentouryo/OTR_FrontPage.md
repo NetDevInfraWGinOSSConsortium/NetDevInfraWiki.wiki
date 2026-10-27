@@ -33,6 +33,14 @@
 - [FAQ](OTR_FAQ)
 - [コーディング・エージェント用アセットの導入](OTR_CodingAgentAssets)
 
+### [リリース](OTR_Release)
+
+リリース・エンジニアリングと、Open 棟梁・汎用認証サイトのリリース情報を整理します。\n利用者向けのリリース情報に加え、Git のタグ間の差分から作った詳細なリリース情報を載せています。
+
+- [Open 棟梁のリリース情報](OTR_ReleaseInfo)
+- [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo)
+- [リリース・エンジニアリング](OTR_ReleaseEngineering)
+
 ### 汎用認証サイト
 
 汎用認証サイト（Multi-purpose Authentication Site）の機能一覧・ファーストステップ等。\

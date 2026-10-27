@@ -284,19 +284,19 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### リリース情報（2018年）
 
-- リリース情報（`OTR_ReleaseInfo.md`）
+- [リリース情報](OTR_ReleaseInfo)
 
 #### 02-20
 
-- 02-20（`OTR_ReleaseInfo.md` の該当節）
+- [02-20](OTR_ReleaseInfo#02-20)
 
 #### 02-30
 
-- 02-30（`OTR_ReleaseInfo.md` の該当節）
+- [02-30](OTR_ReleaseInfo#02-30)
 
 #### 02-31, -32
 
-- 02-31, -32（`OTR_ReleaseInfo.md` の該当節）
+- [02-31, -32](OTR_ReleaseInfo#02-31-02-32)
 
 ## 2019年
 
@@ -548,15 +548,15 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### リリース情報（2019年）
 
-- リリース情報（`OTR_ReleaseInfo.md`）
+- [リリース情報](OTR_ReleaseInfo)
 
 #### 02-40
 
-- 02-40（`OTR_ReleaseInfo.md` の該当節）
+- [02-40](OTR_ReleaseInfo#02-40)
 
 #### 02-50
 
-- 02-50（`OTR_ReleaseInfo.md` の該当節）
+- [02-50](OTR_ReleaseInfo#02-50)
 
 ## 2020年
 
@@ -804,11 +804,11 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### リリース情報（2020年）
 
-- リリース情報（`OTR_ReleaseInfo.md`）
+- [リリース情報](OTR_ReleaseInfo)
 
 #### 02-60
 
-- 02-60（`OTR_ReleaseInfo.md` の該当節）
+- [02-60](OTR_ReleaseInfo#02-60)
 
 ## 2021年
 
@@ -874,15 +874,15 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### リリース情報（2021年）
 
-- リリース情報（`OTR_ReleaseInfo.md`）
+- [リリース情報](OTR_ReleaseInfo)
 
 #### 02-70
 
-- 02-70（`OTR_ReleaseInfo.md` の該当節）
+- [02-70](OTR_ReleaseInfo#02-70)
 
 #### 03-00
 
-- 03-00（`OTR_ReleaseInfo.md` の該当節）
+- [03-00](OTR_ReleaseInfo#03-00)
 
 ## 2022年
 
@@ -904,7 +904,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### リリース情報（2022年）
 
-- リリース情報（`OTR_ReleaseInfo.md`）
+- [リリース情報](OTR_ReleaseInfo)
 
 ## その他の活動
 

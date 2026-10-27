@@ -3,6 +3,7 @@
 - [TOP](OTR_FrontPage) > プロモーション
   - [マーケティング](OTR_Marketing)
   - [使い方](OTR_HowToUse)
+  - [リリース](OTR_Release)
 
 ## 概要
 

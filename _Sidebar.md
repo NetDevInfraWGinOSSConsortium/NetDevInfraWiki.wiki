@@ -79,6 +79,10 @@
   - [Web API](OTR_WebAPI)
   - [FAQ](OTR_FAQ)
   - …ほか（[使い方](OTR_HowToUse)）
+- [リリース](OTR_Release)
+  - [Open 棟梁のリリース情報](OTR_ReleaseInfo)
+  - [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo)
+  - [リリース・エンジニアリング](OTR_ReleaseEngineering)
 
 </details>
 

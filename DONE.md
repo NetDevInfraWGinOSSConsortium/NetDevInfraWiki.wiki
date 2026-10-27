@@ -6809,6 +6809,30 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
 - 汎用認証サイトの FAQ（旧「汎用認証サイトのFAQ」）は、mpos の再構築で扱う。
 - `OTR_FrontPage`・`OTR_HowToUse`・`OTR_Support` に FAQ へのリンクを追加した。
 
+### 再構築フェーズ10：release（9ページ、2026-10-28）
+
+配置先: `opentouryo/release/`（インデックス: `OTR_Release.md`）。フォルダは人手で作成。添付ファイルは無し。\
+リリース情報を、**利用者向け**と、**Git のタグ間の差分から作る詳細**の 2 段で再構築した（作り方は AGENTS.md の「release」に追記）。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日／リポジトリ） | 備考 |
+| --- | --- | --- |
+| [`OTR_Release.md`](OTR_Release) | — | インデックス。Open 棟梁と汎用認証サイトの版の対応表 |
+| [`OTR_ReleaseEngineering.md`](OTR_ReleaseEngineering) | リリース・エンジニアリング（2025-12-04）、リリース・エンジニアリング（旧）（2025-12-04）、OpenTouryo の `root/programs/RELEASE.md`・`CS/NuGet/README.md`、MultiPurposeAuthSite の `3_BuildLibsAtOtherRepos.bat` | 旧手順は「廃止」の表に。詳細なリリース情報の作り方を追加 |
+| [`OTR_VersionUpgrade.md`](OTR_VersionUpgrade) | バージョンアップ対応（2021-02-02）、Open棟梁のバージョンアップ（2021-04-20）、targetFrameworkのバージョンアップ（2021-04-20） | 3 ページを統合。net48 → .NET の注意を追加 |
+| [`OTR_ReleaseInfo.md`](OTR_ReleaseInfo) | リリース情報（2026-02-02） | **予約名**（techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側から参照）。Open 棟梁の利用者向け。03-30（開発中）を追加 |
+| [`OTR_MPASReleaseInfo.md`](OTR_MPASReleaseInfo) | リリース情報（2026-02-02）の汎用認証サイトの部分、MultiPurposeAuthSite の `ANALYSIS-IdP.md` | 新規に分割。02-10（開発中）を追加 |
+| [`OTR_ReleaseDetailsV3.md`](OTR_ReleaseDetailsV3) | OpenTouryo のタグ 02-70〜03-20 と `develop`（2026-10-22）の差分 | 新規。03-20 → develop（未リリース）を含む |
+| [`OTR_ReleaseDetailsV2.md`](OTR_ReleaseDetailsV2) | OpenTouryo のタグ 02-00〜02-70 の差分 | 新規 |
+| [`OTR_ReleaseDetailsV1.md`](OTR_ReleaseDetailsV1) | OpenTouryo のタグ 01-00〜02-00 の差分 | 新規 |
+| [`OTR_MPASReleaseDetails.md`](OTR_MPASReleaseDetails) | MultiPurposeAuthSite のタグ 01-00〜02-00 と `develop`（2026-10-28）の差分 | 新規。02-00 → develop（未リリース）を含む |
+
+- 最新化・訂正：
+  - 旧ページの日付（発表日）とは別に、**タグの日付**を併記した。
+  - ターゲット・フレームワークは、各タグのフレームワーク本体のプロジェクトから読み直した（02-30〜03-00 の .NET 側は .NET Standard）。
+  - 03-20 の時点の `*.nuspec` が `3.0.0`・`net8.0` のままだったことを、詳細に記録した（develop の #531 で解消）。
+- 予約名 `OTR_ReleaseInfo.md` の参照元（`DNET_GithubUseCases`、`DNET_MeetingMemo` の 13 か所）を、Markdown リンクに張り替えた（版の節へのアンカー付き）。
+- `OTR_FrontPage`・`OTR_Marketing`・`OTR_Promotion`・`OTR_HowToUse`・`_Sidebar.md`・`opentouryo/_Readme.txt` に release へのリンクを追加した。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）

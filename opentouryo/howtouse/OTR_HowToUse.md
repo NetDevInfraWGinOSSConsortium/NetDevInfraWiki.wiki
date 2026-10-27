@@ -3,6 +3,7 @@
 - [TOP](OTR_FrontPage) > 使い方
   - [マーケティング](OTR_Marketing)
   - [プロモーション](OTR_Promotion)
+  - [リリース](OTR_Release)
 
 ## 概要
 
@@ -112,6 +113,7 @@ Open 棟梁の使い方を整理する。
 
 - [NuGet導入、NuGet登録](OTR_NuGetIntroduction)
 - [Open棟梁のバージョン番号付与ポリシー](OTR_VersioningPolicy)
+- リリース情報・リリース手順・バージョンアップは、[リリース](OTR_Release)を参照
 
 ## 参考
 
