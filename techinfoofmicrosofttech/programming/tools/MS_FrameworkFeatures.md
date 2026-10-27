@@ -123,9 +123,9 @@
 
 #### ...と言う呼称と定義
 
-ランタイム・フレームワーク（`OTR_RuntimeFramework.md`）
+[ランタイム・フレームワーク](OTR_RuntimeFramework)
 
-[Open 棟梁 Wiki](https://opentouryo.osscons.jp/) のコンテンツに飛びます。
+Open 棟梁 Wiki のコンテンツに飛びます。
 
 #### ...の比較と選定
 

@@ -116,7 +116,7 @@ Application オブジェクトには様々なイベント処理を実装する�
 - 共通エラー ハンドリング イベント\
   [WPF](MS_WPF) / [Silverlight](MS_Silverlight) での共通エラー ハンドリング処理を実装する場合、\
   Application.DispatcherUnhandledException イベントで例外をハンドルする\
-  （Open 棟梁の例外処理方式（`OTR_ExceptionHandling.md`）を参照）。
+  （Open 棟梁の[例外処理方式](OTR_ExceptionHandling)を参照）。
 
 - 終了イベント\
   [WPF](MS_WPF) / [Silverlight](MS_Silverlight) での共通終了処理を実装する場合、\

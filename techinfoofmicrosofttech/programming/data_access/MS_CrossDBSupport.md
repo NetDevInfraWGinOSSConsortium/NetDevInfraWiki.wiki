@@ -74,7 +74,7 @@
 > 古いバージョンでは使えないこともある。
 
 > **補足（SQL の外部ファイル化）**: 本文の「SQL を外部ファイル化する」方式は、\
-> Open棟梁の動的パラメタライズド・クエリ（`OTR_DynamicParameterizedQuery.md`）や\
+> Open棟梁の[動的パラメタライズド・クエリ](OTR_DynamicParameterizedQuery)や\
 > かつての iBATIS / MyBatis と同じ発想である。
 >
 > | 方式 | 利点 | 欠点 |

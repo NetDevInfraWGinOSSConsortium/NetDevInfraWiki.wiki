@@ -365,7 +365,7 @@ https://github.com/OpenTouryoProject/SampleProgram/issues/3
 > それを超える「パラメタセットによって SQL 定義そのものを編集する」要件は、\
 > [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)で\
 > 述べられているとおり ORM では表現しきれず、\
-> 動的パラメタライズド・クエリ（`OTR_DynamicParameterizedQuery.md`）のような\
+> [動的パラメタライズド・クエリ](OTR_DynamicParameterizedQuery)のような\
 > 専用の仕組みが必要になる。
 
 ## 参考

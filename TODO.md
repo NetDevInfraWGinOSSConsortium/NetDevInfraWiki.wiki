@@ -35,42 +35,72 @@
 
 ## opentouryo
 
-（未着手）
+**再構築中**（移行ではなく再構築。AGENTS.md の「コンテンツ再構築」を参照）。
 
-ただし、techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側の移行済みページから\
-リンクされているページがあるため、当該サイトの移行を開始する際は、これらのファイル名で作成すること。\
-「参照元」は、そのファイル名を決めたサイトとフェーズ。
+旧 Wiki のページを 1 対 1 で移行せず、情報源（`_dump/opentouryo_20260729`、OpenTouryo・MultiPurposeAuthSite のリポジトリ）から\
+以下のカテゴリ単位でページを再構築する。したがって、旧ページ名と再構築ページは 1 対 1 に対応しない。
 
-| 元ページ名 | 予約ファイル名 | 参照元 |
-| --- | --- | --- |
-| 区間偽装のサンプル | `OTR_IntervalImpersonationSample.md` | techinfoofmicrosofttech フェーズ39 |
-| 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | techinfoofmicrosofttech フェーズ43 |
-| 脆弱性対策のポイント | `OTR_VulnerabilityCountermeasurePoints.md` | techinfoofmicrosofttech フェーズ46 |
-| 動的パラメタライズド・クエリ | `OTR_DynamicParameterizedQuery.md` | techinfoofmicrosofttech フェーズ50 |
-| 汎用認証サイト（Multi-purpose Authentication Site） | `OTR_MultiPurposeAuthSite.md` | techinfoofmicrosofttech フェーズ63 |
-| Docker対応 | `OTR_DockerSupport.md` | techinfoofmicrosofttech フェーズ74 |
-| .NET Core版の初期化処理 | `OTR_DotNetCoreInitialization.md` | techinfoofmicrosofttech フェーズ74 |
-| 部会メモ（2025年） | `OTR_MeetingMemo2025.md` | techinfoofmicrosofttech フェーズ74 |
-| NuGet導入、NuGet登録 | `OTR_NuGetIntroduction.md` | techinfoofmicrosofttech フェーズ78 |
-| Open棟梁のバージョン番号付与ポリシー | `OTR_VersioningPolicy.md` | techinfoofmicrosofttech フェーズ78 |
-| ファイルのアップロード | `OTR_FileUpload.md` | techinfoofmicrosofttech フェーズ86 |
-| ファイルのダウンロード | `OTR_FileDownload.md` | techinfoofmicrosofttech フェーズ86 |
-| ログ出力方式 (lon4net) | `OTR_LoggingLog4net.md` | techinfoofmicrosofttech フェーズ87 |
-| ログ出力方式 (NLog) | `OTR_LoggingNLog.md` | techinfoofmicrosofttech フェーズ87 |
-| 例外処理方式 | `OTR_ExceptionHandling.md` | techinfoofmicrosofttech フェーズ89 |
-| 開発基盤とは | `OTR_WhatIsDevelopmentInfrastructure.md` | techinfoofmicrosofttech フェーズ93 |
-| ランタイム・フレームワーク | `OTR_RuntimeFramework.md` | techinfoofmicrosofttech フェーズ93 |
-| プロジェクト・テンプレート | `OTR_ProjectTemplate.md` | techinfoofmicrosofttech フェーズ93 |
-| 開発基盤のKPIとKGI | `OTR_DevInfraKPIandKGI.md` | techinfoofmicrosofttech フェーズ93 |
-| Jenkins構築 | `OTR_JenkinsSetup.md` | techinfoofmicrosofttech フェーズ93 |
-| 開発基盤のプログラム・マネジメント | `OTR_DevInfraProgramManagement.md` | dotnetdevelopmentinfrastructure フェーズ20 |
-| 部会メモ（Open棟梁 Wiki） | `OTR_MeetingMemo.md` | dotnetdevelopmentinfrastructure フェーズ21 |
-| リリース情報 | `OTR_ReleaseInfo.md` | dotnetdevelopmentinfrastructure フェーズ33 |
-| IE11対応（ダイアログ表示機能）の差分取込の方法 | `OTR_IE11DialogDiffImport.md` | dotnetdevelopmentinfrastructure フェーズ33 |
-| 営業コンテンツ | `OTR_SalesContents.md` | dotnetdevelopmentinfrastructure フェーズ82 |
-| 部会メモ（2021年） | `OTR_MeetingMemo2021.md` | dotnetdevelopmentinfrastructure フェーズ82 |
-| 部会メモ（2022年） | `OTR_MeetingMemo2022.md` | dotnetdevelopmentinfrastructure フェーズ82 |
-| 部会メモ（2023年） | `OTR_MeetingMemo2023.md` | dotnetdevelopmentinfrastructure フェーズ82 |
+| カテゴリ | フォルダ | インデックス ページ | 状況 |
+| --- | --- | --- | --- |
+| マーケティング | `opentouryo/marketing/` | `OTR_Marketing.md` | フェーズ1・6 で 13 ページ作成（建付けの変更による `OTR_SolutionSupport` を含む。DONE.md 参照） |
+| プロモーション | `opentouryo/promotion/` | `OTR_Promotion.md` | フェーズ2 で 9 ページ作成（DONE.md 参照） |
+| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | フェーズ3〜7 で 48 ページ作成（DONE.md 参照）。残りは下記 |
+| 汎用認証サイト | `opentouryo/mpos/` | `OTR_MPOS.md`（予定） | 保留（02-10 リリース以降、開始時期は指示待ち） |
+
+- インデックス ページは、AGENTS.md では各フォルダの `index.md` と記載されているが、\
+  GitHub Wiki はファイル名がフラットに一意である必要があるため、上表の名前とした。
+- 情報源のリポジトリ（ローカル クローン）：OpenTouryo は `C:\OpenTouryo`、MultiPurposeAuthSite は `C:\MultiPurposeAuthSite`、\
+  OpenTouryoCodingAgentAssets は `D:\git\local\OpenTouryoProject\OpenTouryoCodingAgentAssets`。
+
+フェーズ1 で作成済みの予約名 5 件（開発基盤とは、ランタイム・フレームワーク、プロジェクト・テンプレート、\
+開発基盤のKPIとKGI、開発基盤のプログラム・マネジメント）、フェーズ2 で作成済みの予約名 1 件（営業コンテンツ）、\
+フェーズ3・4 で作成済みの予約名 12 件（howtouse）は、下表から削除し DONE.md に記録した。
+
+### 計画（残りのフェーズ）
+
+| フェーズ | 対象 | 予定ファイル名 | 主な情報源 |
+| --- | --- | --- | --- |
+| ~~5~~ | ~~howtouse：P 層と連携~~ | 完了（DONE.md 参照） | |
+| ~~6~~ | ~~howtouse：ツールと運用、marketing の残り~~ | 完了（DONE.md 参照） | |
+| ~~7~~ | ~~howtouse：導入・纏め者向け~~ | 完了（DONE.md 参照） | |
+| 8（候補） | howtouse：残りの設計事項 | `OTR_TimeoutValues`、`OTR_CharacterEncoding`、`OTR_ConcurrencyTuning`、`OTR_DataAccessDesign`、`OTR_ProcessingSequence`、`OTR_ScreenComposition`、`OTR_CommentConvention` | スキル `opentouryo-app-design` の `references/*.md`、`opentouryo-comment-convention`、旧ページ（文字コード、処理シーケンス、画面の構成 等） |
+| 保留 | mpos（汎用認証サイト） | `OTR_MPOS` ほか | 02-10 リリース以降。開始時期は指示待ち |
+| 保留 | 再構築対象外のリンク元の処理 | — | 後でまとめて一括で行う（下表） |
+
+- フェーズ 5 以降のページ名は予定。情報源を読んだうえで、統合・分割することがある。
+
+### 予約ファイル名の扱い
+
+techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側の移行済みページから、\
+予約ファイル名（`` `OTR_Xxx.md` `` 表記）で参照されているページがある。\
+再構築に方針が変わったため、次のように扱う。
+
+- **再構築先あり**：再構築ページの内容が対応するものは、予約ファイル名をそのまま再構築ページ名に採用する。\
+  作成時に、参照元の `` `OTR_Xxx.md` `` 表記を Markdown リンク（拡張子なし）に張り替えること。
+- **再構築対象外**：再構築ページに対応しないもの。参照元は、注記化または代替先へのリンク張替えを行う（「リンク元の処理」列）。
+- 「参照元」は、そのファイル名を決めたサイトとフェーズ。「リンク元」は、現在 `` `OTR_Xxx.md` `` 表記で参照しているファイル。
+
+#### 再構築先あり
+
+| 元ページ名 | 予約ファイル名 | 再構築先 | 参照元 | リンク元 |
+| --- | --- | --- | --- | --- |
+| 汎用認証サイト（Multi-purpose Authentication Site） | `OTR_MultiPurposeAuthSite.md` | mpos（保留） | techinfoofmicrosofttech フェーズ63 | DNET_AuthenticationInfrastructure |
+
+#### 再構築対象外
+
+| 元ページ名 | 予約ファイル名 | 理由 | リンク元 | リンク元の処理 |
+| --- | --- | --- | --- | --- |
+| 高信頼性設計のポイント | `OTR_HighReliabilityDesignPoints.md` | opentouryo のダンプに実体なし（旧 Open 棟梁 Wiki からも techinfoofmicrosofttech 側へリンクしていた） | MS_CloudApplicationArchitectureGuide, MS_RedundancyArchitecture | `MS_HighReliabilityDesignPoints` へ張替え |
+| Jenkins構築 | `OTR_JenkinsSetup.md` | Open 棟梁自体の CI 環境構築の記録で、プロダクトの利用者向け情報ではない | MS_JenkinsSetup | 注記化（旧 Wiki の URL を残す） |
+| リリース情報 | `OTR_ReleaseInfo.md` | 現時点では対象外とする（リリース履歴は GitHub（Releases）が一次情報。内容は情報源として marketing / howtouse で利用する） | DNET_GithubUseCases | GitHub Releases へのリンクに張替え |
+| IE11対応（ダイアログ表示機能）の差分取込の方法 | `OTR_IE11DialogDiffImport.md` | IE11 サポート終了済みの差分取込手順 | DNET_GithubUseCases | 注記化 |
+| 部会メモ（Open棟梁 Wiki） | `OTR_MeetingMemo.md` | 部会の活動記録で、プロダクト情報ではない | DNET_DockerNetworking, DNET_MeetingMemo | 注記化（旧 Wiki の URL を残す） |
+| 部会メモ（2021年） | `OTR_MeetingMemo2021.md` | 同上 | DNET_MeetingMemo | 同上 |
+| 部会メモ（2022年） | `OTR_MeetingMemo2022.md` | 同上 | DNET_MeetingMemo | 同上 |
+| 部会メモ（2023年） | `OTR_MeetingMemo2023.md` | 同上 | DNET_MeetingMemo | 同上 |
+| 部会メモ（2025年） | `OTR_MeetingMemo2025.md` | 同上 | MS_MigrationToDotNet8, MS_MigrationToDotNet10, DNET_MeetingMemo | 同上 |
+
+- 再構築対象外のリンク元の処理は未実施（後でまとめて一括で行う）。
 
 ## dotnetdevelopmentinfrastructure
 

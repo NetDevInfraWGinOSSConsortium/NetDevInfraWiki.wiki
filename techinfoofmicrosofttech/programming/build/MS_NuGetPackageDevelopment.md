@@ -1218,9 +1218,9 @@ NuGet サイトに表示されるのは、*.nuspec ファイルの Dependencies 
 
 ### Open 棟梁 Wiki
 
-#### NuGet導入、NuGet登録（`OTR_NuGetIntroduction.md`）
+#### [NuGet導入、NuGet登録](OTR_NuGetIntroduction)
 
-#### Open棟梁のバージョン番号付与ポリシー（`OTR_VersioningPolicy.md`）
+#### [Open棟梁のバージョン番号付与ポリシー](OTR_VersioningPolicy)
 
 ### OssCons...TestClassLibrary1
 

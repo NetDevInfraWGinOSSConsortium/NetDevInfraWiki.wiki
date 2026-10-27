@@ -142,7 +142,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 - ★ 案件導入を推進するためには、\
   ステークホルダー・マネジメントが重要になってきた。
 
-  - 営業コンテンツ - Open 棟梁 Wiki（`OTR_SalesContents.md`）
+  - [営業コンテンツ - Open 棟梁 Wiki](OTR_SalesContents)
 
   - OSSコンソーシアム > 開発基盤部会 Blog
     - 変えたくないけどオープン化の波。どう対応する？的な話。\

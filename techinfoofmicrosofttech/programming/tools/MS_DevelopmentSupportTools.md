@@ -201,9 +201,9 @@ IDE を中心とした言語・ライブラリ・開発ツールのエコシス�
 
 以下のように構成される。
 
-- 下位スタック：ランタイム・フレームワーク（`OTR_RuntimeFramework.md`）\
+- 下位スタック：[ランタイム・フレームワーク](OTR_RuntimeFramework)\
   （[フレームワークの機能について。](MS_FrameworkFeatures)も参照）
-- 上位スタック：開発支援ツール、開発基盤とは（`OTR_WhatIsDevelopmentInfrastructure.md`）など。
+- 上位スタック：開発支援ツール、[開発基盤とは](OTR_WhatIsDevelopmentInfrastructure)など。
 
 ## 導入時の考慮点
 
@@ -211,7 +211,7 @@ IDE を中心とした言語・ライブラリ・開発ツールのエコシス�
 
 #### KPIとKGI（Open 棟梁 Wiki）
 
-開発基盤のKPIとKGI（`OTR_DevInfraKPIandKGI.md`）
+[開発基盤のKPIとKGI](OTR_DevInfraKPIandKGI)
 
 KGI（QCDF 向上）を達成するための KPI の達成度合い。
 
@@ -239,7 +239,7 @@ SI 案件は規模、契約価格が大きくリスクが高いので、\
 #### プロダクトのライフサイクル
 
 数画面のアプリケーション開発と異なり、多数の業務画面を持つ大規模なプロダクトでは、\
-開発支援ツール、開発基盤（`OTR_WhatIsDevelopmentInfrastructure.md`）の\
+開発支援ツール、[開発基盤](OTR_WhatIsDevelopmentInfrastructure)の\
 ライフサイクルは長くなければならない。
 
 - コミュニティの継続性
@@ -348,9 +348,9 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
 #### Wiki
 
 - [Open棟梁](http://opentouryo.osscons.jp/)
-  - ランタイム・フレームワーク（`OTR_RuntimeFramework.md`）
-  - プロジェクト・テンプレート（`OTR_ProjectTemplate.md`）
-  - 開発基盤とは（`OTR_WhatIsDevelopmentInfrastructure.md`）
+  - [ランタイム・フレームワーク](OTR_RuntimeFramework)
+  - [プロジェクト・テンプレート](OTR_ProjectTemplate)
+  - [開発基盤とは](OTR_WhatIsDevelopmentInfrastructure)
 
 - [開発基盤部会](DNET_FrontPage)
   - [オレオレ・フレームワーク](DNET_OreOreFramework)

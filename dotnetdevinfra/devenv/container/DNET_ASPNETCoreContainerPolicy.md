@@ -29,7 +29,7 @@ IIS Express上などでの実行。
   - プロジェクト出力に含めるか、
   - 埋め込まれたりリソース化する。
 
-- コンテナ化サポート機能の有効化（Docker対応（`OTR_DockerSupport.md`）の該当節を参照）。
+- コンテナ化サポート機能の有効化（[Docker対応](OTR_DockerSupport)の該当節を参照）。
 
 #### appsettings.json（非コンテナ）
 
@@ -197,7 +197,7 @@ IIS Express上などでの実行。
   - [Dockerコンポーズ](DNET_DockerCompose)
 
 - Open 棟梁 Wiki
-  - Docker対応（`OTR_DockerSupport.md`）
+  - [Docker対応](OTR_DockerSupport)
 
 - マイクロソフト系技術情報 Wiki
   - .NET Core

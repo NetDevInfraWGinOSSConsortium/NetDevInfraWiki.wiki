@@ -1067,7 +1067,7 @@ Sysinternals にて streams というコマンドが提供されており、\
 
 ### Open 棟梁 Wiki
 
-- ファイルのダウンロード（`OTR_FileDownload.md`）
+- [ファイルのダウンロード](OTR_FileDownload)
 
 ### Microsoft Learn
 

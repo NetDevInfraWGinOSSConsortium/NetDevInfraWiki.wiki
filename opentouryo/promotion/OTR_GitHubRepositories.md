@@ -1,0 +1,55 @@
+# GitHub上の成果物
+
+- [TOP](OTR_FrontPage) > [プロモーション](OTR_Promotion) > GitHub上の成果物
+
+## 概要
+
+[OpenTouryoProject](https://github.com/OpenTouryoProject)（GitHub の Organization）上の成果物を纏める。
+
+## 詳細
+
+### Open 棟梁
+
+| リポジトリ | 用途 | ライセンス |
+| --- | --- | --- |
+| [OpenTouryo](https://github.com/OpenTouryoProject/OpenTouryo) | 開発母体（フレームワーク・ツール・サンプル）。チュートリアルは同リポジトリの Wiki | Apache License 2.0 |
+| [OpenTouryoTemplates](https://github.com/OpenTouryoProject/OpenTouryoTemplates) | 利用者用。[プロジェクト・テンプレート](OTR_ProjectTemplate)作成のベース。チュートリアルと併せて評価に使える | Apache License 2.0 |
+| [OpenTouryoDocuments](https://github.com/OpenTouryoProject/OpenTouryoDocuments) | 紹介資料、機能一覧、利用ガイド、チュートリアル | CC BY 2.1 JP |
+| [OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets) | コーディング・エージェント用のスキル（処理方式ごと）と、アプリ開発向けの導入スクリプト | — |
+
+- OpenTouryoCodingAgentAssets のスキルは、OpenTouryo 本体の開発でも `GetAgentSkills.ps1` で取得して使っている\
+  （本体側では、アプリの新規構築・移行などのスキルを除いた 28 件。2026 年 10 月時点）。
+- スキルの例：B 層 / D 層 / P 層（MVC・Web Forms・Windows Forms）の実装、例外処理、ログ出力、トランザクション制御、\
+  画面遷移、Dao 自動生成（CLI）、クエリ定義、OAuth2 クライアント、など。
+
+### 追加リポジトリ
+
+#### V1（追加）
+
+| リポジトリ | 内容 |
+| --- | --- |
+| [AsynchronousProcessingService](https://github.com/OpenTouryoProject/AsynchronousProcessingService) | 非同期処理サービス。DBMS をキューとして使う、Windows サービスの非同期処理インフラストラクチャ |
+| [Workflow](https://github.com/OpenTouryoProject/Workflow) | ヒューマン・ワークフロー機能を分離したもの |
+
+#### V2
+
+| リポジトリ・構成 | 内容 |
+| --- | --- |
+| [MultiPurposeAuthSite](https://github.com/OpenTouryoProject/MultiPurposeAuthSite) | 汎用認証サイト。ASP.NET Identity と JWT による、OAuth 2.0 / OpenID Connect の IdP・STS |
+| OAuth2 / OIDC アーキテクチャ対応版 | 単体のリポジトリは無い。汎用認証サイト＋Frontend テンプレート（Web 系）＋Resource Server テンプレート |
+| 汎用モバイルバックエンド | 単体のリポジトリは無い。汎用認証サイト＋Frontend テンプレート（スマホ系）＋Resource Server テンプレート |
+
+### その他
+
+- [SampleProgram](https://github.com/OpenTouryoProject/SampleProgram)：様々なサンプル・プログラム。
+- [NetDevInfraWGinOSSConsortium](https://github.com/NetDevInfraWGinOSSConsortium)：開発基盤部会の Organization（V2.5 系：既存リソースのクロスプラットフォーム化・コンテナ化）。
+
+## 参考
+
+- [営業コンテンツ](OTR_SalesContents)
+- [サポートについて](OTR_Support)
+- [GitHub](DNET_GitHub)
+
+---
+
+Tags: 再構築

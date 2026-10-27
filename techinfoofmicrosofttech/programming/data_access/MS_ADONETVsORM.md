@@ -93,7 +93,7 @@ JOIN などもサポートしているもよう（下記参照）なので、\
 
 ### Open棟梁の動的パラメタライズド・クエリ
 
-動的パラメタライズド・クエリ（`OTR_DynamicParameterizedQuery.md`）
+[動的パラメタライズド・クエリ](OTR_DynamicParameterizedQuery)
 
 #### 特徴
 

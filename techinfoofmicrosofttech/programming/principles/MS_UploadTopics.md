@@ -470,7 +470,7 @@ MTOM（Message Transmission Optimization Mechanism）
 
 ### Open 棟梁 Wiki
 
-- ファイルのアップロード（`OTR_FileUpload.md`）
+- [ファイルのアップロード](OTR_FileUpload)
 
 ### Microsoft Learn
 

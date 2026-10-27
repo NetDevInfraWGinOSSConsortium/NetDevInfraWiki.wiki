@@ -35,7 +35,7 @@ Program.cs、Startup.cs などの初期化処理を変更する。
   - [ASP.NET Coreのデータ保護](MS_ASPNETCoreDataProtection)
   - [ASP.NET Coreの分散キャッシュ](MS_ASPNETCoreDistributedCache)
 
-- カレント・ディレクトリを変更する（`OTR_DotNetCoreInitialization.md`）。
+- カレント・ディレクトリを変更する（[.NET版の初期化処理](OTR_DotNetCoreInitialization)）。
 
 > **補足（なぜセッションと「データ保護」が要点なのか）**: コンテナは\
 > **使い捨てで、複数インスタンスに増える**ことが前提になる。\
@@ -250,7 +250,7 @@ environment:
 
 #### Open 棟梁 Wiki
 
-Docker対応（`OTR_DockerSupport.md`）
+[Docker対応](OTR_DockerSupport)
 
 #### 開発基盤部会 Wiki
 

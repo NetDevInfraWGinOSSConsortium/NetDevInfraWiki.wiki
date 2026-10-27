@@ -8,7 +8,7 @@
 | サイト | 状況 | 移行ページ | ダンプ全体 | 移行対象外 | 詳細 |
 | --- | --- | --- | --- | --- | --- |
 | techinfoofmicrosofttech（`MS_`） | 完了（フェーズ121） | 1,192 | 1,296 | 104 | 「techinfoofmicrosofttech の移行完了」 |
-| opentouryo（`OTR_`） | 未着手 | 0 | — | — | 予約ファイル名は TODO.md の「opentouryo」 |
+| opentouryo（`OTR_`） | 再構築中（移行対象外） | — | — | — | 移行ではなく再構築。予約ファイル名の扱いは TODO.md の「opentouryo」 |
 | dotnetdevelopmentinfrastructure（`DNET_`） | 完了（フェーズ86） | 736 | 756 | 20 | 「dotnetdevelopmentinfrastructure の移行完了」 |
 
 - 移行ページ数は各サイトの `*_FrontPage.md` を含む。
@@ -6597,7 +6597,179 @@ PukiWiki 本体・プラグインの設定であり、コンテンツではな�
 
 ## opentouryo
 
-（未着手）
+**移行ではなく再構築**（AGENTS.md の「コンテンツ再構築」）。旧ページと再構築ページは 1 対 1 に対応しないため、\
+「情報源」列に主な元ページ（`_dump/opentouryo_20260729`）とリポジトリ（`C:\OpenTouryo`）を示す。
+
+### 再構築フェーズ1：marketing（10ページ、2026-10-27）
+
+配置先: `opentouryo/marketing/`（インデックス: `OTR_Marketing.md`）。添付ファイルは無し。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_CodingAgentAndDevInfra.md`](OTR_CodingAgentAndDevInfra) | OpenTouryo の `AGENTS.md`・`.claude/skills/opentouryo-layer-b`（2026-10-22 時点） | 新規。マーケティングの主張の核 |
+| [`OTR_Concept.md`](OTR_Concept) | コンセプト（2022-01-11）、Open棟梁とは（2019-09-06）、機能一覧（2021-10-04）、OpenTouryo の `Readme.ja.md` | |
+| [`OTR_WhatIsDevelopmentInfrastructure.md`](OTR_WhatIsDevelopmentInfrastructure) | 開発基盤とは（2020-01-15） | 予約名 |
+| [`OTR_RuntimeFramework.md`](OTR_RuntimeFramework) | ランタイム・フレームワーク（2025-08-29） | 予約名 |
+| [`OTR_ProjectTemplate.md`](OTR_ProjectTemplate) | プロジェクト・テンプレート（2020-01-18）、機能一覧（2021-10-04） | 予約名 |
+| [`OTR_ApplicationEffects.md`](OTR_ApplicationEffects) | 適用効果（2021-04-20） | |
+| [`OTR_DevInfraKPIandKGI.md`](OTR_DevInfraKPIandKGI) | 開発基盤のKPIとKGI（2022-04-25） | 予約名 |
+| [`OTR_DevInfraProgramManagement.md`](OTR_DevInfraProgramManagement) | 開発基盤のプログラム・マネジメント（2021-02-21） | 予約名 |
+| [`OTR_DevInfraSelectionGuideline.md`](OTR_DevInfraSelectionGuideline) | 開発基盤の選定ガイドライン（2020-01-15） | |
+| [`OTR_SoftwareDevelopmentTrends.md`](OTR_SoftwareDevelopmentTrends) | 近年のソフトウェア開発の傾向について。（2020-11-28） | |
+
+- 最新化：対象を .NET Framework 4.8 / .NET 10.0 に更新し、「.NET 5 対応」等の記述を現況に置き換えた。\
+  各ページに、コーディング・エージェントの観点（解空間を狭める・スロットを埋める）を補った。
+- 適用効果の数値は作者の見積もりであることを明記し、エージェント使用時の定量データが無いことを注記した。
+- 「アーキテクチャ」（2019-09-06）はリンク集のみのため、独立ページにせず `OTR_Concept` に吸収した。
+- 予約名 5 件の作成に合わせ、リンク元の `` `OTR_Xxx.md` `` 表記を Markdown リンクに張り替えた\
+  （`MS_DevelopmentSupportTools`、`MS_FrameworkFeatures`、`DNET_STCSFKPIKGI`、`DNET_PMPOPMProgramLifecycle`）。
+
+### 再構築フェーズ2：promotion（9ページ、2026-10-27）
+
+配置先: `opentouryo/promotion/`（インデックス: `OTR_Promotion.md`）。添付ファイルは無し。\
+マーケティング（フェーズ1）の主張を土台に、コーディング・エージェントのトレンドと融合させた。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_KeyMessages.md`](OTR_KeyMessages) | フェーズ1 の marketing 各ページ、営業コンテンツ（2021-11-04）、導入前の御相談（2019-09-06） | 新規。プロモーションの主張の核 |
+| [`OTR_TargetSegments.md`](OTR_TargetSegments) | 営業コンテンツ（2021-11-04）のメリット／デメリット、導入前の御相談（2019-09-06）の採用実績 | 新規 |
+| [`OTR_SalesContents.md`](OTR_SalesContents) | 営業コンテンツ（2021-11-04） | 予約名 |
+| [`OTR_PreAdoptionFAQ.md`](OTR_PreAdoptionFAQ) | 導入前の御相談（2019-09-06）、OpenTouryo の `Readme.ja.md`・各 `ANALYSIS.md`・`GitHubUsage.md` | |
+| [`OTR_Support.md`](OTR_Support) | サポートについて（2025-12-05）、OpenTouryo の `AGENTS.md` | |
+| [`OTR_GitHubRepositories.md`](OTR_GitHubRepositories) | Github上の成果物（2021-05-11）、OpenTouryo の `AGENTS.md`・`GetAgentSkills.ps1` | |
+| [`OTR_Evaluation.md`](OTR_Evaluation) | 評価（2021-04-20）、評価方法（2019-08-02） | marketing の候補から promotion に変更 |
+| [`OTR_VideoContents.md`](OTR_VideoContents) | 動画コンテンツ（2021-02-02） | 開催回別・Ver 別の重複を Ver 別の表に統合 |
+| [`OTR_ProposalPoints.md`](OTR_ProposalPoints) | 営業コンテンツ（2021-11-04）の「ステークホルダー向け提案」「長続きさせる秘訣」等 | 新規（営業コンテンツから分離） |
+
+- 最新化：対応環境を VS 2026・net48 / net10.0 に更新し、テクノロジの表をリポジトリの現況（サンプル・Dam の構成）に合わせた。\
+  元ページにあった Entity Framework・Dapper は、現行リポジトリでは固有の機能を提供していないため「固有の機能提供なし」とした。\
+  Silverlight・ストアアプリ・XBAP・IE 等の終息した技術は外した。
+- 動画コンテンツの第 14 回は、元 Wiki の YouTube リンクが第 13 回と同じ URL だったため、動画リンクを外し注記した。
+- 予約名 `OTR_SalesContents` の作成に合わせ、`DNET_MeetingMemo` の `` `OTR_SalesContents.md` `` 表記をリンクに張り替えた。
+
+### 建付けの変更（2026-10-27）
+
+ユーザ指示により、marketing / promotion の建付けを「プロダクトの利用推進」から\
+「リードエンジニアが Open 棟梁のノウハウとコーディング・エージェントを活用し、ソリューションの提供をサポートする」に変更した。
+
+- 新規：[`OTR_SolutionSupport.md`](OTR_SolutionSupport)（marketing。守備範囲を SoR から SoE・SoI・クラウドへ）
+- 改訂：`OTR_Marketing`、`OTR_CodingAgentAndDevInfra`、`OTR_Concept`、`OTR_Promotion`、`OTR_KeyMessages`（全面改訂）、`OTR_TargetSegments`、`OTR_FrontPage`
+
+### 再構築フェーズ3：howtouse（10ページ、2026-10-27）
+
+配置先: `opentouryo/howtouse/`（インデックス: `OTR_HowToUse.md`）。\
+API 単体レベルの利用方法。各ページに「コーディング・エージェントに任せる場合」（使わせるスキルとレビュー観点）を設けた。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_ExceptionHandling.md`](OTR_ExceptionHandling) | 例外処理方式（2021-06-11）、スキル `opentouryo-exception` | 予約名。図 6 点（`OTR_ExceptionHandling_1〜6.png`） |
+| [`OTR_LoggingLog4net.md`](OTR_LoggingLog4net) | ログ出力方式 (lon4net)（2021-05-25）、ログ出力方式、スキル `opentouryo-logging` | 予約名 |
+| [`OTR_LoggingNLog.md`](OTR_LoggingNLog) | ログ出力方式 (NLog)（2025-06-27）、ログ出力方式、`LogIF.cs` | 予約名 |
+| [`OTR_DynamicParameterizedQuery.md`](OTR_DynamicParameterizedQuery) | 動的パラメタライズド・クエリ（2019-05-14）、スキル `opentouryo-query-definition`・`opentouryo-dao-common` | 予約名。図 1 点（`OTR_DynamicParameterizedQuery_1.png`） |
+| [`OTR_FileUpload.md`](OTR_FileUpload) | ファイルのアップロード（2026-07-26）、スキル `opentouryo-app-design`（`file-upload-download.md`） | 予約名 |
+| [`OTR_FileDownload.md`](OTR_FileDownload) | ファイルのダウンロード（2026-07-26）、同上 | 予約名 |
+| [`OTR_IntervalImpersonationSample.md`](OTR_IntervalImpersonationSample) | 区間偽装のサンプル（2018-07-30）、IdentityImpersonation、`IdentityImpersonation.cs` | 予約名 |
+| [`OTR_VulnerabilityCountermeasurePoints.md`](OTR_VulnerabilityCountermeasurePoints) | 脆弱性対策のポイント（2020-05-07）、スキル `opentouryo-layer-p-mvc`・`opentouryo-app-design` | 予約名 |
+| [`OTR_DotNetCoreInitialization.md`](OTR_DotNetCoreInitialization) | .NET Core版の初期化処理（2021-05-11）、`Backend/MVC_Sample/Startup.cs`、`CONFIGURATION.md` | 予約名。タイトルは「.NET版の初期化処理」 |
+| [`OTR_DockerSupport.md`](OTR_DockerSupport) | Docker対応（2026-05-21）、`Samples4NetCore/Docker/README.md`・`CONFIGURATION.md` | 予約名 |
+
+- 最新化：
+  - ログ切り替えの設定キーを、実装（`LogIF.cs`）どおり `LogLib` とした（元ページは `logLib`）。
+  - アップロード／ダウンロードに net10.0（ASP.NET Core）の方法とセキュリティの鉄則を補った。
+  - 区間偽装は、`IdentityImpersonation` が net10.0 版の `Public` からビルド除外されていることを明記した。
+  - Docker 対応は、現行のサンプル（`appsettings.Container.json`、`appSettings__` 形式の環境変数、`%OT_RESOURCE_ROOT%`）を主とし、\
+    元ページの `FxContainerization` は旧来の別方式として位置付けた。
+  - 脆弱性対策の CSRF について、不正操作防止機能・画面遷移制御機能が Web Forms 専用であることを明記し、MVC の対策を補った。
+- リンク元 13 ファイルの `` `OTR_Xxx.md` `` 表記を Markdown リンクに張り替えた\
+  （`MS_AzureWAFSecurity`、`MS_ServiceAndTaskAccountIssues`、`MS_ADONETVsORM`、`MS_CrossDBSupport`、`MS_EntityFrameworkResearch`、\
+  `MS_ApacheLog4net`、`MS_NLog`、`MS_DotNetCoreDockerization`、`MS_DownloadTopics`、`MS_UploadTopics`、`MS_XAMLWriting2`、\
+  `MS_CSRFCountermeasures`、`DNET_ASPNETCoreContainerPolicy`）。
+
+### 再構築フェーズ4：howtouse（10ページ、2026-10-27）
+
+配置先: `opentouryo/howtouse/`。B 層・D 層を中心とした基本 API と、パッケージ・リリース。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_NuGetIntroduction.md`](OTR_NuGetIntroduction) | NuGet導入、NuGet登録（2025-08-29）、OpenTouryo の `RELEASE.md`・`CS/NuGet/README.md`・nuspec | 予約名 |
+| [`OTR_VersioningPolicy.md`](OTR_VersioningPolicy) | Open棟梁のバージョン番号付与ポリシー（2020-05-07）、`RELEASE.md` | 予約名 |
+| [`OTR_BusinessLogicLayer.md`](OTR_BusinessLogicLayer) | スキル `opentouryo-layer-b`・`opentouryo-p-call-business` | 新規 |
+| [`OTR_DataAccessLayer.md`](OTR_DataAccessLayer) | スキル `opentouryo-layer-d`・`opentouryo-dao-*`、`MyBaseDao.cs` | 新規 |
+| [`OTR_StaticParameterizedQuery.md`](OTR_StaticParameterizedQuery) | 静的パラメタライズド・クエリ（2018-08-30）、スキル `opentouryo-query-definition` | |
+| [`OTR_DaoGenerator.md`](OTR_DaoGenerator) | D層自動生成ツール（2020-06-22）、スキル `opentouryo-dao-generated`・`opentouryo-daogen-cli` | 図 2 点（`OTR_DaoGenerator_1〜2.png`） |
+| [`OTR_TransactionControl.md`](OTR_TransactionControl) | スキル `opentouryo-transaction-control`・`opentouryo-layer-b` | 新規 |
+| [`OTR_ConfigParameter.md`](OTR_ConfigParameter) | 外部パラメタ（2026-07-28）、スキル `opentouryo-config`、`CONFIGURATION.md` | |
+| [`OTR_MessageDefinition.md`](OTR_MessageDefinition) | スキル `opentouryo-message` | 新規 |
+| [`OTR_CommonParts.md`](OTR_CommonParts) | 暗号・復号化 部品（2020-02-09）、スキル `opentouryo-common-parts` | 新規（共通部品の地図。暗号部品を含む） |
+
+- 最新化：
+  - NuGet のパッケージ ID（`Touryo.Infrastructure.*`）と対象（net48 / net10.0）を、現行の nuspec に合わせた。\
+    元ページの TFM（net46・net47・netstandard2.x など）は変遷の表に残した。
+  - バージョン番号は、現行の `0_SetVersion.ps1` による 2 系統（`OpenTouryoVersion` / `AssemblyVersion`）の一括更新と、\
+    `_NuGetPack.bat` の整合検査を補った。
+  - D 層自動生成ツールに、非対話 CLI（`/CUI`）を補った。
+- 予約名 2 件の作成に合わせ、`MS_NuGetPackageDevelopment` の `` `OTR_Xxx.md` `` 表記をリンクに張り替えた。
+- TODO.md に、フェーズ 5 以降の計画を記載した。
+
+### 再構築フェーズ5：howtouse（10ページ、2026-10-27）
+
+配置先: `opentouryo/howtouse/`。P 層（Web Forms / MVC / Windows Forms）、状態管理、バッチ、連携。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_PLayerWebForms.md`](OTR_PLayerWebForms) | スキル `opentouryo-layer-p-webforms-screen`・`-event` | 新規 |
+| [`OTR_PLayerMVC.md`](OTR_PLayerMVC) | スキル `opentouryo-layer-p-mvc` | 新規 |
+| [`OTR_PLayerWinForms.md`](OTR_PLayerWinForms) | スキル `opentouryo-layer-p-winforms-screen`・`-event`・`opentouryo-p-call-business` | 新規 |
+| [`OTR_ScreenTransition.md`](OTR_ScreenTransition) | 画面遷移制御機能（2018-03-27）、スキル `opentouryo-screen-transition` | |
+| [`OTR_IllegalOperationPrevention.md`](OTR_IllegalOperationPrevention) | 不正操作防止機能（2018-06-13）、二重送信防止機能（2018-05-24）、Webアプリケーションの不正操作（2018-12-17）、スキル `opentouryo-app-design` | |
+| [`OTR_StateManagement.md`](OTR_StateManagement) | Session管理機能（2018-07-30）、共通情報の持ち回り方式（2017-02-27）、スキル `opentouryo-app-design`・`opentouryo-shared-property` | 共有情報取得機能を含む |
+| [`OTR_OAuth2Client.md`](OTR_OAuth2Client) | スキル `opentouryo-oauth2-client` | 新規 |
+| [`OTR_RichClientAsync.md`](OTR_RichClientAsync) | 非同期呼出フレームワーク（2018-09-14）、スキル `opentouryo-richclient-async` | |
+| [`OTR_BatchProcessing.md`](OTR_BatchProcessing) | バッチ処理方式（2026-07-24）、スキル `opentouryo-app-design` | |
+| [`OTR_BatchUpdate.md`](OTR_BatchUpdate) | スキル `opentouryo-batch-update` | 新規 |
+
+- 最新化：Web Forms 専用の機能（画面遷移制御・不正操作防止・二重送信防止・ブラウザ／ウィンドウ別 Session 領域）を明記し、\
+  MVC での代替（PRG、冪等化トークン、Anti-Forgery）と、net10.0 の Data Protection を補った。
+
+### 再構築フェーズ6：howtouse・marketing（10ページ、2026-10-27）
+
+| 再構築ページ | 配置先 | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- | --- |
+| [`OTR_DPQueryTool.md`](OTR_DPQueryTool) | howtouse | 動的パラメタライズド・クエリ分析ツール（2019-08-08） | |
+| [`OTR_LogAnalysis.md`](OTR_LogAnalysis) | howtouse | スキル `opentouryo-log-analysis` | 新規 |
+| [`OTR_InputValidation.md`](OTR_InputValidation) | howtouse | 入力値のチェック（2018-06-13）、スキル `opentouryo-app-design` | |
+| [`OTR_Authentication.md`](OTR_Authentication) | howtouse | スキル `opentouryo-auth` | 新規 |
+| [`OTR_Internationalization.md`](OTR_Internationalization) | howtouse | 国際化（多言語化）辞書テーブル（2019-08-02）、スキル `opentouryo-app-design` | |
+| [`OTR_CacheControl.md`](OTR_CacheControl) | howtouse | キャッシュ・コントロール（2021-04-01）、スキル `opentouryo-app-design` | |
+| [`OTR_ListPaging.md`](OTR_ListPaging) | howtouse | 一覧ページ制御方式（2018-10-05）、スキル `opentouryo-app-design` | |
+| [`OTR_PerformanceDesign.md`](OTR_PerformanceDesign) | howtouse | スキル `opentouryo-app-design` | 新規 |
+| [`OTR_FeatureList.md`](OTR_FeatureList) | marketing | 機能一覧（2021-10-04）とその配下（V1〜V3 の機能一覧） | 各機能を howtouse の再構築ページにリンク |
+| [`OTR_DevInfraRolloutIssues.md`](OTR_DevInfraRolloutIssues) | marketing | 開発基盤を横展開する際の課題（2019-08-07） | |
+
+- `OTR_DevInfraRolloutIssues` は、主張の核（課題はポートフォリオ・プログラム・マネジメントとステークホルダー・エンゲージメントの問題）を残し、\
+  特定のブログ・個人への言及や SNS 分析の節は割愛した。コーディング・エージェントの時代に変わることを補った。
+- `OTR_CacheControl` は、`FxCacheControl` の既定が OFF であることを明記し、ASP.NET Core の選択肢を補った。
+
+### 再構築フェーズ7：howtouse（10ページ、2026-10-27）
+
+配置先: `opentouryo/howtouse/`。コーディング・エージェントとの開発の入口と、導入・纏め者向けの機能。\
+主な情報源は OpenTouryoCodingAgentAssets（`D:\git\local\OpenTouryoProject\OpenTouryoCodingAgentAssets`、2026-09-03 時点の `0f29d29`）。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_CodingAgentAssets.md`](OTR_CodingAgentAssets) | アセットの `README.md`・`install/install.ps1`・`src/instructions/AGENTS.md` | 新規 |
+| [`OTR_SpecDrivenDevelopment.md`](OTR_SpecDrivenDevelopment) | アセットの `src/docs/spec`・`plan`・`prompt` | 新規 |
+| [`OTR_ProjectSetup.md`](OTR_ProjectSetup) | スキル `opentouryo-project-setup`（＋配下 5 件） | 新規 |
+| [`OTR_ProjectTransform.md`](OTR_ProjectTransform) | スキル `opentouryo-project-transform` | 新規 |
+| [`OTR_Base2Customize.md`](OTR_Base2Customize) | スキル `opentouryo-base2-customize`・`opentouryo-project-policy` | 新規 |
+| [`OTR_TableDrivenControl.md`](OTR_TableDrivenControl) | 権限制御方式（2017-02-27）、国際化（多言語化）辞書テーブル（2019-08-02）、スキル `opentouryo-app-design`（`table-driven-control.md`） | |
+| [`OTR_ServiceInterface.md`](OTR_ServiceInterface) | スキル `opentouryo-transmission` | 新規 |
+| [`OTR_WebAPI.md`](OTR_WebAPI) | スキル `opentouryo-webapi-server`・`opentouryo-webapi-client` | 新規 |
+| [`OTR_WebFormsDialog.md`](OTR_WebFormsDialog) | スキル `opentouryo-webforms-dialog` | 新規 |
+| [`OTR_CrudScreens.md`](OTR_CrudScreens) | スキル `opentouryo-webforms-crud-screens`・`opentouryo-mvc-crud-screens`・`opentouryo-winforms-crud-screens` | 新規 |
+
+- `OTR_HowToUse` の先頭に「はじめに（エージェントとの開発）」節を設けた。
+- `OTR_CodingAgentAndDevInfra` の「既存資産の移行などのスキル」を、実際のスキルに合わせて「サンプルの変形などのスキル」に修正した。
 
 ## dotnetdevelopmentinfrastructure
 

@@ -144,7 +144,7 @@
   - コード内で認証中のユーザーを偽装する
   - コード内で特定のユーザーを偽装する
   - [Open棟梁の IdentityImpersonation.ImpersonateValidUser ＋ UndoImpersonation メソッド](https://github.com/OpenTouryoProject/OpenTouryo/blob/develop/root/programs/CS/Frameworks/Infrastructure/Public/Security/IdentityImpersonation.cs#L144)
-    - 区間偽装のサンプル（`OTR_IntervalImpersonationSample.md`）
+    - [区間偽装のサンプル](OTR_IntervalImpersonationSample)
 
 ### タスク スケジューラの実行アカウントを指定する
 

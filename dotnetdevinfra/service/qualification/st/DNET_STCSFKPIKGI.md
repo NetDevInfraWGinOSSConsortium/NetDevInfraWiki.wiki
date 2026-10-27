@@ -86,7 +86,7 @@
 
 ## 参考
 
-- 開発基盤のKPIとKGI - Open 棟梁 Wiki（`OTR_DevInfraKPIandKGI.md`）
+- [開発基盤のKPIとKGI - Open 棟梁 Wiki](OTR_DevInfraKPIandKGI)
 
 > **移行メモ**
 >

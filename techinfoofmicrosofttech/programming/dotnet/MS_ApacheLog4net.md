@@ -505,7 +505,7 @@ Apache log4net について。
 
 #### 詳細・例
 
-ログ出力方式 (log4net) - Open 棟梁 Wiki（`OTR_LoggingLog4net.md`）
+[ログ出力方式 (log4net) - Open 棟梁 Wiki](OTR_LoggingLog4net)
 
 ## 参考
 

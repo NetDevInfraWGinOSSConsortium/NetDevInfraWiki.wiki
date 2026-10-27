@@ -33,7 +33,7 @@
   - STRIDE 分析
   - OWASP Threat Dragon プロジェクト
 
-- 脆弱性テスト（脆弱性対策のポイント（`OTR_VulnerabilityCountermeasurePoints.md`））
+- 脆弱性テスト（[脆弱性対策のポイント](OTR_VulnerabilityCountermeasurePoints)）
   - [ネットワーク脆弱性対策](MS_NetworkVulnerabilityCountermeasures)
   - [Webアプリケーション脆弱性対策](MS_WebAppVulnerabilityCountermeasures)
 

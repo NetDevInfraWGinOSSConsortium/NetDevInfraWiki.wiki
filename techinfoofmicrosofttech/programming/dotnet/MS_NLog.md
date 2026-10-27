@@ -235,7 +235,7 @@ log4net と比べると、Trace が増設されている。
 
 #### 詳細・例
 
-ログ出力方式 (NLog) - Open 棟梁 Wiki（`OTR_LoggingNLog.md`）
+[ログ出力方式 (NLog) - Open 棟梁 Wiki](OTR_LoggingNLog)
 
 > **補足（ASP.NET Core / ILogger との統合）**: 原文は\
 > .NET Framework 期の記述だが、**現在の使い方**を補っておく。
