@@ -30,6 +30,9 @@
 
 チュートリアル（GitHub Wiki）へのリンクと、API 単体レベルの利用方法を整理します。
 
+- [FAQ](OTR_FAQ)
+- [コーディング・エージェント用アセットの導入](OTR_CodingAgentAssets)
+
 ### 汎用認証サイト
 
 汎用認証サイト（Multi-purpose Authentication Site）の機能一覧・ファーストステップ等。\

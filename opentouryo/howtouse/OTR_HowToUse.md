@@ -18,6 +18,10 @@ Open 棟梁の使い方を整理する。
 各ページには、コーディング・エージェントに任せる場合に使わせるスキル（[OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets)）と、\
 レビューで確認すべき点も記載している。
 
+### FAQ
+
+- [FAQ](OTR_FAQ)（P 層・B 層・D 層・その他・大規模案件導入・コーディング・エージェント）
+
 ### はじめに（エージェントとの開発）
 
 - [コーディング・エージェント用アセットの導入](OTR_CodingAgentAssets)
@@ -26,6 +30,16 @@ Open 棟梁の使い方を整理する。
   - [サンプルの変形](OTR_ProjectTransform)
 - [親クラス2 のカスタマイズ](OTR_Base2Customize)（纏め者向け・プロジェクト方針の確認）
   - [テーブル駆動制御（権限・状態・閉塞・多言語化）](OTR_TableDrivenControl)
+
+### 設計の地図
+
+- [処理シーケンス](OTR_ProcessingSequence)（UOC がどの順で呼ばれるか）
+- [画面の構成](OTR_ScreenComposition)
+- [データアクセス設計](OTR_DataAccessDesign)
+- [タイムアウト値の設計](OTR_TimeoutValues)
+- [同時実行性のチューニング](OTR_ConcurrencyTuning)
+- [文字コード・エンコーディング](OTR_CharacterEncoding)
+- [コメント規約](OTR_CommentConvention)
 
 ### B 層・D 層
 

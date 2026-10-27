@@ -26,6 +26,7 @@ Open 棟梁のサポートは、次の 2 つから成る。
 
 - チュートリアル：[OpenTouryo Wiki（GitHub）](https://github.com/OpenTouryoProject/OpenTouryo/wiki/Home.ja)
 - [使い方](OTR_HowToUse)（API 単体レベルの利用方法）
+- [FAQ](OTR_FAQ)
 - 利用ガイド：[OpenTouryoDocuments](https://github.com/OpenTouryoProject/OpenTouryoDocuments)
 - [マイクロソフト系技術情報 Wiki](MS_FrontPage)
 

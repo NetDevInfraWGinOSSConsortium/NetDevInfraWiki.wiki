@@ -44,7 +44,7 @@
 | --- | --- | --- | --- |
 | マーケティング | `opentouryo/marketing/` | `OTR_Marketing.md` | フェーズ1・6 で 13 ページ作成（建付けの変更による `OTR_SolutionSupport` を含む。DONE.md 参照） |
 | プロモーション | `opentouryo/promotion/` | `OTR_Promotion.md` | フェーズ2 で 9 ページ作成（DONE.md 参照） |
-| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | フェーズ3〜7 で 48 ページ作成（DONE.md 参照）。残りは下記 |
+| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | フェーズ3〜9 で 62 ページ作成（FAQ 7 ページを含む。DONE.md 参照） |
 | 汎用認証サイト | `opentouryo/mpos/` | `OTR_MPOS.md`（予定） | 保留（02-10 リリース以降、開始時期は指示待ち） |
 
 - インデックス ページは、AGENTS.md では各フォルダの `index.md` と記載されているが、\
@@ -63,7 +63,11 @@
 | ~~5~~ | ~~howtouse：P 層と連携~~ | 完了（DONE.md 参照） | |
 | ~~6~~ | ~~howtouse：ツールと運用、marketing の残り~~ | 完了（DONE.md 参照） | |
 | ~~7~~ | ~~howtouse：導入・纏め者向け~~ | 完了（DONE.md 参照） | |
-| 8（候補） | howtouse：残りの設計事項 | `OTR_TimeoutValues`、`OTR_CharacterEncoding`、`OTR_ConcurrencyTuning`、`OTR_DataAccessDesign`、`OTR_ProcessingSequence`、`OTR_ScreenComposition`、`OTR_CommentConvention` | スキル `opentouryo-app-design` の `references/*.md`、`opentouryo-comment-convention`、旧ページ（文字コード、処理シーケンス、画面の構成 等） |
+| ~~8~~ | ~~howtouse：残りの設計事項~~ | 完了（DONE.md 参照） | |
+| ~~9~~ | ~~howtouse：FAQ~~ | 完了（DONE.md 参照）。汎用認証サイトの FAQ は mpos で扱う | |
+
+- howtouse は、OpenTouryoCodingAgentAssets のスキル（44 件）と `opentouryo-app-design` の設計事項を一通り網羅した。\
+  以降は、スキルの追加・更新、旧 Wiki の個別トピック（FAQ 等）の要否を見て、必要に応じてフェーズを起こす。
 | 保留 | mpos（汎用認証サイト） | `OTR_MPOS` ほか | 02-10 リリース以降。開始時期は指示待ち |
 | 保留 | 再構築対象外のリンク元の処理 | — | 後でまとめて一括で行う（下表） |
 

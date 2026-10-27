@@ -6771,6 +6771,44 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
 - `OTR_HowToUse` の先頭に「はじめに（エージェントとの開発）」節を設けた。
 - `OTR_CodingAgentAndDevInfra` の「既存資産の移行などのスキル」を、実際のスキルに合わせて「サンプルの変形などのスキル」に修正した。
 
+### 再構築フェーズ8：howtouse（7ページ、2026-10-27）
+
+配置先: `opentouryo/howtouse/`。設計で決める残りの事項。主な情報源は OpenTouryoCodingAgentAssets の `opentouryo-app-design/references/*.md` と `opentouryo-comment-convention`。
+
+| 再構築ページ | 情報源 | 備考 |
+| --- | --- | --- |
+| [`OTR_TimeoutValues.md`](OTR_TimeoutValues) | `timeout-values.md` | 新規 |
+| [`OTR_CharacterEncoding.md`](OTR_CharacterEncoding) | `character-encoding.md`（旧ページ「文字コード、エンコーディング、キャラクタセット」由来） | |
+| [`OTR_ConcurrencyTuning.md`](OTR_ConcurrencyTuning) | `concurrency-tuning.md` | 新規 |
+| [`OTR_DataAccessDesign.md`](OTR_DataAccessDesign) | `data-access-design.md`（旧ページ「データアクセス」由来） | |
+| [`OTR_ProcessingSequence.md`](OTR_ProcessingSequence) | `processing-sequence.md`（旧ページ「処理シーケンス」由来）、`BaseController.cs` | `UOC_CMNFormInit` → `UOC_FormInit` の順をソースで確認 |
+| [`OTR_ScreenComposition.md`](OTR_ScreenComposition) | `screen-composition.md`（旧ページ「画面の構成」由来） | |
+| [`OTR_CommentConvention.md`](OTR_CommentConvention) | スキル `opentouryo-comment-convention` | 新規。UOC＝User Own Coding |
+
+- これで howtouse は、エージェント用スキル（44 件）と設計事項を一通り網羅した。
+
+### 再構築フェーズ9：FAQ（7ページ、2026-10-27）
+
+配置先: `opentouryo/howtouse/`。旧 Wiki の FAQ を Q&A 形式で再構築し、コーディング・エージェントの FAQ を新設した。
+
+| 再構築ページ | 情報源（元ページ名・元の更新日） | 備考 |
+| --- | --- | --- |
+| [`OTR_FAQ.md`](OTR_FAQ) | FAQ（2020-04-01） | インデックス |
+| [`OTR_FAQPLayer.md`](OTR_FAQPLayer) | FAQ - P層フレームワーク（2020-07-09）、FAQ - ASP.NET P層フレームワーク（2026-07-24）、FAQ - Windows Forms P層フレームワーク（2026-07-24） | 3 ページを統合 |
+| [`OTR_FAQBLayer.md`](OTR_FAQBLayer) | FAQ - B層フレームワーク（2020-07-09） | |
+| [`OTR_FAQDLayer.md`](OTR_FAQDLayer) | FAQ - D層フレームワーク（2021-05-11） | |
+| [`OTR_FAQOther.md`](OTR_FAQOther) | FAQ - その他（2020-08-02） | |
+| [`OTR_FAQLargeScale.md`](OTR_FAQLargeScale) | FAQ - 大規模案件導入（2020-11-27） | |
+| [`OTR_FAQCodingAgent.md`](OTR_FAQCodingAgent) | OpenTouryoCodingAgentAssets の各スキルの「やってはいけないこと」 | 新規 |
+
+- 最新化：
+  - IE6〜8 時代のブラウザの制限事項（業務モーダルは IE 限定など）は、現行版で解消済みとして注記に留めた。
+  - 配列バインドの例の `DamOraOdp` を、現行の実クラス `DamManagedOdp` に直した。
+  - `.NET Framework Client Profile` の項目は、現行の対象外のため割愛した。
+  - 各回答から、再構築済みの howtouse のページへリンクした。
+- 汎用認証サイトの FAQ（旧「汎用認証サイトのFAQ」）は、mpos の再構築で扱う。
+- `OTR_FrontPage`・`OTR_HowToUse`・`OTR_Support` に FAQ へのリンクを追加した。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）
