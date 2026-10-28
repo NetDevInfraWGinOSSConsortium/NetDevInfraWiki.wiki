@@ -4,7 +4,8 @@
 
 ## 概要
 
-Open 棟梁の機能を、スタック構成とバージョン系列（V1〜V3）の区分で俯瞰する。\
+Open 棟梁の機能を、スタック構成とコンセプトのバージョン（V1〜V3）の区分で俯瞰する。\
+V1〜V3 はコンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物である（[コンセプト](OTR_Concept)）。\
 個々の機能の使い方は[使い方](OTR_HowToUse)を参照。
 
 - Excel 版の機能一覧：[Functional_list.xlsx（OpenTouryoDocuments）](https://github.com/OpenTouryoProject/OpenTouryoDocuments/blob/master/documents/0_Introduction/ja-JP/Functional_list.xlsx)

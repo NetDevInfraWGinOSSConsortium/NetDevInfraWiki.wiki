@@ -2,7 +2,7 @@
 
 - [TOP](OTR_FrontPage) > [リリース](OTR_Release) > 詳細なリリース情報（汎用認証サイト）
   - [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo)
-  - [詳細なリリース情報（03-00〜）](OTR_ReleaseDetailsV3)
+  - [詳細なリリース情報（03-00〜）](OTR_ReleaseDetails03)
 
 ## 概要
 
@@ -236,7 +236,7 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 ## 参考
 
 - [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（03-00〜）](OTR_ReleaseDetailsV3)（Open 棟梁側の対応する変更）
+- [詳細なリリース情報（03-00〜）](OTR_ReleaseDetails03)（Open 棟梁側の対応する変更）
 - MultiPurposeAuthSite リポジトリ：`root/programs/ANALYSIS-IdP.md`、`root/CONFIGURATION.md`、`root/TESTING.md`
 - [Compare 02-00...develop · OpenTouryoProject/MultiPurposeAuthSite](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/compare/02-00...develop)
 

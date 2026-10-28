@@ -58,7 +58,7 @@ Open 棟梁（OpenTouryo）と汎用認証サイト（MultiPurposeAuthSite）が
 | XML 署名の付け替え（XSW） | Open 棟梁の `SignedXml2.Verify` が署名の数学的な正しさしか見ていなかったのを、2026-10-19 に直した（署名の対象と、消費する要素の一致を確認） |
 | 署名・暗号の既定 | Open 棟梁 03-30 で、SAML2 の署名の既定を SHA1 → SHA256、ECB を非推奨、パスワードからの鍵の導出を修正など |
 
-- 詳細は [詳細なリリース情報（03-00〜）](OTR_ReleaseDetailsV3) と [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails) を参照。
+- 詳細は [詳細なリリース情報（03-00〜）](OTR_ReleaseDetails03) と [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails) を参照。
 
 **対応**
 

@@ -6821,9 +6821,9 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
 | [`OTR_VersionUpgrade.md`](OTR_VersionUpgrade) | バージョンアップ対応（2021-02-02）、Open棟梁のバージョンアップ（2021-04-20）、targetFrameworkのバージョンアップ（2021-04-20） | 3 ページを統合。net48 → .NET の注意を追加 |
 | [`OTR_ReleaseInfo.md`](OTR_ReleaseInfo) | リリース情報（2026-02-02） | **予約名**（techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側から参照）。Open 棟梁の利用者向け。03-30（開発中）を追加 |
 | [`OTR_MPASReleaseInfo.md`](OTR_MPASReleaseInfo) | リリース情報（2026-02-02）の汎用認証サイトの部分、MultiPurposeAuthSite の `ANALYSIS-IdP.md` | 新規に分割。02-10（開発中）を追加 |
-| [`OTR_ReleaseDetailsV3.md`](OTR_ReleaseDetailsV3) | OpenTouryo のタグ 02-70〜03-20 と `develop`（2026-10-22）の差分 | 新規。03-20 → develop（未リリース）を含む |
-| [`OTR_ReleaseDetailsV2.md`](OTR_ReleaseDetailsV2) | OpenTouryo のタグ 02-00〜02-70 の差分 | 新規 |
-| [`OTR_ReleaseDetailsV1.md`](OTR_ReleaseDetailsV1) | OpenTouryo のタグ 01-00〜02-00 の差分 | 新規 |
+| [`OTR_ReleaseDetails03.md`](OTR_ReleaseDetails03) | OpenTouryo のタグ 02-70〜03-20 と `develop`（2026-10-22）の差分 | 新規。03-20 → develop（未リリース）を含む |
+| [`OTR_ReleaseDetails02.md`](OTR_ReleaseDetails02) | OpenTouryo のタグ 02-00〜02-70 の差分 | 新規 |
+| [`OTR_ReleaseDetails01.md`](OTR_ReleaseDetails01) | OpenTouryo のタグ 01-00〜02-00 の差分 | 新規 |
 | [`OTR_MPASReleaseDetails.md`](OTR_MPASReleaseDetails) | MultiPurposeAuthSite のタグ 01-00〜02-00 と `develop`（2026-10-28）の差分 | 新規。02-00 → develop（未リリース）を含む |
 
 - 最新化・訂正：
@@ -6854,11 +6854,20 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
   - `OTR_MPASReleaseDetails`：02-00 → develop を `origin/develop`（2026-10-23、312 コミット）で数え直した。\
     #294・#314（`userid` の廃止、`auth` の登録要、設定の再編、`client_mode` への改名、`AccountController` の分割など）は、「作業中ブランチ（develop に未マージ）」の節に移した。
   - `OTR_MPASReleaseInfo`：コミット数（386 → 312）を直し、作業中ブランチの変更を別の節に分けた。
-  - `OTR_ReleaseDetailsV3`・`OTR_ReleaseInfo`：基準の ref を明記し、作業中ブランチの 3 コミット（#636 の SQL Server の `N'～'` など）を別の節に書いた。
+  - `OTR_ReleaseDetails03`・`OTR_ReleaseInfo`：基準の ref を明記し、作業中ブランチの 3 コミット（#636 の SQL Server の `N'～'` など）を別の節に書いた。
   - AGENTS.md の「詳細なリリース情報の作り方」に、基準の ref と作業中ブランチの扱いを追記した。
 - 更新のペース：`OTR_CurrentChallenges` の 5 に、年ごとのコミット数（`origin/develop`、マージ除く）を追加した。\
   同じ担い手で、2026 年（ほぼ 7〜10 月）が過去のピークの年に並ぶか超えた（コーディング・エージェントの影響）。\
   `OTR_KeyMessages` に「実践のメッセージ」（12：自分たちの開発で、まず使っている）と、その言わないことを追加した。
+- 課題のページへのリンク：`OTR_FrontPage`（マーケティングの節）と `OTR_Promotion`（何を言うか）から参照した。\
+  `OTR_FrontPage` のリリースの節にあった文字どおりの `\n` を、行末の `\` に直した。
+- [`OTR_CoreAndBranches.md`](OTR_CoreAndBranches)（marketing、新規）：作者のメモ「コアを持つことが強みで、枝葉は使い捨てが効く」を、\
+  OpenTouryoProject・NetDevInfraWGinOSSConsortium のリポジトリ（ローカルのクローンと GitHub の一覧）と、Web の資料（GitHub の脆弱性の動向、Gartner のペース・レイヤー、依存更新エージェントの研究、VersiCode など）で検証した。\
+  `OTR_Marketing`（ソリューション提供のサポートの子）と `OTR_SolutionSupport` から参照した。
+- コンセプトのバージョンの書き分け：V1〜V3 はコンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物。\
+  旧 Wiki 由来の「1.x 系・2.x 系・3.x 系」を V1〜V3 に直し、`OTR_Concept` に注意書きを置いた\
+  （`OTR_Concept`・`OTR_FeatureList`・`OTR_DevInfraProgramManagement`・`OTR_GitHubRepositories`・`OTR_VideoContents`・`OTR_ReleaseInfo`）。
+- 詳細なリリース情報のファイル名を、コンセプトの V1〜V3 と紛らわしくないよう、プロダクトのメジャー・バージョンで改名した：\n  `OTR_ReleaseDetailsV1`・`V2`・`V3` → `OTR_ReleaseDetails01`・`02`・`03`（削除＆追加）。リンクする 10 ページと本ファイルを書き換えた。
 
 ## dotnetdevelopmentinfrastructure
 

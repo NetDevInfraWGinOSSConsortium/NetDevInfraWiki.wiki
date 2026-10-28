@@ -1,8 +1,8 @@
 # 詳細なリリース情報（03-00〜）
 
 - [TOP](OTR_FrontPage) > [リリース](OTR_Release) > 詳細なリリース情報（03-00〜）
-  - [詳細なリリース情報（02-00〜02-70）](OTR_ReleaseDetailsV2)
-  - [詳細なリリース情報（01-00〜01-80）](OTR_ReleaseDetailsV1)
+  - [詳細なリリース情報（02-00〜02-70）](OTR_ReleaseDetails02)
+  - [詳細なリリース情報（01-00〜01-80）](OTR_ReleaseDetails01)
   - [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails)
 
 ## 概要

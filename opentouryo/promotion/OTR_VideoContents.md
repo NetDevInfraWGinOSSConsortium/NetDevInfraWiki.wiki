@@ -11,7 +11,7 @@ Open 棟梁関連の動画コンテンツ。開発基盤部会（セルフ Zoom 
 
 ## 詳細
 
-### 1.x 系（[エンタープライズ・システム開発基盤](OTR_Concept)）
+### V1（[エンタープライズ・システム開発基盤](OTR_Concept)）
 
 | 回 | 内容 | 動画 | Blog |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Open 棟梁関連の動画コンテンツ。開発基盤部会（セルフ Zoom 
 | 3 前編 | Open 棟梁の本体側をビルドする | [YouTube](https://www.youtube.com/watch?v=NV0ondKILn0) | [Blog](https://www.osscons.jp/jozfffwlh-537/) |
 | 5 | 機能デモ（.NET Core 3.1）：(1) 動的パラメタライズド・クエリ分析ツール、(2) D 層自動生成、(3) テーブル・メンテナンス画面自動生成、(4) 非同期イベント・フレームワーク | [(1)](https://www.youtube.com/watch?v=jnfZmXqnM7Y) [(2)](https://www.youtube.com/watch?v=OqEXe0-r_aE) [(3)](https://www.youtube.com/watch?v=e82QHAc0pHY) [(4)](https://www.youtube.com/watch?v=WSL7sIxQGdc) | [Blog](https://www.osscons.jp/jot0ots5e-537/) |
 
-### 2.x 系（サービス開発基盤）
+### V2（サービス開発基盤）
 
 | 回 | 内容 | 動画 | Blog |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Open 棟梁関連の動画コンテンツ。開発基盤部会（セルフ Zoom 
 | 11 | .NET 開発を Linux 上で行う（Open 棟梁 for OAuth2 / OIDC を Linux VM 上で動かす） | [YouTube](https://www.youtube.com/watch?v=OtoGhnK4dPE) | [Blog](https://www.osscons.jp/joazwac6h-537/) |
 | 14 | Open 棟梁の機能のデモを .NET 5 でやってみる | （元 Wiki の YouTube リンクは第 13 回と同じ URL だった） | [Blog](https://www.osscons.jp/jof8hchcy-537/) |
 
-### 3.x 系（DX 開発基盤）
+### V3（DX 開発基盤）
 
 | 回 | 内容 | 動画 | Blog |
 | --- | --- | --- | --- |

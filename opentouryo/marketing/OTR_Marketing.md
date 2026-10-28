@@ -34,6 +34,7 @@ Open 棟梁のノウハウが「何を解決するか」を整理する。
 ### 主張
 
 - [ソリューション提供のサポート](OTR_SolutionSupport)
+  - [コアと枝葉](OTR_CoreAndBranches)
 - [コーディング・エージェント時代の開発基盤](OTR_CodingAgentAndDevInfra)
   - [標準化フレームワークの習得の需給とコーディング・エージェント](OTR_FrameworkLearningSupplyDemand)
 - [Open 棟梁の課題と対応](OTR_CurrentChallenges)

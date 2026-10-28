@@ -33,9 +33,9 @@ Open 棟梁（OpenTouryo）と汎用認証サイト（MultiPurposeAuthSite）の
 
 - [Open 棟梁のリリース情報](OTR_ReleaseInfo)（利用者向け。01-10 〜 03-20、03-30（開発中））
 - 詳細なリリース情報（タグ間の差分から）
-  - [03-00〜（03-20 → develop を含む）](OTR_ReleaseDetailsV3)
-  - [02-00〜02-70](OTR_ReleaseDetailsV2)
-  - [01-00〜01-80（02-00 まで）](OTR_ReleaseDetailsV1)
+  - [03-00〜（03-20 → develop を含む）](OTR_ReleaseDetails03)
+  - [02-00〜02-70](OTR_ReleaseDetails02)
+  - [01-00〜01-80（02-00 まで）](OTR_ReleaseDetails01)
 
 ### 汎用認証サイト
 

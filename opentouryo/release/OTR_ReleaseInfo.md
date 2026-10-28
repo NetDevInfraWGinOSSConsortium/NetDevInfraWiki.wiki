@@ -2,7 +2,7 @@
 
 - [TOP](OTR_FrontPage) > [リリース](OTR_Release) > Open 棟梁のリリース情報
   - [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo)
-  - 詳細なリリース情報（[03-00〜](OTR_ReleaseDetailsV3)、[02-00〜02-70](OTR_ReleaseDetailsV2)、[01-00〜01-80](OTR_ReleaseDetailsV1)）
+  - 詳細なリリース情報（[03-00〜](OTR_ReleaseDetails03)、[02-00〜02-70](OTR_ReleaseDetails02)、[01-00〜01-80](OTR_ReleaseDetails01)）
 
 ## 概要
 
@@ -47,7 +47,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 **未リリース。** 2026-10-22 時点の `develop` ブランチ（`origin/develop`。`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
 `develop` に未マージの作業中ブランチには、このほか SQL Server の文字列リテラルを `N'～'` にする変更（#636）などがある（詳細を参照）。\
-詳細は [詳細なリリース情報（03-20 → develop）](OTR_ReleaseDetailsV3) を参照。
+詳細は [詳細なリリース情報（03-20 → develop）](OTR_ReleaseDetails03) を参照。
 
 #### サポート終了
 
@@ -120,7 +120,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 - Milestone なし
 - [The 03-20 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/03-20)
-- [詳細なリリース情報（03-10 → 03-20）](OTR_ReleaseDetailsV3)
+- [詳細なリリース情報（03-10 → 03-20）](OTR_ReleaseDetails03)
 
 ### 03-10
 
@@ -157,7 +157,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [「Open棟梁」v03-10をリリースしました。](https://www.osscons.jp/joh28xbiy-537/)
 - [Release of 03-10 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/13?closed=1)
 - [The 03-10 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/03-10)
-- [詳細なリリース情報（03-00 → 03-10）](OTR_ReleaseDetailsV3)
+- [詳細なリリース情報（03-00 → 03-10）](OTR_ReleaseDetails03)
 
 ### 03-00
 
@@ -169,7 +169,8 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 追加物件
 
-- V3 系のリポジトリ（DX：IoT、ビッグデータ、BI / AI アーキテクチャ対応版）
+- コンセプト V3（DX 開発基盤：IoT、ビッグデータ、BI / AI アーキテクチャ対応版）のリポジトリ\
+  （V3 はコンセプトのバージョンで、このリリースの番号 03-00 とは別物。[コンセプト](OTR_Concept)）
   - [DxCommon](https://github.com/OpenTouryoProject/DxCommon)：クラウド、Jupyter Notebook などの IaC とサンプル
   - [DataPipeline](https://github.com/OpenTouryoProject/DataPipeline)：データ・パイプライン関連の IaC とサンプル
   - [HubAndMsgSrv](https://github.com/OpenTouryoProject/HubAndMsgSrv)：ハブ & メッセージ・サービス関連の IaC とサンプル
@@ -199,7 +200,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 03-00 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/12?closed=1)
 - [The 03-00 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/03-00)
 - 汎用認証サイト：[02-00](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-70 → 03-00）](OTR_ReleaseDetailsV3)
+- [詳細なリリース情報（02-70 → 03-00）](OTR_ReleaseDetails03)
 
 ### 02-70
 
@@ -228,7 +229,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-70 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/11?closed=1)
 - [The 02-70 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-70)
 - 汎用認証サイト：[01-99](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-60 → 02-70）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-60 → 02-70）](OTR_ReleaseDetails02)
 
 ### 02-60
 
@@ -261,7 +262,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-60 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/10?closed=1)
 - [The 02-60 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-60)
 - 汎用認証サイト：[01-95](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-50 → 02-60）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-50 → 02-60）](OTR_ReleaseDetails02)
 
 ### 02-50
 
@@ -299,7 +300,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-50 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/9?closed=1)
 - [The 02-50 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-50)
 - 汎用認証サイト：[01-90](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-40 → 02-50）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-40 → 02-50）](OTR_ReleaseDetails02)
 
 ### 02-40
 
@@ -329,7 +330,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-40 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/8?closed=1)
 - [The 02-40 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-40)
 - 汎用認証サイト：[01-80](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-32 → 02-40）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-32 → 02-40）](OTR_ReleaseDetails02)
 
 ### 02-31, 02-32
 
@@ -343,7 +344,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 - [リフレクション性能を式木でアップした話（POCO対応）](https://www.osscons.jp/jo1e4pqn2-537/)
 - 当時は tag・Release を作らず、NuGet パッケージのみのリリースとしていた（現在はタグがある）。
-- [詳細なリリース情報（02-30 → 02-32）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-30 → 02-32）](OTR_ReleaseDetails02)
 
 ### 02-30
 
@@ -389,7 +390,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-30 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/7?closed=1)
 - [The 02-30 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-30)
 - 汎用認証サイト：[01-20](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-20 → 02-30）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-20 → 02-30）](OTR_ReleaseDetails02)
 
 ### 02-20
 
@@ -420,7 +421,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-20 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/5?closed=1)
 - [The 02-20 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-20)
 - 汎用認証サイト：[01-10](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-13 → 02-20）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-13 → 02-20）](OTR_ReleaseDetails02)
 
 ### 02-13
 
@@ -477,7 +478,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [Release of 02-10 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/4?closed=1)
 - [The 02-10 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-10)
 - 汎用認証サイト：[01-00](OTR_MPASReleaseInfo)
-- [詳細なリリース情報（02-00 → 02-10）](OTR_ReleaseDetailsV2)
+- [詳細なリリース情報（02-00 → 02-10）](OTR_ReleaseDetails02)
 
 ### 02-00
 
@@ -517,7 +518,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - OSSコンソーシアム「Open棟梁2.0」：[第1回](https://www.osscons.jp/joltwvyc1-537/)、[第2回](https://www.osscons.jp/jo24f2khj-537/)、[第3回](https://www.osscons.jp/jo9proccg-537/)
 - [Release of 02-00 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/3?closed=1)
 - [The 02-00 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-00)
-- [詳細なリリース情報（01-80 → 02-00）](OTR_ReleaseDetailsV1)
+- [詳細なリリース情報（01-80 → 02-00）](OTR_ReleaseDetails01)
 
 ### 01-80
 
@@ -545,7 +546,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 - [Release of 01-80 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/2?closed=1)
 - [The 01-80 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/01-80)
-- [詳細なリリース情報（01-72 → 01-80）](OTR_ReleaseDetailsV1)
+- [詳細なリリース情報（01-72 → 01-80）](OTR_ReleaseDetails01)
 
 ### 01-72
 
@@ -571,7 +572,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - [「Open棟梁 v01-72」リリースのお知らせ](https://www.osscons.jp/jom2extb2-537/)
 - [Release of 01-72 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/1?closed=1)
 - [The 01-72 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/01-72)
-- [詳細なリリース情報（01-71 → 01-72）](OTR_ReleaseDetailsV1)
+- [詳細なリリース情報（01-71 → 01-72）](OTR_ReleaseDetails01)
 
 ### 01-71
 

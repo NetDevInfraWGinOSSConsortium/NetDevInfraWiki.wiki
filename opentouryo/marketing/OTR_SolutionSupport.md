@@ -66,6 +66,8 @@ SoR（System of Record）の業務システムから、SoE（System of Engagemen
 
 > この見込みの定量的な裏付けは、まだ無い。実際のソリューション提供の中で検証していく。
 
+- コアを持つことが枝葉（SoE・SoI）を伸ばす足場になり、枝葉は使い捨てが効く、という見方の検証は [コアと枝葉](OTR_CoreAndBranches) を参照。
+
 ## 参考
 
 - [コーディング・エージェント時代の開発基盤](OTR_CodingAgentAndDevInfra)
