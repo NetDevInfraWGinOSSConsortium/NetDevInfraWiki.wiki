@@ -6833,6 +6833,17 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
 - 予約名 `OTR_ReleaseInfo.md` の参照元（`DNET_GithubUseCases`、`DNET_MeetingMemo` の 13 か所）を、Markdown リンクに張り替えた（版の節へのアンカー付き）。
 - `OTR_FrontPage`・`OTR_Marketing`・`OTR_Promotion`・`OTR_HowToUse`・`_Sidebar.md`・`opentouryo/_Readme.txt` に release へのリンクを追加した。
 
+### 再構築フェーズ11：marketing の追加（1ページ、2026-10-28）
+
+| 再構築ページ | 配置先 | 情報源 | 備考 |
+| --- | --- | --- | --- |
+| [`OTR_FrameworkLearningSupplyDemand.md`](OTR_FrameworkLearningSupplyDemand) | marketing | 作者の問題提起（標準化フレームワークの習得が敬遠されるのは需給の問題）、開発基盤を横展開する際の課題（2019-08-07）、近年のソフトウェア開発の傾向について。、OpenTouryoCodingAgentAssets、外部の調査（Web 検索、2026-10） | 新規 |
+
+- 外部の調査（固有 API の幻覚、AGENTS.md の効果、Agent Skills、AI と習得、METR、Stack Overflow 調査、Rails の規約）を角度別に整理し、\
+  調査結果と推論を書き分けた。いずれも Open 棟梁を対象にした計測ではない旨を明記した。
+- `OTR_Marketing`（主張の核・主張）、`OTR_CodingAgentAndDevInfra`、`OTR_DevInfraRolloutIssues` からリンクした。
+- プロモーションの `OTR_KeyMessages` に、トレンドとの接点・「習得と体制のメッセージ（需給）」（9〜11）・ターゲット（リードエンジニア・纏め者を追加）・言わないことを反映した。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）
