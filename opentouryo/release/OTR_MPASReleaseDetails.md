@@ -9,7 +9,8 @@
 MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git のタグ間の差分を読んで**作った、詳細なリリース情報。\
 利用者向けの要約は [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo) を参照。
 
-- 対象：`C:\MultiPurposeAuthSite` のクローン（`develop`、最終コミット 2026-10-28）。
+- 対象：`C:\MultiPurposeAuthSite` のクローン。未リリース区間は **`origin/develop`**（最終コミット 2026-10-23、PR #313 のマージ）を基準にする。\
+  `develop` に未マージの作業中ブランチ（`5th_agent`、2026-10-28）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く。
 - **パス**は `root/programs/` からの相対で書く。
 - **#番号**は MultiPurposeAuthSite リポジトリの Issue（Open 棟梁の Issue は「OTR #」と書く）。
 - 未リリース区間の **A-1・C-7 などの記号**は、リポジトリの `ANALYSIS-IdP.md`（IdP / STS の適合性分析）の項目番号である。
@@ -23,7 +24,8 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | [01-90 → 01-95](#01-90--01-95) | 2019-09-27 〜 2020-06-16 | 4 | 67 ファイル、+4,018 / −895 |
 | [01-95 → 01-99](#01-95--01-99) | 2020-06-16 〜 2021-03-29 | 26 | 64 ファイル、+3,415 / −853 |
 | [01-99 → 02-00](#01-99--02-00) | 2021-03-29 〜 2022-04-05 | 21 | 124 ファイル、+3,303 / −411 |
-| [02-00 → develop](#02-00--develop未リリース) | 2022-04-05 〜 2026-10-28 | 368（PR 18） | 744 ファイル、+278,774 / −44,264 |
+| [02-00 → develop](#02-00--develop未リリース) | 2022-04-05 〜 2026-10-23 | 312（PR 18） | 706 ファイル、+268,899 / −36,503 |
+| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-10-23 〜 2026-10-28 | 56 | 02-00 からの累計で 744 ファイル、+278,774 / −44,264 |
 
 ## 詳細
 
@@ -93,7 +95,7 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 1st_agent | 2026-09-07 〜 09-17 | #182〜#216 | 文書（`AGENTS.md`・`ANALYSIS*.md`）、**適合性の分析（`ANALYSIS-IdP.md`）**、応答形式・異常系の修正、E2E テスト |
 | 2nd_agent | 09-17 〜 10-02 | #129・#140・#151・#188・#205・#218〜#258 | セキュリティ（有効期限・PKCE・クライアント認証）、PAR、ログアウト、ID 連携、署名アルゴリズム |
 | 3rd_agent | 10-02 〜 10-08 | #137・#260〜#284 | `redirect_uri`・CORS・`response_type`・同意の永続化、WebAuthn の作り直し |
-| 4th_agent | 10-08 〜 10-28 | #277・#286〜#314・#294 | ID 連携の n 件化、DCR、DPoP、ログアウトの拡充、レート制限、構成の再編 |
+| 4th_agent | 10-08 〜 10-23 | #277・#286〜#311 | ID 連携の n 件化、DCR、DPoP、ログアウトの拡充、レート制限 |
 
 #### A. 応答形式の不適合（RP・適合性テストが通らない）
 
@@ -138,7 +140,6 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | C-20・C-21 | #238・#237 | `private_key_jwt` が仕様と違う名前でしか通らなかった、Basic の資格情報を復号せずに照合していた |
 | C-22 | #245 | `code_challenge` を送った認可コードが、`code_verifier` 無しで交換できた |
 | C-25 | #305 | mTLS で、登録が空のときに空の Subject DN が一致していた |
-| C-26・C-27 | #294 | 独自 scope の `userid` が `pairwise` のクライアントにも共通の利用者 ID を渡していた、`auth` でどのクライアントも同意画面を飛ばせた |
 
 #### D. 機能の追加
 
@@ -172,7 +173,6 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | E-5 | — | log4net 3.2.0 → 3.3.0 |
 | E-7 | #303 | JWK Set の配信（ファイルの変更を検知、`ETag`・`304`） |
 | E-9〜E-12 | #140 | ID 連携の `/token` の宛先の書き換え、`code_verifier` の空文字、`iss` を見ていない、独自スコープの要求 |
-| — | #294 | **構成の再編**：設定ファイルの分割、リテラルの定数化・リソース化、`AccountController` を partial class に分割、DCR の Provider を 4 分割、`DataProvider` → `Saml2OAuth2DataProvider` |
 | — | #277 | ブラウザでしか測れないもの（描画・JavaScript）のテスト（`Tests/WebUI`）など、段階 1〜7 |
 | — | — | 管理画面のトークン取得処理、オンライン決済サービス（支払い情報）の削除 |
 
@@ -183,27 +183,55 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 区分 | 内容 |
 | --- | --- |
 | 追加 | `Tests/E2ETests`（126 ファイル）・`Tests/MtlsTestHook`、`test.ps1`・`TESTCASES.md` |
-| 追加 | `CommonLibrary/Co/`（`Config`・`Const` などの設定と定数。12 ファイル） |
-| 追加 | `CommonLibrary/Extensions/`（PAR・DPoP・DCR・ログアウト・ID 連携などの Provider。30 ファイル） |
+| 追加 | `CommonLibrary/Co/`（設定と定数。3 ファイル） |
+| 追加 | `CommonLibrary/Extensions/`（PAR・DPoP・DCR・ログアウト・ID 連携などの Provider。28 ファイル） |
 | 追加 | `CommonLibrary/TokenProviders/`：`ClientModePolicy`・`CmnDPoP`・`CmnLogoutToken`・`SigningKeys` |
-| 追加 | `CommonLibrary/SamlProviders/`：`CmnSaml2Response`・`CmnSamlMetadata`・`IdFederationSaml2Metadata`・`IdFederationSaml2Request` |
-| 追加 | `CommonLibrary/Data/EnumSessionStoreType`、`CommonLibrary/Util/UserIdentifier`、`CommonLibrary/Manager/MobileAppTokenProvider` |
-| 削除 | `CommonLibrary/Extensions/MsPassHelper`・`DataProvider`（FIDO 系の作り直し）、`ViewModels/ManageAddPaymentInformationViewModel`、net48 版の `Fido2ServerController` |
+| 追加 | `CommonLibrary/SamlProviders/`：`CmnSaml2Response`・`CmnSamlAttributes`・`CmnSamlMetadata`・`IdFederationSaml2Metadata`・`IdFederationSaml2Request` |
+| 追加 | `CommonLibrary/Data/EnumSessionStoreType`、`CommonLibrary/Manager/MobileAppTokenProvider` |
+| 削除 | `CommonLibrary/Extensions/FIDO/MsPassHelper`・`FIDO/DataProvider`（FIDO 系の作り直し）、`ViewModels/ManageAddPaymentInformationViewModel`、net48 版の `Fido2ServerController` |
 
-- 汎用的な部品の一部は、**Open 棟梁へ移した**（OTR #634。`DPoPProof`・`RemoteJwkSetStore`・`SAML2Metadata` など）。汎用認証サイトは移した後の部品を取り込んでいる（「OTR移行後取込」）。
+- 汎用的な部品の一部は、**Open 棟梁へ移した**（OTR #634。`DPoPProof`・`RemoteJwkSetStore`・`SAML2Metadata` など）。\
+  汎用認証サイト側で移した後の部品に切り替える作業（「OTR移行後取込」）は、作業中ブランチにある。
 
 #### 後方互換性
 
 | 変更 | 影響 |
 | --- | --- |
 | `subject_types` の既定 `public`、`uname` の廃止（#151） | `sub` の値が変わりうる。対応表（`SubjectIdentifier`）で引き継ぐ |
-| 独自 scope `userid` の廃止（#294） | 要求すると `invalid_scope` になりうる |
 | `redirect_uri` の厳密比較（#263） | 大文字小文字の違う登録値では通らない |
 | PKCE・Implicit / ROPC の既定（#220） | 雛形のままでは Implicit / ROPC が使えない（設定で戻せる） |
 | 有効期限の検証（#188・#229） | 期限切れの code・refresh_token・Request Object が拒否される |
-| 登録種別の項目名 `client_mode`（#294） | 設定・DB の項目名の書き換えが要る |
 | DDL の追加・変更（`ConsentGrant`・`SubjectIdentifier`・`FIDO2Data` ほか） | 既存の DB にスキーマの移行が要る（`CompareDdl.ps1` で突き合わせ） |
 | WebAuthn（#137） | net48 版では使えない。net10.0 版は登録をやり直す |
+
+#### 作業中ブランチ（develop に未マージ）
+
+**`develop` にもまだ入っていない。** `5th_agent` ブランチ（2026-10-23 〜 10-28、56 コミット。#294 が 55、#314 が 1）の内容で、\
+レビュー・マージの前なので、変わりうる。
+
+| Issue | 内容 |
+| --- | --- |
+| #294（C-26） | **独自 scope `userid` を廃止**：`pairwise` のクライアントにも、共通の利用者 ID を渡していた。自己テスト用の `StandardScopes` は `SelfTestScopes` に改名 |
+| #294（C-27） | **独自 scope `auth` は、登録に明記したクライアントだけ有効**：以前は、要求に `auth` を付けるだけで、どのクライアントも同意画面を飛ばせた（OIDC Core §3.1.2.4・§3.1.2.6） |
+| #294 | **設定の再編**：設定を `CommonLibrary/Co/` の `Config.*`（Account・Deployment・ExternalLogin・IdFederation・Notification・Sts・Sts.Endpoints・Sts.Features・Sts.Protection）に分割。定数の整理、リテラルの定数化・リソース化（`Resources/Diagnostics`） |
+| #294 | クライアントの登録種別の項目名を **`oauth2_oidc_mode` → `client_mode`** に改名 |
+| #294 | `AccountController` を partial class に分割（Authorize・ExternalLogin・Helper・IdFederation・Saml2・SelfTest・SignIn・SignUp・TwoFactor。net10.0 版と net48 版で同期）。DCR の Provider を 4 分割。`DataProvider` → `Saml2OAuth2DataProvider` |
+| #294 | DCR の修正：更新で所有者が消える、クライアントの削除で同意が残る、管理画面で EC の公開鍵が持ち越されない |
+| #294 | エラー応答を OPERATION ログに記録、外部ログインの失敗の理由を記録。Core 版の利用者名の文字の制限を `AllowOnlyAlphanumericUserNames` に合わせた |
+| #294 | **Open 棟梁へ移した部品への切り替え**（「OTR移行後取込」）：`JwkSetDocument`・`DiscoveryJwks`・`CmnSamlAttributes` を削除し、Open 棟梁（OTR #634）の部品を使う。`Util/IdP/UserIdentifier` を追加 |
+| #294 | 設計の経緯を `DesignNotes/`（`AccountController.md`・`ClientRegistrationProvider.md`）に移し、ソースのヘッダの更新履歴を圧縮 |
+| #314 | `EnableImplicitGrantType` が `false` のとき、access_token をフロント・チャネルで返す Hybrid / OIDC の Implicit（`code token`・`code id_token token`・`id_token token`）も断り、discovery で広告しない（`code id_token` は通る）。設定キー `EnableOpenIDConnect` を削除。テストに `-NoImplicit` を追加 |
+
+後方互換性に影響する変更（マージされた場合）
+
+| 変更 | 影響 |
+| --- | --- |
+| 独自 scope `userid` の廃止（C-26） | 要求すると `invalid_scope` になりうる |
+| 独自 scope `auth` の登録要（C-27） | 同意画面を飛ばしていたクライアントは、登録に `auth` を明記する必要がある |
+| 登録種別の項目名 `client_mode` | 設定・DB の項目名の書き換えが要る |
+| 設定の再編、`EnableOpenIDConnect` の削除（#314） | 設定ファイルの移行が要る |
+| Implicit を閉じた配備での Hybrid の拒否（#314） | `code token` などを使う RP は、`EnableImplicitGrantType` を `true` にするか、フローを変える |
+| Open 棟梁の部品の利用 | Open 棟梁の 03-30（OTR #634 を含む版）が必要 |
 
 ## 参考
 

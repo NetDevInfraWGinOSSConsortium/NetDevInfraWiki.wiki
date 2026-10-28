@@ -27,14 +27,15 @@
 
 ### 02-10（開発中）
 
-**未リリース。** 2026 年 10 月時点の `develop` ブランチの内容で、確定ではない（386 コミット）。\
+**未リリース。** 2026-10-23 時点の `develop` ブランチ（`origin/develop`）の内容で、確定ではない（02-00 から、マージを除いて 312 コミット）。\
+`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く。\
 「OAuth 2.0 ＋ OIDC Core ＋ FAPI・CIBA・Device の実験的実装」だったものを、**仕様と適合性テストに合わせて作り直している**。\
 詳細は [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails) を参照。
 
 #### サポート終了
 
 - ターゲット・フレームワーク：.NET 6（**.NET 10 に移行**。net48 版は継続）
-- 独自の scope `userid`、独自の `subject_types` の値 `uname`
+- 独自の `subject_types` の値 `uname`
 - 管理画面の「支払い情報」（オンライン決済サービスの例）
 - net48 版の WebAuthn（ライブラリが `netstandard2.0` を支えなくなったため。net10.0 版は `FIDOServerMode` で有効・無効を選ぶ）
 
@@ -61,11 +62,19 @@
 #### 後方互換性に影響する変更
 
 - **`subject_types` の既定が `public` になった。** `sub` の対応表（`SubjectIdentifier`）を追加した。
-- **独自の scope `userid` を廃止した。** 要求すると `invalid_scope` になりうる。
 - **`redirect_uri` を大文字小文字を区別して比較する。**
 - **雛形の Implicit / ROPC が無効になった。**
-- 設定ファイルを分割・再編した。クライアントの登録種別の項目名を `oauth2_oidc_mode` → `client_mode` に改めた。
 - ストアの DDL に表・列を追加した（`ConsentGrant`・`SubjectIdentifier` など。`Users.FIDO2PublicKey` は削除）。
+
+#### 作業中ブランチの変更（develop に未マージ）
+
+2026-10-28 時点で `develop` にまだ入っていない変更（#294・#314）。マージされれば 02-10 に入る見込みで、後方互換性に影響する。
+
+- **独自の scope `userid` を廃止**する。要求すると `invalid_scope` になりうる。
+- **独自の scope `auth`（同意画面を飛ばす）は、登録に明記したクライアントだけ有効**になる。
+- 設定ファイルを分割・再編し、設定キー `EnableOpenIDConnect` を削除する。クライアントの登録種別の項目名を `oauth2_oidc_mode` → `client_mode` に改める。
+- Implicit を無効にした配備では、access_token をフロント・チャネルで返す Hybrid（`code token` など）も断る。
+- Open 棟梁へ移した部品（OTR #634）を使うので、Open 棟梁 03-30 が必要になる。
 
 ### 02-00
 

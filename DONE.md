@@ -6844,6 +6844,22 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
 - `OTR_Marketing`（主張の核・主張）、`OTR_CodingAgentAndDevInfra`、`OTR_DevInfraRolloutIssues` からリンクした。
 - プロモーションの `OTR_KeyMessages` に、トレンドとの接点・「習得と体制のメッセージ（需給）」（9〜11）・ターゲット（リードエンジニア・纏め者を追加）・言わないことを反映した。
 
+### 再構築フェーズ12：marketing の追加と release の訂正（1ページ、2026-10-28）
+
+| 再構築ページ | 配置先 | 情報源 | 備考 |
+| --- | --- | --- | --- |
+| [`OTR_CurrentChallenges.md`](OTR_CurrentChallenges) | marketing | 外部の生成 AI が挙げた課題の一覧（出発点）、OpenTouryo・MultiPurposeAuthSite の `origin/develop`（`ANALYSIS.md`・`ANALYSIS-IdP.md`・`SignedXml2` など）、開発基盤を横展開する際の課題 | 新規。課題ごとに実態・対応・残る課題。担い手の集中、組織・マネジメントを追加 |
+
+- release の訂正：未リリース区間の基準を **`origin/develop`** に揃えた（ローカルの `develop` は古く、チェックアウト中の `HEAD` は作業中ブランチ `5th_agent` だった）。
+  - `OTR_MPASReleaseDetails`：02-00 → develop を `origin/develop`（2026-10-23、312 コミット）で数え直した。\
+    #294・#314（`userid` の廃止、`auth` の登録要、設定の再編、`client_mode` への改名、`AccountController` の分割など）は、「作業中ブランチ（develop に未マージ）」の節に移した。
+  - `OTR_MPASReleaseInfo`：コミット数（386 → 312）を直し、作業中ブランチの変更を別の節に分けた。
+  - `OTR_ReleaseDetailsV3`・`OTR_ReleaseInfo`：基準の ref を明記し、作業中ブランチの 3 コミット（#636 の SQL Server の `N'～'` など）を別の節に書いた。
+  - AGENTS.md の「詳細なリリース情報の作り方」に、基準の ref と作業中ブランチの扱いを追記した。
+- 更新のペース：`OTR_CurrentChallenges` の 5 に、年ごとのコミット数（`origin/develop`、マージ除く）を追加した。\
+  同じ担い手で、2026 年（ほぼ 7〜10 月）が過去のピークの年に並ぶか超えた（コーディング・エージェントの影響）。\
+  `OTR_KeyMessages` に「実践のメッセージ」（12：自分たちの開発で、まず使っている）と、その言わないことを追加した。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）

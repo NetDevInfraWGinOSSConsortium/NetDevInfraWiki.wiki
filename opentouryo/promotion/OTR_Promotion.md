@@ -20,6 +20,7 @@
 
 - [訴求メッセージ](OTR_KeyMessages)
 - [ターゲット](OTR_TargetSegments)
+- [Open 棟梁の課題と対応](OTR_CurrentChallenges)（訴求の前提として、課題とその対応を押さえておく）
 
 ### 営業・提案
 

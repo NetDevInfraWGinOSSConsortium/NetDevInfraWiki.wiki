@@ -45,7 +45,8 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 ### 03-30（開発中）
 
-**未リリース。** 2026 年 10 月時点の `develop` ブランチ（`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
+**未リリース。** 2026-10-22 時点の `develop` ブランチ（`origin/develop`。`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
+`develop` に未マージの作業中ブランチには、このほか SQL Server の文字列リテラルを `N'～'` にする変更（#636）などがある（詳細を参照）。\
 詳細は [詳細なリリース情報（03-20 → develop）](OTR_ReleaseDetailsV3) を参照。
 
 #### サポート終了
