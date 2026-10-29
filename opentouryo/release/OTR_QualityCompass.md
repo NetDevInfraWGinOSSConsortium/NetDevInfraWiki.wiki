@@ -170,8 +170,8 @@ Git・GitHub の操作は人が行うが、**人の注意に頼らず、仕組�
 コーディング・エージェントに書かせ、人はレビューの方針を決める（羅針盤）進め方を取る。
 方針は、品質マップ（名前空間ごとのリスク・検証の手段・人が必ず見る箇所）と同じ発想で、
 エージェントが常に読むインストラクション（QUALITY.md）と、スルーできない仕組み（フック・CI）に落とす。
-方針案：NetDevInfraWiki の OTR_QualityCompass
-関連：MultiPurposeAuthSite の同名の Issue（相互参照しながら差を埋める）
+方針案：[NetDevInfraWiki の OTR_QualityCompass（品質の羅針盤）](https://github.com/NetDevInfraWGinOSSConsortium/NetDevInfraWiki/wiki/OTR_QualityCompass)
+関連：OpenTouryoProject/MultiPurposeAuthSite#315（相互参照しながら差を埋める）
 
 ## エージェントの作業
 - [ ] `QUALITY.md` を作る（リポジトリのルート）
@@ -209,8 +209,8 @@ Git・GitHub の操作は人が行うが、**人の注意に頼らず、仕組�
 
 ## 背景
 OpenTouryo の同名の Issue と同じ方針を、汎用認証サイトに入れる。
-方針案：NetDevInfraWiki の OTR_QualityCompass
-関連：OpenTouryo の同名の Issue（相互参照しながら差を埋める）
+方針案：[NetDevInfraWiki の OTR_QualityCompass（品質の羅針盤）](https://github.com/NetDevInfraWGinOSSConsortium/NetDevInfraWiki/wiki/OTR_QualityCompass)
+関連：OpenTouryoProject/OpenTouryo#640（相互参照しながら差を埋める）
 
 ## エージェントの作業
 - [ ] `QUALITY.md` を作る（リポジトリのルート）
