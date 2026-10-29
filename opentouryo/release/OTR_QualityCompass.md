@@ -12,7 +12,7 @@
   違いは、読み手にエージェントが加わることで、エージェントが読めて従える形（インストラクション・テストの規約・フック）に落とす。
 - **本ページは方針案**である。ここで固めた後、OpenTouryo と MultiPurposeAuthSite の両方のリポジトリに起票する（末尾の「起票案」）。
 
-> **状態**：方針案（2026-10-29）。主な方針は決定済み（下記）。数値は 2026-10 時点の `origin/develop`。
+> **状態**：方針案（2026-10-29）。主な方針は決定済み（下記）。**起票済み**（2026-10-29。[OpenTouryo #640](https://github.com/OpenTouryoProject/OpenTouryo/issues/640)、[MultiPurposeAuthSite #315](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/315)。本文は末尾の「起票案」）。数値は 2026-10 時点の `origin/develop`。
 
 ### 決定事項
 
@@ -155,35 +155,91 @@ Git・GitHub の操作は人が行うが、**人の注意に頼らず、仕組�
 
 ### 起票案
 
-方針が固まった後、両方のリポジトリに起票する（Issue の本文の下書き）。起票は人が行う。
+両方のリポジトリに起票する Issue の本文（そのまま貼れる形）。**起票は人が行う。**
 
-**OpenTouryo**
+- 両リポジトリの仕組み（`QUALITY.md` の構成・トレーラー・フック・CI）には、今は差がある。\
+  起票後の修正では、**互いの Issue を相互参照しながら差を埋めていく**（共通にできるものは揃える）。
+- 起票済み：[OpenTouryo #640](https://github.com/OpenTouryoProject/OpenTouryo/issues/640)、[MultiPurposeAuthSite #315](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/315)（2026-10-29。互いに「関連」として参照）。
 
-- 題：品質の羅針盤（`QUALITY.md`・期待値の変更の承認・レビューの観点）の導入
-- 内容
-  - `QUALITY.md` を作る：品質マップ（名前空間の単位。本ページの Open 棟梁の表）、正の定義、期待値の変更の定義、レビューの観点、フィードバックの輪。
-  - `AGENTS.md`・`CLAUDE.md` から `QUALITY.md` を読み込む（インストラクションにする）。
-  - 期待値の変更の 3 段の仕組み：PreToolUse フック（`.claude/settings.json`）、commit-msg フック（`.githooks/`）、PR の CI のチェック（必須のチェックにする）。
-  - NUnit・Golden の期待値に根拠を書く形式を、`Public.Security`・`Framework.Authentication` から入れる。
-  - 別モデルによるレビューの手順を、`QUALITY.md` に書く。
-- 完了条件：`QUALITY.md` とフック・CI がリポジトリにあり、トレーラーの無い期待値の変更が PR を通らない。
+#### OpenTouryo
 
-**MultiPurposeAuthSite**
+~~~markdown
+# 品質の羅針盤（QUALITY.md・期待値の変更の承認・レビューの観点）の導入
 
-- 題：同上
-- 内容
-  - `QUALITY.md` を作る：品質マップ（本ページの汎用認証サイトの表）、正の定義（`TESTCASES.md` の根拠・検証と観測）、期待値の変更の定義、レビューの観点（SAML2・OIDC / OAuth2）、フィードバックの輪（`RT-<Issue>`）。
-  - `AGENTS.md`・`CLAUDE.md` から `QUALITY.md` を読み込む。
-  - 期待値の変更の 3 段の仕組み（`TESTCASES.md` の「検証」の削除・格下げ、Skip の追加を検出する）。
-  - 適合性テスト（D-14）を、品質マップの「正の根拠」に組み込む（導入の時期は品質の向上の後）。
-  - 別モデルによるレビューの手順を、`QUALITY.md` に書く。
-- 完了条件：同上。
+## 背景
+コーディング・エージェントに書かせ、人はレビューの方針を決める（羅針盤）進め方を取る。
+方針は、品質マップ（名前空間ごとのリスク・検証の手段・人が必ず見る箇所）と同じ発想で、
+エージェントが常に読むインストラクション（QUALITY.md）と、スルーできない仕組み（フック・CI）に落とす。
+方針案：NetDevInfraWiki の OTR_QualityCompass
+関連：MultiPurposeAuthSite の同名の Issue（相互参照しながら差を埋める）
 
-### 未決事項
+## エージェントの作業
+- [ ] `QUALITY.md` を作る（リポジトリのルート）
+  - 品質マップ（名前空間の単位）：`Public.Security.*`・`Framework.Authentication`・`Public.Db` を「高」〜「中〜高」とする案から始める
+  - 正の定義：期待値には根拠（仕様の該当箇所・Issue）を書く。外部の基準（CodeQL）を最終的な正とする
+  - 期待値の変更の定義：Golden の `Result*.txt` の変更、テストの削除、`[Ignore]`・`Assert.Ignore` などの追加
+  - レビューの観点（チェックリスト）：署名・暗号、SAML2・OAuth2 / OIDC のクライアント、DB（リテラル・識別子）
+  - フィードバックの輪：見つかった問題を、回帰テスト・観点・品質マップに戻す
+  - 別モデルによるレビュー：品質マップの「高」の名前空間に触れる変更は、書いたモデルとは別のモデルでレビューする
+- [ ] `AGENTS.md`・`CLAUDE.md` から `QUALITY.md` を読み込む（インストラクションにする）
+- [ ] 期待値の変更のトレーラー `Expectation-Change: <理由>` を規約にする
+- [ ] 段 1：Claude Code の PreToolUse フック（`.claude/settings.json`）で、期待値のファイルの編集を確認付きにする
+- [ ] 段 2：commit-msg フック（`.githooks/`）で、トレーラーの無い期待値の変更のコミットを拒否する
+- [ ] 段 3：GitHub Actions に、PR のコミットのトレーラーを検査するジョブを足す（develop・master 宛の PR）
+- [ ] NUnit・Golden の期待値に根拠を書く形式を、`Public.Security`・`Framework.Authentication` から入れる
 
-- 期待値の変更の**検出の範囲**：アサーションの緩和（値の比較を弱める等）は機械的な検出が難しい。どこまでを検出し、残りはレビューの観点にするか。
-- **別モデルの選び方**：同じ提供元の別モデルか、別の提供元のモデルか。
-- PreToolUse フックを、Claude Code 以外のエージェント（Copilot・Cursor など）でどう揃えるか（段 2・3 があるので、最終的には塞がる）。
+## 人の作業
+- [ ] 段 3 のジョブを、ブランチ保護の必須のチェックにする
+- [ ] 各自の手元で `git config core.hooksPath .githooks` を設定する（手順は QUALITY.md）
+- [ ] 品質マップのリスクと「人が必ず見る箇所」を確認する
+
+## 検討事項
+- アサーションの緩和（比較を弱めるなど）を、どこまで機械的に検出するか（残りはレビューの観点にする）
+- 別モデルのレビューで使うモデル（同じ提供元の別モデルか、別の提供元か）
+- Claude Code 以外のエージェントでの段 1 の扱い（段 2・3 で最終的には塞がる）
+
+## 完了条件
+- QUALITY.md・フック・CI がリポジトリにあり、トレーラーの無い期待値の変更が PR を通らない
+~~~
+
+#### MultiPurposeAuthSite
+
+~~~markdown
+# 品質の羅針盤（QUALITY.md・期待値の変更の承認・レビューの観点）の導入
+
+## 背景
+OpenTouryo の同名の Issue と同じ方針を、汎用認証サイトに入れる。
+方針案：NetDevInfraWiki の OTR_QualityCompass
+関連：OpenTouryo の同名の Issue（相互参照しながら差を埋める）
+
+## エージェントの作業
+- [ ] `QUALITY.md` を作る（リポジトリのルート）
+  - 品質マップ（名前空間の単位）：`Extensions.Sts`・`TokenProviders`・`SamlProviders`・`Controllers`・`Extensions.FIDO` を「高」とする案から始める
+  - 正の定義：TESTCASES.md の根拠・「検証」と「観測」の区別を正式な規約にする。適合性テスト（D-14）を最終的な正として位置付ける（導入は品質の向上の後）
+  - 期待値の変更の定義：TESTCASES.md の「検証」の行の削除・「観測」への移動、テストの削除、Skip の追加
+  - レビューの観点（チェックリスト）：SAML2（XSW・リプレイ・Audience・有効期限）、OIDC / OAuth2（state・nonce・redirect_uri の完全一致・PKCE・トークンの紐付け・alg の固定）
+  - フィードバックの輪：見つかった問題を、回帰テスト（`RT-<Issue>`）・観点・品質マップに戻す
+  - 別モデルによるレビュー：OpenTouryo と同じ
+- [ ] `AGENTS.md`・`CLAUDE.md` から `QUALITY.md` を読み込む
+- [ ] 期待値の変更のトレーラー `Expectation-Change: <理由>` を規約にする（OpenTouryo と共通）
+- [ ] 段 1：PreToolUse フック（`.claude/settings.json`）
+- [ ] 段 2：commit-msg フック（`.githooks/`）
+- [ ] 段 3：GitHub Actions を新設する（このリポジトリには、まだワークフローが無い）
+  - PR のコミットのトレーラーを検査するジョブ
+  - テストを変えたのに TESTCASES.md が作り直されていないことを検出するジョブ（TESTCASES.md は生成物のため）
+
+## 人の作業
+- [ ] GitHub Actions の有効化と、段 3 のジョブのブランチ保護の必須のチェック化
+- [ ] 各自の手元で `git config core.hooksPath .githooks` を設定する
+- [ ] 品質マップのリスクと「人が必ず見る箇所」を確認する
+
+## 検討事項
+- OpenTouryo と同じ
+- TESTCASES.md の作り直しを CI で行うか、検出だけにするか（E2E の実行には DB・コンテナが要る）
+
+## 完了条件
+- OpenTouryo と同じ
+~~~
 
 ## 参考
 

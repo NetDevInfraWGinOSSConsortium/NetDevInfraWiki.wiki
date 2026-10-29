@@ -50,7 +50,7 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 | コミット | `origin/develop` の新しいコミット。作業中ブランチ（`*_agent`）が `develop` にマージされたか | `git log <基準>..origin/develop`、`git branch -r` | 詳細なリリース情報の未リリース区間と「作業中ブランチ（develop に未マージ）」の節（マージされたら本文に統合）。`OTR_CurrentChallenges` の 5 の年ごとの表 |
 | タグ・Releases | 新しいバージョン・タグ（`03-30`・`02-10` など）、GitHub の Releases | `git tag`、`gh release list` | 利用者向け・詳細なリリース情報（未リリース → リリース済みへ）。**汎用認証サイトの 02-10 のリリースは、mpos の再構築の開始の合図**（開始は人の指示を待つ） |
 | Issue | 新しい Issue・閉じた Issue。`ANALYSIS.md` の項目の消化 | `gh issue list --state all`、`ANALYSIS*.md` の差分 | `OTR_CurrentChallenges`（課題の状況）、`OTR_CoreAndBranches`（D-14 など） |
-| 品質関連 | カバレッジ（`COVERAGE.md`）、テストケース一覧（`TESTCASES.md`）、期待値の変更（`Result*.txt`）、CodeQL のアラート、`QUALITY.md`・フック・CI の導入 | `git log`・`git show`、`gh api repos/<owner>/<repo>/code-scanning/alerts`（権限があれば） | `OTR_CurrentChallenges` の 7 の計測、`OTR_QualityCompass`（起票・導入の状況）、`OTR_DevInfraKPIandKGI` |
+| 品質関連 | カバレッジ（`COVERAGE.md`）、テストケース一覧（`TESTCASES.md`）、期待値の変更（`Result*.txt`）、CodeQL のアラート、`QUALITY.md`・フック・CI の導入（品質の羅針盤：OpenTouryo #640・MultiPurposeAuthSite #315 の進み具合） | `git log`・`git show`、`gh api repos/<owner>/<repo>/code-scanning/alerts`（権限があれば） | `OTR_CurrentChallenges` の 7 の計測、`OTR_QualityCompass`（起票・導入の状況）、`OTR_DevInfraKPIandKGI` |
 | エージェント資産 | `AGENTS.md`・`CODING.md`・`ANALYSIS.md` の変化、スキルの数 | `git diff <基準>..origin/develop -- '*.md'` | `OTR_CodingAgentAndDevInfra`、`OTR_GitHubRepositories` |
 | 依存関係 | 依存パッケージの更新・削除・リプレース | csproj の差分 | 詳細なリリース情報、`OTR_CoreAndBranches`（リプレースの事例） |
 
