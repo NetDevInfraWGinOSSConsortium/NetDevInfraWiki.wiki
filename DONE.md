@@ -6871,7 +6871,7 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
 - 詳細なリリース情報のファイル名を、コンセプトの V1〜V3 と紛らわしくないよう、プロダクトのメジャー・バージョンで改名した：\n  `OTR_ReleaseDetailsV1`・`V2`・`V3` → `OTR_ReleaseDetails01`・`02`・`03`（削除＆追加）。リンクする 10 ページと本ファイルを書き換えた。
 - `OTR_CurrentChallenges` に「7. AI 駆動開発の品質（検証の設計）」を追加した。\
   その後、`OTR_DevInfraKPIandKGI` に「AI 駆動開発の品質の指標」を定義し、7 に初回の計測（OpenTouryo・MultiPurposeAuthSite の `origin/develop` の Git 履歴、`COVERAGE.md`、`TESTCASES.md` から）を載せた。\
-  作者の見立て（テストの基盤の上でエージェントに書かせ、人はレビュー方針の羅針盤に徹する）を、Web の資料（TDD と LLM、AI レビューの産業事例、ImpossibleBench、Veracode、DORA 2025、Big Sleep）と、OpenTouryo の `SignedXml2` の修正（2026-10-19）の事例で裏付けた。
+  さらに、羅針盤の方針案 [`OTR_QualityCompass.md`](OTR_QualityCompass)（release、新規）を作った。品質マップ・正の定義・テストの保護・レビュー観点・フィードバックの輪・計測と、両リポジトリへの起票案。`OTR_Release` と 7 から参照した。\n  作者の見立て（テストの基盤の上でエージェントに書かせ、人はレビュー方針の羅針盤に徹する）を、Web の資料（TDD と LLM、AI レビューの産業事例、ImpossibleBench、Veracode、DORA 2025、Big Sleep）と、OpenTouryo の `SignedXml2` の修正（2026-10-19）の事例で裏付けた。
 
 ## dotnetdevelopmentinfrastructure
 

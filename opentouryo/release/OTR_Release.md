@@ -25,6 +25,7 @@ Open 棟梁（OpenTouryo）と汎用認証サイト（MultiPurposeAuthSite）の
 
 - [リリース・エンジニアリング](OTR_ReleaseEngineering)（リリースまでの流れ、エージェントと人の分担、リリース情報の作り方）
 - [バージョンアップの進め方](OTR_VersionUpgrade)（Open 棟梁を使ったアプリケーションの、Open 棟梁と targetFramework のバージョンアップ）
+- [品質の羅針盤（方針案）](OTR_QualityCompass)（エージェントに書かせる開発で、人が決めるレビューの方針。品質マップ・テストの保護・レビュー観点）
 - 関連（使い方）
   - [Open棟梁のバージョン番号付与ポリシー](OTR_VersioningPolicy)
   - [NuGet導入、NuGet登録](OTR_NuGetIntroduction)
