@@ -117,7 +117,8 @@
 
 ### OSSC
 
-- 部会メモ（2025年） - Open 棟梁 Wiki > 4-6月 セルフ＆オフライン部会（第42-44回）（`OTR_MeetingMemo2025.md`）
+- 部会メモ（2025年） - Open 棟梁 Wiki > 4-6月 セルフ＆オフライン部会（第42-44回）\
+  [旧 Open 棟梁 Wiki のページ](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882025%E5%B9%B4%EF%BC%89)（再構築の対象外）
 
 ---
 

@@ -6876,6 +6876,19 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
   さらに、羅針盤の方針案 [`OTR_QualityCompass.md`](OTR_QualityCompass)（release、新規）を作った。品質マップ・正の定義・テストの保護・レビュー観点・フィードバックの輪・計測と、両リポジトリへの起票案。`OTR_Release` と 7 から参照した。\
   作者の見立て（テストの基盤の上でエージェントに書かせ、人はレビュー方針の羅針盤に徹する）を、Web の資料（TDD と LLM、AI レビューの産業事例、ImpossibleBench、Veracode、DORA 2025、Big Sleep）と、OpenTouryo の `SignedXml2` の修正（2026-10-19）の事例で裏付けた。
 
+### 再構築対象外のリンク元の処理（2026-10-29）
+
+TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照していた 9 ページを処理した。
+
+| 予約ファイル名 | リンク元 | 処理 |
+| --- | --- | --- |
+| `OTR_HighReliabilityDesignPoints` | `MS_CloudApplicationArchitectureGuide`、`MS_RedundancyArchitecture` | [`MS_HighReliabilityDesignPoints`](MS_HighReliabilityDesignPoints) へ張替え |
+| `OTR_JenkinsSetup` | `MS_JenkinsSetup` | 注記化（旧 Wiki の URL） |
+| `OTR_IE11DialogDiffImport` | `DNET_GithubUseCases` | 注記化（旧 Wiki の URL） |
+| `OTR_MeetingMemo`・`2021`・`2022`・`2023`・`2025` | `DNET_DockerNetworking`、`DNET_MeetingMemo`、`MS_MigrationToDotNet8`、`MS_MigrationToDotNet10` | 注記化（旧 Wiki の URL）。`DNET_DockerNetworking` の移行メモも書き換えた |
+
+- 併せて、TODO.md の opentouryo の表のページ数を、現在のファイル数に直し、表の外に出ていた「保留」の行を計画の表に戻した。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）

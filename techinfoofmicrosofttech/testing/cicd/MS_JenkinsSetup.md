@@ -953,7 +953,9 @@ FxCop と Violations プラグインにより生成された結果をチェッ�
 - crontabの書き方\
   http://miya0.dyndns.org/pc/settei/crontab.html
 
-### Jenkins構築 - Open 棟梁 Wiki（`OTR_JenkinsSetup.md`）
+### Jenkins構築 - Open 棟梁 Wiki
+
+[旧 Open 棟梁 Wiki のページ](https://opentouryo.osscons.jp/index.php?Jenkins%E6%A7%8B%E7%AF%89)（再構築の対象外）
 
 > **移行メモ（リンク切れ）**: 本ページの `wiki.jenkins-ci.org` は\
 > **Jenkins 公式ドキュメント（`www.jenkins.io`）およびプラグイン サイト\

@@ -42,10 +42,10 @@
 
 | カテゴリ | フォルダ | インデックス ページ | 状況 |
 | --- | --- | --- | --- |
-| マーケティング | `opentouryo/marketing/` | `OTR_Marketing.md` | フェーズ1・6 で 13 ページ作成（建付けの変更による `OTR_SolutionSupport` を含む。DONE.md 参照） |
-| プロモーション | `opentouryo/promotion/` | `OTR_Promotion.md` | フェーズ2 で 9 ページ作成（DONE.md 参照） |
-| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | フェーズ3〜9 で 62 ページ作成（FAQ 7 ページを含む。DONE.md 参照） |
-| リリース | `opentouryo/release/` | `OTR_Release.md` | フェーズ10 で 9 ページ作成（利用者向けと、Git のタグ間の差分からの詳細。DONE.md 参照） |
+| マーケティング | `opentouryo/marketing/` | `OTR_Marketing.md` | 17 ページ（インデックス ページを含む。フェーズ1・6・11・12。`OTR_SolutionSupport`・`OTR_CurrentChallenges`・`OTR_CoreAndBranches` を含む。DONE.md 参照） |
+| プロモーション | `opentouryo/promotion/` | `OTR_Promotion.md` | 10 ページ（インデックス ページを含む。フェーズ2。DONE.md 参照） |
+| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | 63 ページ（インデックス ページ・FAQ 7 ページを含む。フェーズ3〜9。DONE.md 参照） |
+| リリース | `opentouryo/release/` | `OTR_Release.md` | 10 ページ（インデックス ページを含む。フェーズ10・12。利用者向けと、Git のタグ間の差分からの詳細、`OTR_QualityCompass`。DONE.md 参照） |
 | 汎用認証サイト | `opentouryo/mpos/` | `OTR_MPOS.md`（予定） | 保留（02-10 リリース以降、開始時期は指示待ち） |
 
 - インデックス ページは、AGENTS.md では各フォルダの `index.md` と記載されているが、\
@@ -67,11 +67,12 @@
 | ~~8~~ | ~~howtouse：残りの設計事項~~ | 完了（DONE.md 参照） | |
 | ~~9~~ | ~~howtouse：FAQ~~ | 完了（DONE.md 参照）。汎用認証サイトの FAQ は mpos で扱う | |
 | ~~10~~ | ~~release：リリース・エンジニアリングとリリース情報~~ | 完了（DONE.md 参照） | |
+| 保留 | mpos（汎用認証サイト） | `OTR_MPOS` ほか | 02-10 リリース以降。開始時期は指示待ち |
+| ~~保留~~ | ~~再構築対象外のリンク元の処理~~ | 完了（2026-10-29。下表） | |
 
+- ページ数は 2026-10-29 時点のファイル数。
 - howtouse は、OpenTouryoCodingAgentAssets のスキル（44 件）と `opentouryo-app-design` の設計事項を一通り網羅した。\
   以降は、スキルの追加・更新、旧 Wiki の個別トピック（FAQ 等）の要否を見て、必要に応じてフェーズを起こす。
-| 保留 | mpos（汎用認証サイト） | `OTR_MPOS` ほか | 02-10 リリース以降。開始時期は指示待ち |
-| 保留 | 再構築対象外のリンク元の処理 | — | 後でまとめて一括で行う（下表） |
 
 - フェーズ 5 以降のページ名は予定。情報源を読んだうえで、統合・分割することがある。
 
@@ -105,7 +106,9 @@ techinfoofmicrosofttech・dotnetdevelopmentinfrastructure 側の移行済みペ�
 | 部会メモ（2023年） | `OTR_MeetingMemo2023.md` | 同上 | DNET_MeetingMemo | 同上 |
 | 部会メモ（2025年） | `OTR_MeetingMemo2025.md` | 同上 | MS_MigrationToDotNet8, MS_MigrationToDotNet10, DNET_MeetingMemo | 同上 |
 
-- 再構築対象外のリンク元の処理は未実施（後でまとめて一括で行う）。
+- 再構築対象外のリンク元の処理は実施済み（2026-10-29）。\
+  注記化したものは、旧 Open 棟梁 Wiki の URL（ページ名を UTF-8 でパーセント エンコード）へのリンクにし、「再構築の対象外」と添えた。\
+  予約ファイル名は使わなくなったが、経緯として上表に残す。
 
 ## dotnetdevelopmentinfrastructure
 

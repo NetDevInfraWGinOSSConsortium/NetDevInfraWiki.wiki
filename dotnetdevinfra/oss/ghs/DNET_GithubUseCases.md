@@ -50,7 +50,7 @@ https://github.com/OpenTouryoProject/OpenTouryo/releases
 - また、パッチなども作成できる機能もあるもよう。
 
 - 参考
-  - IE11対応（ダイアログ表示機能）の差分取込の方法 - Open 棟梁 Wiki（`OTR_IE11DialogDiffImport.md`）
+  - [IE11対応（ダイアログ表示機能）の差分取込の方法 - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?IE11%E5%AF%BE%E5%BF%9C%EF%BC%88%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AD%E3%82%B0%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD%EF%BC%89%E3%81%AE%E5%B7%AE%E5%88%86%E5%8F%96%E8%BE%BC%E3%81%AE%E6%96%B9%E6%B3%95)（旧 Open 棟梁 Wiki。再構築の対象外）
     - https://github.com/OpenTouryoProject/OpenTouryo/compare/01-71...PartialUpgradeOfIE11Fromv01-71
 
 #### サポートの際にコードをポイントする。

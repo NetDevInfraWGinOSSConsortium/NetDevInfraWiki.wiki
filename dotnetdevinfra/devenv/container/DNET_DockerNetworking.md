@@ -63,7 +63,7 @@
 - ブリッジ・ネットワークを作成し、そこにコンテナを参加させる。
 - これにより、別々の[Dockerコンポーズ](DNET_DockerCompose)・ファイルのコンテナに接続可能になる。
 
-  > ※ 具体的には 部会メモ（`OTR_MeetingMemo.md`）の該当節を参照。
+  > ※ 具体的には [部会メモ](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2)（旧 Open 棟梁 Wiki。再構築の対象外）の該当節を参照。
 
 ### ホストへの接続
 
@@ -175,8 +175,7 @@ user: root
 >   [WSL → WSL2](MS_WSLToWSL2) /
 >   [Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork) に張り替えた。
 > - Open 棟梁 Wiki（opentouryo.osscons.jp）の「部会メモ」へのリンクは、
->   当該サイトが未移行のため予約ファイル名（`OTR_MeetingMemo.md`）で示し、
->   TODO.md に登録した。
+>   Open 棟梁 Wiki は再構築（移行ではない）の対象で、部会メモは再構築しないため、旧 Wiki の URL のままとした。
 
 ---
 

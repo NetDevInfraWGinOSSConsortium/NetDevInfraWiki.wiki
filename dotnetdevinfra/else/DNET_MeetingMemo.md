@@ -910,29 +910,29 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### 部会メモ（Open棟梁 Wiki）
 
-- 部会メモ（Open棟梁 Wiki）（`OTR_MeetingMemo.md`）
+- [部会メモ（Open棟梁 Wiki）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2)（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### 部会メモ（2020年）
 
-- 部会メモ（2020年）（`OTR_MeetingMemo.md` の該当節）
+- [部会メモ（2020年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2)（旧 Open 棟梁 Wiki。再構築の対象外）の該当節
 
 #### 部会メモ（2021年）
 
-- 部会メモ（2021年）（`OTR_MeetingMemo2021.md`）
+- [部会メモ（2021年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882021%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### 部会メモ（2022年）
 
-- 部会メモ（2022年）（`OTR_MeetingMemo2022.md`）
+- [部会メモ（2022年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882022%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### 部会メモ（2023年）
 
-- 部会メモ（2023年）（`OTR_MeetingMemo2023.md`）
+- [部会メモ（2023年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882023%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### <del>部会メモ（2024年）</del>
 
 #### 部会メモ（2025年）
 
-- 部会メモ（2025年）（`OTR_MeetingMemo2025.md`）
+- [部会メモ（2025年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882025%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
 
 > **移行メモ**
 >

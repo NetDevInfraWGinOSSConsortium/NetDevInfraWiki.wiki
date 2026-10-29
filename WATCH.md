@@ -73,8 +73,8 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 
 | リポジトリ | 基準の ref | コミット | 日付 | 備考 |
 | --- | --- | --- | --- | --- |
-| OpenTouryo | `origin/develop` | `89154f01` | 2026-10-22 | PR #635（4th_agent）のマージ。最新のタグ `03-20`。作業中ブランチ `5th_agent`（`f84e1192`、2026-10-29）は未マージ |
-| MultiPurposeAuthSite | `origin/develop` | `2b6e8802` | 2026-10-23 | PR #313（4th_agent）のマージ。最新のタグ `02-00`。作業中ブランチ `5th_agent`（`bd572781`、2026-10-29）は未マージ |
+| OpenTouryo | `origin/develop` | `8efc6e2f` | 2026-10-29 | PR #639（5th_agent。`f84e1192` まで）のマージ。最新のタグ `03-20`。マージ後の `5th_agent`（`16ae9b27`、2026-10-29。#640 の ph1-3）は未マージ |
+| MultiPurposeAuthSite | `origin/develop` | `2b6e8802` | 2026-10-23 | PR #313（4th_agent）のマージ。最新のタグ `02-00`。作業中ブランチ `5th_agent`（`0da6ec29`、2026-10-29。#294 のレビュー指摘の反映）は未マージ |
 | OpenTouryoCodingAgentAssets | `main` | `0f29d29` | 2026-09-03 | |
 | VerifyCaSkillsForOT | `main` | `fef435b` | 2026-09-04 | |
 | NorthwindDbSampleSpec | `main` | `6545f92` | 2026-08-05 | |

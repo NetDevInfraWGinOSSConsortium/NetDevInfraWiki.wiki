@@ -120,7 +120,7 @@ Azure Batch (HPC) 推しらしい。
 #### 自動修復機能の設計
 
 - [Polly](MS_Polly) ＋ [Pollyで足りていないサーバ実装](MS_Polly)
-- フェイル・オーバー（`OTR_HighReliabilityDesignPoints.md`）
+- フェイル・オーバー（[高信頼性設計のポイント](MS_HighReliabilityDesignPoints)）
 - パターン
   - [補正トランザクション](MS_CloudDesignPatterns)
   - [リーダー選択](MS_CloudDesignPatterns)
