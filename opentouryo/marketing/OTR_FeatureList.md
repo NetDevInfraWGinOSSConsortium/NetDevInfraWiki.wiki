@@ -4,8 +4,8 @@
 
 ## 概要
 
-Open 棟梁の機能を、スタック構成とコンセプトのバージョン（V1〜V3）の区分で俯瞰する。\
-V1〜V3 はコンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物である（[コンセプト](OTR_Concept)）。\
+Open 棟梁の機能を、スタック構成とコンセプトのバージョン（V1〜V4）の区分で俯瞰する。\
+V1〜V4 はコンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物である（[コンセプト](OTR_Concept)）。\
 個々の機能の使い方は[使い方](OTR_HowToUse)を参照。
 
 - Excel 版の機能一覧：[Functional_list.xlsx（OpenTouryoDocuments）](https://github.com/OpenTouryoProject/OpenTouryoDocuments/blob/master/documents/0_Introduction/ja-JP/Functional_list.xlsx)
@@ -49,6 +49,16 @@ V1〜V3 はコンセプトのバージョンで、プロダクト（アセンブ
 | --- | --- |
 | 各種レイヤ | デバイス（センサー・データの取得）、エッジ（MQTT / AMQP ブローカ、Node-RED）、ゲートウェイ（Apache Kafka、Azure IoT Hub / Event Hubs）、ストア（NoSQL、Azure ストレージ）、分散処理（Apache Spark）、AI / BI（ML.NET など） |
 | 処理方式とテンプレート | 共通基盤・共通レイヤ、[データ・パイプライン](DNET_DataPipeline)、ハブ＆メッセージ |
+
+### V4：AI 駆動の開発基盤
+
+| 区分 | 機能 |
+| --- | --- |
+| 方式の配布 | `AGENTS.md`・`CODING.md`・領域ごとの `ANALYSIS.md`、処理方式ごとのエージェント用スキルと導入スクリプト（OpenTouryoCodingAgentAssets） |
+| 検証の基盤 | NUnit・Golden（net48・net10.0・Linux）・3 方言の DB のテスト、カバレッジの自動集計、汎用認証サイトの E2E（根拠付きのテストケース一覧） |
+| 品質の羅針盤 | 品質マップ、期待値の変更の承認（フック・CI）、レビューの観点（[品質の羅針盤（方針案）](OTR_QualityCompass)） |
+| 変更の情報 | Git のタグ間の差分から作る詳細なリリース情報（バージョンアップを任せるときの入力。[リリース](OTR_Release)） |
+| スキルの検証 | エージェント用スキルの検証用リポジトリ、エージェントに渡す仕様のサンプル（Northwind） |
 
 ### 守備範囲の広がり
 

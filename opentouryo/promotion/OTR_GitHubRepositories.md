@@ -24,7 +24,7 @@
 
 ### 追加リポジトリ
 
-見出しの V1・V2（V2.5）は、コンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物である（[コンセプト](OTR_Concept)）。
+見出しの V1〜V4（V2.5 を含む）は、コンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物である（[コンセプト](OTR_Concept)）。
 
 #### V1（追加）
 
@@ -40,6 +40,25 @@
 | [MultiPurposeAuthSite](https://github.com/OpenTouryoProject/MultiPurposeAuthSite) | 汎用認証サイト。ASP.NET Identity と JWT による、OAuth 2.0 / OpenID Connect の IdP・STS |
 | OAuth2 / OIDC アーキテクチャ対応版 | 単体のリポジトリは無い。汎用認証サイト＋Frontend テンプレート（Web 系）＋Resource Server テンプレート |
 | 汎用モバイルバックエンド | 単体のリポジトリは無い。汎用認証サイト＋Frontend テンプレート（スマホ系）＋Resource Server テンプレート |
+
+#### V3
+
+| リポジトリ | 内容 |
+| --- | --- |
+| [DxCommon](https://github.com/OpenTouryoProject/DxCommon) | DX の共通部品。クラウドの IaC、エッジ（MQTT・AMQP のクライアント）、Jupyter Notebook など |
+| [DataPipeline](https://github.com/OpenTouryoProject/DataPipeline) | IoT 向けのデータ・パイプライン |
+| [HubAndMsgSrv](https://github.com/OpenTouryoProject/HubAndMsgSrv) | IoT 向けのハブ＆メッセージ・サービス |
+
+#### V4（AI 駆動の開発基盤）
+
+| リポジトリ | 内容 |
+| --- | --- |
+| [OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets) | コーディング・エージェント用のスキルと導入スクリプト（上記） |
+| [VerifyCaSkillsForOT](https://github.com/OpenTouryoProject/VerifyCaSkillsForOT) | Open 棟梁向けのエージェント用スキルの検証 |
+| [OpenTouryoVerifyCodingAgentSkills](https://github.com/OpenTouryoProject/OpenTouryoVerifyCodingAgentSkills) | 同上（実験と検証） |
+| [NorthwindDbSampleSpec](https://github.com/OpenTouryoProject/NorthwindDbSampleSpec) | エージェントに渡す、Northwind DB のサンプル・アプリの仕様 |
+| [CodingAgentPlayground](https://github.com/OpenTouryoProject/CodingAgentPlayground) | コーディング・エージェントの実験 |
+| [VerifyCodingAgentSkillsForOtTemplate](https://github.com/NetDevInfraWGinOSSConsortium/VerifyCodingAgentSkillsForOtTemplate) | Open 棟梁向けのエージェント用スキルを検証するためのテンプレート（開発基盤部会の Organization） |
 
 ### その他
 
