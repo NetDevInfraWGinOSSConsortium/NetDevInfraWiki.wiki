@@ -6863,11 +6863,15 @@ API 単体レベルの利用方法。各ページに「コーディング・エ�
   `OTR_FrontPage` のリリースの節にあった文字どおりの `\n` を、行末の `\` に直した。
 - [`OTR_CoreAndBranches.md`](OTR_CoreAndBranches)（marketing、新規）：作者のメモ「コアを持つことが強みで、枝葉は使い捨てが効く」を、\
   OpenTouryoProject・NetDevInfraWGinOSSConsortium のリポジトリ（ローカルのクローンと GitHub の一覧）と、Web の資料（GitHub の脆弱性の動向、Gartner のペース・レイヤー、依存更新エージェントの研究、VersiCode など）で検証した。\
-  `OTR_Marketing`（ソリューション提供のサポートの子）と `OTR_SolutionSupport` から参照した。
+  `OTR_Marketing`（ソリューション提供のサポートの子）と `OTR_SolutionSupport` から参照した。\
+  `OTR_KeyMessages` のメッセージ 3 の根拠に「コアがあるから、枝葉は速く作れて、捨てて作り直せる」を足し、言わないことに「何でも使い捨てでよい」を足した。
 - コンセプトのバージョンの書き分け：V1〜V3 はコンセプトのバージョンで、プロダクト（アセンブリ）のバージョン（`01-00`〜`03-xx`）とは別物。\
   旧 Wiki 由来の「1.x 系・2.x 系・3.x 系」を V1〜V3 に直し、`OTR_Concept` に注意書きを置いた\
   （`OTR_Concept`・`OTR_FeatureList`・`OTR_DevInfraProgramManagement`・`OTR_GitHubRepositories`・`OTR_VideoContents`・`OTR_ReleaseInfo`）。
 - 詳細なリリース情報のファイル名を、コンセプトの V1〜V3 と紛らわしくないよう、プロダクトのメジャー・バージョンで改名した：\n  `OTR_ReleaseDetailsV1`・`V2`・`V3` → `OTR_ReleaseDetails01`・`02`・`03`（削除＆追加）。リンクする 10 ページと本ファイルを書き換えた。
+- `OTR_CurrentChallenges` に「7. AI 駆動開発の品質（検証の設計）」を追加した。\
+  その後、`OTR_DevInfraKPIandKGI` に「AI 駆動開発の品質の指標」を定義し、7 に初回の計測（OpenTouryo・MultiPurposeAuthSite の `origin/develop` の Git 履歴、`COVERAGE.md`、`TESTCASES.md` から）を載せた。\
+  作者の見立て（テストの基盤の上でエージェントに書かせ、人はレビュー方針の羅針盤に徹する）を、Web の資料（TDD と LLM、AI レビューの産業事例、ImpossibleBench、Veracode、DORA 2025、Big Sleep）と、OpenTouryo の `SignedXml2` の修正（2026-10-19）の事例で裏付けた。
 
 ## dotnetdevelopmentinfrastructure
 
