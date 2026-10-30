@@ -12,7 +12,7 @@
   違いは、読み手にエージェントが加わることで、エージェントが読めて従える形（インストラクション・テストの規約・フック）に落とす。
 - **本ページは方針案**である。ここで固めた後、OpenTouryo と MultiPurposeAuthSite の両方のリポジトリに起票する（末尾の「起票案」）。
 
-> **状態**：方針案（2026-10-29）。主な方針は決定済み（下記）。**起票済み**（2026-10-29。[OpenTouryo #640](https://github.com/OpenTouryoProject/OpenTouryo/issues/640)、[MultiPurposeAuthSite #315](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/315)。本文は末尾の「起票案」）。数値は 2026-10 時点の `origin/develop`。
+> **状態**：方針案（2026-10-29）。主な方針は決定済み（下記）。**起票済み**（2026-10-29。[OpenTouryo #640](https://github.com/OpenTouryoProject/OpenTouryo/issues/640)、[MultiPurposeAuthSite #315](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/315)。本文は末尾の「起票案」）。汎用認証サイトへの導入は、エージェントによるレビューと修正（[#294](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/294)）の後になる見込み。数値は 2026-10 時点の `origin/develop`。
 
 ### 決定事項
 
