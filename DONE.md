@@ -6908,6 +6908,7 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - Open 棟梁の品質マップを `QUALITY.md` に合わせ、導入で決めたこと、正の定義の入れ方、3 段の状態、別モデルのレビューの実施、初回の計測、残りを追加した。
 - 「起票案」は「起票した本文（記録）」とした。ページの見出しから「（方針案）」を外し、`OTR_CurrentChallenges`・`OTR_FeatureList`・`OTR_Release` のリンクの表記を合わせた。
 - 続けて、`OTR_CurrentChallenges` の 7 に導入後の計測を追加し、残る課題と概要の表を更新した。`OTR_DevInfraKPIandKGI` の品質の指標に、トレーラーの割合、`[Basis]` の割合、別モデルのレビューの指摘を追加した。
+- さらに、汎用認証サイトの #294 のコミットを分析し、`OTR_CurrentChallenges` の 7 に「事例：人のリファクタリングから、エージェントのレビューへ」を追加した（`origin/5th_agent` の `69d1a932`）。
 
 ## dotnetdevelopmentinfrastructure
 
