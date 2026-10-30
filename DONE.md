@@ -6898,6 +6898,16 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - `OTR_QualityCompass`：汎用認証サイトへの導入の時期を状態の行に書いた。
 - `OTR_MPASReleaseInfo`：概要に位置付けを書いた。
 - `OTR_KeyMessages`：「言わないこと」に追加した。
+- 世間の感覚との比較を受けて、`OTR_CoreAndBranches` のアドバイザリーの文言を「本番利用は想定しない。修正は行うが、発行は約束しない」に改め、`OTR_CurrentChallenges` の 7 に、検収の意味と、この進め方が検証の途中であることを書いた。
+
+### 品質の羅針盤の状態の更新（2026-10-31）
+
+`OTR_QualityCompass` を、方針案から導入中の状態に更新した。
+
+- OpenTouryo は導入済み（#640、`origin/develop` の `0be547ca`）、MultiPurposeAuthSite は未着手（#315）。情報源は #640 の進捗報告と `QUALITY.md`（`gh` の参照系）。
+- Open 棟梁の品質マップを `QUALITY.md` に合わせ、導入で決めたこと、正の定義の入れ方、3 段の状態、別モデルのレビューの実施、初回の計測、残りを追加した。
+- 「起票案」は「起票した本文（記録）」とした。ページの見出しから「（方針案）」を外し、`OTR_CurrentChallenges`・`OTR_FeatureList`・`OTR_Release` のリンクの表記を合わせた。
+- 続けて、`OTR_CurrentChallenges` の 7 に導入後の計測を追加し、残る課題と概要の表を更新した。`OTR_DevInfraKPIandKGI` の品質の指標に、トレーラーの割合、`[Basis]` の割合、別モデルのレビューの指摘を追加した。
 
 ## dotnetdevelopmentinfrastructure
 
