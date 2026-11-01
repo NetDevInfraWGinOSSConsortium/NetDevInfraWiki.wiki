@@ -6910,6 +6910,7 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - 続けて、`OTR_CurrentChallenges` の 7 に導入後の計測を追加し、残る課題と概要の表を更新した。`OTR_DevInfraKPIandKGI` の品質の指標に、トレーラーの割合、`[Basis]` の割合、別モデルのレビューの指摘を追加した。
 - さらに、汎用認証サイトの #294 のコミットを分析し、`OTR_CurrentChallenges` の 7 に「事例：人のリファクタリングから、エージェントのレビューへ」を追加した（`origin/5th_agent` の `69d1a932`）。
 - `OTR_QualityCompass` の「2. 正の定義」に、検証（`[Basis]`）と観測（`[Observation]`）の分析（違い、使う場面、分ける理由、手法との関係、Open 棟梁の結果）を追加した。
+- `OTR_CurrentChallenges` の 7 に「エージェントはどの作業に向くか、律速はどこか（事実と仮説）」を追加した（2026-11-01）。Chen・Stratton の論文は原文の 2026-11-01 版で確認した（二次情報の数値は旧版のもので、使っていない）。
 
 ## dotnetdevelopmentinfrastructure
 
