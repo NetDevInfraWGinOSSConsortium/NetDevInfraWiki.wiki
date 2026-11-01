@@ -28,6 +28,8 @@ Web アプリケーションでの二重送信・戻る・リロードなどの�
 - 仕組み：マスタページの隠しフィールド `RequestTicketGuid` と、Session 上のキュー（世代管理）をサーバで突き合わせる。
 - 検出すると例外になるが、**セッションは解放せず、業務は続行できる**。
 
+![リクエスト チケットの照合と更新](OTR_IllegalOperationPrevention_1.png)
+
 | 設定キー | 内容 |
 | --- | --- |
 | `FxRequestTicketGuidMaxQueueLength` | 世代数（実質「戻るを何段まで許すか」）。0 以下で OFF |

@@ -11,6 +11,10 @@
 
 ## 詳細
 
+### 文字コードとエンコーディングの関係
+
+![ASP.NET・DBMS・ファイルの文字コードとエンコーディング](OTR_CharacterEncoding_1.png)
+
 ### Open 棟梁の文字チェック部品（`Public.Str`）
 
 | 部品 | 用途 |

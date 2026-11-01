@@ -86,7 +86,12 @@
   Open 棟梁も、UI サブシステム（通信制御機能）やデータアクセス（[クロスDB対応](MS_CrossDBSupport)、[ADO.NET vs ORM](MS_ADONETVsORM)）がコンパチブルになっている。
 - 移行性：クロスプラットフォームである方がよい。
   - Open 棟梁は .NET Framework 4.8 と .NET 10.0 の両方を対象とし、.NET 版は Linux 上でも動作する（2026 年 10 月時点）。
-  - テンプレートを PaaS 化し、その後ゲートキーパー・デザインパターンに適合させた事例がある。
+  - テンプレートを PaaS 化し、その後ゲートキーパー・デザインパターンに適合させた事例がある。\
+    次の 2 つの図は、当時の Microsoft Azure の Web / Worker ロールでの事例である。
+
+    ![Azure の PaaS でプロジェクト・テンプレートを適用した事例](OTR_DevInfraKPIandKGI_1.png)
+
+    ![セキュリティ対策で処理方式を変更した事例（ゲートキーパー）](OTR_DevInfraKPIandKGI_2.png)
 
 #### AI 駆動開発の品質の指標
 

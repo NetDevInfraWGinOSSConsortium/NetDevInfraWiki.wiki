@@ -6914,6 +6914,33 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - MultiPurposeAuthSite の #315 の完了（`origin/develop` の `d72c6a0f`）を、`OTR_QualityCompass`・`OTR_CurrentChallenges` に反映した。手元の `origin/develop` が古かったために誤っていた「未マージの 94 コミット」も直した。`OTR_MPASReleaseInfo`・`OTR_MPASReleaseDetails` の作業中ブランチの節には、マージ済みの注を付けた（本文への統合は未）。`WATCH.md` の基準を更新した。
 - 太字が崩れていた箇所の `**` の外側に半角空白を入れた（2026-11-01。C-2 案）。規則を `AGENTS.md` に追加した。作業用の文書（`DONE`・`TODO` など）は対象外。
 
+### 再構築ページの画像（第 1 回、2026-11-01）
+
+`_dump/opentouryo_20260729` で参照されていた画像 163 枚のうち、移行済みは 9 枚だった。情報源と記録したページの 18 枚を確認し、15 枚を掲載した。
+
+| 再構築ページ | 掲載 | 元の画像 |
+| --- | ---: | --- |
+| `OTR_Concept` | 4 | `framework1`・`framework2`・`fx_image11_s`・`fx_image12_s`（後の 2 枚は V1 の当時の図として） |
+| `OTR_ProcessingSequence` | 2 | `OnlineSequence`・`OnlineSequence2` |
+| `OTR_DevInfraKPIandKGI` | 2 | `image1`・`image2`（当時の事例として） |
+| `OTR_DataAccessDesign` | 1 | `timestamp` |
+| `OTR_BatchProcessing` | 1 | `BatchSequence` |
+| `OTR_IllegalOperationPrevention` | 1 | `IllegalOperationPreventingFunction` |
+| `OTR_StateManagement` | 1 | `cmninfo` |
+| `OTR_CharacterEncoding` | 1 | `CharacterCodeAndEncoding` |
+| `OTR_CommonParts` | 1 | `tool`（ツールは `Tests/Else/EncAndDecUtil` に現存） |
+| `OTR_ScreenComposition` | 1 | `ComponentsThatMakeupScreen` |
+
+掲載しなかった 3 枚
+
+| 元の画像 | 元ページ | 理由 |
+| --- | --- | --- |
+| `fx_image22_s` | コンセプト | 「現在開発中」の mBaaS・Cordova テンプレートの図で、現状と合わない |
+| `fx_image23_s` | コンセプト | 汎用認証サイトをビジネスの立ち上げの支援として描く図で、リファレンス実装という現在の位置付けと合わない |
+| `rc_fx_s` | 非同期呼出フレームワーク | P 層フレームワークの対象に WPF を含めており、`OTR_RichClientAsync` の説明と合わない |
+
+残り：移行先が記録に無い 76 枚（元ページごとに確認）、mpos の範囲の 60 枚（再構築の開始のときに扱う）。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）

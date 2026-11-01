@@ -48,6 +48,10 @@ Open 棟梁の `Public` 名前空間（`Touryo.Infrastructure.Public.<カテゴ�
 
 - net10.0 では、`IdentityImpersonation`（[区間偽装のサンプル](OTR_IntervalImpersonationSample)）と CNG ベースの ECDH 鍵交換はビルドされない。
 
+部品の動作は、暗号化・復号化ツール（`root/programs/CS/Frameworks/Tests/Else/EncAndDecUtil`）で確かめられる。
+
+![暗号化・復号化ツール](OTR_CommonParts_1.png)
+
 ### ファイル・IO（`Public.IO`）
 
 | クラス | 用途 | ランタイム |
