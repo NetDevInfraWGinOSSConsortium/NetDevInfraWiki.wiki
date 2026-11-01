@@ -101,7 +101,7 @@ https://www.youtube.com/watch?v=9uGS1ak_FGg
 
 > **補足（`git checkout` は 2 つに分かれた）**: 上記の\
 > `git checkout -- <file>`（復元）と `git checkout <commit>`（切替）は、\
-> Git 2.23 以降 **`git restore`（復元）と `git switch`（切替）**に\
+> Git 2.23 以降 **`git restore`（復元）と `git switch`（切替）** に\
 > 分離された。`git checkout` も引き続き使えるが、\
 > 用途が 2 つ混ざっていて分かりにくいため、新しいコマンドが推奨される。\
 > [模擬試験](MS_GitHubFoundationsPracticeExam)の\

@@ -88,7 +88,7 @@ Hudson は Sun Microsystems の下でオープンソースとして開発され�
 > 外部の Servlet コンテナへ配置する運用は一般的ではない。
 >
 > また、設定は GUI ではなく\
-> **`Jenkinsfile`（Pipeline as Code）**でリポジトリに置くのが現在の標準。\
+> **`Jenkinsfile`（Pipeline as Code）** でリポジトリに置くのが現在の標準。\
 > Multibranch Pipeline を使えば、ブランチごとに自動でジョブが作られる。
 
 ### Jenkins構築手順

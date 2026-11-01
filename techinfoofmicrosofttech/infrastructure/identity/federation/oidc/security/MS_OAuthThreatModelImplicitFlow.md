@@ -103,7 +103,7 @@ SSL/TLS の利用
   攻撃者のスクリプトの有効性を低下させる。
 
 > **補足（現在の手段）**: 「スクリプトの改ざんの確認処理」は、現在は\
-> **SRI（Subresource Integrity）**として\
+> **SRI（Subresource Integrity）** として\
 > `<script integrity="sha384-...">` で宣言的に書ける。\
 > 併せて [Content-Security-Policy](MS_ContentSecurityPolicy) で\
 > 読み込み元を制限するのが定石である。

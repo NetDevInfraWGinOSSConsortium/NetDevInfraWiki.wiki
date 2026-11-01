@@ -6911,6 +6911,8 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - さらに、汎用認証サイトの #294 のコミットを分析し、`OTR_CurrentChallenges` の 7 に「事例：人のリファクタリングから、エージェントのレビューへ」を追加した（`origin/5th_agent` の `69d1a932`）。
 - `OTR_QualityCompass` の「2. 正の定義」に、検証（`[Basis]`）と観測（`[Observation]`）の分析（違い、使う場面、分ける理由、手法との関係、Open 棟梁の結果）を追加した。
 - `OTR_CurrentChallenges` の 7 に「エージェントはどの作業に向くか、律速はどこか（事実と仮説）」を追加した（2026-11-01）。Chen・Stratton の論文は原文の 2026-11-01 版で確認した（二次情報の数値は旧版のもので、使っていない）。
+- MultiPurposeAuthSite の #315 の完了（`origin/develop` の `d72c6a0f`）を、`OTR_QualityCompass`・`OTR_CurrentChallenges` に反映した。手元の `origin/develop` が古かったために誤っていた「未マージの 94 コミット」も直した。`OTR_MPASReleaseInfo`・`OTR_MPASReleaseDetails` の作業中ブランチの節には、マージ済みの注を付けた（本文への統合は未）。`WATCH.md` の基準を更新した。
+- 太字が崩れていた箇所の `**` の外側に半角空白を入れた（2026-11-01。C-2 案）。規則を `AGENTS.md` に追加した。作業用の文書（`DONE`・`TODO` など）は対象外。
 
 ## dotnetdevelopmentinfrastructure
 

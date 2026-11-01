@@ -154,7 +154,7 @@
 > | 削除 | 全件削除なら `DELETE` より `TRUNCATE TABLE`。条件付きなら**パーティションの切り替え**（[SQL Server パーティション分割](MS_SQLServerPartitioning)） |
 > | 一括更新・削除 | EF Core 7 以降の `ExecuteUpdate` / `ExecuteDelete`、または生 SQL（[Entity Framework](MS_EntityFramework)） |
 >
-> 特に**パーティションの切り替え（`ALTER TABLE ... SWITCH`）**は、\
+> 特に**パーティションの切り替え（`ALTER TABLE ... SWITCH`）** は、\
 > メタデータ操作だけで完了するため、\
 > 大量データの投入・削除を**ほぼ瞬時に**行える。
 

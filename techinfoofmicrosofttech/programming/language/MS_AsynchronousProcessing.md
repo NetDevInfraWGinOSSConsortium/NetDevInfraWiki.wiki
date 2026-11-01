@@ -90,7 +90,7 @@
 > `WebClient.DownloadStringAsync` + `DownloadStringCompleted` が典型例。
 >
 > なお、`Control.Invoke` / `BeginInvoke` は EAP そのものというより、\
-> **「UI スレッドへのマーシャリング」**の仕組みである。\
+> **「UI スレッドへのマーシャリング」** の仕組みである。\
 > [Windows Forms](MS_WindowsForms) / [WPF](MS_WPF)では\
 > **UI 要素にアクセスできるのは UI スレッドだけ**という制約があり、\
 > ワーカースレッドから UI を触るとこれで戻す必要がある。

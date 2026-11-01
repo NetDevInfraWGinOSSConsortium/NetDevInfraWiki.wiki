@@ -99,7 +99,7 @@ YES/NO の確認
 > var targets = Prompt.MultiSelect("対象", items, pageSize: 10, minimum: 1);
 > ```
 >
-> **`Validators`（入力検証）**が用意されている点が実務的である。
+> **`Validators`（入力検証）** が用意されている点が実務的である。
 >
 > ```csharp
 > var mail = Prompt.Input<string>("メール", validators: new[]

@@ -269,10 +269,10 @@ Azure Databricks のチュートリアル。
 
 > **補足（旧 CLI は非推奨）**: `pip install databricks-cli` で入る\
 > **レガシー CLI（0.x 系）は非推奨**となり、現在は\
-> Go 実装の **Databricks CLI（v0.2xx 以降）**に置き換わっている\
+> Go 実装の **Databricks CLI（v0.2xx 以降）** に置き換わっている\
 > （`databricks fs cp` などのコマンド体系は概ね維持されている）。\
 > また、個人用アクセス トークン（PAT）より\
-> **OAuth（U2M / M2M）**による認証が推奨されるようになっている。
+> **OAuth（U2M / M2M）** による認証が推奨されるようになっている。
 
 ## Scala
 
@@ -402,7 +402,7 @@ Notebook のセルに記述可能。\
 > なお `wasbs://` は\
 > [.NET for Apache Sparkのデータ接続](MS_DotNetForApacheSparkDataAccess)でも\
 > 触れたとおり**非推奨**で、現在は\
-> **`abfss://`（Azure Data Lake Storage Gen2）**を使う。\
+> **`abfss://`（Azure Data Lake Storage Gen2）** を使う。\
 > 認証も SAS トークンではなく、Unity Catalog の\
 > ストレージ資格情報やマネージド ID を使うのが現在の作法である。
 

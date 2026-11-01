@@ -100,7 +100,7 @@ for [Git](MS_Git) プラグイン
     /usr/bin に、シンボリックリンクを作成すること\
     (例: sudo ln -s /opt/local/bin/git /usr/bin/git).
 
-> **移行メモ（体裁）**: 移行元では「'git' コマンド**）**が通常のパスで」と\
+> **移行メモ（体裁）**: 移行元では「'git' コマンド **）** が通常のパスで」と\
 > **対応しない閉じ括弧**が入っていたため削除した。\
 > なお、この項の記述は Jenkins 公式ドキュメントの\
 > **Unix 系向けの説明を引いたもの**であり、\
@@ -827,7 +827,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Doxygen+Plugin
 > **移行メモ（アンカー ID の重複）**: 移行元では\
 > 「Publish HTML reports プラグインの設定」「Report Violations プラグインの設定」\
 > 「E-Mail Notification プラグインの設定」の 3 節が\
-> **同じアンカー ID（`#k4e672c6`）**になっていた（PukiWiki 側の不整合）。\
+> **同じアンカー ID（`#k4e672c6`）** になっていた（PukiWiki 側の不整合）。\
 > 見出しはそのまま移行した。
 
 ## ビルドの実行と確認

@@ -12,7 +12,7 @@ AutoMapper について。
 - 評価後の感想は、少々微妙だった（ので[自作](https://github.com/OpenTouryoProject/OpenTouryo/issues/290)した）。
 
 > **補足（用途）**: AutoMapper は\
-> **オブジェクト間の詰め替え（Object-Object Mapping）**を規約ベースで自動化する\
+> **オブジェクト間の詰め替え（Object-Object Mapping）** を規約ベースで自動化する\
 > ライブラリで、DB アクセスそのものを行うものではない。
 >
 > 典型的な用途は、

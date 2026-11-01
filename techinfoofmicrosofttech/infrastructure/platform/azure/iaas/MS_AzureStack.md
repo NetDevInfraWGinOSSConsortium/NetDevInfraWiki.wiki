@@ -85,7 +85,7 @@ IoT Edge コンピューティングのワークロードを実行
 >    → 管理面（RBAC、Policy、Monitor、Defender）だけが Azure に統合される
 > ```
 >
-> つまり **Arc は「機能を持ってくる」のではなく「管理を寄せる」**もの。\
+> つまり **Arc は「機能を持ってくる」のではなく「管理を寄せる」** もの。\
 > [Azure Policy](MS_AzurePolicy) や [Azure Monitor](MS_AzureMonitor)、\
 > [Defender for Cloud](MS_AzureSecurityCenter) を\
 > **オンプレミスや AWS/GCP のリソースにも適用できる**のが利点で、\

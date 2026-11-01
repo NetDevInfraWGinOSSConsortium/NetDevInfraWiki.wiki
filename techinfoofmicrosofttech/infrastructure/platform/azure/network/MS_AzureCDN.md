@@ -9,7 +9,7 @@
 Azure の CDN（Content Delivery Network）について。
 
 > **補足（最新化 / 重要）**: 本ページの内容は\
-> **Azure CDN（Verizon / Akamai / Microsoft の各 SKU）**を前提としているが、\
+> **Azure CDN（Verizon / Akamai / Microsoft の各 SKU）** を前提としているが、\
 > 現在この製品ラインは終息に向かっている。
 >
 > | SKU | 現況 |

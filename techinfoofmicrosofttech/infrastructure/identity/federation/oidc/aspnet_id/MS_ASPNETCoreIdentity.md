@@ -92,7 +92,7 @@
   - 汎用認証サイトでは、[ASP.NET Identity](MS_ASPNETIdentity) の Razor 画面を移植できた。
 
 > **補足**: 2.1 以降の既定は\
-> **`Microsoft.AspNetCore.Identity.UI`（Razor Class Library）**であり、\
+> **`Microsoft.AspNetCore.Identity.UI`（Razor Class Library）** であり、\
 > 画面はアセンブリに埋め込まれていて**プロジェクトには見えない**。\
 > カスタマイズしたい画面だけを
 >

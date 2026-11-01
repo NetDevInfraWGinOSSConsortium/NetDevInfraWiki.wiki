@@ -340,8 +340,8 @@ az iot hub monitor-events --output table -p all -n OsscJpDevInfra
     - シミュレータの生成のセッション（≒タブ）でも確認可能。
 
 > **補足（desired と reported）**: デバイス ツインのプロパティは\
-> **desired（クラウドが「こうしてほしい」と書く側）**と\
-> **reported（デバイスが「今こうです」と書き返す側）**に分かれている。\
+> **desired（クラウドが「こうしてほしい」と書く側）** と\
+> **reported（デバイスが「今こうです」と書き返す側）** に分かれている。\
 > 上のコマンドが更新するのは前者、確認しているのは後者であり、\
 > **デバイスが desired を受け取って反映し、reported に書き戻す**まで\
 > 両者は一致しない。
@@ -467,7 +467,7 @@ Node.js のサンプルが多いが、やっぱり C# を選択。
 > **補足（Time Series Insights は終了）**: Azure Time Series Insights は\
 > **2024 年 7 月に提供終了**した。\
 > 時系列データの蓄積・可視化は、現在\
-> **Azure Data Explorer** や **Microsoft Fabric（Real-Time Intelligence）**が\
+> **Azure Data Explorer** や **Microsoft Fabric（Real-Time Intelligence）** が\
 > 引き継いでいる。
 
 ## 参考

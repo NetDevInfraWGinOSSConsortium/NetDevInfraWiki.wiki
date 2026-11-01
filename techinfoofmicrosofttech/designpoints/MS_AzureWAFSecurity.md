@@ -104,7 +104,7 @@ https://learn.microsoft.com/ja-jp/azure/well-architected/security/principles
 
 > **補足（最新化 / W-AF の柱の再編）**: Azure Well-Architected Framework は\
 > その後改訂され、セキュリティの柱は\
-> **CIA トライアド（機密性・完全性・可用性）**を軸に整理し直されている。\
+> **CIA トライアド（機密性・完全性・可用性）** を軸に整理し直されている。\
 > チェックリストの項目名は変わったが、\
 > 上記の設計原則（ID を主軸に、ネイティブ制御を使い、ゼロトラストを前提に）\
 > という骨子は変わっていない。
@@ -299,7 +299,7 @@ https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/govern/
 > [Azure AD](MS_AzureActiveDirectory) を同期する場合、\
 > **オンプレ側が侵害されるとクラウド側も巻き添えになる**。\
 > したがって、クラウドの全体管理者・特権ロールに就くアカウントは\
-> **クラウド専用（クラウドオンリー ID）**として作り、同期対象から外す。\
+> **クラウド専用（クラウドオンリー ID）** として作り、同期対象から外す。\
 > これは [Azure Subscriptionの管理@エンプラ](MS_AzureSubscriptionMgmt) の\
 > 「VDC 専用ディレクトリ」の議論と同じ動機である。
 
@@ -541,7 +541,7 @@ https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/govern/
 3. OA 環境からの分離とハードニング（堅牢化）の推進
 
 > **移行メモ（誤字）**: 原文の「バードニング」は\
-> **ハードニング（hardening、堅牢化）**の誤記と判断し修正した。
+> **ハードニング（hardening、堅牢化）** の誤記と判断し修正した。
 
 > **補足（この Fit & Gap こそが FgCF の核心）**: 一般的な W-AF の解説は\
 > 「あるべき姿」を述べるだけで終わるが、この節は\

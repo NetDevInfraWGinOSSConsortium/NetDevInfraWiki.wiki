@@ -58,7 +58,7 @@ ildasm を使用して .NET アセンブリの targetFramework を確認でき�
 > | **PowerShell（リフレクション）** | 追加インストール不要 |
 > | **`ilspycmd` / ILSpy** | **クロスプラットフォーム**。逆コンパイルもできる |
 > | `monodis --assembly` | Mono 系 |
-> | `dotnet-counters` 等ではなく**`dotnet --info`** | 実行環境側を見る場合 |
+> | `dotnet-counters` 等ではなく **`dotnet --info`** | 実行環境側を見る場合 |
 > | `System.Reflection.Metadata` | 自作ツールに組み込む場合 |
 >
 > **① PowerShell で確認する（最も手軽）**

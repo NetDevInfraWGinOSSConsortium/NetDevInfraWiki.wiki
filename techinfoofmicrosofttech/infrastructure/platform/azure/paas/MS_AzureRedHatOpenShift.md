@@ -16,7 +16,7 @@
 > 本文は参考リンク 1 件のみである。\
 > 以下の補足で概要を補っておく。
 
-> **補足（ARO とは何か）**: **Azure Red Hat OpenShift（ARO）**は、\
+> **補足（ARO とは何か）**: **Azure Red Hat OpenShift（ARO）** は、\
 > **Red Hat OpenShift を Azure 上のマネージド サービスとして提供**するものである。\
 > Microsoft と Red Hat が**共同で運用・サポート**する点が特徴で、\
 > 障害時の窓口が一本化される。

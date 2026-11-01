@@ -58,7 +58,7 @@
 >
 > つまり、Office Script が向くのは\
 > **「Excel のシートに対する定型的な整形・集計を、\
-> Power Automate のフローの一工程として実行する」**用途である。\
+> Power Automate のフローの一工程として実行する」** 用途である。\
 > VBA が担っていた「1 つのブックで業務アプリを作る」用途は、\
 > Office Script ではなく [Power Apps](MS_PowerApps) 側の領分になる。
 

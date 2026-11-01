@@ -70,7 +70,7 @@
 
 > **補足**: `wl.*` は旧 Live Connect のスコープで、\
 > Microsoft Graph（`openid profile email User.Read`）に置き換わった。\
-> 現在は **Microsoft ID プラットフォーム（v2.0 エンドポイント）**を使う。
+> 現在は **Microsoft ID プラットフォーム（v2.0 エンドポイント）** を使う。
 
 #### Google アカウント
 

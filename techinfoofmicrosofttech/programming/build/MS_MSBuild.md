@@ -115,7 +115,7 @@ Failed to load msbuild Toolset Could not load file or assembly 'Microsoft.Build,
 > 【15.0〜】C:\Program Files\Microsoft Visual Studio\2022\<エディション>\MSBuild\Current\Bin\MSBuild.exe
 > ```
 >
-> このため **CI サーバで「MSBuild が見つからない」**という問題が起きた。\
+> このため **CI サーバで「MSBuild が見つからない」** という問題が起きた。\
 > 現在の対処は次のいずれか。
 >
 > | 手段 | 用途 |
@@ -184,7 +184,7 @@ devenv でのビルドと比べ、チラホラと、エラーが起きる。
 >
 > 対処は、
 >
-> - エクスプローラーのプロパティで**［許可する］にチェック**、
+> - エクスプローラーのプロパティで **［許可する］にチェック**、
 > - PowerShell で **`Unblock-File`** を再帰実行、
 >
 > ```powershell

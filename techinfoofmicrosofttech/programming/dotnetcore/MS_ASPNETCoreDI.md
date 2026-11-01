@@ -32,7 +32,7 @@
 > **`AddSingleton`** の誤記と判断し修正した。
 
 > **補足（`Startup.cs` は無くなった／最新化）**: 本節が前提とする\
-> **`Startup` クラス（`ConfigureServices` / `Configure`）**は、\
+> **`Startup` クラス（`ConfigureServices` / `Configure`）** は、\
 > **.NET 6 の最小ホスティング モデルにより、既定では生成されなくなった**。
 >
 > | | 〜.NET 5 | **.NET 6 以降** |

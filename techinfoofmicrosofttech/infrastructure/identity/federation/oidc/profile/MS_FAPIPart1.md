@@ -48,7 +48,7 @@
 
 - 「ハッシュ関数」には、**`S256`** を使用する。
 - 「アプリケーション間通信」には\
-  **「Claimed Https Scheme URI Redirection」**を使用する\
+  **「Claimed Https Scheme URI Redirection」** を使用する\
   （[OAuth 2.0 for Native Apps](MS_OAuthForNativeApps)を参照）。
 
 ### 要件

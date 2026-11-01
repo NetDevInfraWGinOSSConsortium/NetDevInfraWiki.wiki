@@ -65,7 +65,7 @@ major.minor.build.revision の形式で付与する。
 ※ NuGet のバージョン番号（[NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment)）には存在しない。
 
 > **補足（.NET 方式とセマンティック バージョニングの対応）**: .NET の\
-> 4 桁方式と、[NuGet](MS_NuGet) が採る **SemVer（3 桁 ＋ プレリリース）**は\
+> 4 桁方式と、[NuGet](MS_NuGet) が採る **SemVer（3 桁 ＋ プレリリース）** は\
 > 桁数が違うため、対応関係を押さえておく必要がある。
 >
 > ```
@@ -185,7 +185,7 @@ major.minor.build.revision の形式で付与する。
 > **補足（AssemblyInfo.cs が消えた）**: SDK 形式のプロジェクトでは、\
 > **`AssemblyInfo.cs` が自動生成される**ようになった。\
 > このため、旧形式から移行した際に\
-> **「同じ属性が二重定義されている」というエラー（CS0579）**が出ることがある。
+> **「同じ属性が二重定義されている」というエラー（CS0579）** が出ることがある。
 >
 > ```xml
 > <!-- 旧 AssemblyInfo.cs を残したい場合 -->

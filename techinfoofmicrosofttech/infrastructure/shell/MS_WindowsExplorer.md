@@ -19,7 +19,7 @@
 ## 詳細
 
 > **補足（呼称の変遷）**: 「Windows Explorer」は Windows 8 で\
-> **ファイル エクスプローラー（File Explorer）**に改称された。\
+> **ファイル エクスプローラー（File Explorer）** に改称された。\
 > ただし実行ファイル名は現在も `explorer.exe` のままで、\
 > [Windows shell](MS_WindowsShell) 全体のホスト プロセスも兼ねている。
 

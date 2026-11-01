@@ -237,7 +237,7 @@ Microsoft Learn の「Reporting Services ツール」を参照。
 > - **ダッシュボード・分析（対話的）** → Power BI
 >
 > となる。Power BI にも SSRS 由来の\
-> **「ページ分割されたレポート」（Paginated Report）**が統合されており、\
+> **「ページ分割されたレポート」（Paginated Report）** が統合されており、\
 > RDL 資産をクラウドへ持ち込む経路が用意されている。
 
 ---

@@ -37,7 +37,7 @@
 > **補足（最新化）**: 現在は **診断設定（Diagnostic settings）** から\
 > [Log Analytics](MS_LogAnalytics) / ストレージ / [Event Hubs](MS_AzureEventHubs) へ送出する。\
 > 従来の `AzureFirewallApplicationRule` / `AzureFirewallNetworkRule` などの\
-> カテゴリに加え、現在は**構造化ログ（Resource Specific テーブル）**が推奨されている。
+> カテゴリに加え、現在は**構造化ログ（Resource Specific テーブル）** が推奨されている。
 
 ### ルール・コレクション
 

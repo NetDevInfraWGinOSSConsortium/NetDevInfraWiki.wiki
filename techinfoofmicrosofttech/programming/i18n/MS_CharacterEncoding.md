@@ -99,7 +99,7 @@
 > var sjis = Encoding.GetEncoding("shift_jis");   // または 932
 > ```
 >
-> **「.NET Core に移行したら CSV が読めなくなった」**という現象は、\
+> **「.NET Core に移行したら CSV が読めなくなった」** という現象は、\
 > ほぼこれが原因である\
 > （[.NET Coreへの移行](MS_MigrationToDotNetCore)）。
 >

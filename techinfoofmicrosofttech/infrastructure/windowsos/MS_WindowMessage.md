@@ -357,7 +357,7 @@ WndProc のサブクラス化とは、WndProc の置き換えと、\
 
 HWND_TOP を指定し SetWindowPos を呼び出す（RIT に接続する VIQ を変更可能）
 
-> **移行メモ（表記）**: 移行元の「HWND**＿**TOP」（全角アンダースコア）を\
+> **移行メモ（表記）**: 移行元の「HWND **＿** TOP」（全角アンダースコア）を\
 > 半角の `HWND_TOP` に修正した。
 
 #### SetWindowPos

@@ -384,7 +384,7 @@ https://github.com/OpenTouryoProject/SampleProgram/issues/3
 >
 > 参考リンクの「キャッシュの問題」は前者の話で、\
 > 「別の処理が DB を更新したのに、`DbContext` は古い値を返す」という現象。\
-> 対策は**`DbContext` を長生きさせない**ことに尽きる\
+> 対策は **`DbContext` を長生きさせない**ことに尽きる\
 > （読み取り専用なら `AsNoTracking()` も有効）。
 
 ### Entity Dataモデルのサイズ

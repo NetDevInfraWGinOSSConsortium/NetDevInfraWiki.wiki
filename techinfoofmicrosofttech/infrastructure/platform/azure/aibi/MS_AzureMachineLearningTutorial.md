@@ -10,7 +10,7 @@
 [Azure Machine Learning](MS_AzureMachineLearning)（AzML）のチュートリアル。
 
 > **補足（3 つの入口）**: 本ページの「学習と推論」は、AzML の\
-> **Automated ML（自動）／Designer（GUI）／Notebooks（コード）**という\
+> **Automated ML（自動）／Designer（GUI）／Notebooks（コード）** という\
 > 3 つの入口をそれぞれ試す構成になっている。\
 > どれを使っても、後段の「モデルの登録 → デプロイ」は共通である\
 > （「[Azure Machine Learningのモデルのデプロイ](MS_AzureMachineLearningDeploy)」の\
@@ -329,7 +329,7 @@ https://aka.ms/titanic0611
 > **補足（推論先に ACI が選ばれている）**: 「推論クラスタ（AKS）は高価そうなので\
 > インスタンスを選択」とあるが、ここで選ばれているのは\
 > コンピューティング インスタンスではなく\
-> **[ACI](MS_AzureContainerInstances)（Azure Container Instances）**である。\
+> **[ACI](MS_AzureContainerInstances)（Azure Container Instances）** である。\
 > AzML のデプロイ先としては、\
 > ACI が検証用、AKS が本番用という使い分けになる\
 > （「[Azure Machine Learningのモデルのデプロイ](MS_AzureMachineLearningDeploy)」を参照）。

@@ -58,7 +58,7 @@
 #### [Azure API Management](MS_AzureAPIManagement)
 
 > **補足（負荷分散サービスの全体像）**: 本ページに挙がっているものを\
-> **範囲（グローバル / リージョン内）**と**層**で整理すると、\
+> **範囲（グローバル / リージョン内）** と**層**で整理すると、\
 > 4 つの象限に収まる。
 >
 > | | **L4（TCP/UDP）** | **L7（HTTP/HTTPS）** |
@@ -219,7 +219,7 @@
 　Azure Private Link サービスを削除してから、Service を削除する。
 
 > **補足（3 パターンに共通する設計思想）**: 3 つとも\
-> **「Ingress は不要」「必ず ILB」**という結論になっている点が要点である。
+> **「Ingress は不要」「必ず ILB」** という結論になっている点が要点である。
 >
 > ```
 > 【外部公開】  Internet → Application Gateway(WAF) → ILB → Service → Pod

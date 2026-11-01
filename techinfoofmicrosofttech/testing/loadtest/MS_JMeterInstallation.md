@@ -165,7 +165,7 @@ sampleresult.default.encoding=UTF-8
 
 > **移行メモ（正誤）**: `httpclient4.time_to_live` は\
 > **TCP/IP の TTL（Time To Live、ルータのホップ数）ではなく、\
-> HttpClient のコネクション プール内で接続を保持する時間（ミリ秒）**である。\
+> HttpClient のコネクション プール内で接続を保持する時間（ミリ秒）** である。\
 > 0 にすると接続を使い回さず毎回閉じるため、\
 > 結果として `TIME_WAIT` が増える方向に働く点に注意が要る。
 >

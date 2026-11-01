@@ -199,7 +199,7 @@ wsl.exe <command>
       ```
 
 > **補足（文字コードに注意）**: Windows バイナリの出力は\
-> 日本語環境では **CP932（Shift_JIS）**で返るため、\
+> 日本語環境では **CP932（Shift_JIS）** で返るため、\
 > UTF-8 前提の Linux 側コマンドにパイプすると文字化けする。\
 > `ipconfig.exe | iconv -f cp932 -t utf-8 | grep ...` のように\
 > 変換を挟むか、`chcp.com 65001` で\

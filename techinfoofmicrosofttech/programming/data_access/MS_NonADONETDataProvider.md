@@ -132,7 +132,7 @@ RDO や DAO の後継。
 > 「レコードセットを Close すれば非接続型」という記述は、正確には\
 > `CursorLocation = adUseClient` にした上で\
 > `Recordset.ActiveConnection = Nothing` として\
-> **接続だけを切り離す（disconnected recordset）**操作を指す。\
+> **接続だけを切り離す（disconnected recordset）** 操作を指す。\
 > 単に `Close` すると Recordset 自体が破棄される。
 
 ### OO4O

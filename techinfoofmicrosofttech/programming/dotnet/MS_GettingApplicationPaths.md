@@ -178,7 +178,7 @@ string path = System.Reflection.Assembly.GetCallingAssembly().Location;
 > **クロスプラットフォーム版**にあたる。
 >
 > なお、単一ファイル発行時に `Location` を使っているコードは\
-> **ビルド時に警告（IL3000）**が出るため、\
+> **ビルド時に警告（IL3000）** が出るため、\
 > **警告を有効にしておく**と検出できる。
 >
 > ```xml

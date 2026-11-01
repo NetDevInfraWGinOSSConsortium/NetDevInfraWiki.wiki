@@ -364,7 +364,7 @@ by the [ObjectInspector.Inspect](https://github.com/OpenTouryoProject/OpenTouryo
 ```
 
 > **補足（この曲線は P-256）**: 上の `A` / `B` / `Prime` / `Order` の値は、\
-> **NIST P-256（secp256r1、`ES256` で使う曲線）**のパラメタである。\
+> **NIST P-256（secp256r1、`ES256` で使う曲線）** のパラメタである。\
 > `IsNamed = False` / `IsExplicit = True` になっているのは、\
 > 名前付き曲線としてではなく**明示的なパラメタとして**\
 > 展開されているためで、`Oid` が取れないのもこれに対応する。

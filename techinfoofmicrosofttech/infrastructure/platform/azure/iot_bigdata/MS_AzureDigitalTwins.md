@@ -87,7 +87,7 @@ Digital Twin 定義言語に基づき、公開機能モデルを通じたデバ�
   両方との相互運用性
 
 > **補足（DTDL）**: 「Digital Twin 定義言語」は **DTDL\
-> （Digital Twins Definition Language）**のことで、JSON-LD ベースの\
+> （Digital Twins Definition Language）** のことで、JSON-LD ベースの\
 > **デバイスやモノの能力を記述するスキーマ言語**である。
 >
 > ```json

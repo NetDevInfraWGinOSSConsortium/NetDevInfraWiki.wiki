@@ -26,7 +26,7 @@
 
 > **移行メモ**: 上の「トランスポートする特定の手段」は\
 > [SAML Bindings](MS_SAMLBindings) の守備範囲である。\
-> Protocols が定義するのは**メッセージの中身（要求 / 応答の構造と処理規則）**であり、\
+> Protocols が定義するのは**メッセージの中身（要求 / 応答の構造と処理規則）** であり、\
 > それをどう運ぶかは Bindings が担う。
 
 ## SAML 要求・応答メッセージ
@@ -80,7 +80,7 @@ SP は IdP に認証を要求する `<AuthnRequest>` メッセージを発行
 | 8 | `samlp:Extensions` | Optional | - | - | 拡張ステートメント | - |
 
 > **移行メモ**: `<Issuer>` は Core のスキーマ上は Optional だが、\
-> **[Web Browser SSO Profile](MS_SAMLProfiles) では必須（MUST）**である。\
+> **[Web Browser SSO Profile](MS_SAMLProfiles) では必須（MUST）** である。\
 > 元ページの「-（署名があるので）」は汎用認証サイトの実装判断だが、\
 > IdP 側から見れば「**どの SP からの要求か**」を知る唯一の手段であり、\
 > 署名検証に使う鍵を選ぶためにも必要になる。

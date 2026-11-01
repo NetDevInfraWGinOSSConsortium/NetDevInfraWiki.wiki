@@ -48,7 +48,7 @@
 > 代わりに **Authorization Code + [PKCE](MS_OAuthPKCE)** を使う。
 >
 > **2. アクセス トークンの JWT 形式は標準化された。**\
-> **RFC 9068（JWT Profile for OAuth 2.0 Access Tokens, 2021）**により、\
+> **RFC 9068（JWT Profile for OAuth 2.0 Access Tokens, 2021）** により、\
 > `typ: at+jwt` や必須クレーム（`iss` / `exp` / `aud` / `sub` / `client_id` /\
 > `iat` / `jti`）が規定された。\
 > 「仕様化されていないので自由」だった状態は解消している。

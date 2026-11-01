@@ -71,7 +71,7 @@ SCP / SFTP / ZMODEM / XMODEM / B-PLUS などに対応、自動転送／マクロ
 > `ssh` コマンドだけでは実現しにくい\
 > （`script` コマンドや PowerShell の `Start-Transcript` で代替は可能）。
 >
-> **マクロ（TTL: Tera Term Language）**も、
+> **マクロ（TTL: Tera Term Language）** も、
 >
 > ```
 > connect '10.0.0.10:22 /ssh /2 /auth=publickey /user=admin /keyfile=key'
@@ -94,7 +94,7 @@ SCP / SFTP / ZMODEM / XMODEM / B-PLUS などに対応、自動転送／マクロ
 > **構成管理としては Ansible などの専用ツールが優る**\
 > （[クラウド・インフラ自動化](MS_CloudInfraAutomation)）。\
 > Tera Term マクロは\
-> **「対話的な作業の記録・再生」**として位置付けるのが適切である。
+> **「対話的な作業の記録・再生」** として位置付けるのが適切である。
 
 > **補足（文字コードの設定が最初の関門）**: 「画面・表示設定」にある\
 > **文字コード**は、日本語環境で最初につまずく箇所である。

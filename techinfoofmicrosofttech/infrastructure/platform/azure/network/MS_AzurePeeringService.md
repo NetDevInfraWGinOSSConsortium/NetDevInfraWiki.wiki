@@ -17,10 +17,10 @@
 
 > **補足（この 2 つの違いが分かりにくい理由）**: Peering Service と\
 > ExpressRoute Microsoft Peering は\
-> **「同じ目的、違う手段」**であるため混同されやすい。
+> **「同じ目的、違う手段」** であるため混同されやすい。
 >
-> どちらも**「Microsoft の SaaS（Microsoft 365 等）に、\
-> 品質の良い経路で繋ぐ」**ためのものだが、実現方法が異なる。
+> どちらも **「Microsoft の SaaS（Microsoft 365 等）に、\
+> 品質の良い経路で繋ぐ」** ためのものだが、実現方法が異なる。
 >
 > | | **ExpressRoute（Microsoft Peering）** | **Azure Peering Service** |
 > |---|---|---|

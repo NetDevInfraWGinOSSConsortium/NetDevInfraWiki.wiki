@@ -79,7 +79,7 @@ OpenID Connect Self-issued OP（SIOP）は、\
 
 > **補足（実体のない Discovery / Registration）**: SIOP には\
 > 問い合わせるサーバが存在しないため、\
-> **Discovery も Registration も「そう返ってきたことにする」**という\
+> **Discovery も Registration も「そう返ってきたことにする」** という\
 > 決め打ちの定義になっている。\
 > これにより、RP 側は通常の OpenID Connect と同じコードのまま\
 > SIOP を扱える。
@@ -209,7 +209,7 @@ Location: openid://?
 > **補足（SIOP v2 と Verifiable Credentials）**: 本ページが扱う SIOP は\
 > OpenID Connect Core の一節（7. Self-Issued OpenID Provider）だが、\
 > その後 **SIOP v2** として独立した仕様に整理され、\
-> **OpenID for Verifiable Presentations（OID4VP）**と組み合わせて\
+> **OpenID for Verifiable Presentations（OID4VP）** と組み合わせて\
 > デジタル ID ウォレットの基盤仕様になっている。\
 > `https://self-issued.me` という `iss` の固定値も\
 > SIOP v2 では `https://self-issued.me/v2` に変わっている。

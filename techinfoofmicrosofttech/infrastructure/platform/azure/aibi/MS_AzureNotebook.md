@@ -55,7 +55,7 @@ Notebook ってなに？
     - Azure Cosmos DB
     - Microsoft Sentinel ML
 
-> **補足（Azure Notebooks の終了）**: **Azure Notebooks（Preview）**は\
+> **補足（Azure Notebooks の終了）**: **Azure Notebooks（Preview）** は\
 > **2021 年 10 月に正式に終了**した。\
 > 移行先としては、[Azure Machine Learning](MS_AzureMachineLearning) の\
 > コンピューティング インスタンス、GitHub Codespaces、\

@@ -53,7 +53,7 @@
 >   → 無駄な初期化が省ける
 > ```
 >
-> **「.NET Core が使えないから」ではなく「不要だから」**という点が要点。\
+> **「.NET Core が使えないから」ではなく「不要だから」** という点が要点。\
 > `v4.0` のままでも動くが、意味の無い CLR が載る。
 
 #### １サイト：１アプリ
@@ -127,7 +127,7 @@
       https://learn.microsoft.com/ja-jp/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger
 
 > **補足（アタッチ先が変わった理由）**: 原文が取り消し線で記録している\
-> **「dotnet.exe → w3wp.exe に戻った」**という観測は、\
+> **「dotnet.exe → w3wp.exe に戻った」** という観測は、\
 > **ホスティング モデルの変更**によるものである\
 > （[ASP.NET CoreのWebサーバ](MS_ASPNETCoreWebServer) 参照）。
 >

@@ -47,8 +47,8 @@ FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)�
 > | MAC Token | 標準化されず | — |
 >
 > 「Bearer は盗まれたら終わり」という弱点への回答が、\
-> 現在は **mTLS（サーバー間・高保証）**と\
-> **DPoP（公開クライアント）**の 2 本立てになった、と理解すればよい。
+> 現在は **mTLS（サーバー間・高保証）** と\
+> **DPoP（公開クライアント）** の 2 本立てになった、と理解すればよい。
 
 ### 方式
 
@@ -86,7 +86,7 @@ FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)�
 > | 情報漏えい | 中身が見えない | **Base64URL を解けば誰でも読める** |
 > | サイズ | 小さい | 大きい（ヘッダ長の上限に注意） |
 >
-> **「即時失効できない」**が内包型の最大の弱点である。\
+> **「即時失効できない」** が内包型の最大の弱点である。\
 > このため、
 >
 > - アクセス トークンは**短命**（数分〜1 時間）にする
@@ -106,7 +106,7 @@ FAPI Part 2（[FAPI Part 2 (Read and Write API Security Profile)](MS_FAPIPart2)�
 - [Resource Indicators for OAuth 2.0](MS_ResourceIndicators)\
   `aud` や `scope` を拡張する仕様。
 
-> **補足**: Resource Indicators は **RFC 8707（2020）**として標準化された。\
+> **補足**: Resource Indicators は **RFC 8707（2020）** として標準化された。\
 > 認可要求に `resource` パラメタを付け、\
 > 「**このトークンはどの API 向けか**」を明示できる。\
 > 1 つのトークンがあらゆる API に通ってしまう事態を避けられる\

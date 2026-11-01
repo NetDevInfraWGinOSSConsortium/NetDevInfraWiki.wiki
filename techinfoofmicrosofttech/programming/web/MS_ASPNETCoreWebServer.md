@@ -149,9 +149,9 @@
 > }
 > ```
 >
-> **`MaxRequestBodySize`（既定 30MB）**は\
+> **`MaxRequestBodySize`（既定 30MB）** は\
 > ファイル アップロードで最初に踏む制限である\
-> （IIS 併用時は **IIS 側の `maxAllowedContentLength`（既定 30MB）**も\
+> （IIS 併用時は **IIS 側の `maxAllowedContentLength`（既定 30MB）** も\
 > 別途引き上げる必要がある点に注意）。
 
 ### HTTP.sys

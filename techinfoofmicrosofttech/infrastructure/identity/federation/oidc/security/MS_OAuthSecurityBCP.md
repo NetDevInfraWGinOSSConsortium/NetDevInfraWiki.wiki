@@ -128,7 +128,7 @@
 > （前段が「HTTP を書き換えられる」という話なので、対策は HTTPS の意）。
 
 > **補足（`iss` パラメタが標準化された）**: 緩和策の「`iss` を検証する」は、\
-> その後 **RFC 9207（OAuth 2.0 Authorization Server Issuer Identification）**として\
+> その後 **RFC 9207（OAuth 2.0 Authorization Server Issuer Identification）** として\
 > 標準化された。認可レスポンスに `iss` パラメタを含めることで、\
 > クライアントが「どの認可サーバからの応答か」を確実に判別できる。
 

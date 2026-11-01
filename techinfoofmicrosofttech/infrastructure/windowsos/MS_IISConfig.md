@@ -127,7 +127,7 @@ WebAdministration → IISAdministration cmdlets を使用できる。
 > （例: `<windowsAuthentication>` は既定で委任されていない）。
 >
 > 委任状態は IIS マネージャの\
-> **「機能の委任」**画面、または次のコマンドで確認・変更できる。
+> **「機能の委任」** 画面、または次のコマンドで確認・変更できる。
 >
 > ```
 > appcmd list config /section:windowsAuthentication /commit:apphost

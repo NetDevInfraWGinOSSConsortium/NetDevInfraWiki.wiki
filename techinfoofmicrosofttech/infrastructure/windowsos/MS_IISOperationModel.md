@@ -94,7 +94,7 @@ IIS のワーカープロセス外（外部のプロセス）で処理する。
 
 > **補足（インプロセス／アウトプロセスの意味と、ASP.NET Core での再登場）**: 本文の\
 > 「ASP.NET 5 では使用されない」は、\
-> **ASP.NET Core（開発中の名称が ASP.NET 5 だった）**を指している。
+> **ASP.NET Core（開発中の名称が ASP.NET 5 だった）** を指している。
 >
 > ASP.NET Core は **Kestrel** という独自の Web サーバを持ち、\
 > IIS はその前段のリバース プロキシとして働く。\
@@ -106,7 +106,7 @@ IIS のワーカープロセス外（外部のプロセス）で処理する。
 > | **ASP.NET（Framework）** | IIS のワーカー プロセス（`w3wp.exe`）内で **ASP.NET ハンドラー**が処理 | **CGI / FastCGI / HttpPlatformHandler** で別プロセスへ |
 > | **ASP.NET Core** | **`w3wp.exe` の中で Kestrel が動く**（`InProcess`。既定・高速） | **`dotnet.exe` を別に起動**し、IIS が HTTP で中継（`OutOfProcess`） |
 >
-> ASP.NET Core では **ASP.NET Core モジュール（ANCM）**が\
+> ASP.NET Core では **ASP.NET Core モジュール（ANCM）** が\
 > この振り分けを担当しており、\
 > 本文の **HttpPlatformHandler の後継**にあたる。
 >

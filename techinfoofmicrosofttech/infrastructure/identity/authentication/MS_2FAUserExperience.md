@@ -46,7 +46,7 @@ UX(User Experience) を考える。
 > [WebAuthn](MS_WebAuthenticationAPI) の UV（User Verification）を使えば\
 > **パスワードそのものを廃止**できる。\
 > Google / Microsoft のいずれも現在は\
-> **パスキー（Passkey）**によるパスワードレス サインインを提供している。\
+> **パスキー（Passkey）** によるパスワードレス サインインを提供している。\
 > 詳しくは「[PasswordlessのUserExperience](MS_PasswordlessUserExperience)」を参照。
 
 ## 参考

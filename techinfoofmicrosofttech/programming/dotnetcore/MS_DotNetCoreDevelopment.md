@@ -88,7 +88,7 @@ WSL 上で実行できる（[WSL上での.NET Core開発](MS_DotNetCoreOnWSL)）
   - .NET 4.6.2 and long paths on Windows 10 – Jeremy Kuhne's Blog\
     https://blogs.msdn.microsoft.com/jeremykuhne/2016/07/30/net-4-6-2-and-long-paths-on-windows-10/
 
-> **補足**: Windows の **MAX_PATH（260 文字）**制限の話。\
+> **補足**: Windows の **MAX_PATH（260 文字）** 制限の話。\
 > ビルド成果物のパスが深くなると踏むことがある\
 > （`obj\Debug\net8.0\...` が積み上がるため）。\
 > Windows 10 1607 以降はレジストリまたはグループ ポリシーで\

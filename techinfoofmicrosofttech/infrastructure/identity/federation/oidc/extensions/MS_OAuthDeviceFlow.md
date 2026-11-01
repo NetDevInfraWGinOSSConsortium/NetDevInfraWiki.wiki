@@ -56,8 +56,8 @@ http://self-issued.info/?p=1959
 [OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)
 
 > **補足（何が変わったか）**: このページが記録しているのは\
-> **ドラフト段階（draft-ietf-oauth-device-flow）の「Device Flow」**で、\
-> その後 **RFC 8628「OAuth 2.0 Device Authorization Grant」**として\
+> **ドラフト段階（draft-ietf-oauth-device-flow）の「Device Flow」** で、\
+> その後 **RFC 8628「OAuth 2.0 Device Authorization Grant」** として\
 > 正式化された。名称が変わった理由は、\
 > 「Flow」という語が OAuth 2.0 の仕様用語ではなく、\
 > 他の拡張と同じ **Grant Type**（`grant_type=urn:ietf:params:oauth:grant-type:device_code`）\

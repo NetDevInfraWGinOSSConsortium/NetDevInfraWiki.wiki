@@ -144,7 +144,7 @@ https://learn.microsoft.com/ja-jp/sql/database-engine/configure-windows/configur
 `sp_configure;`\
 でサーバー構成オプションの user connections を確認する。
 
-> **補足**: `user connections` の既定値は **0（無制限）**であり、\
+> **補足**: `user connections` の既定値は **0（無制限）** であり、\
 > 明示的に上限を設ける必要はほとんどない。\
 > 実際の同時接続数は `sys.dm_exec_connections` を数えて確認する\
 > （[SQL Server のコネクションとセッション](MS_SQLServerConnectionSession)）。

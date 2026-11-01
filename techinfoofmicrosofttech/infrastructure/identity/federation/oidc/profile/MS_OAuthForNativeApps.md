@@ -185,7 +185,7 @@ Dynamic Client Registration を行う場合は、
 > 現在の iOS 実装は `ASWebAuthenticationSession`（`AuthenticationServices`）を使う。
 >
 > なお `ASWebAuthenticationSession` / Chrome Custom Tabs は\
-> **「アプリ内に見えるが、実体は外部ブラウザ（Safari / Chrome）」**という\
+> **「アプリ内に見えるが、実体は外部ブラウザ（Safari / Chrome）」** という\
 > 位置づけで、
 >
 > - Cookie / 認証状態をブラウザと共有する

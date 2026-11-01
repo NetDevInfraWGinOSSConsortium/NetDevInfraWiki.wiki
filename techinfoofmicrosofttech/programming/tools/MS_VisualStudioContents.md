@@ -36,7 +36,7 @@ UI 系 Subsystem & Framework は、下記の開発ツールに組み込まれる
 
 > **補足（その後の帰結）**: 「XAML 型が衰退」という観測は、\
 > Web / モバイルの文脈では概ねその通りになった。\
-> ただし XAML 自体は **[.NET MAUI](MS_DotNetMAUI)**と\
+> ただし XAML 自体は **[.NET MAUI](MS_DotNetMAUI)** と\
 > **WinUI 3 / Windows App SDK** に引き継がれており、消えてはいない。
 >
 > Windows デスクトップの現在の選択肢は次の通り。

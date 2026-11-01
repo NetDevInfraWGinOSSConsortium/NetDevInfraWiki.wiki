@@ -33,7 +33,7 @@
 - 仕組は、[npm](DNET_npm)などの Node.js 系ツールと同じ。
 
 > **補足（AltJS 競争の勝者になった）**: 原文が書かれた頃、\
-> **TypeScript は「AltJS の 1 つ」**という位置付けだった。\
+> **TypeScript は「AltJS の 1 つ」** という位置付けだった。\
 > **現在は事実上の標準**である。
 >
 > ```
@@ -58,7 +58,7 @@
 >
 > **「型を足しただけ」が決定的**である。\
 > CoffeeScript や Dart は**新しい言語を覚えさせた**が、\
-> TypeScript は**「JavaScript を書けるなら、もう書ける」**と言えた。
+> TypeScript は **「JavaScript を書けるなら、もう書ける」** と言えた。
 >
 > **移行メモ（「ECMAScript 6 規格」という記述）**: 原文の\
 > 「ECMAScript 6 規格」は、**執筆当時の対応状況**を指している。\
@@ -71,7 +71,7 @@
 >    （decorators、enum 等。ただし標準化とずれるリスクもある）
 > ```
 >
-> **「C# 作者が開発している」**という記述の通り、\
+> **「C# 作者が開発している」** という記述の通り、\
 > **Anders Hejlsberg 氏**（Turbo Pascal、Delphi、C# の設計者）が\
 > TypeScript の設計を主導した。\
 > **C# 開発者にとって学習コストが低い**のは偶然ではない。
@@ -132,7 +132,7 @@ http://goo.gl/gvjgTU
 > | null 許容 | `string?` | **`string \| null`**（共用型） |
 > | 名前空間 | `namespace` | **ESM の `import`/`export`** ★ |
 >
-> **最大の違いは「構造的部分型（Structural Typing）」**である。
+> **最大の違いは「構造的部分型（Structural Typing）」** である。
 >
 > ```typescript
 > interface Point { x: number; y: number; }
@@ -550,7 +550,7 @@ tsconfig.json に、コンパイルの方法と対象の \*.ts ファイルを�
 > | **LibMan** | **ビルドなしで JS/CSS を配置したいだけ**（従来の MVC/Razor Pages） |
 > | NuGet | **サーバ側の .NET ライブラリのみ** |
 >
-> **「保存すれば即座に \*.js に変換される」**という挙動も、\
+> **「保存すれば即座に \*.js に変換される」** という挙動も、\
 > **現在は既定ではない**。
 >
 > ```
@@ -579,7 +579,7 @@ tsconfig.json に、コンパイルの方法と対象の \*.ts ファイルを�
   - ESNEXT
 
 > **移行メモ（見出しと内容）**: 本節の「他の言語に移行可能」という表現は、\
-> **正確には「出力する ECMAScript の版を選べる」**という意味である\
+> **正確には「出力する ECMAScript の版を選べる」** という意味である\
 > （別言語に変換するわけではない）。
 >
 > **`target` の現況**:

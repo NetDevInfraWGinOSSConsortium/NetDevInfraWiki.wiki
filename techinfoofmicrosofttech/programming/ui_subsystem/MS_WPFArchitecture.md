@@ -36,7 +36,7 @@
 > | UI の定義 | **デザイナが生成するコード** | **XAML（宣言的マークアップ）** |
 > | 解像度 | ピクセル依存 | **ベクタ（DPI 非依存）** |
 >
-> **「なるべく XAML の宣言的プロパティで書く」**という\
+> **「なるべく XAML の宣言的プロパティで書く」** という\
 > WPF の理念（本文中で言及される）が、\
 > 依存関係プロパティを必要とした——という因果関係が本ページの主題である。
 
@@ -129,7 +129,7 @@ https://learn.microsoft.com/ja-jp/dotnet/api/system.object
 >
 > **移行メモ（原文の「アンマネージ コンポーネント（milcore.dll）はだけ。」）**:\
 > 文が途中で切れていると読める。\
-> 文脈から**「アンマネージ コンポーネントは milcore.dll だけである」**\
+> 文脈から **「アンマネージ コンポーネントは milcore.dll だけである」**\
 > という意味と解する。
 
 ### System.Windows.Threading.DispatcherObject
@@ -2241,7 +2241,7 @@ stackPanel1_PreviewMouseDown
 「バブル ルーティング イベント」も発生しなくなる。
 
 > **補足（このサンプルが示す実務上の教訓）**: 出力順が\
-> **「上から下（Preview）→ 下から上（本イベント）」**になることを\
+> **「上から下（Preview）→ 下から上（本イベント）」** になることを\
 > 実測で示している点が有用である。
 >
 > ```
@@ -2274,7 +2274,7 @@ stackPanel1_PreviewMouseDown
 > **移行メモ**: サンプルのイベント ハンドラの引数は\
 > **`MouseEventArgs`** となっているが、\
 > `MouseDown` / `PreviewMouseDown` の実際のハンドラ型は\
-> **`MouseButtonEventHandler`（`MouseButtonEventArgs`）**である。\
+> **`MouseButtonEventHandler`（`MouseButtonEventArgs`）** である。\
 > `MouseButtonEventArgs` は `MouseEventArgs` を継承しているため\
 > 概念的には誤りではないが、**この通りに書くとコンパイルは通らない**。
 >

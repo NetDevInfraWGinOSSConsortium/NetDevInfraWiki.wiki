@@ -69,7 +69,7 @@ Microsoft Passport（旧 Next Generation Credential）
 > | 送信されるか | **ネットワークを流れる**（漏洩しうる） | **端末外に出ない** |
 > | 総当たり | サーバー側で試行可能 | **[TPM](MS_TPM)がロックアウトする** |
 >
-> つまり PIN は**「秘密鍵を取り出すための鍵」**であって、\
+> つまり PIN は **「秘密鍵を取り出すための鍵」** であって、\
 > 認証情報そのものではない。\
 > 漏れても**その物理デバイスが無ければ意味が無い**（所有要素との組み合わせ）。
 >
@@ -168,10 +168,10 @@ Microsoft Passport は、公開鍵暗号（PKI）ビルトイン サービスで
 > | --- | --- |
 > | Windows Hello | **FIDO2 認定のプラットフォーム認証器** |
 > | 使える場面 | **[WebAuthn](MS_WebAuthenticationAPI) 対応サイト全般**（Google / Microsoft / GitHub 等） |
-> | パスキー | Windows 11 では**パスキー（Passkey）**として同期・管理される |
+> | パスキー | Windows 11 では**パスキー（Passkey）** として同期・管理される |
 >
 > つまり「Windows 独自の仕組み」から\
-> **「標準規格の一実装」**へと位置づけが変わった。\
+> **「標準規格の一実装」** へと位置づけが変わった。\
 > 独自 API（`Windows.Security.Credentials`）ではなく、\
 > **[WebAuthn](MS_WebAuthenticationAPI) を使えば同じことができる**\
 > というのが現在の実装指針である。

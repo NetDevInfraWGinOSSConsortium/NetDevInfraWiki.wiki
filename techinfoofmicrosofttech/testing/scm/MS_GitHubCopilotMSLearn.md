@@ -29,7 +29,7 @@
 > 既に変わっているものがある（例：Copilot Individual →
 > Copilot Free / Pro / Pro+）。
 > また、本ページ執筆後に **Copilot Edits / Agent モード /
-> カスタム指示（`.github/copilot-instructions.md`）**が加わっている。
+> カスタム指示（`.github/copilot-instructions.md`）** が加わっている。
 > 試験対策としては、**モジュールの構成と論点の並び**を掴む資料として使い、
 > 個別の機能名は受験時に MS Learn で確認するのが実際的である。
 

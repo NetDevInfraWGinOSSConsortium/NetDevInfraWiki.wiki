@@ -80,7 +80,7 @@ New-ItemProperty  'HKCU:\Software\Example' -Name 'Flag' -Value 1 -PropertyType D
     ユーザー プロファイル内の `NTUSER.DAT` に書き戻される。
 
 > **移行メモ（正誤）**: 原文は「HKEY_USERS から …… HKEY_CURRENT_USER キーに**コピー**」
-> としていたが、HKCU は HKU 配下の当該ユーザー SID キーへの**リンク（別名）**であり、
+> としていたが、HKCU は HKU 配下の当該ユーザー SID キーへの**リンク（別名）** であり、
 > 実体のコピーではない。HKCU への変更は即座に `HKU\<SID>` にも反映される。
 > ディスク上の `NTUSER.DAT` との同期はログオン／ログオフ時に行われる。
 

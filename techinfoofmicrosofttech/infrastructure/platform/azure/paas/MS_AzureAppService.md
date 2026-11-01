@@ -67,7 +67,7 @@
 > | **送信（アプリ → 外）** | **VNET 統合**（Regional VNet Integration） | アプリからの発信を**VNET 経由**にする（DB や内部 API に到達させる） |
 >
 > よくある誤解は、\
-> **「Private Endpoint を付ければ VNET 内の DB に繋がる」**というものだが、\
+> **「Private Endpoint を付ければ VNET 内の DB に繋がる」** というものだが、\
 > Private Endpoint は**受信専用**である。\
 > アプリから VNET 内のリソースへ出て行くには\
 > **VNET 統合が別途必要**になる。

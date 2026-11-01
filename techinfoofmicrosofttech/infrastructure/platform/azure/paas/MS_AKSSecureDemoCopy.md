@@ -61,7 +61,7 @@ OS_PASSWORD=XXXXXXXXX
 #### 前段
 
 - オンプレVM\
-  **[X]**は置換して利用 (1-n)。
+  **[X]** は置換して利用 (1-n)。
 
   ```sh
   az network public-ip create --name uservmX-ip --resource-group $RG_ONP --sku Standard
@@ -74,7 +74,7 @@ OS_PASSWORD=XXXXXXXXX
   - ターミナル化して使うのが良いのかも（Linuxターミナルという手もある）。
 
 - Linux保守端末VM\
-  **[X]**は置換して利用 (1-n)。
+  **[X]** は置換して利用 (1-n)。
 
   ```sh
   MGMT_LINUX_VM_NAME=mgmt-linux-vmX
@@ -84,7 +84,7 @@ OS_PASSWORD=XXXXXXXXX
 #### パスワード変更
 
 - オンプレVM\
-  **[X]**は置換して利用 (1-n)。
+  **[X]** は置換して利用 (1-n)。
 
   ```sh
   az vm create --name uservmX --image "MicrosoftWindowsDesktop:Windows-10:19h2-ent:18363.720.2003120536" --admin-username $OS_USER_ID --admin-password $OS_PASSWORD --nics uservmXnic --resource-group $RG_ONP --location $LOCATION --size Standard_D2_v3
@@ -104,10 +104,10 @@ OS_PASSWORD=XXXXXXXXX
 
 #### 既存ディスク使用
 
-**<管理ディスク名>**は置換して利用。
+**<管理ディスク名>** は置換して利用。
 
 - オンプレVM\
-  **[X]**は置換して利用 (1-n)。
+  **[X]** は置換して利用 (1-n)。
 
   ```sh
   az vm create --name uservmX --attach-os-disk <管理ディスク名> --nics uservmXnic --resource-group $RG_ONP --location $LOCATION --size Standard_D4s_v3 --os-type Windows
@@ -119,12 +119,12 @@ OS_PASSWORD=XXXXXXXXX
   az vm create --name $MGMT_WIN_VM_NAME --attach-os-disk <管理ディスク名> --nics $MGMT_WIN_VM_NIC_NAME --resource-group $RG_AKS --location $LOCATION --size Standard_D4s_v3 --os-type Windows
   ```
 
-※ **<管理ディスク名>**の準備方法は、[この辺](MS_AzureQuickSetup)を参照。
+※ **<管理ディスク名>** の準備方法は、[この辺](MS_AzureQuickSetup)を参照。
 
 #### 後段
 
 - オンプレVM\
-  **[X]**は置換して利用。
+  **[X]** は置換して利用。
 
   ```sh
   az vm open-port --resource-group $RG_ONP --name uservmX --port 3389
@@ -431,7 +431,7 @@ OS_USER_IDは置換して利用。
 #### 6-f. アプリケーションの配置
 
 - *.yamlフィアイルの中\
-  **[X]（タグ）**は必要に応じて修正。
+  **[X]（タグ）** は必要に応じて修正。
 
   ```sh
   image: daisukenishinoaksacr.azurecr.io/azrefarc.springboot:X

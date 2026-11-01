@@ -52,9 +52,9 @@
 > | バージョン | 自前で管理 | 発行・バージョン管理の仕組みを内蔵 |
 >
 > 「デプロイして終わり」ではなく\
-> **「割り当てた状態が維持される」**点が Blueprints の特徴だった。\
+> **「割り当てた状態が維持される」** 点が Blueprints の特徴だった。\
 > この性質は現在、Deployment Stacks の\
-> **拒否設定（denySettings）**と [Azure Policy](MS_AzurePolicy) に引き継がれている。
+> **拒否設定（denySettings）** と [Azure Policy](MS_AzurePolicy) に引き継がれている。
 >
 > ### 移行にあたって
 >

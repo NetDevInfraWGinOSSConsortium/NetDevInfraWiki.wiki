@@ -326,8 +326,8 @@ RNN、LSTM など（[ニューラルネットワーク](DNET_NeuralNetwork)の�
 > **移行メモ（未記述）**: 元ページは本節が「...」のみで書かれていなかった。\
 > 画像モデルでは、分類なら上記の分類メトリック、\
 > 物体検出・インスタンス セグメンテーションなら\
-> **mAP（mean Average Precision）**や\
-> **IoU（Intersection over Union）**が使われる。\
+> **mAP（mean Average Precision）** や\
+> **IoU（Intersection over Union）** が使われる。\
 > 著者による本文が加筆された場合は置き換えること。
 
 #### モデルの説明と特徴の重要度

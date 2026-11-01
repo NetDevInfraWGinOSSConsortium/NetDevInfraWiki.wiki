@@ -19,7 +19,7 @@
 > **補足（OLE DB は「廃止決定」から方針転換された）**: 本ページが前提にしている\
 > 「SQL Server 側の OLE DB 廃止決定」は 2011 年の発表だが、\
 > その後 **2017 年に方針が撤回**され、\
-> **Microsoft OLE DB Driver for SQL Server（MSOLEDBSQL）**として\
+> **Microsoft OLE DB Driver for SQL Server（MSOLEDBSQL）** として\
 > 再び提供・保守されるようになっている。\
 > ただし、**ADP（Access データ プロジェクト）の廃止は撤回されていない**ため、\
 > 以下のマイグレーション・パスの検討は現在も必要である。

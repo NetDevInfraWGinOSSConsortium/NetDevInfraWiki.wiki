@@ -18,7 +18,7 @@
 カスタマイズ方法について説明する。
 
 > **補足（本ページの位置付けと、今読む価値）**: 対象は\
-> **[ASP.NET Web Forms](MS_ASPNETWebForms) と [Windows Forms](MS_WindowsForms)**であり、\
+> **[ASP.NET Web Forms](MS_ASPNETWebForms) と [Windows Forms](MS_WindowsForms)** であり、\
 > どちらも **.NET Framework で終着**した技術である\
 > （.NET Core 以降、Web Forms は移植されず、Windows Forms は\
 > Windows 限定で存続している）。

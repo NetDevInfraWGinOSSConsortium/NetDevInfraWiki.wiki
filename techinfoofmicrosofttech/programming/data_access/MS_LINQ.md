@@ -340,7 +340,7 @@ https://learn.microsoft.com/ja-jp/dotnet/framework/data/adonet/sql/linq/
 > **補足（最新化）**: LINQ to SQL は .NET Framework にのみ存在し、\
 > **.NET Core 以降には移植されていない**。\
 > 現在の LINQ ベースのデータアクセスは\
-> **[EF Core](MS_EntityFrameworkCore)**である。
+> **[EF Core](MS_EntityFrameworkCore)** である。
 
 ### LINQ to Entities
 
@@ -445,7 +445,7 @@ Console.ReadKey();
 > **補足**: `dt.AsEnumerable()` と `Field<T>()` は\
 > `System.Data.DataSetExtensions` アセンブリの拡張メソッドである。\
 > なお、`AsEnumerable()` を呼んだ時点で\
-> **LINQ to Objects（メモリ上の処理）**になっている点に注意。\
+> **LINQ to Objects（メモリ上の処理）** になっている点に注意。\
 > DB 側で絞り込みたい場合は、`DataTable` に読み込む前の\
 > SQL 側で `WHERE` を書く必要がある。
 

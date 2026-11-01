@@ -60,9 +60,9 @@ https://www.oracle.com/database/technologies/xe-downloads.html
     （[Java有償化について調べてみた。](DNET_JavaLicensing)）
 
 > **補足（最新化）**: AdoptOpenJDK は現在\
-> **Eclipse Temurin（Adoptium）**に改称されている。\
+> **Eclipse Temurin（Adoptium）** に改称されている。\
 > また、Oracle JDK のライセンスは\
-> **NFTC（2021 年）→ 従業員数ベースのサブスクリプション（2023 年）**と\
+> **NFTC（2021 年）→ 従業員数ベースのサブスクリプション（2023 年）** と\
 > 変遷しているため、利用前に条件の確認が必要である。
 
 #### A5:SQL Mk-2
@@ -283,7 +283,7 @@ alter profile default limit password_life_time unlimited;
   「Database Configuration Assistant」を使用して管理（作成・削除）するのが楽。
 
 > **補足（マルチテナント構成）**: 12c 以降の Oracle は\
-> **CDB（コンテナ DB）と PDB（プラガブル DB）**の 2 層構造になった。
+> **CDB（コンテナ DB）と PDB（プラガブル DB）** の 2 層構造になった。
 >
 > | | 役割 |
 > |---|---|

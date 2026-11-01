@@ -59,7 +59,7 @@ Web Deploy を使用すると、IIS 移行や、高度な「発行」ができ�
 > | **Web Deploy** | **サーバへ直接同期** | 開発機から直接、少数台 |
 > | **Web Deploy パッケージ** | **zip 化**（設定はパラメータ化） | **CI/CD**、承認を挟む運用 |
 >
-> **CI/CD では「ファイル システム」か「パッケージ」**を選ぶ。\
+> **CI/CD では「ファイル システム」か「パッケージ」** を選ぶ。\
 > 開発機から本番へ直接 Web Deploy する運用は、\
 > **誰が何を配ったか追えなくなる**ため避けるのが定石である。
 
@@ -88,7 +88,7 @@ Web Deploy 形式の発行には、以下のインフラが必要になる。
 WebMatrix 自体が古いので、[Visual Studio](MS_VisualStudio)を使用する。
 
 > **移行メモ（誤字）**: 原文の「利用しているものを思われる」は\
-> **「利用しているものと思われる」**の誤りと判断し修正した。
+> **「利用しているものと思われる」** の誤りと判断し修正した。
 
 > **補足（WebMatrix は終了済み）**: **WebMatrix は 2017 年にサポート終了**し、\
 > 後継として Visual Studio Code が案内されている。\
@@ -158,7 +158,7 @@ WebMatrix 自体が古いので、[Visual Studio](MS_VisualStudio)を使用す�
 
 > **補足（`.cspkg` は Cloud Services のもの）**: 原文が\
 > 「見覚えがある」としている `.csdef` / `.cscfg` / `.cspkg` は、\
-> **Azure Cloud Services（クラシック）**の形式である。\
+> **Azure Cloud Services（クラシック）** の形式である。\
 > **Web Deploy パッケージとは別物**で、
 >
 > | | Web Deploy パッケージ | Cloud Services パッケージ |

@@ -248,7 +248,7 @@ private void Window_Loaded(object sender, RoutedEventArgs e) {
       https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.application.properties
 
 > **移行メモ（見出しの誤り）**: 移行元では、Application.xaml.cs と\
-> Window1.xaml.cs の**コード ビハインドの見出しがいずれも「XAML」**と\
+> Window1.xaml.cs の**コード ビハインドの見出しがいずれも「XAML」** と\
 > なっていたため、内容に合わせて修正した\
 > （Window1 側は XAML とコード ビハインドの 2 つに分けた）。
 
@@ -1030,7 +1030,7 @@ childWindow.Show();
 
 > **移行メモ（用語）**: 移行元の見出しは「メニュー・**タスクバー**とコマンド」だが、\
 > 本文・サンプルで扱っているのは Windows のタスクバーではなく\
-> **ツールバー（ToolBar / ToolBarTray）**である。\
+> **ツールバー（ToolBar / ToolBarTray）** である。\
 > 作者の見出しをそのまま残したが、読み替えて理解されたい。
 
 #### 実装
@@ -1297,10 +1297,10 @@ public partial class Window1 : Window {
       発生させるイベントを処理するイベント ハンドラを実装している必要がある。
 
 > **移行メモ（正誤）**: 移行元では
-> - MenuItem のアクセスキーが「Header 属性に指定する文字列中に**「英数字」**と設定することで\
+> - MenuItem のアクセスキーが「Header 属性に指定する文字列中に **「英数字」** と設定することで\
 >   （**英数字の先頭文字**をアクセスキーとして）」と記載されていたが、\
 >   実際にはサンプルのとおり **アンダースコア（`_`）の直後の文字**がアクセスキーになるため修正した。
-> - 「ToolBarTray には**、を格納でき**」と**目的語が欠落**していたため、\
+> - 「ToolBarTray には **、を格納でき**」と**目的語が欠落**していたため、\
 >   文脈から「**ToolBar** を格納でき」と補った。
 
 - 標準コマンド
@@ -1330,7 +1330,7 @@ public partial class Window1 : Window {
     - NavigationCommands
 
 > **補足（`RoutedCommand` と MVVM の `ICommand` は別物）**: 本節の\
-> `RoutedCommand` は **WPF 独自の「ルーティングされるコマンド」**であり、\
+> `RoutedCommand` は **WPF 独自の「ルーティングされるコマンド」** であり、\
 > MVVM で使う `ICommand` の実装（`RelayCommand` 等）とは**性格が異なる**。
 >
 > | | **RoutedCommand** | **RelayCommand（`ICommand` の自作実装）** |
@@ -1744,7 +1744,7 @@ public partial class Window1 : Window {
 > **移行メモ（体裁）**: 箇条書きを表に整理した。
 
 > **補足（Shape の一覧はもう少しある）**: 原文の 5 つに加え、\
-> **Polygon（閉じた多角形）**がある。\
+> **Polygon（閉じた多角形）** がある。\
 > `Polyline` が「開いた折れ線」なのに対し、`Polygon` は始点と終点が自動的に閉じる。
 >
 > ```

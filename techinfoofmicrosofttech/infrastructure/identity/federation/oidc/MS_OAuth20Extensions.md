@@ -37,7 +37,7 @@
 - **OAuth 2.0 Device Authorization Grant**（[OAuth 2.0 Device Authorization Grant](MS_DeviceAuthorizationGrant)）
 - **CIBA**（Client Initiated Backchannel Authentication）（[CIBA](MS_CIBA)）
 
-> **補足**: Device Authorization Grant は **RFC 8628（2019）**として標準化された。\
+> **補足**: Device Authorization Grant は **RFC 8628（2019）** として標準化された。\
 > TV・IoT 機器など**入力手段が乏しい端末**向けで、\
 > 「画面にコードを出し、ユーザーは手元のスマホで認可する」流れ。
 >
@@ -91,7 +91,7 @@
 > | JAR / JARM / PAR | 9101 / — / 9126 | FAPI 準拠が要るなら |
 > | RAR | 9396 | 細かい認可（送金額など）が要るなら |
 >
-> **RFC 9700（OAuth 2.0 Security Best Current Practice）**は、\
+> **RFC 9700（OAuth 2.0 Security Best Current Practice）** は、\
 > 本ページのような拡張仕様の一覧を「**何をすべきか**」の形で\
 > まとめ直したものなので、最初に読む価値が高い。
 

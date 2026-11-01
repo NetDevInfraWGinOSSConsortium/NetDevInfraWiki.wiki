@@ -162,7 +162,7 @@ Install-Package Microsoft.AspNet.ScriptManager.WebForms
 >       → バンドルできる＝本ページの話
 > ```
 >
-> **`MsAjaxJs`（Microsoft Ajax Library）**は、\
+> **`MsAjaxJs`（Microsoft Ajax Library）** は、\
 > **`UpdatePanel`（部分描画）の基盤**である\
 > （[部分描画とJavaScript](MS_PartialRenderingAndJavaScript)）。
 >
@@ -338,7 +338,7 @@ public class Startup
 >
 > **`Bundle.config` は CSS 専用ではない**（`<scriptBundle>` も書ける）が、\
 > **CDN フォールバックが要る JS はコード側で書く必要がある**ため、\
-> 結果として原文のような**「JS はコード、CSS は XML」**という\
+> 結果として原文のような **「JS はコード、CSS は XML」** という\
 > 分担になったと読める。
 
 ### [CDN](MS_CDN)フォールバック
@@ -509,7 +509,7 @@ mapping.AddDefinition("jquery", new ScriptResourceDefinition
 > なっている点は、**現在は問題**である。\
 > HTTPS のページから HTTP のスクリプトを読むと、\
 > **混在コンテンツ（Mixed Content）としてブラウザにブロックされる**。\
-> **`//ajax.googleapis.com/...`（プロトコル相対）**か、\
+> **`//ajax.googleapis.com/...`（プロトコル相対）** か、\
 > **`https://` を明示**する。
 
 #### ScriptBundleとの関連

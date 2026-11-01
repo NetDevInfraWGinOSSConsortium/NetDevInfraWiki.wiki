@@ -231,7 +231,7 @@ https://learn.microsoft.com/ja-jp/training/modules/responsible-ai-studio/
 - まとめ
 
 > **補足（AI-900 の位置づけ）**: AI-900（Azure AI Fundamentals）は\
-> **Fundamentals レベル（入門）**の資格で、\
+> **Fundamentals レベル（入門）** の資格で、\
 > 実装よりも「どのサービスをどの用途に選ぶか」を問われる。\
 > 上位資格は\
 > **AI-102（Azure AI Engineer Associate）**\
@@ -501,10 +501,10 @@ Read API を呼び出すと、次の階層に配置された結果が返され�
 
 > **補足（QnA Maker は終了した）**: QnA Maker は\
 > **2025 年 3 月に提供終了**し、後継は Azure AI Language の\
-> **カスタム質問応答（Custom Question Answering）**である。\
+> **カスタム質問応答（Custom Question Answering）** である。\
 > 元ページが「エンジンは不明」としているが、こちらは\
 > **LLM ではなく、Azure AI Search による検索＋\
-> 意味的なランキング（Transformer ベース）**で動いている。\
+> 意味的なランキング（Transformer ベース）** で動いている。\
 > 生成 AI で回答文を作る RAG とは異なり、\
 > **登録済みの回答をそのまま返す**方式である点が本質的な違いになる。
 
@@ -599,7 +599,7 @@ Read API を呼び出すと、次の階層に配置された結果が返され�
 > 学習モジュールの URL（`analyze-receipts-form-recognizer`）に旧名が残っている。\
 > なお、Read（OCR）機能は Azure AI Vision 側にもあり、\
 > **「文字を読むだけ → Vision の OCR」\
-> 「帳票の項目を構造化して取り出す → Document Intelligence」**と\
+> 「帳票の項目を構造化して取り出す → Document Intelligence」** と\
 > 使い分ける。
 
 #### Azure AI Search

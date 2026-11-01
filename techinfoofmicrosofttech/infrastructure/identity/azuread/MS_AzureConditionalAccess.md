@@ -56,7 +56,7 @@ AzADP1, AzADP2 で利用可能。
 
 ネームド・ロケーション
 
-> **補足**: **名前付きの場所（Named locations）**として\
+> **補足**: **名前付きの場所（Named locations）** として\
 > IP レンジや国・地域を登録し、\
 > 「信頼できる場所」としてマークできる。\
 > 具体的な構成手順は\
@@ -137,14 +137,14 @@ MFA を要求する。
 > | OATH トークン（TOTP） | 低 | 中間者に中継され得る |
 > | **SMS / 音声通話** | **低** | 非推奨 |
 >
-> また、**認証強度（Authentication Strengths）**という機能により、\
+> また、**認証強度（Authentication Strengths）** という機能により、\
 > 「この操作にはフィッシング耐性のある方式のみ許可」といった\
 > 指定ができるようになっている。
 >
 > SMS / 音声通話は、SIM スワップや SS7 の脆弱性で傍受されうるため、\
 > **NIST SP 800-63B でも「制限付き」の扱い**になっている。\
 > また、承認を連打させる **MFA 疲労攻撃**への対策として、\
-> Microsoft Authenticator の**番号一致（Number Matching）**が\
+> Microsoft Authenticator の**番号一致（Number Matching）** が\
 > 既定で有効化されている。\
 > [ワンタイム・パスワード](MS_OneTimePassword) の補足のとおり、\
 > **MFA を入れてもフィッシング耐性は得られない**ため、\

@@ -137,7 +137,7 @@
 | 2 | `NotBefore` | Optional | UTC time | - | Subject の利用の開始時刻を指定 | - |
 | 3 | `NotOnOrAfter` | Optional | UTC time | - | Subject の利用の終了時刻を指定 | ○ |
 | 4 | `Recipient` | Optional | URL | - | SP のエンドポイント（Assertion Consumer Service） | ○ |
-| 5 | `Address` | Optional | IP アドレス | - | **プレゼンタ（UA）**のアドレス | - |
+| 5 | `Address` | Optional | IP アドレス | - | **プレゼンタ（UA）** のアドレス | - |
 
 > **移行メモ（正誤）**: 2 点訂正する。
 >
@@ -147,7 +147,7 @@
 >   仕様上は「**アサーションを提示している側（＝ブラウザ）のアドレス**」である。
 >
 > なお、`bearer` を使う [Web Browser SSO Profile](MS_SAMLProfiles) では\
-> **`NotBefore` を含めてはならない（MUST NOT）**という規定がある。
+> **`NotBefore` を含めてはならない（MUST NOT）** という規定がある。
 
 ### Conditions
 

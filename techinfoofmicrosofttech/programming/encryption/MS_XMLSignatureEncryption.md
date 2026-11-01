@@ -162,7 +162,7 @@ Envelope は、封筒の意味。
 ### 攻撃と対策
 
 > **補足（最新化・重要）**: XML 署名で最も知られた攻撃が\
-> **XML Signature Wrapping（XSW）**である。\
+> **XML Signature Wrapping（XSW）** である。\
 > [SAML](MS_SAML) 実装の脆弱性の大半はこれに由来する\
 > （2018 年の CVE-2018-0489 など、多数の製品が影響を受けた）。
 >
@@ -221,7 +221,7 @@ Envelope は、封筒の意味。
 > | `<EncryptedData>`（セッション鍵で本文を暗号化） | JWE Ciphertext（`enc`） |
 >
 > **注意**: XML Encryption の CBC モードには\
-> **パディング オラクル攻撃（Jager & Somorovsky, 2011）**が知られており、\
+> **パディング オラクル攻撃（Jager & Somorovsky, 2011）** が知られており、\
 > 1.1 で対策（AES-GCM の採用）が入っている。\
 > 新規実装では GCM を使い、CBC モードを受け付けないこと。
 

@@ -25,7 +25,7 @@
 >
 > **つまり「VS Code から派生した」のではなく、\
 > 「先にあった OmniSharp を VS Code が採用し、\
-> のちに自前実装に置き換えた」**という経緯である。
+> のちに自前実装に置き換えた」** という経緯である。
 >
 > **原文が「派生してしまった感」と書いたのは、\
 > VS Code の登場後に OmniSharp の知名度が急上昇したため**と読める\
@@ -80,7 +80,7 @@
 [C#](MS_CSharp) の Language Server Protocol（[Visual Studio Code](MS_VisualStudioCode)）
 
 > **補足（Roslyn が土台である）**: `omnisharp-roslyn` の名の通り、\
-> **中核は Roslyn（.NET コンパイラ プラットフォーム）**である。
+> **中核は Roslyn（.NET コンパイラ プラットフォーム）** である。
 >
 > ```
 > 【Roslyn が提供するもの】

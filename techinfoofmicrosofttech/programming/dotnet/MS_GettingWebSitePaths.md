@@ -177,7 +177,7 @@ https://learn.microsoft.com/en-us/dotnet/api/system.web.httprequest.path
 >
 > **機密ファイルを `wwwroot` に置かない**こと。\
 > ASP.NET では「公開したくないものを塞ぐ」設計だったのに対し、\
-> ASP.NET Core は**「公開するものだけを `wwwroot` に置く」**という\
+> ASP.NET Core は **「公開するものだけを `wwwroot` に置く」** という\
 > 逆の設計になっている（[ASP.NET MVCの用語](MS_ASPNETMVCTerms) のフォルダ構成も参照）。
 >
 > **`PathBase`** は、リバース プロキシ配下で\

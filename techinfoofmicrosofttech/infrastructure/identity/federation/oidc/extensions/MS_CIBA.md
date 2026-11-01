@@ -191,7 +191,7 @@ login_hint_token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 | 403 Forbidden | `access_denied` |
 
 > **補足（`binding_message` が安全性の要）**: CIBA は\
-> **「要求者と承認者が別」**であるがゆえに、\
+> **「要求者と承認者が別」** であるがゆえに、\
 > 「今スマホに来た承認要求は、本当に目の前の取引のものか？」という\
 > 問いが常につきまとう。
 >

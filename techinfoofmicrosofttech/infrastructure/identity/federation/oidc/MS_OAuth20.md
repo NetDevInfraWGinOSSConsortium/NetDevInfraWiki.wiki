@@ -189,7 +189,7 @@ Client Credentials の機密性保持能力による分類
 
 > **補足（最新化）**: 「部分一致」は現在**禁止**である。\
 > RFC 9700 / [OAuth 2.1](MS_OAuth21) は\
-> **`redirect_uri` の完全一致（simple string comparison）**を要求する。\
+> **`redirect_uri` の完全一致（simple string comparison）** を要求する。\
 > 部分一致を許すと、オープン リダイレクタやサブドメイン乗っ取りと\
 > 組み合わせて認可コードを奪取できる。
 

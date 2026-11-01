@@ -9,7 +9,7 @@
 [Azure](MS_Azure) の AI 系サービス
 
 > **補足（最新化 / 名称の再編）**: 本ページ執筆後、Azure の AI サービスは\
-> **Azure AI サービス（Azure AI services）**という名称に統合された。
+> **Azure AI サービス（Azure AI services）** という名称に統合された。
 >
 > | 原文の名称 | 現在の名称 |
 > | --- | --- |

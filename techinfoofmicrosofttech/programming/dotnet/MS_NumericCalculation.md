@@ -142,7 +142,7 @@
 > Math.Round(2.5, MidpointRounding.AwayFromZero)   // 3
 > ```
 >
-> 既定の **`MidpointRounding.ToEven`（銀行丸め・偶数丸め）**は、\
+> 既定の **`MidpointRounding.ToEven`（銀行丸め・偶数丸め）** は、\
 > 大量の丸めを行った際に**誤差が一方向に偏らない**利点がある。\
 > 一方、**日本の商習慣や税計算は四捨五入（あるいは切り捨て）を前提**\
 > にしていることが多い。
@@ -274,7 +274,7 @@ Decimal の特徴を以下に示す。
 > | `double` | `float` |
 > | `float` | `real` |
 >
-> **`decimal` の精度は SQL Server（38 桁）より狭い（28～29 桁）**ため、\
+> **`decimal` の精度は SQL Server（38 桁）より狭い（28～29 桁）** ため、\
 > `decimal(38,10)` のような列を読むと `OverflowException` になり得る。
 
 #### 参考資料

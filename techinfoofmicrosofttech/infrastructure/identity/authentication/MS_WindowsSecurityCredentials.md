@@ -14,7 +14,7 @@
 > **補足（現在は WebAuthn が標準）**: 本ページの `KeyCredentialManager` は\
 > **UWP アプリ向けの API** で、ブラウザからは使えない。\
 > Web アプリケーションから Windows Hello を認証器として使う場合は、\
-> 現在は W3C の **Web Authentication API（WebAuthn）**を用いる。\
+> 現在は W3C の **Web Authentication API（WebAuthn）** を用いる。\
 > 「鍵ペアを作り、公開鍵をサーバに登録し、チャレンジに署名する」という\
 > 流れは同じなので、本ページの構成はそのまま WebAuthn の理解にも使える。\
 > 詳しくは「[Web Authentication API](MS_WebAuthenticationAPI)」\

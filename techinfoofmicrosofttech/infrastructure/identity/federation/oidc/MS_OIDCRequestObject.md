@@ -73,7 +73,7 @@ Request オブジェクトを利用する場合、
 > | **Request オブジェクト** | **Client** | Authorization Server |
 >
 > つまり Request オブジェクトは\
-> **「Client が自分で署名して Authorization Server に渡す [JWT](MS_JWT)」**であり、\
+> **「Client が自分で署名して Authorization Server に渡す [JWT](MS_JWT)」** であり、\
 > これ自体が**クライアント認証の役割も果たしうる**。\
 > [FAPI Part 2](MS_FAPIPart2)が認可エンドポイントでの\
 > クライアント認証として Request オブジェクトを挙げているのはこのためである。

@@ -208,7 +208,7 @@ OP-Local Identifier：OP 上でのユーザ ID
 
 > **補足**: この XRDS による discovery が、\
 > [OpenID Connect](MS_OpenIDConnect) の\
-> **`/.well-known/openid-configuration`（Discovery）**に相当する。\
+> **`/.well-known/openid-configuration`（Discovery）** に相当する。\
 > HTML に `link` タグを埋める方式から、\
 > **[JSON](MS_JSON) を既知の URL で返す方式**へ簡素化された。
 

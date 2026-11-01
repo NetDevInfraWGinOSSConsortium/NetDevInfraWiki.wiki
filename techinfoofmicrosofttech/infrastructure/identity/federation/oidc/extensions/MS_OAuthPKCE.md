@@ -75,7 +75,7 @@
 > 一意に保証しない**。悪意あるアプリが同じスキームを登録すると、\
 > 認可コードがそちらに届いてしまう。
 >
-> 現在はこれに加えて、**Claimed HTTPS URI（App Links / Universal Links）**を\
+> 現在はこれに加えて、**Claimed HTTPS URI（App Links / Universal Links）** を\
 > 使うことが推奨されている（RFC 8252）。\
 > ドメインの所有証明が必要なため、他アプリが横取りできない。
 

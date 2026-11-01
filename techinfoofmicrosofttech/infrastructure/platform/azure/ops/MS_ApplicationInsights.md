@@ -7,7 +7,7 @@
 ## 概要
 
 [Azure Monitor](MS_AzureMonitor) の\
-**高機能アプリ監視ツール（Deep Application Monitoring）**にあたる機能。
+**高機能アプリ監視ツール（Deep Application Monitoring）** にあたる機能。
 
 > **補足（原文は見出しのみのため、要点を補う）**: 本ページは元 Wiki では\
 > 見出しだけが用意された状態だった。\

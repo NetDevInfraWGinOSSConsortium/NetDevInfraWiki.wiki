@@ -37,7 +37,7 @@ https://technet.microsoft.com/ja-jp/library/dn920265.aspx
 > 「SQL Server インスタンスごとに 1 つの展開がサポートされる」とあるのは、\
 > `MSCRM_CONFIG` がインスタンスに 1 つだけ置けるためである。
 >
-> その中に**複数の組織（テナント）**を持てるのがサーバー エディションで、\
+> その中に**複数の組織（テナント）** を持てるのがサーバー エディションで、\
 > Workgroup エディションでは 1 組織に限られる\
 > （→ [CRMのエディションとライセンス](MS_CRMEditionsAndLicensing)）。
 

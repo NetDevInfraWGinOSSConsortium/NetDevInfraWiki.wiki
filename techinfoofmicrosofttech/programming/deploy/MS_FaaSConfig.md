@@ -31,7 +31,7 @@ FaaS での config は？（PaaS では埋め込まれたリソース化して�
 >      → 秘密情報は【Key Vault / Secrets Manager】へ
 > ```
 >
-> **12 Factor App の「設定は環境変数に持つ」**という原則が、\
+> **12 Factor App の「設定は環境変数に持つ」** という原則が、\
 > FaaS では実質的に強制される、と理解するとよい。
 
 ## 詳細
@@ -113,7 +113,7 @@ public static void InitConfiguration(IConfigurationBuilder builder)
 > }
 > ```
 >
-> **`local.settings.json` は「ローカル実行専用」**である点が\
+> **`local.settings.json` は「ローカル実行専用」** である点が\
 > 最も誤解されやすい。
 >
 > ```
@@ -192,7 +192,7 @@ public static void InitConfiguration(IConfigurationBuilder builder)
 > **AWS Lambda の 4KB 制限**は実務で当たる。\
 > 大きな設定は **Parameter Store / S3 から起動時に取得**する。
 >
-> **`.NET のサポートなし`（＝ .NET Framework）**という原文の記述は\
+> **`.NET のサポートなし`（＝ .NET Framework）** という原文の記述は\
 > 現在も正しい。**Lambda は Linux 上で動く**ため、\
 > **.NET Framework は原理的に動かない**\
 > （[.NETのクロスプラットフォーム対応](MS_DotNetCrossPlatform)）。

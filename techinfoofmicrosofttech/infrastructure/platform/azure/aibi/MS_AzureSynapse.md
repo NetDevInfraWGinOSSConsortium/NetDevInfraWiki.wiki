@@ -57,7 +57,7 @@
 >
 > ### 専用 SQL プールの特性
 >
-> 旧 SQL Data Warehouse を引き継ぐ **MPP（Massively Parallel Processing）**で、\
+> 旧 SQL Data Warehouse を引き継ぐ **MPP（Massively Parallel Processing）** で、\
 > データを 60 の分散（distribution）に分割して並列処理する。\
 > このため、**テーブルの分散方式の選択が性能を大きく左右する**。
 >

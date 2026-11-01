@@ -465,7 +465,7 @@ processModel タグがあるが、\
 > | `startMode` | OnDemand | **`AlwaysRunning`** で常駐させられる |
 > | `identityType` | ApplicationPoolIdentity | DB へ統合認証するなら要検討 |
 >
-> **「たまに初回アクセスが極端に遅い」**という症状は、\
+> **「たまに初回アクセスが極端に遅い」** という症状は、\
 > ほぼ `idleTimeout` によるプロセス終了が原因である。
 >
 > ```xml

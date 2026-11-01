@@ -11,7 +11,7 @@
 [ISAPI](#isapi)と、[HttpPlatformHandler](#httpplatformhandler)について。
 
 > **補足（この 2 つを並べる意味）**: 一見無関係に見えるが、\
-> **どちらも「IIS に別の処理系を載せる仕組み」**であり、\
+> **どちらも「IIS に別の処理系を載せる仕組み」** であり、\
 > **世代が違う**という関係にある。
 >
 > ```
@@ -25,7 +25,7 @@
 > ```
 >
 > つまり、**「IIS 以外のもの（PHP、Node.js、Java、\
-> ASP.NET Core）をどうやって IIS の下でホストするか」**という\
+> ASP.NET Core）をどうやって IIS の下でホストするか」** という\
 > 一貫した課題への、時代ごとの回答が並んでいる。
 >
 > ISAPI 側は**過去の遺産の理解**として、\
@@ -227,7 +227,7 @@
 > | 主な用途 | 負荷分散、リバース プロキシ | PHP | **Node.js、Java、Python、ASP.NET Core** |
 >
 > つまり HttpPlatformHandler は\
-> **「ARR のプロトコル（HTTP）＋ FastCGI のプロセス管理」**という\
+> **「ARR のプロトコル（HTTP）＋ FastCGI のプロセス管理」** という\
 > 組み合わせである。
 >
 > HTTP を使う利点は大きく、
@@ -237,7 +237,7 @@
 > - **言語・処理系を選ばない**
 >
 > という汎用性を得た。\
-> これが後の **ASP.NET Core モジュール（ANCM）**に繋がる。
+> これが後の **ASP.NET Core モジュール（ANCM）** に繋がる。
 >
 > なお「HTTPS が HTTP にオフロードされる」点は重要で、
 >
@@ -364,7 +364,7 @@ ASP.NET をホストするワーカープロセスである `w3wp.exe` を `proc
 （ASP.NET の中では HttpPlatformHandler を使用できないので、潔く HttpHandler（[HttpApplication（Global.asax）、HttpModule、HttpHandler](MS_HttpApplicationModuleHandler)）を使用する。）
 
 > **補足（最新化：HttpPlatformHandler の後継）**: HttpPlatformHandler は\
-> **ASP.NET Core モジュール（ANCM）**に発展的に置き換わった。
+> **ASP.NET Core モジュール（ANCM）** に発展的に置き換わった。
 >
 > | | HttpPlatformHandler | **ASP.NET Core モジュール（ANCM）** |
 > |---|---|---|

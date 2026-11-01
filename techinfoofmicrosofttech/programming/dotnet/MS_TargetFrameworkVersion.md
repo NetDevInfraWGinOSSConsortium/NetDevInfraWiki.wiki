@@ -12,7 +12,7 @@
 なので、注意。
 
 > **補足（TFM の読み方）**: 原文が挙げているのは\
-> **TFM（Target Framework Moniker）**の紛らわしい例である。\
+> **TFM（Target Framework Moniker）** の紛らわしい例である。\
 > 「netcore」という名前でありながら **.NET Core ではない**\
 > （Windows 8.x のストア アプリ向け）という罠を指している。
 >

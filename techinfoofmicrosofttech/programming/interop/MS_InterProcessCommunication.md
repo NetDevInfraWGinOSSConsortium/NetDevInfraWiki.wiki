@@ -7,7 +7,7 @@
 プロセス間通信についてまとめた。
 
 > **補足（IPC の選択軸）**: 手段が多いので、\
-> **先に「何で選ぶか」**を整理しておくと読みやすい。
+> **先に「何で選ぶか」** を整理しておくと読みやすい。
 >
 > | 軸 | 内容 |
 > | --- | --- |
@@ -45,7 +45,7 @@
   ただし、[Touryo.Infrastructure.Public.Util.SharedMemory](https://github.com/OpenTouryoProject/OpenTouryo/blob/develop/root/programs/CS/Frameworks/Infrastructure/Public/Util/SharedMemory.cs) に依存している。
 
 > **移行メモ（「ページングファイルに支持された」）**: 原文の表現は\
-> **「ページ ファイルによってバックされた（backed by the page file）」**の\
+> **「ページ ファイルによってバックされた（backed by the page file）」** の\
 > 訳と読める。**内容は正確**である。
 >
 > ```
@@ -274,7 +274,7 @@
 > ```
 >
 > **gRPC は Unix ドメイン ソケットや名前付きパイプ上でも動く**ため、\
-> **「同一マシンでは高速に、別マシンでは TCP で」**という\
+> **「同一マシンでは高速に、別マシンでは TCP で」** という\
 > 使い分けが 1 つの API でできる。
 
 #### [ウィンドウ・システム](MS_WindowSystem) > [ウィンドウ メッセージ](MS_WindowMessage)

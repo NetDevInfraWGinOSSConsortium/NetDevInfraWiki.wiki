@@ -77,7 +77,7 @@ Modern UI、[UWP](MS_UWP)の開発のための、COM 拡張による高レベル
 > （[マネージドコードとアンマネージドコードのブリッジ](MS_ManagedUnmanagedBridge)を参照）。
 >
 > なお、単純な API 呼び出しなら **P/Invoke**、\
-> .NET 7 以降は **`LibraryImport`（ソース生成による P/Invoke）**の方が\
+> .NET 7 以降は **`LibraryImport`（ソース生成による P/Invoke）** の方が\
 > 手軽で、C++/CLI を持ち出す必要は無い。
 
 ## 参考

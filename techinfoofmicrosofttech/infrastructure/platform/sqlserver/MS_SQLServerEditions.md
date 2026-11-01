@@ -48,7 +48,7 @@
 > | 並列処理 | 制限あり | フル |
 >
 > つまり現在は、\
-> **「機能で選ぶ」から「規模と可用性で選ぶ」**に判断軸が移っている\
+> **「機能で選ぶ」から「規模と可用性で選ぶ」** に判断軸が移っている\
 > （[SQL Server のクラスタリング](MS_SQLServerClustering)、\
 > [SQL Server の基本的な設定](MS_SQLServerBasicSettings)も参照）。
 
@@ -140,7 +140,7 @@
 > **移行メモ（正誤）**: **Web Edition は廃止されていない**。\
 > SQL Server 2008 R2 で廃止されたのは Workgroup Edition と\
 > Small Business Edition であり、\
-> Web Edition は現在も**サービス プロバイダー向け（SPLA 経由）**の\
+> Web Edition は現在も**サービス プロバイダー向け（SPLA 経由）** の\
 > エディションとして提供が続いている\
 > （前述のとおり、2016 SP1 の機能開放の対象にも含まれている）。
 

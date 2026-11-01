@@ -39,7 +39,7 @@ Spark の仕様なので、[Azure HDInsight](MS_AzureHDInsight)・[Azure Databri
   `abfs://<file_system>@<account_name>.dfs.core.windows.net`
 
 > **補足（WASB は非推奨）**: WASB（Blob 用のドライバ）は既に非推奨で、\
-> 現在は **ABFS（Azure Data Lake Storage Gen2）**を使うのが標準である。\
+> 現在は **ABFS（Azure Data Lake Storage Gen2）** を使うのが標準である。\
 > また、末尾に `S` が付く `wasbs://` / `abfss://` は\
 > **TLS を使う版**で、こちらを使う。
 

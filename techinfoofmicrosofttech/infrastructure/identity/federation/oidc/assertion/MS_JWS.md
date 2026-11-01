@@ -374,7 +374,7 @@ JWS Compact Serialization との差異は以下。
   [RNGCryptoServiceProvider](MS_DotNetCryptoAlgorithms)を使用する。）
 
 > **補足（最新化）**: `RNGCryptoServiceProvider` は\
-> **.NET 6 以降で非推奨（SYSLIB0023）**である。\
+> **.NET 6 以降で非推奨（SYSLIB0023）** である。\
 > 現在は `System.Security.Cryptography.RandomNumberGenerator` の\
 > 静的メソッドを使う。
 >

@@ -70,7 +70,7 @@
 > | Castle DynamicProxy | AOP・インターセプター |
 > | EF Core（一部） | プロキシ、マテリアライザー |
 >
-> **自分で高速化したい場合の第一候補は [式木](MS_ExpressionTree)**である\
+> **自分で高速化したい場合の第一候補は [式木](MS_ExpressionTree)** である\
 > （`Expression.Compile()` の内部で Emit が使われる）。\
 > 式木で書けば、**型検査はコンパイラがやってくれる**ため事故が少なく、\
 > 速度も Emit と大差ない\

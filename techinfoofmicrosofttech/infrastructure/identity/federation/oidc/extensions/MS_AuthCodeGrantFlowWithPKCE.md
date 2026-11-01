@@ -93,7 +93,7 @@
 > **補足（現在の推奨は BFF）**: 本ページの結論（SPA から直接\
 > Token リクエストする）は当時の標準的な答えだったが、その後\
 > 「[OAuth 2.0 for Browser-Based Apps](MS_OAuthForBrowserBasedApps)」の\
-> 改版で、**トークンをブラウザに置かない BFF（Backend for Frontend）**が\
+> 改版で、**トークンをブラウザに置かない BFF（Backend for Frontend）** が\
 > 第一の選択肢として整理された。\
 > Web Storage 上のトークンは XSS 一発で抜かれるため、\
 > トークンをサーバ側セッションに保持し、ブラウザには\

@@ -422,7 +422,7 @@ https://learn.microsoft.com/ja-jp/sql/t-sql/statements/alter-database-transact-s
 を参照すると良いかと考えます。
 
 > **補足（孤立ユーザー問題）**: 移行で最も頻発するのが\
-> **孤立ユーザー（orphaned users）**である。\
+> **孤立ユーザー（orphaned users）** である。\
 > データベース内のユーザーは、サーバーのログインと **SID** で紐づいているが、\
 > 移行先で同名のログインを新規作成すると SID が変わるため、\
 > 紐づきが切れて「ログインできるが権限がない」状態になる。

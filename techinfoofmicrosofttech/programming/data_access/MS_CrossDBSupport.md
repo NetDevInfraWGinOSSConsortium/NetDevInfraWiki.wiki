@@ -68,7 +68,7 @@
 > | 採番 | `IDENTITY` / `SEQUENCE` | `SEQUENCE` | `SERIAL` / `IDENTITY` |
 > | ダミー表 | 不要（`SELECT 1`） | **`FROM DUAL` が必要** | 不要 |
 >
-> 特に **Oracle の「空文字は NULL」**は、\
+> 特に **Oracle の「空文字は NULL」** は、\
 > 移植時に業務ロジックの判定結果が変わるため注意が要る。\
 > 標準に寄せるなら `COALESCE` / `CASE` / `FETCH FIRST` を使うが、\
 > 古いバージョンでは使えないこともある。

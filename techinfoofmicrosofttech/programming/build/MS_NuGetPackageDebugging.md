@@ -93,7 +93,7 @@ NuGet シンボル・サーバーを有効にするだけで良い。\
 https://symbols.nuget.org/download/symbols
 
 > **補足（設定場所）**: Visual Studio の\
-> **［ツール］→［オプション］→［デバッグ］→［シンボル］**で、\
+> **［ツール］→［オプション］→［デバッグ］→［シンボル］** で、\
 > 上記 URL を追加する（「NuGet.org シンボル サーバー」の\
 > チェック ボックスが用意されていることもある）。
 >
@@ -151,7 +151,7 @@ https://symbols.nuget.org/download/symbols
 > ```
 >
 > **`ContinuousIntegrationBuild=true` が重要**で、\
-> これがソース パスを**決定的（deterministic）**にする\
+> これがソース パスを**決定的（deterministic）** にする\
 > （[ビルド環境と開発環境のソースファイルパスを一致させる（PDB）。](MS_PDBSourcePath)）。
 >
 > なお、**非公開リポジトリの場合**は Source Link だけでは足りない\
@@ -243,7 +243,7 @@ https://symbols.nuget.org/download/symbols
 >       → 「マイ コードのみを有効にする」がオン
 > ```
 >
-> **［デバッグ］→［ウィンドウ］→［モジュール］**が最も有用で、\
+> **［デバッグ］→［ウィンドウ］→［モジュール］** が最も有用で、\
 > 各 DLL について「シンボルの状態」「読み込み元」「PDB のパス」を\
 > 一覧で確認できる。
 

@@ -126,8 +126,8 @@ az aks create -g MyResourceGroup -n MyManagedCluster --enable-aad
 >
 > ### 2 段階の認可（AAD 統合 ＋ Azure RBAC）
 >
-> Azure AD 統合だけでは**認証（誰か）**が Azure AD になるだけで、\
-> **認可（何ができるか）**は K8s 側の RoleBinding で管理する。\
+> Azure AD 統合だけでは**認証（誰か）** が Azure AD になるだけで、\
+> **認可（何ができるか）** は K8s 側の RoleBinding で管理する。\
 > `--enable-azure-rbac` を付けると、認可も Azure RBAC に寄せられる。
 >
 > ```

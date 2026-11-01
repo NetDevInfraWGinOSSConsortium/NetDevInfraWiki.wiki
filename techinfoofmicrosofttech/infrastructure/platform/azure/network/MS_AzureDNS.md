@@ -80,7 +80,7 @@ Azure の [DNS](MS_DNSServer) について。
     https://docs.microsoft.com/ja-jp/azure/cloud-services/cloud-services-custom-domain-name-portal
 
 > **補足（最新化）**: ここでいう「クラウドサービス」は\
-> **Azure Cloud Services（クラシック）**であり、\
+> **Azure Cloud Services（クラシック）** であり、\
 > ASM 世代の仕組みである（[Azureの管理ポータルとARM API](MS_AzurePortalAndARMAPI)）。\
 > **2024 年 8 月に提供を終了**しており、`*.cloudapp.net` も\
 > 新規には使われない。歴史的な記録として読むのが適切である。

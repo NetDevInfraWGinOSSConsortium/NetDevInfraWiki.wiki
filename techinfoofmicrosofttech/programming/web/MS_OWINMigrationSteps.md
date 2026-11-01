@@ -116,7 +116,7 @@ IIS でホストするための Microsoft.Owin.Host.SystemWeb を使用するこ
 > [HttpApplication（Global.asax）、HttpModule、HttpHandler](MS_HttpApplicationModuleHandler)\
 > を参照。**実行順が問題になることがある**。
 >
-> **`.ja` パッケージ**は**リソース（メッセージの日本語化）**である。\
+> **`.ja` パッケージ**は**リソース（メッセージの日本語化）** である。\
 > 例外メッセージやログが日本語になるだけで、機能は変わらない。\
 > なお、[リソースファイル](MS_ResourceFiles) で述べた通り、\
 > **例外メッセージを日本語化すると検索性が落ちる**ため、\
@@ -389,7 +389,7 @@ ConfigureAuth メソッドはテンプレート上、Partial クラスに定義�
 > | `app.UseExternalSignInCookie` | `AddCookie(IdentityConstants.ExternalScheme)` |
 > | `app.UseGoogleAuthentication` | `.AddGoogle(options => ...)` |
 >
-> **`CreatePerOwinContext` は「OWIN 版の DI」**であり、\
+> **`CreatePerOwinContext` は「OWIN 版の DI」** であり、\
 > **Core では標準の DI コンテナに置き換わった**\
 > （[.NET Core における DI](MS_DotNetCoreDI)）。\
 > ここが**移行時に最も書き換えが必要な箇所**である。

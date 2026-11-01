@@ -26,7 +26,7 @@ WCF (Windows Communication Foundation)
 > | **C**ontract | 何ができるか（インターフェイス定義） | `[ServiceContract]` を付けた interface |
 >
 > **「同じ Contract のまま Binding だけ差し替えれば、\
-> HTTP でも TCP でも MSMQ でも動く」**というのが WCF の設計思想である。\
+> HTTP でも TCP でも MSMQ でも動く」** というのが WCF の設計思想である。\
 > 抽象化としては非常に良く出来ていた。
 
 ## 詳細

@@ -69,7 +69,7 @@ Windows Script Host (WSH)
 >
 > | 時期 | 内容 |
 > | --- | --- |
-> | 2023-10 | Microsoft が **VBScript の非推奨（deprecation）**を公表 |
+> | 2023-10 | Microsoft が **VBScript の非推奨（deprecation）** を公表 |
 > | Windows 11 24H2 〜 | **VBScript が「オンデマンド機能（FoD）」化**（既定で有効だが、切り離し可能に） |
 > | 将来 | **既定で無効 → 完全削除**の予定 |
 >

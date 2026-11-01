@@ -53,7 +53,7 @@ Response.End();
 
 > **移行メモ（`Response.Flash()` は `Response.Flush()`）**: 原文の\
 > 「Response.Flash()」「Flash される」は、\
-> **`Response.Flush()`（フラッシュ）**の誤りである。
+> **`Response.Flush()`（フラッシュ）** の誤りである。
 >
 > **補足（`Response.End()` の重大な副作用）**: この 1 行は\
 > **.NET Framework 期に最も多くの障害を生んだ API の 1 つ**である。
@@ -267,7 +267,7 @@ Response.AppendHeader("Content-Disposition", "inline;filename=test.pdf");
 >        ブラウザによって化ける／別名になる
 > ```
 >
-> **現在の正解は `filename*`（RFC 6266 / RFC 5987）**である。
+> **現在の正解は `filename*`（RFC 6266 / RFC 5987）** である。
 >
 > ```
 > Content-Disposition: attachment;
@@ -417,7 +417,7 @@ https://okwave.jp/qa/q113178.html
 Content-Length が付与されていないケースも多いと言える。
 
 > **補足（原文の観察は正確。仕組みを補う）**: **「HTML には付くのに、\
-> ファイルには付かない」**という観察は正しく、\
+> ファイルには付かない」** という観察は正しく、\
 > 実際のヘッダ ダンプまで残している点が有用である。理由を明記する。
 >
 > ```
@@ -528,7 +528,7 @@ Content-Length が付与されていないケースも多いと言える。
 > app.UseStaticFiles();
 > ```
 >
-> **原文の「作り込みが甘く問題を起こすことが多い」**という指摘は\
+> **原文の「作り込みが甘く問題を起こすことが多い」** という指摘は\
 > 今も有効で、**自前で Range を実装すると誤りやすい**。
 >
 > ```
@@ -722,7 +722,7 @@ Response.BinaryWrite(System.Text.Encoding.UTF8.GetBytes("りんご,100円\r\nみ
 Response.End();
 ```
 
-> **補足（BOM の指摘は今も最重要）**: **「BOM を付け忘れないよう」**という\
+> **補足（BOM の指摘は今も最重要）**: **「BOM を付け忘れないよう」** という\
 > 原文の警告は、**現在も CSV ダウンロードで最も重要な実装上の注意**である\
 > （[エンコーディング](MS_Encoding) でも同じ点に触れた）。
 >
@@ -792,7 +792,7 @@ Response.End();
 >    ・そもそも .xlsx で出力する（数式として解釈されない形で書ける）
 > ```
 >
-> **「そもそも CSV を避ける」**という選択肢も検討に値する\
+> **「そもそも CSV を避ける」** という選択肢も検討に値する\
 > （[帳票出力](MS_ReportOutput)）。\
 > **ClosedXML 等で `.xlsx` を直接生成すれば、\
 > 文字コード・エスケープ・インジェクションの問題がまとめて消える**。
@@ -948,7 +948,7 @@ Sysinternals にて streams というコマンドが提供されており、\
 
 > **補足（ZoneId は現在「MOTW」と呼ばれ、重要性が増した）**: 原文が\
 > 記録している仕組みは、現在\
-> **MOTW（Mark of the Web）**という名で呼ばれ、\
+> **MOTW（Mark of the Web）** という名で呼ばれ、\
 > **むしろ役割が拡大している**。
 >
 > ```

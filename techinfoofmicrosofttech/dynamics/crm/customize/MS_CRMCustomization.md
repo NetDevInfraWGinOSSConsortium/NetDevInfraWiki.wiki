@@ -71,8 +71,8 @@
 > 正式名称（Windows Workflow Foundation）を補った。\
 > なお [Silverlight](MS_Silverlight) は 2021 年にサポートが終了しており、\
 > Dynamics CRM 側でも Silverlight Web リソースは廃止されている。\
-> 現在のクライアント側拡張は **JavaScript（Client API）**と\
-> **PCF（Power Apps Component Framework）**が標準の手段である。
+> 現在のクライアント側拡張は **JavaScript（Client API）** と\
+> **PCF（Power Apps Component Framework）** が標準の手段である。
 
 ### ポイント アンド クリック
 
@@ -183,7 +183,7 @@ Web サービスを使用した外部アプリケーションの開発。
 > **補足（現在は Web API に一本化）**: ここに挙がっている\
 > [SOAP](MS_SOAP) エンドポイント（OrganizationService）と\
 > OData v2 の Organization Data Service は、いずれも非推奨となり、\
-> 現在は **Dataverse Web API（OData v4 + REST）**に一本化されている。\
+> 現在は **Dataverse Web API（OData v4 + REST）** に一本化されている。\
 > .NET から使う場合は `ServiceClient`（旧 `CrmServiceClient`）が\
 > Web API をラップしており、`IOrganizationService` の\
 > プログラミング モデル自体は維持されている。

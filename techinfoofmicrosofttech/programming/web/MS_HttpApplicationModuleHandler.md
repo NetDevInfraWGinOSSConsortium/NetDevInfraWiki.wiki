@@ -395,7 +395,7 @@
 > | ヘッダーの追加・削除 | **`PreSendRequestHeaders`** | 送信直前 |
 > | ログ出力 | **`EndRequest`** | 状態が確定している |
 >
-> **「`BeginRequest` で `Session` を触ったら null だった」**というのが\
+> **「`BeginRequest` で `Session` を触ったら null だった」** というのが\
 > 頻出のつまずきで、**`AcquireRequestState` より前にセッションは存在しない**\
 > ことが原因である。
 
@@ -438,7 +438,7 @@ URL の書き換えは、
 > </system.webServer>
 > ```
 >
-> **`Rewrite`（内部書き換え）と `Redirect`（302/301 を返す）**は\
+> **`Rewrite`（内部書き換え）と `Redirect`（302/301 を返す）** は\
 > 別物である点に注意する。
 >
 > ASP.NET Core では **`app.UseRewriter()`**\

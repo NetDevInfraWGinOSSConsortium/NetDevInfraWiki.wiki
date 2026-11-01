@@ -176,7 +176,7 @@
 >
 > となる。上の例の `domain="contoso.com"` は、\
 > サブドメイン間で共有したいのであれば\
-> **`.contoso.com`（先頭にドット）**とするのが確実である。
+> **`.contoso.com`（先頭にドット）** とするのが確実である。
 >
 > なお `EnableCrossAppRedirects="true"` は\
 > **オープン リダイレクタの入口**になりうる。\
@@ -225,7 +225,7 @@
 > `machineKey` の `IsolateApps` と同じ現象が起きる）。
 >
 > Session も同様に、`InProc` ではなく\
-> **分散キャッシュ（Redis / SQL Server）**に置いたうえで、\
+> **分散キャッシュ（Redis / SQL Server）** に置いたうえで、\
 > Session Cookie 名を揃える。
 
 ## 参考

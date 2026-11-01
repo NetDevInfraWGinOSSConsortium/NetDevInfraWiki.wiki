@@ -43,7 +43,7 @@ L7 ロードバランサ
 > [Azure Firewall](MS_AzureFirewall) が\
 > **ネットワーク層〜FQDN の制御**を担うのに対し、\
 > Application Gateway の WAF は\
-> **HTTP リクエストの中身（SQL インジェクション、XSS 等）**を見る。\
+> **HTTP リクエストの中身（SQL インジェクション、XSS 等）** を見る。\
 > 役割が重ならないため、閉域構成では両方を配置することが多い。
 >
 > 検知モード（Detection）と防御モード（Prevention）があり、\

@@ -104,7 +104,7 @@ http://www.asahi-net.or.jp/~ax2s-kmtn/ref/jisx0212/jisx0212-4.html
 - [HOWTO] Visual Basic のフォームで UNICODE 文字列の読み込みと表示を行う方法\
   http://support.microsoft.com/kb/193540/ja
 
-> **補足（VB6 の話である）**: この KB は **VB6（Visual Basic 6.0）**向けで、\
+> **補足（VB6 の話である）**: この KB は **VB6（Visual Basic 6.0）** 向けで、\
 > **VB.NET には該当しない**。
 >
 > | | 内部表現 | Unicode 対応 |
@@ -209,7 +209,7 @@ http://www.asahi-net.or.jp/~ax2s-kmtn/ref/jisx0212/jisx0212-4.html
 > // すべて自動的に W 版になる
 > ```
 >
-> **Visual Studio の既定は「Unicode 文字セット」**であり、\
+> **Visual Studio の既定は「Unicode 文字セット」** であり、\
 > **新規プロジェクトでは対応済み**である。\
 > 問題になるのは、**「マルチバイト文字セット（MBCS）」で作られた古い資産**を\
 > 引き継いだ場合だけである。
@@ -325,7 +325,7 @@ C:\Users\daisukenishino>echo 鱓 > aa.txt
 > **CP932 前提の古いアプリが軒並み文字化けする**。\
 > 検証環境で確認してから有効化すること。
 >
-> **現在の指針は「CMD を使わない」**である。\
+> **現在の指針は「CMD を使わない」** である。\
 > [PowerShell](MS_PowerShell) 7 か、\
 > **UTF-8 を明示設定した .NET コンソール アプリ**\
 > （[自作CUI（CLI）の話](MS_BuildingYourOwnCLI)）を使う方が確実である。

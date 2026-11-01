@@ -247,7 +247,7 @@ Generic Connectivity Common Files 10.2.0.1.0 がインストールされてい�
 として実装されます。）
 
 > **補足（最新化）**: Oracle 11g 以降、Generic Connectivity（HSODBC）は\
-> **DG4ODBC（Database Gateway for ODBC）**に置き換えられている。\
+> **DG4ODBC（Database Gateway for ODBC）** に置き換えられている。\
 > 後述の `inithsodbc.ora` / `HSODBC` は、現在は\
 > `initdg4odbc.ora` / `DG4ODBC` に読み替える。
 

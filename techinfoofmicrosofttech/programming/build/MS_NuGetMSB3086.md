@@ -30,7 +30,7 @@
 > （[NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment) の\
 > Localized Package も同じ仕組み）。
 >
-> `AL.exe` は **.NET SDK ではなく Windows SDK（.NET Framework SDK）**に\
+> `AL.exe` は **.NET SDK ではなく Windows SDK（.NET Framework SDK）** に\
 > 含まれるため、\
 > **Visual Studio を入れても、SDK コンポーネントを選ばないと入らない**。\
 > これが「構築の度にハマる」原因である。
@@ -107,7 +107,7 @@
 ※ OS のバージョンは、開発機の OS バージョンを意味していないので注意。
 
 > **補足（この注意書きが重要）**: `v8.1A` は\
-> **「Windows 8.1 で使う SDK」ではなく「Windows 8.1 世代の SDK」**である。\
+> **「Windows 8.1 で使う SDK」ではなく「Windows 8.1 世代の SDK」** である。\
 > **どのバージョンが要るかは、\
 > プロジェクトのターゲット フレームワーク**\
 > （[ターゲット フレームワークのバージョン](MS_TargetFrameworkVersion)）\

@@ -46,7 +46,7 @@ LUIS（Language Understanding Intelligent Service）は、\
 
 > **補足（LUIS は提供終了）**: LUIS は\
 > **2025 年 10 月 1 日に提供終了**が告知され、後継は\
-> **Azure AI Language の CLU（Conversational Language Understanding）**である。\
+> **Azure AI Language の CLU（Conversational Language Understanding）** である。\
 > インテント／エンティティという考え方は CLU にも引き継がれており、\
 > LUIS アプリを CLU に移行する手段も用意されている。\
 > 加えて現在は、意図の判別自体を\

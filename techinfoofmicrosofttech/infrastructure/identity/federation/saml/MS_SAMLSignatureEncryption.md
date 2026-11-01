@@ -56,7 +56,7 @@ Request / Response の署名ができる。
 > - **文書全体から XPath で `<Assertion>` を再検索してはならない**
 >
 > が鉄則になる。これを守らないと\
-> **XML Signature Wrapping（XSW）**が成立する\
+> **XML Signature Wrapping（XSW）** が成立する\
 > （[XML署名・暗号](MS_XMLSignatureEncryption)を参照）。
 >
 > 実装としては「**`<Response>` と `<Assertion>` のどちらに署名があるか**」を\
@@ -77,7 +77,7 @@ SAML では以下の [XML署名・暗号](MS_XMLSignatureEncryption)を行う。
   `http://www.w3.org/2000/09/xmldsig#rsa-sha1`
 
 > **補足（最新化：SHA-1 は使わない）**: 仕様の既定は `rsa-sha1` だが、\
-> **SHA-1 は 2017 年に実際の衝突が実証（SHAttered）**されており、\
+> **SHA-1 は 2017 年に実際の衝突が実証（SHAttered）** されており、\
 > 現在は使用してはならない。
 >
 > | 用途 | 現在使うべきアルゴリズム URI |
@@ -142,7 +142,7 @@ SAML では、`<ds:KeyInfo>` はオプション。
 >
 > 正しくは、
 >
-> 1. **メタデータで事前に受け取った証明書（または公開鍵）**を信頼の起点にする。
+> 1. **メタデータで事前に受け取った証明書（または公開鍵）** を信頼の起点にする。
 > 2. メッセージ中の `<KeyInfo>` は、\
 >    「**どの登録済み鍵を使うか**」のヒントとしてのみ使う（照合する）。
 >

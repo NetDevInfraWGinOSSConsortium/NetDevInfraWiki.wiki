@@ -138,7 +138,7 @@ https://learn.microsoft.com/ja-jp/sql/relational-databases/replication/publish/r
 > 配信が滞ると、ディストリビューション データベースに\
 > **未配信のコマンドが溜まり続けて肥大化**する。\
 > 保有期間（既定 72 時間）を超えるとサブスクリプションが\
-> **期限切れ（expired）**になり、再初期化（スナップショットからやり直し）が必要になる。\
+> **期限切れ（expired）** になり、再初期化（スナップショットからやり直し）が必要になる。\
 > レプリケーション監視ツール（Replication Monitor）と\
 > `distribution.dbo.MSdistribution_status` で滞留を監視する。
 
@@ -520,7 +520,7 @@ https://learn.microsoft.com/ja-jp/sql/relational-databases/replication/subscribe
 > **移行メモ（正誤）**: 最後の段落は AG と FCI の説明が混ざっている。\
 > **FCI は現在も共有ストレージを前提とする**機能であり、\
 > 共有ストレージ無しで地理的に離れたノードを冗長化するのは\
-> **可用性グループ（AG）**のほうである。\
+> **可用性グループ（AG）** のほうである。\
 > 詳細は[SQL Server のクラスタリング](MS_SQLServerClustering)の補足を参照。
 
 ## 参考

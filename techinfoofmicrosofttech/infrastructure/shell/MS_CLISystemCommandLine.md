@@ -11,7 +11,7 @@
 https://github.com/dotnet/command-line-api/blob/main/docs/History.md
 
 > **補足（`System.CommandLine` の立ち位置と、注意すべき現況）**: 本ライブラリは\
-> **Microsoft 公式（dotnet 組織）**であり、\
+> **Microsoft 公式（dotnet 組織）** であり、\
 > **`dotnet` CLI 自身の設計思想が反映されている**。
 >
 > ```
@@ -227,7 +227,7 @@ https://github.com/dotnet/command-line-api/blob/main/docs/History.md
 - 参考
   - https://github.com/dotnet/command-line-api/blob/main/docs/DragonFruit-overview.md
 
-> **補足（DragonFruit の発想と現況）**: **「規約による設定」**を\
+> **補足（DragonFruit の発想と現況）**: **「規約による設定」** を\
 > 極端に推し進めたもので、**発想が面白い**ので補足する。
 >
 > ```csharp

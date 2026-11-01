@@ -60,7 +60,7 @@
   - `<SubjectConfirmationData>` — 証明書やキーなどの追加情報
 
 > **移行メモ**: 元ページは「子要素」として `<ConfirmationMethod>` を\
-> 挙げていたが、SAML 2.0 では**`Method` は `<SubjectConfirmation>` の属性**である\
+> 挙げていたが、SAML 2.0 では **`Method` は `<SubjectConfirmation>` の属性**である\
 > （`<ConfirmationMethod>` 要素は SAML 1.x の書式）。
 
 ### Bearer

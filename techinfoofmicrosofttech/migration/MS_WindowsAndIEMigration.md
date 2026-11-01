@@ -52,7 +52,7 @@
   Windows Vista、Windows Server 2008、およびWindows 7におけるVisual Basic 6.0のサポートについて\
   http://msdn.microsoft.com/ja-jp/vbasic/cc707268.aspx
 
-> **補足（VB6 ランタイムは現在もサポートされている）**: VB6 の**開発環境（IDE）**は\
+> **補足（VB6 ランタイムは現在もサポートされている）**: VB6 の**開発環境（IDE）** は\
 > 2008 年にサポートが終了しているが、**ランタイム**は\
 > 「Windows のライフサイクルに従ってサポートされる」という方針が継続しており、\
 > Windows 11 / Windows Server 2022 でも動作する。\

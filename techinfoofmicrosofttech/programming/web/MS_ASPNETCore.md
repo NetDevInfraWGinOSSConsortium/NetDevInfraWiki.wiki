@@ -57,7 +57,7 @@ OWIN / Katana Project → ASP.NET vNext（OWIN）→ ASP.NET 5 → ASP.NET Core
 >
 > そこで「Core」を付けて系統が違うことを明示し、\
 > バージョンも 1.0 に戻した、という経緯。\
-> 同じ理由で、後に **.NET Core 3.1 の次を「.NET 5」**とし、\
+> 同じ理由で、後に **.NET Core 3.1 の次を「.NET 5」** とし、\
 > 「.NET Framework 4.x との混同を避けるため 4 を飛ばした」。
 
 ### 参考
@@ -107,7 +107,7 @@ OWIN / Katana Project → ASP.NET vNext（OWIN）→ ASP.NET 5 → ASP.NET Core
 - [ASP.NET CoreのWebサーバ](MS_ASPNETCoreWebServer)
 - [ASP.NET Coreのデータ保護](MS_ASPNETCoreDataProtection)
 
-> **補足**: **データ保護（Data Protection API）**は、\
+> **補足**: **データ保護（Data Protection API）** は、\
 > .NET Framework の `machineKey` に相当する仕組み。\
 > Cookie 認証チケット・アンチフォージェリ トークン・`TempData` 等の\
 > 暗号化に使われる。

@@ -721,7 +721,7 @@ Party                     Client                   Token Service
   https://github.com/Azure-Samples/active-directory-dotnet-daemon-certificate-credential/blob/master/TodoListDaemonWithCert/Program.cs
 
 > **補足（ADAL は廃止）**: ADAL は **2022 年 12 月にサポート終了**し、\
-> 後継は **MSAL（Microsoft Authentication Library）**である。\
+> 後継は **MSAL（Microsoft Authentication Library）** である。\
 > 証明書によるクライアント認証（`private_key_jwt`）は\
 > MSAL でも `WithCertificate()` として同じ形で提供されている。
 

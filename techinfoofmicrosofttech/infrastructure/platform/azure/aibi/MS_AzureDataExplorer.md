@@ -67,14 +67,14 @@
 sku の name や tier で決まるらしい。
 
 > **補足**: クラスタは **VM のサイズ（`name`）と\
-> レベル（`tier`: Basic / Standard）**で構成する。\
+> レベル（`tier`: Basic / Standard）** で構成する。\
 > Basic は単一ノードで SLA が無く検証向け、\
 > Standard は複数ノードで可用性とスケールが得られる。
 >
 > なお、現在は **無料クラスター**（機能制限あり・カード登録不要）が\
 > 提供されており、学習用途ならこれで足りる。\
 > また、クラスタ課金を避けたい場合は\
-> **Microsoft Fabric の Real-Time Intelligence（Eventhouse）**が\
+> **Microsoft Fabric の Real-Time Intelligence（Eventhouse）** が\
 > 同じエンジンをサーバーレス的に提供している。
 
 ### クラスタの作成

@@ -21,7 +21,7 @@
   - ASP.NET MVC の Modernization
 
 > **補足（本ページの位置づけ）**: ここで言う Modernization は\
-> **「.NET Framework 版 ASP.NET のまま、中身を今風にする」**という\
+> **「.NET Framework 版 ASP.NET のまま、中身を今風にする」** という\
 > 段階的な近代化を指す。\
 > **[ASP.NET Coreへの移行](MS_MigrationToASPNETCore)（作り直し）とは別の道**である。
 >
@@ -95,7 +95,7 @@ NuGet に登録されているライブラリについては、その取得方�
 > | 中間期 | **Bower**（Visual Studio 2015〜。**廃止済み**） |
 > | **現在** | **npm** / **libman**（Library Manager） / CDN |
 >
-> **`libman`（LibraryManager）**は、\
+> **`libman`（LibraryManager）** は、\
 > Visual Studio 2017 15.8 以降に標準搭載された軽量な取得ツールで、\
 > **npm ほど大掛かりにせず、CDN からファイルだけ取ってくる**用途に向く。
 >
@@ -136,7 +136,7 @@ NuGet に登録されているライブラリについては、その取得方�
     必要に応じて、その他のパッケージに対しても、Update-Package を行う。
 
 > **移行メモ（誤記）**: 原文の「パッケージの特定する。」は\
-> **「パッケージを特定する。」**の助詞の誤りと判断し修正した。
+> **「パッケージを特定する。」** の助詞の誤りと判断し修正した。
 
 ### 最新のテンプレート実装を参考にパッケージをインストール
 
@@ -208,7 +208,7 @@ Install-Package System.Net.Http.Formatting.Extension
 >
 > ただし、**OWIN（Katana）自体は既にメンテナンスされていない**ため、\
 > 「OWIN 化 → そこで止まる」のではなく\
-> **「OWIN 化を経て ASP.NET Core へ」**という道筋で捉えるのが妥当である。
+> **「OWIN 化を経て ASP.NET Core へ」** という道筋で捉えるのが妥当である。
 
 ## [RouteConfig](MS_ASPNETRouteConfig)
 

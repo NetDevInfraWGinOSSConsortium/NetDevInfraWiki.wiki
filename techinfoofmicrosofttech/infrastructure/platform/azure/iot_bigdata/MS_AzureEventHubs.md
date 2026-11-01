@@ -57,7 +57,7 @@
   永続化できる。
 
 > **補足（保持期間に注意）**: Event Hubs は\
-> **既定で 1 日（Standard は最大 7 日、Premium/Dedicated は最大 90 日）**しか\
+> **既定で 1 日（Standard は最大 7 日、Premium/Dedicated は最大 90 日）** しか\
 > データを保持しない。
 >
 > | 用途 | 手段 |

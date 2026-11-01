@@ -18,7 +18,7 @@ ASP.NET 関係のトピックを纏めています。
 > | **ASP.NET**（Web Forms / MVC / Web API） | .NET Framework（`System.Web`） | Windows 専用。**メンテナンスのみ** |
 > | **ASP.NET Core** | .NET（旧 .NET Core） | クロスプラットフォーム。**現行** |
 >
-> 本ページは主に**.NET Framework 上の ASP.NET**を扱う。\
+> 本ページは主に **.NET Framework 上の ASP.NET**を扱う。\
 > 新規開発は [ASP.NET Core](MS_ASPNETCore) を参照。
 
 ## トピック一覧
@@ -123,7 +123,7 @@ ASP.NET 関係のトピックを纏めています。
 > | `web.config` | `appsettings.json` ＋ 構成プロバイダ |
 > | `System.Web.HttpContext`（静的） | `HttpContext`（DI で受け取る） |
 >
-> 移行時に最も詰まるのが **`HttpContext.Current`（静的アクセス）**である。\
+> 移行時に最も詰まるのが **`HttpContext.Current`（静的アクセス）** である。\
 > ASP.NET Core には存在しないため、\
 > `IHttpContextAccessor` を注入する形に書き換える必要がある。
 

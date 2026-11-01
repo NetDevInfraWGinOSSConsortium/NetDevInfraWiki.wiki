@@ -105,7 +105,7 @@ https://tools.ietf.org/html/rfc7517
 #### JWK Thumbprint
 
 `kid` の値の決め方は仕様上自由だが、\
-**RFC 7638（JWK Thumbprint）**で決定的に導出するのが一般的である。
+**RFC 7638（JWK Thumbprint）** で決定的に導出するのが一般的である。
 
 - 鍵種別ごとの必須メンバのみを取り出し、
 - 辞書順・空白なしの [JSON](MS_JSON) に正規化し、

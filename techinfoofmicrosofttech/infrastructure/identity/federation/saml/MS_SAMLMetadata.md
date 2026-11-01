@@ -51,7 +51,7 @@ SAML パーティ（IdP / SP）間で**設定情報を表現・共有する [XML
 | `AuthnRequestsSigned` / `WantAssertionsSigned`（SP 側） | 同上（SP 視点） |
 
 > **補足（`validUntil` を無視しない）**: メタデータには\
-> **`validUntil`（有効期限）**があり、期限切れのメタデータは\
+> **`validUntil`（有効期限）** があり、期限切れのメタデータは\
 > **拒否しなければならない**（[SAMLMeta] の規定）。
 >
 > 実務ではここが運用事故の温床になる。

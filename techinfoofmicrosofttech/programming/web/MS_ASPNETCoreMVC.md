@@ -20,7 +20,7 @@ MVC5（[ASP.NET MVC](MS_ASPNETMVC)）との差異について。
 >
 > 旧環境では「MVC の Controller」と「Web API の Controller」が\
 > 別の基底クラス・別のパイプライン・別のフィルタを持っていた。\
-> これが統合され、**`Controller`（View あり）と `ControllerBase`（API のみ）**の\
+> これが統合され、**`Controller`（View あり）と `ControllerBase`（API のみ）** の\
 > 継承関係の違いだけになった。
 
 ## 詳細
@@ -106,7 +106,7 @@ MVC5（[ASP.NET MVC](MS_ASPNETMVC)）との差異について。
 > 「CSS を直したのに反映されない」を防ぐ。
 >
 > `asp-fallback-*` は CDN 障害時のフォールバック用だが、\
-> 現在は **Subresource Integrity（`integrity` 属性）**と\
+> 現在は **Subresource Integrity（`integrity` 属性）** と\
 > 併せて使うのが望ましい\
 > （[セキュリティ関連のHTTPヘッダ](MS_SecurityHTTPHeaders)を参照）。
 

@@ -96,7 +96,7 @@
 
 > **移行メモ（正誤）**: 接続文字列のキーワードは\
 > `MultipleActiveResultSet`（単数形）ではなく\
-> **`MultipleActiveResultSets`（複数形）**が正しい。
+> **`MultipleActiveResultSets`（複数形）** が正しい。
 
 > **補足（MARS を使うべきか）**: MARS は\
 > 「`DataReader` を開いたまま同じ接続で別のコマンドを実行したい」\

@@ -139,7 +139,7 @@ Node.js、React、TypeScript、webpack からなる。
 > ```
 >
 > **原文の構成に `webpack.config.js` と `webpack.config.vendor.js` の\
-> 2 つがある**のは、**ベンダー ライブラリ（React 本体など）と\
+> 2 つがある**のは、** ベンダー ライブラリ（React 本体など）と\
 > アプリ コードを別々にバンドル**するためである。
 >
 > ```
@@ -361,7 +361,7 @@ export const routes = <Layout>
 >
 > 結果として「初期表示（ルート）のときだけ Home が出る」という\
 > 挙動になるため、原文の説明も的は外していないが、\
-> **仕組みは「完全一致の指定」**である。
+> **仕組みは「完全一致の指定」** である。
 >
 > **現在（react-router v6）では `exact` は廃止された**。\
 > **既定で完全一致**になり、前方一致したい場合に `/*` を付ける。
@@ -472,7 +472,7 @@ https://github.com/OpenTouryoProject/SampleProgram/tree/master/Template/SPATempl
 >      → 【差分だけ】実 DOM に反映する
 > ```
 >
-> **これが「宣言的 UI」**である。
+> **これが「宣言的 UI」** である。
 >
 > ```
 > 【命令的（jQuery 的）】

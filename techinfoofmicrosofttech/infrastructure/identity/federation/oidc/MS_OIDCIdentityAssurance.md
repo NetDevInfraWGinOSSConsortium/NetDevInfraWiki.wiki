@@ -32,8 +32,8 @@
   - 結果得られた情報を [OpenID Connect](MS_OpenIDConnect) のフローに乗せて返す仕様。
 
 > **補足（`verified_claims` の構造）**: `verified_claims` は\
-> 大きく **`verification`（どう確認したか）**と\
-> **`claims`（確認できた属性）**の 2 つに分かれる。
+> 大きく **`verification`（どう確認したか）** と\
+> **`claims`（確認できた属性）** の 2 つに分かれる。
 >
 > - `verification` … 信頼フレームワーク（`trust_framework`）、\
 >   確認日時、確認の手段（対面／eKYC／書類の種類）など

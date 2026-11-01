@@ -151,7 +151,7 @@ public class XXXXXController : Controller
 >     pattern: "{controller=Home}/{action=Index}/{id?}");
 > ```
 >
-> **`{id?}`（省略可能）や `{id:int}`（型制約）**といった\
+> **`{id?}`（省略可能）や `{id:int}`（型制約）** といった\
 > **インライン制約**が使えるため、\
 > 原文が挙げる「制約条件の設定」を属性の中で完結して書ける。
 
@@ -414,7 +414,7 @@ ValueProviderFactories.Factories.Add(new TempDataValueProviderFactory());
 > ```
 >
 > **`Exclude` が廃止された**のは、\
-> **「除外方式は漏れる」**という前述の理由による。\
+> **「除外方式は漏れる」** という前述の理由による。\
 > **ホワイトリスト（列挙）のみ**が残された、と読める。
 >
 > なお、**推奨は依然として ViewModel（DTO）の分離**である。
@@ -471,7 +471,7 @@ Html.TextBoxFor(model => model.Category)
 ここでの model は[ラムダ式](MS_LambdaExpression)の仮引数名なので自由。
 
 > **移行メモ（表記）**: 原文の `@Model ViewModel` は\
-> **ディレクティブとしては `@model`（小文字）**が正しい\
+> **ディレクティブとしては `@model`（小文字）** が正しい\
 > （`@Model` は「Model プロパティ」を指す）。\
 > 原文自身が[Model プロパティ](#modelプロパティ)の節で\
 > `@model ViewModelClass` と書いているため、\
@@ -1110,7 +1110,7 @@ ASP.NET MVC では、主に以下のような Html ヘルパーが使用でき�
 
 > **移行メモ（表の見出し）**: 1 つ目と 3 つ目の表は\
 > 原文の見出しが「HTMLタグ」となっていたが、\
-> 内容が HTML タグではないため**「用途」**に改めた。
+> 内容が HTML タグではないため **「用途」** に改めた。
 
 - なお、ボタンを生成する Html ヘルパーはないため、\
   直接 `<input type="button">` または `<input type="submit">` を記述する。
@@ -1503,7 +1503,7 @@ ASP.NET MVC のテンプレートは、グルーピングを目的に、\
 > | Controllers / Models / Views | **同じ**（またはフィーチャー単位に分割） |
 >
 > **`wwwroot` の導入が大きな違い**で、\
-> **「ここに置いたものだけが公開される」**という明示的な境界ができた\
+> **「ここに置いたものだけが公開される」** という明示的な境界ができた\
 > （ASP.NET では逆に「公開したくないものを塞ぐ」設計だった）。
 
 ### Area (区分)による分割

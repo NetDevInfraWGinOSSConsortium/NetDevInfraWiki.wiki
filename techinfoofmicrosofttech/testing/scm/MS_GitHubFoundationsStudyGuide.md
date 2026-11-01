@@ -302,7 +302,7 @@ practical insights and real-world scenarios to reinforce your learning.
 
 > **補足（この学習ガイドは改訂される）**: 出題ドメインと配点は\
 > 試験の改訂に伴って変わる。受験前には必ず\
-> **GitHub の公式サイトから最新版の Study Guide（PDF）**を\
+> **GitHub の公式サイトから最新版の Study Guide（PDF）** を\
 > 取得して差分を確認すること。\
 > 本ページの URL は当時の PDF を直接指しているため、\
 > 将来的にリンク切れになる可能性がある。

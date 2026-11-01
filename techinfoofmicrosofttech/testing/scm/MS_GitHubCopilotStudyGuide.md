@@ -44,7 +44,7 @@ the learning objectives within each domain.
 > Domain 3（データの扱い）と Domain 7（プライバシーと除外）を\
 > 合わせると **61%** になる。\
 > つまり **「どのプランで何ができるか」と「データがどう流れ、\
-> 何が除外できるか」**が中心で、\
+> 何が除外できるか」** が中心で、\
 > プロンプトの書き方（Domain 4、9%）の比重は意外に小さい。\
 > [模擬試験](MS_GitHubCopilotPracticeExam)のページも\
 > 同じ配分で整理されている。

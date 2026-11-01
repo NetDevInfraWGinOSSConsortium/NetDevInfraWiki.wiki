@@ -35,7 +35,7 @@
 | Client Credentials | サーバ間（ユーザ不在） |
 
 > **補足（最新化：4 フローのうち 2 つは使ってはならない）**:\
-> **OAuth 2.1 および RFC 9700（OAuth 2.0 Security BCP）**により、\
+> **OAuth 2.1 および RFC 9700（OAuth 2.0 Security BCP）** により、\
 > 上表のうち 2 つは廃止扱いになっている。
 >
 > | グラント種別 | 現在 |

@@ -12,7 +12,7 @@
   \*.config の RSA 暗号化は connectionStringSection 以外も可能らしい。
 
 > **補足（本ページの対象は .NET Framework）**: 本ページが扱う\
-> **保護された構成（Protected Configuration）**は、\
+> **保護された構成（Protected Configuration）** は、\
 > **`System.Configuration` の仕組み**であり、\
 > **[.NET Core](MS_DotNetCore) 以降には存在しない**。
 >
@@ -286,7 +286,7 @@ DBMS などへの、接続文字列
     https://learn.microsoft.com/ja-jp/previous-versions/aspnet/dtkwfdky(v=vs.100)
 
 > **補足（`aspnet_regiis` の使い方と落とし穴）**: 原文が記録している\
-> **「Web.config にリネームして暗号化する」**という回避策は、\
+> **「Web.config にリネームして暗号化する」** という回避策は、\
 > **実務でよく使われる手法**である。
 >
 > ```powershell
@@ -346,7 +346,7 @@ DBMS などへの、接続文字列
 > var cs = ConfigurationManager.ConnectionStrings["MyDb"].ConnectionString;
 > ```
 >
-> この**「アプリのコードを変えずに済む」**点が、\
+> この **「アプリのコードを変えずに済む」** 点が、\
 > 保護された構成の最大の利点である。
 
 #### API（自作プログラム）

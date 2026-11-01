@@ -18,7 +18,7 @@ Microsoft Learn を参照。
 Microsoft Learn を参照。
 
 > **移行メモ（表記）**: 原文の「doscs、learnを参照。」は\
-> **docs（現 Microsoft Learn）**の入力誤りと判断し、\
+> **docs（現 Microsoft Learn）** の入力誤りと判断し、\
 > 統合して「Microsoft Learn を参照。」に修正した。
 
 > **補足（現在の操作手段／最新化）**: 本ページの記述は\
@@ -167,7 +167,7 @@ NuGet でインストールしたパッケージ (*.dll) は、GAC には含ま�
 - Visual Studio の [ソリューション エクスプローラー] を右クリックし、\
   「Enable NuGet Package Restore」を選択する。
 
-これにより、ソリューションフォルダ直下に**「.nuget」**フォルダができ、\
+これにより、ソリューションフォルダ直下に **「.nuget」** フォルダができ、\
 コマンドラインツールでのビルド時でも、足りないパッケージがあれば、\
 ダウンロードしてくれる(MSBuild だけでなく、devenv によるビルドでも有効)。
 
@@ -182,7 +182,7 @@ NuGet でインストールしたパッケージ (*.dll) は、GAC には含ま�
 > （MSBuild 統合による復元）は、NuGet 2.7 で非推奨**になった\
 > （後述の [Visual Studio 2015](#visual-studio-2015)）。
 >
-> 現在は **「自動復元」**が既定で、\
+> 現在は **「自動復元」** が既定で、\
 > ビルドの前に NuGet 自身が復元を行うため、\
 > `.nuget\NuGet.targets` をプロジェクトに取り込む必要はない。
 >
@@ -232,7 +232,7 @@ NuGet でインストールしたパッケージ (*.dll) は、GAC には含ま�
 
 > **補足（この一連の検証の結論）**: 原文が丹念に検証している通り、\
 > **`packages.config` を手で編集しても、参照設定（`.csproj`）は追従しない**。\
-> 結果、**「宣言と実体がずれたままビルドが通る」**という\
+> 結果、**「宣言と実体がずれたままビルドが通る」** という\
 > 最も厄介な状態が生まれる。
 >
 > **見分け方**:
@@ -307,7 +307,7 @@ Add-BindingRedirect を実行して、bindingRedirect を再生成する。
 >
 > **.NET Core 以降では、この問題自体が存在しない**。\
 > バインドの解決が `deps.json` に基づき、\
-> **「参照より新しい版があればそれを使う」**という緩やかな規則になったため、\
+> **「参照より新しい版があればそれを使う」** という緩やかな規則になったため、\
 > `bindingRedirect` は不要になった。\
 > **.NET Framework から移行する動機の一つ**がここにある。
 
@@ -554,7 +554,7 @@ Project ファイルに統合された Package Reference を使用できる。
 > | クラス ライブラリを他所に渡す | `CopyLocalLockFileAssemblies` |
 > | プラグイン DLL を作る | `CopyLocalLockFileAssemblies` + `EnableDynamicLoading` |
 >
-> **原則は「`dotnet publish` を使う」**であり、\
+> **原則は「`dotnet publish` を使う」** であり、\
 > `CopyLocalLockFileAssemblies` は\
 > **ビルド出力を直接配る必要がある場合**の回避策と位置づけられる\
 > （[.NET Coreのデプロイ](MS_DotNetCoreDeployment)）。

@@ -25,7 +25,7 @@ ACI では、「Docker Compose」仕様に基づき、開発者は Docker と完
 コマンド（`docker compose up`？）で、コンテナを起動できるようになるらしい。
 
 > **補足（その後の経緯）**: この「Docker CLI から ACI へ直接デプロイする」統合は、\
-> **Docker Compose CLI（ACI/ECS 統合）**として実装されたが、\
+> **Docker Compose CLI（ACI/ECS 統合）** として実装されたが、\
 > **現在は非推奨・提供終了**となっている。\
 > 現在 ACI にデプロイする標準的な手段は、
 >

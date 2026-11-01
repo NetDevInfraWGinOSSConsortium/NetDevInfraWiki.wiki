@@ -79,7 +79,7 @@
 >
 > **「async は速くするための道具ではない」**。\
 > 1 件の処理は、むしろステート マシンのぶん**わずかに遅くなる**。\
-> 速くなるのは**同時に捌ける数（スループット）**である。
+> 速くなるのは**同時に捌ける数（スループット）** である。
 >
 > 現在の並列処理の道具は次の通り。
 >
@@ -524,7 +524,7 @@ I/O 完了ポート（IOCP）= ノンブロッキング I/O であると思わ�
   http://stackoverflow.com/questions/4982882/can-asp-net-mvcs-asynccontroller-be-used-to-service-large-number-of-concurrent
 
 > **補足（ASP.NET Core では同期コンテキストが無い／最新化）**: 本節は\
-> **.NET Framework 時代の ASP.NET（System.Web）**を前提としている。\
+> **.NET Framework 時代の ASP.NET（System.Web）** を前提としている。\
 > **ASP.NET Core では状況が大きく変わった**ので、要点を補う。
 >
 > | | ASP.NET (System.Web) | **ASP.NET Core** |
@@ -862,7 +862,7 @@ Win32 の待機関数の WaitFor[Single|Multi]Object は例外的に使用可。
 > 2. ライブラリ側で `ConfigureAwait(false)` を付け、\
 >    ② が UI スレッドに戻ろうとしないようにする（対症療法）
 >
-> **「async は下から上まで（async all the way）」**という原則は、\
+> **「async は下から上まで（async all the way）」** という原則は、\
 > この構造から導かれる。**途中で同期に戻してはならない**。
 
 ### ライブラリの場合

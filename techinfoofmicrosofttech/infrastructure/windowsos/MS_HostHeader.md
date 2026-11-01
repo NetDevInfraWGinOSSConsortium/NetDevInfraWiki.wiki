@@ -88,7 +88,7 @@ NAPT では、
 >
 > なお、**HTTPS の場合**は暗号化されているため、\
 > 復号する前に `Host` ヘッダーは読めない。\
-> そこで **SNI（Server Name Indication）**が使われる\
+> そこで **SNI（Server Name Indication）** が使われる\
 > （TLS ハンドシェイクの ClientHello に平文でホスト名を載せる）。\
 > リバース プロキシは SNI で証明書を選び、\
 > 復号してから `Host` ヘッダーで振り分ける、という二段構えになる。

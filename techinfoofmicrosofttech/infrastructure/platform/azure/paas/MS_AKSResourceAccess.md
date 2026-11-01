@@ -11,7 +11,7 @@
 
 > **補足（何の話か）**: [AKS Master APIにAzAD認証を統合する。](MS_AKSMasterAPIAzAD) が\
 > 「**人**が Master API を操作するときの認証」の話であるのに対し、\
-> 本ページは「**アプリ（Pod）**が [Azure SQL Database](MS_AzureSQLDatabase) や\
+> 本ページは「**アプリ（Pod）** が [Azure SQL Database](MS_AzureSQLDatabase) や\
 > [ストレージ](MS_AzureStorage) にアクセスするときの資格情報」の話である。
 >
 > ```
@@ -150,7 +150,7 @@ kubectl get secret <Secret名> -o json
 > （`az aks enable-addons --addons azure-keyvault-secrets-provider`）。
 >
 > 原文の「結局、環境変数ではない」という不満に対しては、\
-> 現在の CSI ドライバーが **Kubernetes Secret への同期（`secretObjects`）**を\
+> 現在の CSI ドライバーが **Kubernetes Secret への同期（`secretObjects`）** を\
 > サポートしており、
 >
 > ```

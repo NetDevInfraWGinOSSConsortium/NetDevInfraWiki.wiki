@@ -121,7 +121,7 @@ Consumer Data Right Security Profile（オーストラリア）では次のと�
 > 負えないなら [DPoP](MS_OAuthDPoP)、という判断になる。
 >
 > なお、Token Binding が担うはずだった\
-> **「Cookie を縛る」**という役割については、\
+> **「Cookie を縛る」** という役割については、\
 > 現在は `SameSite` 属性（[SameSite属性](MS_SameSiteAttribute)）や\
 > Device Bound Session Credentials（Google が提案中）といった\
 > 別の系統で議論が続いている。

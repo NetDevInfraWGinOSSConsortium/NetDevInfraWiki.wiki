@@ -30,8 +30,8 @@
   - GNAP はアーキテクチャとして正しいのに、\
     タイミングとエコシステムの慣性に負けている典型例になりつつある
 
-> **補足（RFC 番号）**: GNAP は **RFC 9635（GNAP コア プロトコル）**と\
-> **RFC 9767（Resource Server Connections）**として発行された。
+> **補足（RFC 番号）**: GNAP は **RFC 9635（GNAP コア プロトコル）** と\
+> **RFC 9767（Resource Server Connections）** として発行された。
 
 ### 動機
 

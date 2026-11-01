@@ -92,7 +92,7 @@ Azure IoT Hub の作成は、[Azure IoT Hubチュートリアル](MS_AzureIoTHub
   https://learn.microsoft.com/ja-jp/azure/iot-edge/how-to-provision-devices-at-scale-linux-symmetric
 
 > **補足（`config.yaml` は現在 `config.toml`）**: 上記の手順は\
-> **IoT Edge 1.1（`iotedge` パッケージ、設定は `config.yaml`）**のものである。\
+> **IoT Edge 1.1（`iotedge` パッケージ、設定は `config.yaml`）** のものである。\
 > **1.4 以降は `aziot-edge` パッケージ**になり、設定ファイルも\
 > `/etc/aziot/config.toml` に変わっている\
 > （`iotedge config apply` で適用する）。\

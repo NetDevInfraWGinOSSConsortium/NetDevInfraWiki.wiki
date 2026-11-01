@@ -22,7 +22,7 @@ Office 365 (O365) → Microsoft 365 に名称が変更されている。
 > Office 365 との最大の違いである。
 >
 > さらに 2022年10月、デスクトップ アプリの名称も\
-> **「Microsoft Office」→「Microsoft 365 アプリ」**に変わっている。
+> **「Microsoft Office」→「Microsoft 365 アプリ」** に変わっている。
 
 ### プラン
 
@@ -57,7 +57,7 @@ Office 365 (O365) → Microsoft 365 に名称が変更されている。
 - [Microsoft Power Automate](MS_PowerAutomate)
 
 > **補足（開発者から見た Microsoft 365）**: 業務システムから\
-> Microsoft 365 を扱う場合、入口は**[Microsoft Graph API](MS_GraphAPI)**に\
+> Microsoft 365 を扱う場合、入口は **[Microsoft Graph API](MS_GraphAPI)** に\
 > ほぼ一本化されている。
 >
 > | やりたいこと | Graph でのエンドポイント |

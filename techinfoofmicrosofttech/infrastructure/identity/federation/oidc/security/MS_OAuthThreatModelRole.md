@@ -346,7 +346,7 @@ code や access_token が漏洩する。
 
 > **補足（完全一致が標準要件になった）**: 「フルパス登録・検証」は\
 > [Security BCP](MS_OAuthSecurityBCP)（RFC 9700）/ [OAuth 2.1](MS_OAuth21) で\
-> **文字列としての完全一致（exact string matching）**が\
+> **文字列としての完全一致（exact string matching）** が\
 > 必須要件として明文化された\
 > （ワイルドカードや前方一致は不可。ネイティブ アプリの\
 > `http://127.0.0.1:{任意ポート}` のみ例外）。
