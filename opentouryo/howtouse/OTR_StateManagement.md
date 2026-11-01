@@ -37,6 +37,14 @@
 | レスポンスのキャッシュ無効化 | `FxCacheControl` |
 | 複数のポストバックに跨る編集 | Session に `DataTable` を保持（[DataTable によるバッチ更新](OTR_BatchUpdate)） |
 
+ブラウザ・ウィンドウ別と親画面別の Session 領域のスコープは、次のとおりである（Web Forms）。外側の破線がウィンドウ別、内側の破線が親画面別である。
+
+![ブラウザ・ウィンドウ別の Session 領域](OTR_StateManagement_2.png)
+
+親画面別の領域は、親画面と子画面の間のデータの受け渡しに使う。
+
+![親画面別の Session 領域](OTR_StateManagement_3.png)
+
 共通情報の持ち回りの流れは、次のとおりである。ユーザ情報はログオンで生成してログオフで消去し、B 層・D 層へは引数クラスで渡す。
 
 ![共通情報の持ち回り方式](OTR_StateManagement_1.png)

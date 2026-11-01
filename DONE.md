@@ -6939,7 +6939,48 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 | `fx_image23_s` | コンセプト | 汎用認証サイトをビジネスの立ち上げの支援として描く図で、リファレンス実装という現在の位置付けと合わない |
 | `rc_fx_s` | 非同期呼出フレームワーク | P 層フレームワークの対象に WPF を含めており、`OTR_RichClientAsync` の説明と合わない |
 
-残り：移行先が記録に無い 76 枚（元ページごとに確認）、mpos の範囲の 60 枚（再構築の開始のときに扱う）。
+### 再構築ページの画像（第 2 回、2026-11-02）
+
+移行先の記録が無かった 76 枚を元ページごとに確認し、18 枚を掲載した。
+
+| 再構築ページ | 掲載 | 元ページ（元の画像） |
+| --- | ---: | --- |
+| `OTR_DataAccessLayer` | 5 | モジュール構成（`ModuleStructure`・`Pattern1`〜`4`） |
+| `OTR_ScreenTransition` | 2 | Webアプリケーションの画面遷移（`Response.Redirect`・`Server.Transfer`）。図の 301 は誤りなので注記した |
+| `OTR_StateManagement` | 2 | ブラウザ・ウィンドウ別Session領域、親画面別Session領域（`SessionAreaPerParentScreen1`） |
+| `OTR_ServiceInterface` | 2 | 通信制御機能（`CC_inprocess`・`CC_remote`） |
+| `OTR_Base2Customize` | 2 | クラス構造、モジュール構成（`fx_image_s`） |
+| `OTR_BusinessLogicLayer` | 1 | レイヤの説明（`ParamAndReturn`） |
+| `OTR_TableDrivenControl` | 1 | 閉塞・閉塞チェック方式 |
+| `OTR_BatchProcessing` | 1 | 非同期処理サービス |
+| `OTR_DPQueryTool` | 1 | 画面イメージ（`tool1`） |
+| `OTR_WebFormsDialog` | 1 | 別ウィンドウ表示機能（`NormalScreen`） |
+
+掲載しなかった 58 枚
+
+| 元ページ | 枚数 | 理由 |
+| --- | ---: | --- |
+| 画面イメージ（`tool1` 以外） | 11 | STS 系の 6 枚は mpos の再構築のときに扱う。`tool2` は `OTR_DaoGenerator` と重複。残りは当時の画面の例 |
+| Jenkins構築 | 8 | OTR に対応するページが無い（古いツールの設定画面） |
+| ドキュメント標準のポイント | 7 | OTR に対応するページが無い |
+| V2 templateのCSSレイアウト | 5 | OTR に対応するページが無い（旧テンプレート） |
+| ボタン履歴情報記録機能 | 4 | 内部の実装の説明で、対応する節が無い |
+| OK / YES/NO / 業務モーダル・ダイアログ | 3 | `showModalDialog`（IE 限定）の図で、現状と合わない |
+| レイヤの説明 | 4 | `Presentation`・`Business`・`DataAccess` は `OTR_Base2Customize` のクラス構造の図と重複。`fx_image_s` は、モジュール構成の同名の図と同じ |
+| カスタマイズ可能レイヤ一覧 | 1 | `OTR_Concept` の P・B・D 層の図と、ほぼ同じ内容 |
+| エラー・メッセージの共通編集処理方式 | 2 | `String.Format` の雛形の説明で、現在の `%1` / `%2` の方式と異なる |
+| NuGetからローカルに切り替える。 | 2 | Visual Studio の一般の操作で、個人の環境のパスが写っている |
+| ナレッジ生成用プロンプト | 2 | OTR に対応するページが無い |
+| 非同期処理サービス構築の覚書（新・旧） | 2 | 当時の DB の確認の画面 |
+| 親画面別Session領域（`SessionAreaPerParentScreen2`） | 1 | ブラウザ・ウィンドウ別の図に含まれる |
+| 通信制御機能（`TestBinaryFormatter`） | 1 | `BinaryFormatter` は .NET 9 で削除された |
+| データ・メンテナンス画面の自動生成 | 1 | 対応する機能の説明が `OTR_CrudScreens` に無い |
+| バリデーション機能付きカスタム コントロール | 1 | 当時の画面の例 |
+| 非同期イベント・フレームワーク | 1 | VS2008 の当時の図で、対応するページが無い |
+| 汎用DTO | 1 | Silverlight の当時の図 |
+| Webデプロイツール | 1 | 対応するページが無い |
+
+残り：mpos の範囲の 60 枚（再構築の開始のときに扱う）。
 
 ## dotnetdevelopmentinfrastructure
 

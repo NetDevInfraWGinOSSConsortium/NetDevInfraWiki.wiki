@@ -28,6 +28,14 @@
 | D 層 | `MyBaseDao`、`CmnDao` |
 | 共通 | `MyLiteral`、`MyUserInfo`、`MyCmnFunction`、例外メッセージ（`MyBusiness*ExceptionMessage`） |
 
+クラスの全体の構造は、次のとおりである。太枠が親クラス1、灰色が親クラス2、白が開発者の実装するクラスである。
+
+![P・B・D 層と引数・戻り値のクラス構造](OTR_Base2Customize_1.png)
+
+親クラスから、ログ部品とデータアクセス部品を次のように使う。
+
+![親クラスとログ部品・データアクセス部品](OTR_Base2Customize_2.png)
+
 ### 主な差し込み点
 
 | フック | 何をする所 |

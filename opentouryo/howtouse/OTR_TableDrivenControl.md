@@ -44,6 +44,8 @@ void Apply(Control ctrl)
 
 ### 応用③ 閉塞・閉塞チェック
 
+![オンライン実行可否テーブルによる閉塞チェック](OTR_TableDrivenControl_1.png)
+
 - 閉塞テーブル：`機能／画面／イベント` 単位 × 閉塞状態。
 
 | 種類 | 内容 |

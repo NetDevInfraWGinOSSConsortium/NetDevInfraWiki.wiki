@@ -59,6 +59,8 @@ static void Main(string[] args)
 - 多重度・リトライ・結果通知が要るなら、非同期処理サービス（[AsynchronousProcessingService](https://github.com/OpenTouryoProject/AsynchronousProcessingService)）を使う。
 - 多重起動の排他は `Semaphore` / `Mutex` で行う。
 
+![非同期処理サービスの構成](OTR_BatchProcessing_2.png)
+
 ### コーディング・エージェントに任せる場合
 
 - スキル `opentouryo-app-design`（`references/batch-processing.md`）、`opentouryo-layer-b`、`opentouryo-layer-d` を使わせる。

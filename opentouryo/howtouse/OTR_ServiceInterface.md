@@ -41,6 +41,14 @@ TestReturnValue rv = (TestReturnValue)cctrl.Invoke("testWebService", parameterVa
 - `TMInProcessDefinition.xml` はクライアントとサーバの 2 か所にある（同名・別物）。リモートでも使う論理名は、両方に同じ `id` を登録する。
 - どちらも DTD を埋め込み、`id` の先頭に数字を使わない（Open 棟梁の XML 定義ファイルに共通の作法）。
 
+インプロセス呼び出しの処理方式は、次のとおりである。
+
+![通信制御機能（インプロセス呼び出し）](OTR_ServiceInterface_1.png)
+
+ネットワーク経由の処理方式は、次のとおりである（図は Web サービスの例）。
+
+![通信制御機能（ネットワーク経由）](OTR_ServiceInterface_2.png)
+
 ### 3 層を外したい場合
 
 Web Forms などのサンプルは 3 層（Web サービス）に依存している。不要なら[サンプルの変形](OTR_ProjectTransform)の `ws-decouple` で切り離す。

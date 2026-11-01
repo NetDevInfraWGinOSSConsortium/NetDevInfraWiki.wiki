@@ -20,6 +20,22 @@ Open 棟梁の D 層には、Dao（データアクセス・クラス）の系統
 2. **単発の SQL を実行するだけか** → 共通 Dao。
 3. **上記で表せないか**（複数のクエリ、業務ロジックを伴う） → 個別 Dao。
 
+### モジュール構成のパターン
+
+基本の構成は、次のとおりである。図の「汎用 Dao」は、本ページの共通 Dao（`CmnDao`）のことである。
+
+![モジュール構成](OTR_DataAccessLayer_1.png)
+
+B 層と D 層の組み合わせは、段階的に増やせる。
+
+![最も簡単な例](OTR_DataAccessLayer_2.png)
+
+![汎用 Dao・自動生成 Dao を利用した例](OTR_DataAccessLayer_3.png)
+
+![B 層の共通部品を作成した例](OTR_DataAccessLayer_4.png)
+
+![Dao 集約層を使用した例](OTR_DataAccessLayer_5.png)
+
 ### 実装場所
 
 | 階層 | クラス | 修正 |

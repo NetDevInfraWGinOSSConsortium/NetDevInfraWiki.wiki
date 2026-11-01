@@ -33,6 +33,10 @@ protected string UOC_btnCount_Click(FxEventArgs fxEventArgs)
 }
 ```
 
+業務モードレス画面の処理方式は、次のとおりである。`window.open` で開くので、親画面に制御は戻らない。
+
+![業務モードレス画面の処理方式](OTR_WebFormsDialog_1.png)
+
 ### 前提
 
 - マスタページに、フレームワークが使う隠しフィールド一式と、配布物の JavaScript・CSS が必要（[P層（ASP.NET Web Forms）の実装](OTR_PLayerWebForms)）。

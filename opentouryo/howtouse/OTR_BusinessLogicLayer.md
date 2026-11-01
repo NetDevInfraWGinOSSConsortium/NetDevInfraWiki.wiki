@@ -47,6 +47,8 @@ public class LayerB : MyFcBaseLogic
 
 ### 引数クラス・戻り値クラス
 
+![引数クラス・戻り値クラスの階層](OTR_BusinessLogicLayer_1.png)
+
 ```csharp
 public class TestParameterValue : MyParameterValue
 {

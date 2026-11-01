@@ -28,6 +28,12 @@ Web Forms での画面遷移の方法と、不正な画面遷移を検出する�
 - 既定は Redirect が素直である。Transfer は性能では有利だが、URL のずれと二重送信のリスクがある。
 - 戻り値で遷移するときの方法（Transfer / Redirect）は、設定 `ScreenTransitionMethod`（`1` = Transfer、`2` = Redirect）で決まる。
 
+![Response.Redirect による画面遷移](OTR_ScreenTransition_1.png)
+
+![Server.Transfer による画面遷移](OTR_ScreenTransition_2.png)
+
+- 図の Redirect には `301 Moved Permanently` とあるが、`Response.Redirect` の既定は `302 Found` である。
+
 ### 画面遷移制御機能
 
 定義に無い遷移や、直リンク禁止の画面への GET アクセスを `FrameworkException` で拒否する。\
