@@ -9,8 +9,9 @@
 MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git のタグ間の差分を読んで**作った、詳細なリリース情報。\
 利用者向けの要約は [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo) を参照。
 
-- 対象：`C:\MultiPurposeAuthSite` のクローン。未リリース区間は **`origin/develop`**（最終コミット 2026-10-23、PR #313 のマージ）を基準にする。\
-  `develop` に未マージの作業中ブランチ（`5th_agent`、2026-10-28）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く（その後マージ済み。節の注を参照）。
+- 対象：`C:\MultiPurposeAuthSite` のクローン。未リリース区間は **`origin/develop`**（`d72c6a0f`、最終コミット 2026-11-01、PR #326 のマージ）を基準にする。\
+  `develop` に未マージの作業中ブランチ（`origin/5th_agent`、`1920decc`、2026-11-05）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く。\
+  （2026-11-05 に確認。2026-10-28 時点の作業中ブランチの内容は、PR #319・#326 でマージされたので、未リリース区間の本文に統合した）
 - **パス**は `root/programs/` からの相対で書く。
 - **#番号**は MultiPurposeAuthSite リポジトリの Issue（Open 棟梁の Issue は「OTR #」と書く）。
 - 未リリース区間の **A-1・C-7 などの記号**は、リポジトリの `ANALYSIS-IdP.md`（IdP / STS の適合性分析）の項目番号である。
@@ -24,8 +25,8 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | [01-90 → 01-95](#01-90--01-95) | 2019-09-27 〜 2020-06-16 | 4 | 67 ファイル、+4,018 / −895 |
 | [01-95 → 01-99](#01-95--01-99) | 2020-06-16 〜 2021-03-29 | 26 | 64 ファイル、+3,415 / −853 |
 | [01-99 → 02-00](#01-99--02-00) | 2021-03-29 〜 2022-04-05 | 21 | 124 ファイル、+3,303 / −411 |
-| [02-00 → develop](#02-00--develop未リリース) | 2022-04-05 〜 2026-10-23 | 312（PR 18） | 706 ファイル、+268,899 / −36,503 |
-| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-10-23 〜 2026-10-28 | 56 | 02-00 からの累計で 744 ファイル、+278,774 / −44,264 |
+| [02-00 → develop](#02-00--develop未リリース) | 2022-04-05 〜 2026-11-01 | 431（PR 20） | 879 ファイル、+313,881 / −57,417 |
+| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-11-01 〜 2026-11-05 | 38 | 176 ファイル、+8,246 / −1,581 |
 
 ## 詳細
 
@@ -96,6 +97,7 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 2nd_agent | 09-17 〜 10-02 | #129・#140・#151・#188・#205・#218〜#258 | セキュリティ（有効期限・PKCE・クライアント認証）、PAR、ログアウト、ID 連携、署名アルゴリズム |
 | 3rd_agent | 10-02 〜 10-08 | #137・#260〜#284 | `redirect_uri`・CORS・`response_type`・同意の永続化、WebAuthn の作り直し |
 | 4th_agent | 10-08 〜 10-23 | #277・#286〜#311 | ID 連携の n 件化、DCR、DPoP、ログアウトの拡充、レート制限 |
+| 5th_agent | 10-23 〜 11-01 | #294・#314〜#323 | **責務ごとの分割と、分割した単位ごとのレビュー**（#294。106 コミット。A-15〜A-17・B-9〜B-12・C-26〜C-57 を検出して修正）、設定の再編、Open 棟梁へ移した部品への切り替え、テスト用のスタブ、**品質の羅針盤**（#315） |
 
 #### A. 応答形式の不適合（RP・適合性テストが通らない）
 
@@ -112,11 +114,16 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | A-12 | #247・#254 | `max_age` を超えたとき・未サインインで `prompt=none` のときの応答（`login_required`） |
 | A-13 | #245 | `refresh_token` で更新すると、登録種別のクレーム（`fapi`）が消えた |
 | A-14 | #140 | `pairwise` のクライアントに `sub` 以外を返せていなかった |
+| A-15 | #294 | トークン エンドポイントと照会・広告の取りこぼし（Device の `refresh_token` を返さない、`expires_in` が実際の期間と違うなど） |
+| A-16 | #294 | 標準のクライアントが通らない・同意の後で失敗する経路 |
+| A-17 | #294 | 合わない `code_verifier` を `invalid_client` で返していた（`invalid_grant` に） |
+| — | #317 | JARM の応答で `client_id` を必須にした（`iss`・`aud`・`exp` の無い応答を作らない。JARM 2.1） |
 | （A-2） | #183 | **誤検出**（`nonce` が無いと `id_token` が発行されない、という指摘は誤り。見誤った理由を記録として残している） |
 
 #### B. 異常系で HTTP 500 になる
 
 - `kid` の無い JWT、`/token` の異常系、使用済み・不正な `code` / `device_code`、他クライアントの `refresh_token`、存在しない `request_uri`、JWT でない値（#185・#199・#241）。
+- 利用者が引けないメアド検証・パスワード リセット（B-9）、自己テストの受け口の JARM（B-10）、外から来た値・登録の値を確かめずに読む箇所（B-11）、`scope` を省いた認可要求と配列の `aud` の assertion（B-12）（#294）。
 
 #### C. セキュリティ上の弱点
 
@@ -140,6 +147,17 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | C-20・C-21 | #238・#237 | `private_key_jwt` が仕様と違う名前でしか通らなかった、Basic の資格情報を復号せずに照合していた |
 | C-22 | #245 | `code_challenge` を送った認可コードが、`code_verifier` 無しで交換できた |
 | C-25 | #305 | mTLS で、登録が空のときに空の Subject DN が一致していた |
+| C-26・C-27 | #294 | 独自 scope：`userid` が `pairwise` のクライアントにも共通の利用者 ID を渡していた（廃止）。`auth` で、どのクライアントも同意画面を飛ばせた（登録に明記したクライアントだけに） |
+| C-28〜C-31・C-33 | #294 | アカウントの画面：確認待ちの利用者の登録し直し、パスワードの失念の画面でメアドの登録の有無が分かる・リセットの画面が code を確かめずにメアドを出す、確認・リセットのメールの送らせ放題、確認待ちの利用者への応答の違い |
+| C-32・C-34・C-39・C-49・C-51 | #294 | サインインとセッション：WebAuthn のロックアウト（UTC と現地時刻）、TOTP・回復コードでのセッションの初期化、`auth_time` と再認証の印を署名の無い Cookie で持っていた、管理画面の再サインインで `auth_time` を更新していた、手段の追加・2FA を弱める操作がセッションだけで通っていた |
+| C-35・C-36・C-37 | #294 | `ReturnUrl` の符号化（2FA のプッシュ承認）、メールの送信の失敗でプロセスが落ちうる（`async void`）、`/device_verify` の AntiForgery |
+| C-38・C-40〜C-42・C-44・C-46 | #294 | トークンの発行：Implicit・Hybrid で同意を確かめていなかった、コンフィデンシャル クライアントの code が `code_verifier` だけで引き換えられた、PAR・`/ros` の Request Object の `client_id` の照合、他のクライアントの refresh_token の消費、client_credentials・JWT Bearer のトークンの利用者への結び付き |
+| C-43・C-45 | #294 | クライアント認証：Basic の失敗の二重の数え、秘密の照合と利用者の有無による応答の時間の差 |
+| C-47・C-48・C-50・C-52・C-53 | #294 | 利用者の管理：改名で WebAuthn の資格情報が残る、外部ログインの結び付けでブラウザ記憶（2FA）を発行、登録済みの TOTP の鍵の再表示、mem ストアのロール、SQL Server での外部ログインの `sub` / NameID の大文字小文字 |
+| C-54・C-55・C-57 | #294 | トークンの失効：消した利用者・パスワードを変えた利用者の refresh_token、pairwise での消した利用者の access_token、認証デバイス用の口がどの RP のアクセス トークンでも通っていた |
+| C-56 | #294 | 自己テストの口の 1 つを本番で閉じられなかった。自己テストの ROPC が管理者のトークンを配っていた |
+| C-58 | #323 | fapi2 のクライアント認証で、`client_assertion` の `aud` にトークン エンドポイントの URL も受けていた（`issuer` の文字列だけに。FAPI 2.0 Security Profile 5.3.2.1） |
+| — | #322 | 失効の記録（`OAuth2Revocation`）に access_token の `exp` を持たせ、過ぎた記録を消す |
 
 #### D. 機能の追加
 
@@ -175,8 +193,13 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | E-9〜E-12 | #140 | ID 連携の `/token` の宛先の書き換え、`code_verifier` の空文字、`iss` を見ていない、独自スコープの要求 |
 | — | #277 | ブラウザでしか測れないもの（描画・JavaScript）のテスト（`Tests/WebUI`）など、段階 1〜7 |
 | — | — | 管理画面のトークン取得処理、オンライン決済サービス（支払い情報）の削除 |
+| E-8（途中） | #294 | `AccountController`・`ManageController` などを、責務ごとの partial に分けた（別の Controller への切り出しは、まだ） |
+| — | #314 | `EnableImplicitGrantType` が `false` のとき、access_token をフロント・チャネルで返す Hybrid / OIDC の Implicit（`code token`・`code id_token token`・`id_token token`）も断り、ディスカバリで広告しない（`code id_token` は通る）。設定キー `EnableOpenIDConnect` を削除 |
+| — | #294 | **設定の再編**（`CommonLibrary/Co/` の `Config.*` に分割）、登録種別の項目名 `oauth2_oidc_mode` → `client_mode`、エラー応答と外部ログインの失敗の理由を OPERATION ログに記録、設計の経緯を `DesignNotes/` へ |
+| — | #294・#318 | **テスト用のスタブ**（汎用認証サイトを docker compose で起動。Open 棟梁のサンプルの接続先になる）。コンテナの定義を `Container/` の下に用途別に分けた（Store・E2E・Stub・Common） |
+| — | #315 | **品質の羅針盤**（[品質の羅針盤](OTR_QualityCompass)）：`QUALITY.md`、期待値の変更の検出（`CheckExpectationChange.ps1`）、E2E の観測の比較（`CompareObservations.ps1`）、品質マップの単位のカバレッジ（`CoverageReport.ps1`）。E2E の根拠を原典で確かめ、誤っていた 7 件を直した |
 
-- **残り**：D-14（適合性テスト：OpenID Foundation Conformance Suite を回す手順）、E-1（Minimal Hosting への移行）、E-8（`AccountController` からの STS 部分の切り出し）。
+- **残り**：D-14（適合性テスト：OpenID Foundation Conformance Suite を回す手順）、E-1（Minimal Hosting への移行）、E-8（`AccountController` からの STS 部分の切り出し。partial への分割までは済）。
 
 #### 構造の変化
 
@@ -189,9 +212,13 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 追加 | `CommonLibrary/SamlProviders/`：`CmnSaml2Response`・`CmnSamlAttributes`・`CmnSamlMetadata`・`IdFederationSaml2Metadata`・`IdFederationSaml2Request` |
 | 追加 | `CommonLibrary/Data/EnumSessionStoreType`、`CommonLibrary/Manager/MobileAppTokenProvider` |
 | 削除 | `CommonLibrary/Extensions/FIDO/MsPassHelper`・`FIDO/DataProvider`（FIDO 系の作り直し）、`ViewModels/ManageAddPaymentInformationViewModel`、net48 版の `Fido2ServerController` |
+| 再配置 | `CommonLibrary` の配置の見直し（#294）：`TokenProviders`（OAuth2・OIDC）、`SamlProviders`（SAML2）、`Extensions/Sts`（拡張仕様）、`Util/Sts`（STS の部品）、`Util/IdP`（IdP の部品）、`Util/Test`（自己テスト・E2E） |
+| 分割 | partial への分割（#294）：`AccountController`・`ManageController`・`OAuth2EndpointController`・`HomeController`・`CmnEndpoints`・`CmnUserStore`・`CmnAccessToken`・`Util/Sts/Helper`（net10.0 版と net48 版の両方）。DCR の Provider を 4 分割、`DataProvider` → `Saml2OAuth2DataProvider` |
+| 分割 | `CmnEndpoints` の拡張仕様の分を `Extensions/Sts` の `CmnRequestObjectEndpoint`・`CmnCibaEndpoint`・`CmnLogoutEndpoint`・`CmnDiscoveryEndpoint` へ（#321） |
+| 削除 | `JwkSetDocument`・`DiscoveryJwks`・`CmnSamlAttributes`（Open 棟梁の部品に切り替え）、書くだけで読まれていない `IssuedTokenProvider` と `IssuedToken` 表（#321） |
 
 - 汎用的な部品の一部は、**Open 棟梁へ移した**（OTR #634。`DPoPProof`・`RemoteJwkSetStore`・`SAML2Metadata` など）。\
-  汎用認証サイト側で移した後の部品に切り替える作業（「OTR移行後取込」）は、作業中ブランチにある。
+  汎用認証サイト側も、移した後の部品に切り替えた（「OTR移行後取込」。#294）。
 
 #### 後方互換性
 
@@ -203,37 +230,44 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 有効期限の検証（#188・#229） | 期限切れの code・refresh_token・Request Object が拒否される |
 | DDL の追加・変更（`ConsentGrant`・`SubjectIdentifier`・`FIDO2Data` ほか） | 既存の DB にスキーマの移行が要る（`CompareDdl.ps1` で突き合わせ） |
 | WebAuthn（#137） | net48 版では使えない。net10.0 版は登録をやり直す |
+| 独自 scope `userid` の廃止（C-26） | 要求すると `invalid_scope` になりうる |
+| 独自 scope `auth` の登録要（C-27） | 同意画面を飛ばしていたクライアントは、登録に `auth` を明記する必要がある |
+| 登録種別の項目名 `client_mode`（#294） | 設定・DB の項目名の書き換えが要る |
+| 設定の再編、`EnableOpenIDConnect` の削除（#294・#314） | 設定ファイルの移行が要る |
+| Implicit を閉じた配備での Hybrid の拒否（#314） | `code token` などを使う RP は、`EnableImplicitGrantType` を `true` にするか、フローを変える |
+| fapi2 の `client_assertion` の `aud`（#323） | 既存の fapi2 のクライアントは、`aud` を `issuer` にする |
+| `OAuth2Revocation.ExpiresAt` の追加、`IssuedToken` 表の削除（#322・#321） | 配備済みの DB に列を足す（`CONFIGURATION.md`） |
+| Open 棟梁の部品の利用 | Open 棟梁の 03-30（OTR #634 を含む版）が必要。Basic の `:` の扱い（OTR #643）は、Open 棟梁の作業中ブランチの変更を前提にしたテストになっている |
 
 #### 作業中ブランチ（develop に未マージ）
 
-> **注（2026-11-01）**：この節の変更は、その後 `develop` にマージされた（PR #319・#326。`d72c6a0f`）。**未リリース**であることは変わらない。本文への統合は、まだ行っていない。この節は 2026-10-28 時点の記録である。
-
-**`develop` にもまだ入っていない。** `5th_agent` ブランチ（2026-10-23 〜 10-28、56 コミット。#294 が 55、#314 が 1）の内容で、\
-レビュー・マージの前なので、変わりうる。
+**`develop` にもまだ入っていない。** `origin/5th_agent`（`1920decc`。2026-11-01 〜 11-05、38 コミット）の内容で、\
+レビュー・マージの前なので、変わりうる。中心は、**同時実行と DB の方言による不具合を、型ごとに全モジュールで見直したこと**（#331）である。
 
 | Issue | 内容 |
 | --- | --- |
-| #294（C-26） | **独自 scope `userid` を廃止**：`pairwise` のクライアントにも、共通の利用者 ID を渡していた。自己テスト用の `StandardScopes` は `SelfTestScopes` に改名 |
-| #294（C-27） | **独自 scope `auth` は、登録に明記したクライアントだけ有効**：以前は、要求に `auth` を付けるだけで、どのクライアントも同意画面を飛ばせた（OIDC Core §3.1.2.4・§3.1.2.6） |
-| #294 | **設定の再編**：設定を `CommonLibrary/Co/` の `Config.*`（Account・Deployment・ExternalLogin・IdFederation・Notification・Sts・Sts.Endpoints・Sts.Features・Sts.Protection）に分割。定数の整理、リテラルの定数化・リソース化（`Resources/Diagnostics`） |
-| #294 | クライアントの登録種別の項目名を **`oauth2_oidc_mode` → `client_mode`** に改名 |
-| #294 | `AccountController` を partial class に分割（Authorize・ExternalLogin・Helper・IdFederation・Saml2・SelfTest・SignIn・SignUp・TwoFactor。net10.0 版と net48 版で同期）。DCR の Provider を 4 分割。`DataProvider` → `Saml2OAuth2DataProvider` |
-| #294 | DCR の修正：更新で所有者が消える、クライアントの削除で同意が残る、管理画面で EC の公開鍵が持ち越されない |
-| #294 | エラー応答を OPERATION ログに記録、外部ログインの失敗の理由を記録。Core 版の利用者名の文字の制限を `AllowOnlyAlphanumericUserNames` に合わせた |
-| #294 | **Open 棟梁へ移した部品への切り替え**（「OTR移行後取込」）：`JwkSetDocument`・`DiscoveryJwks`・`CmnSamlAttributes` を削除し、Open 棟梁（OTR #634）の部品を使う。`Util/IdP/UserIdentifier` を追加 |
-| #294 | 設計の経緯を `DesignNotes/`（`AccountController.md`・`ClientRegistrationProvider.md`）に移し、ソースのヘッダの更新履歴を圧縮 |
-| #314 | `EnableImplicitGrantType` が `false` のとき、access_token をフロント・チャネルで返す Hybrid / OIDC の Implicit（`code token`・`code id_token token`・`id_token token`）も断り、discovery で広告しない（`code id_token` は通る）。設定キー `EnableOpenIDConnect` を削除。テストに `-NoImplicit` を追加 |
+| #316（E-14） | `Users` に楽観排他の列（`ConcurrencyStamp`）を足した。並行した更新が消し合っていた。競合したら失敗にし、失敗の数え・スタンプ・2FA の切り替えは読み直してやり直す |
+| #327 | DB のストアで、WebAuthn の資格情報を持つ利用者の名前を変えると、外部キーで 500 になっていた（1 つのトランザクションで消す・更新する・入れ直す） |
+| #328 | poll の CIBA が DB のストアで 500 になっていた（`client_notification_token` を保存のキーに使っていた） |
+| #329 | DB のストアで、利用者の削除がデッドロックで 500 になることがあった。外部キーの子の列にインデックスが無く、連鎖削除が表全体をロックしていた（3 方言の DDL にインデックスを追加） |
+| #331 | **類似不良を全モジュールで見直した**。型ごとに再現したものを直し、再現しなかったものは理由を残した。読んで書き戻す形（失敗の数え・同意の記録）、読み取りの失敗を「無い」として返していた、結果を見ない更新、確かめてから入れる形、画面からの更新と同じ利用者の行の更新の競合（読み直して当て直す）、Oracle で 4000 文字を超える値で 500（引かずに「無い」とする）、テストの時間依存と Playwright の読み込み待ち |
+| #332 | 認可コード・`device_code`・`auth_req_id`・refresh_token の引き換えを原子的にした（同じ値の同時の要求に、1 回だけ発行する）。SQL Server のデッドロックは、やり直しても結果が変わらない書き込みに限ってやり直す |
+| #320 | Basic 認証が復号前の値で通ったら、`client_id` を OPERATION ログに警告として記録する（Open 棟梁の `GetCredentials(..., out bool usedRawValue)`。OTR #643 の作業中ブランチ）。振る舞いは変えない。Open 棟梁 4.0 で復号前の値の照合をやめることへの備え |
+| #334 | 雛形の ID 連携の設定をコメントにした（既定では使わない）。認証デバイスの Android / iOS 版を専用のクライアント（`AuthenticationDevice`）に分けた（`Native_Application` と共用で、端末の登録が 401 になっていた） |
+| #324 | 単体テストのプロジェクトを新設（`Tests/UnitTests`。net10.0。`[Basis]` 必須）。WebAuthn のアサーションの検証、`SigningKeys`、`SelectJwsFromCertificate` など。E2E が通っていなかった管理の画面と自己テストの入口に E2E を追加 |
+| #325 | E2E の断続的な失敗の修正（net48 版のロールの詳細、mem のストアでの読み取り中の書き換え、2 つのサイトが同時に E2E 用のクライアントを作る場合、Playwright の待ち） |
+| #294 | net48 版と net10.0 版の差を揃えた。製品のコードに混ざったテストの処理を切り出した |
+| — | 雛形（`_app.config`・`_appsettings.json`）：テスト用のクライアントを役割の名前に改名（`TestClient1`〜`4`・`6` → `FAPI1_Client`・`FAPI2_Client`・`Device_Client`・`FAPI_CIBA_Client`・`RequirePKCE_Client`。`client_id` は変わらない。`TestClient5` は E2E の種データへ）。`SPA_Application` をパブリック クライアントに。`MVC_Sample`・`WebForms_Sample` に SAML2 の ACS を追加（OTR #649 のサンプル用） |
+| — | スタブ：`.env.sample` の値を消し、手元の `appsettings.json` を土台にした（`STUB_ADMIN_*`・`STUB_TEST_USER_PWD`・`STUB_LOCKDOWN_TEST_ENDPOINTS` を廃止）。`Container` を `container` に改名 |
 
 後方互換性に影響する変更（マージされた場合）
 
 | 変更 | 影響 |
 | --- | --- |
-| 独自 scope `userid` の廃止（C-26） | 要求すると `invalid_scope` になりうる |
-| 独自 scope `auth` の登録要（C-27） | 同意画面を飛ばしていたクライアントは、登録に `auth` を明記する必要がある |
-| 登録種別の項目名 `client_mode` | 設定・DB の項目名の書き換えが要る |
-| 設定の再編、`EnableOpenIDConnect` の削除（#314） | 設定ファイルの移行が要る |
-| Implicit を閉じた配備での Hybrid の拒否（#314） | `code token` などを使う RP は、`EnableImplicitGrantType` を `true` にするか、フローを変える |
-| Open 棟梁の部品の利用 | Open 棟梁の 03-30（OTR #634 を含む版）が必要 |
+| `Users.ConcurrencyStamp` の追加、外部キーの子の列のインデックス（#316・#329） | 配備済みの DB に列とインデックスを足す（手順は `CONFIGURATION.md`） |
+| 楽観排他の競合（#316・#331） | 同じ利用者への同時の更新が、失敗として返ることがある（数え・スタンプなどは内部でやり直す） |
+| 雛形のクライアント名、`SPA_Application` のパブリック化、`AuthenticationDevice` の追加（#334 ほか） | 雛形から設定を作っている場合は、名前で参照している箇所と、`SPA_Application` の `client_secret` を見直す |
+| スタブの環境変数の廃止 | スタブの管理者・テスト利用者・テスト用の口の設定は、`appsettings.json` に書く |
 
 ## 参考
 

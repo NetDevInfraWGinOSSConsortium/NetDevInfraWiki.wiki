@@ -45,8 +45,8 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 ### 03-30（開発中）
 
-**未リリース。** 2026-10-22 時点の `develop` ブランチ（`origin/develop`。`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
-`develop` に未マージの作業中ブランチには、このほか SQL Server の文字列リテラルを `N'～'` にする変更（#636）などがある（詳細を参照）。\
+**未リリース。** 2026-10-30 時点の `develop` ブランチ（`origin/develop` の `0be547ca`。`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
+`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く（2026-11-05 時点）。\
 詳細は [詳細なリリース情報（03-20 → develop）](OTR_ReleaseDetails03) を参照。
 
 #### サポート終了
@@ -56,6 +56,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 #### 追加物件
 
 - **品質の仕組み**：検証の 3 本のスクリプト（全ビルド・単体テスト・疎通）、NUnit の単体テストとカバレッジの集計、GitHub Actions の CI、Linux での単体テスト
+- **品質の羅針盤**（#640。[品質の羅針盤](OTR_QualityCompass)）：`QUALITY.md`、テストの期待値の変更の承認（コミットのトレーラーと CI の必須のチェック）、期待値の根拠の属性（`[Basis]`・`[Observation]`）
 - **エージェント向けの文書**：`AGENTS.md`・`CODING.md`・`CONFIGURATION.md`・各領域の `ANALYSIS.md`・`RELEASE.md` など
 - **Docker のサンプル**：ASP.NET Core MVC と WebAPI のサンプルを Linux コンテナで動かす一式
 - **ツールの復活**：`DeployZipPackWithHTTP`（DotNetZip を使わない ZIP 部品 `ZipperV2` / `UnZipperV2` に置き換えて復活）
@@ -76,6 +77,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
   - SAML2 の `SigAlg` が、実際の署名（SHA256）にかかわらず `rsa-sha1` を名乗っていた問題
   - `SignedXml2.Verify` が、署名の数学的な正しさしか見ていなかった問題
   - DSA の署名で、SHA256 を指定しても SHA1 で署名していた問題
+- **SQL の生成（`SQLUtility`）**：リテラル・識別子の生成を `SQLSanitizer` に寄せた（MySQL で `\` を含む値のリテラルが閉じない問題を修正）。SQL Server の文字列リテラルを `N'～'` に（絵文字などの文字化けを防ぐ。#636）。数値・日時をカルチャに依らず文字列化し、`bool` を DBMS ごとの値に（#637）
 - **POCO 変換**：書き込めない・読めない項目を飛ばす、型が違う同名の項目を変換して移す、移送先に構造体を許す
 - **Cookie の `Secure` 属性**：HTTPS のときに付ける（リバース プロキシで TLS を終端する場合は `UseForwardedHeaders` が要る）
 - **通信制御**：未定義のプロトコルを指定したとき、`null` ではなく `FrameworkException` を投げる
@@ -90,6 +92,23 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - `JWE` の復号で `typ` を照合しなくなった（照合するなら `Decrypt(jwt, typ, out ...)`）。`JWEHeader` は `public` プロパティになった。
 - `XmlLib.GetAttributeFromXmlNode(XmlNode, string, int)` を非推奨にした（`index` は意味を持たなかった）。
 - `DataToDictionary` の重複キーで、専用のメッセージの例外を投げる。
+- **`SQLUtility` が生成する SQL の文字列が変わる**（SQL Server の `N'～'`、MySQL の 16 進リテラル、数値・日時の書式、`bool` の値）。生成された SQL を比較・保存している場合は見直す。
+
+#### 作業中ブランチの変更（develop に未マージ）
+
+2026-11-05 時点で `develop` にまだ入っていない変更（`origin/5th_agent`）。マージされれば 03-30 に入る見込みで、**認証の部品の多くが仕様どおりに厳しくなる**。
+
+- **追加物件**：SP / RP のサンプル `Sample4SpRp`（CLI・WebApp・WS クライアント・SPA（React・Blazor）を、汎用認証サイトのスタブで動かす。#649）。Docker のサンプルを `container/` へ移す。
+- **追加機能**：`RequestObject` の検証に、期待する `aud` を受ける版（#653）。Device AuthZ の要求に `scope` を受ける版（#650）。Basic 認証が復号前の値で通ったかを返す `GetCredentials` の版（#643）。
+- **エンハンス**
+  - JWT の `exp`・`nbf`・`iat` を、小数・指数表記でも読む。無い・読めない値は、例外ではなく検証の失敗にする（#647）。
+  - ASP.NET の WebAPI・MVC のフィルタが要求ごとの値をフィールドに持ち、同時の要求で 500 になりえた問題の修正（#651）。
+- **後方互換性に影響する変更**
+  - **大文字小文字を区別する**：`response_type`・`prompt`・PKCE のメソッド名、JOSE の `alg`・`enc`・`kty`・`use`（#643）。
+  - **`RequestObject` の検証で、必須のクレームと `exp`・`nbf` を確かめる**。`client_id` が新たに必須になり、時計のずれを許さない。`aud` を受けない従来の版は非推奨（`[Obsolete]`）（#653）。
+  - DPoP の `htu` を完全一致で比べる（末尾の `/`・大文字小文字の違いを断る。#642）。JARM の `error` の応答も `iss`・`aud`・`exp` を確かめる（#644）。
+  - SAML2 の Redirect の `SigAlg` を、RSA-PSS・ECDSA でも RFC 9231 の URI にする（古い版と相互に通信するなら版を揃える。#643）。`SAML2Client.VerifyResponse` を非推奨にする（`VerifyResponseWithReason` を使う）。
+  - Basic 認証の復号前の値での照合は、4.0 で既定ではやめる予定（#643）。
 
 ### 03-20
 

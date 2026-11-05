@@ -28,8 +28,8 @@
 
 ### 02-10（開発中）
 
-**未リリース。** 2026-10-23 時点の `develop` ブランチ（`origin/develop`）の内容で、確定ではない（02-00 から、マージを除いて 312 コミット）。\
-`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く。\
+**未リリース。** 2026-11-01 時点の `develop` ブランチ（`origin/develop` の `d72c6a0f`）の内容で、確定ではない（02-00 から、マージを除いて 431 コミット）。\
+`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く（2026-11-05 時点）。\
 「OAuth 2.0 ＋ OIDC Core ＋ FAPI・CIBA・Device の実験的実装」だったものを、**仕様と適合性テストに合わせて作り直している**。\
 詳細は [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails) を参照。
 
@@ -39,6 +39,8 @@
 - 独自の `subject_types` の値 `uname`
 - 管理画面の「支払い情報」（オンライン決済サービスの例）
 - net48 版の WebAuthn（ライブラリが `netstandard2.0` を支えなくなったため。net10.0 版は `FIDOServerMode` で有効・無効を選ぶ）
+- 独自の scope `userid`
+- 設定キー `EnableOpenIDConnect`
 
 #### 追加機能
 
@@ -51,33 +53,45 @@
 - クライアントあたり複数の `redirect_uri`、クライアント単位の CORS（`web_origins`）
 - セッション・ストアの選択（`SessionStoreType`：`mem` / `sql` / `redis`）、Cookie 名の接頭辞
 - レート制限・ブルートフォース対策（Device Flow の `slow_down` など）
+- **テスト用のスタブ**：汎用認証サイトを docker compose で起動し、RP / SP の開発・E2E の相手にする（Open 棟梁のサンプルの接続先）
 
 #### エンハンス
 
-- **応答形式の修正**（`expires_in`、JWT の数値クレーム、`error` の形式と HTTP ステータス、discovery のキー）
+- **応答形式の修正**（`expires_in`、JWT の数値クレーム、`error` の形式と HTTP ステータス、discovery のキー、合わない `code_verifier` のエラー・コード）
 - **異常系で HTTP 500 になる箇所の解消**
-- **セキュリティ上の弱点の修正**：認可コード・refresh_token・Request Object の有効期限、`prompt=none` の同意スキップ、`redirect_uri` の比較、`alg` ヘッダで検証器を選ぶ問題、CORS の `AllowAnyOrigin`、mTLS の `cnf` の照合 など
-- **OAuth 2.1 への整合**：雛形の Implicit / ROPC を無効、PKCE の `S256` 必須化の設定
-- E2E テストの追加（SQL Server・Oracle・PostgreSQL の 3 方言）
+- **セキュリティ上の弱点の修正**：認可コード・refresh_token・Request Object の有効期限、`prompt=none` の同意スキップ、`redirect_uri` の比較、`alg` ヘッダで検証器を選ぶ問題、CORS の `AllowAnyOrigin`、mTLS の `cnf` の照合 など。\
+  コードを責務ごとに分け、分けた単位ごとにレビューして、アカウントの画面・サインインとセッション・トークンの発行と失効・利用者の管理の弱点をさらに直した（C-26〜C-58）
+- **OAuth 2.1 への整合**：雛形の Implicit / ROPC を無効、PKCE の `S256` 必須化の設定。Implicit を無効にした配備では、access_token をフロント・チャネルで返す Hybrid も断る
+- **設定の再編**：設定ファイルを分割・再編し、クライアントの登録種別の項目名を `client_mode` に改めた
+- E2E テストの追加（SQL Server・Oracle・PostgreSQL の 3 方言）、**品質の羅針盤**（#315。[品質の羅針盤](OTR_QualityCompass)）
 
 #### 後方互換性に影響する変更
 
 - **`subject_types` の既定が `public` になった。** `sub` の対応表（`SubjectIdentifier`）を追加した。
 - **`redirect_uri` を大文字小文字を区別して比較する。**
 - **雛形の Implicit / ROPC が無効になった。**
-- ストアの DDL に表・列を追加した（`ConsentGrant`・`SubjectIdentifier` など。`Users.FIDO2PublicKey` は削除）。
+- ストアの DDL に表・列を追加した（`ConsentGrant`・`SubjectIdentifier`・`OAuth2Revocation.ExpiresAt` など。`Users.FIDO2PublicKey`・`IssuedToken` 表は削除）。
+- **独自の scope `userid` を廃止した**（要求すると `invalid_scope` になりうる）。**独自の scope `auth`（同意画面を飛ばす）は、登録に明記したクライアントだけ有効**になった。
+- **設定ファイルを分割・再編した**（設定キー `EnableOpenIDConnect` の削除、登録種別の項目名 `oauth2_oidc_mode` → `client_mode`）。
+- Implicit を無効にした配備では、Hybrid の `code token` などを断る（使う RP は `EnableImplicitGrantType` を `true` にするか、フローを変える）。
+- fapi2 のクライアントの `client_assertion` の `aud` は、`issuer` の文字列だけを受ける。
+- Open 棟梁へ移した部品（OTR #634）を使うので、**Open 棟梁 03-30 が必要**になる。
 
 #### 作業中ブランチの変更（develop に未マージ）
 
-> **注（2026-11-01）**：この節の変更は、その後 `develop` にマージされた（PR #319・#326。`d72c6a0f`）。**未リリース**であることは変わらない。本文への統合は、まだ行っていない。この節は 2026-10-28 時点の記録である。
+2026-11-05 時点で `develop` にまだ入っていない変更（`origin/5th_agent`）。マージされれば 02-10 に入る見込み。\
+中心は、**同時の要求と DB の方言（Oracle・SQL Server）で起きる不具合を、型ごとに全モジュールで見直したこと**である。
 
-2026-10-28 時点で `develop` にまだ入っていない変更（#294・#314）。マージされれば 02-10 に入る見込みで、後方互換性に影響する。
-
-- **独自の scope `userid` を廃止**する。要求すると `invalid_scope` になりうる。
-- **独自の scope `auth`（同意画面を飛ばす）は、登録に明記したクライアントだけ有効**になる。
-- 設定ファイルを分割・再編し、設定キー `EnableOpenIDConnect` を削除する。クライアントの登録種別の項目名を `oauth2_oidc_mode` → `client_mode` に改める。
-- Implicit を無効にした配備では、access_token をフロント・チャネルで返す Hybrid（`code token` など）も断る。
-- Open 棟梁へ移した部品（OTR #634）を使うので、Open 棟梁 03-30 が必要になる。
+- **エンハンス**
+  - 同時の更新：利用者の行に楽観排他を入れ、並行した更新が消し合う・失敗の数えが少なくなる問題を直した。使い捨ての値（認可コードなど）の引き換えを原子的にした。
+  - DB のストアで 500 になる箇所（WebAuthn の資格情報を持つ利用者の改名、poll の CIBA、利用者の削除のデッドロック、Oracle で 4000 文字を超える値）を直した。
+  - Basic 認証が復号前の値で通ったら、警告をログに出す（Open 棟梁 4.0 で、その照合をやめることへの備え）。
+  - 認証デバイスの Android / iOS 版を、専用のクライアントに分けた（端末の登録が 401 になっていた）。
+  - 単体テストのプロジェクトの新設、E2E の断続的な失敗の修正。
+- **後方互換性に影響する変更**
+  - **DDL**：`Users` に `ConcurrencyStamp` 列、外部キーの子の列にインデックスを足す（配備済みの DB は `CONFIGURATION.md` の手順で）。
+  - **雛形**：テスト用のクライアントを役割の名前に改名（`client_id` は変わらない）、`SPA_Application` をパブリック クライアントに、雛形の ID 連携の設定をコメントに（既定では使わない）。
+  - **スタブ**：環境変数（`STUB_*`）を廃し、`appsettings.json` に書く。
 
 ### 02-00
 

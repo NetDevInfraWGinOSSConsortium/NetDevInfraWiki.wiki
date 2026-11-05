@@ -10,8 +10,9 @@
 OpenTouryo リポジトリの **Git のタグ間の差分を読んで**作った、詳細なリリース情報（03 系と、未リリースの `develop`）。\
 利用者向けの要約は [Open 棟梁のリリース情報](OTR_ReleaseInfo) を参照。作り方は [リリース・エンジニアリング](OTR_ReleaseEngineering) を参照。
 
-- 対象：`C:\OpenTouryo` のクローン。未リリース区間は **`origin/develop`**（最終コミット 2026-10-22、PR #635 のマージ）を基準にする。\
-  `develop` に未マージの作業中ブランチ（`5th_agent`、2026-10-28）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く。
+- 対象：`C:\OpenTouryo` のクローン。未リリース区間は **`origin/develop`**（`0be547ca`、最終コミット 2026-10-30、PR #641 のマージ）を基準にする。\
+  `develop` に未マージの作業中ブランチ（`origin/5th_agent`、`f88db882`、2026-11-05）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く。\
+  （2026-11-05 に確認。2026-10-28 時点の作業中ブランチの内容は、PR #638・#639・#641 でマージされたので、未リリース区間の本文に統合した）
 - **パス**は `root/programs/` からの相対で書く。`Infra/` は `CS/Frameworks/Infrastructure/` の略。
 - **#番号**は OpenTouryo リポジトリの Issue。内容は、差分とリポジトリ内の文書（`ANALYSIS.md` など）から読んだものである。
 
@@ -20,8 +21,8 @@ OpenTouryo リポジトリの **Git のタグ間の差分を読んで**作った
 | [02-70 → 03-00](#02-70--03-00) | 2021-03-30 〜 2022-04-04 | 59 | 381 ファイル、+11,675 / −7,100 |
 | [03-00 → 03-10](#03-00--03-10) | 2022-04-04 〜 2025-07-01 | 34 | 1,327 ファイル、+346,469 / −196,363 |
 | [03-10 → 03-20](#03-10--03-20) | 2025-07-01 〜 2025-12-17 | 12 | 288 ファイル、+4,879 / −15,733 |
-| [03-20 → develop](#03-20--develop未リリース) | 2025-12-17 〜 2026-10-22 | 277（PR 40） | 1,204 ファイル、+98,474 / −10,484 |
-| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-10-22 〜 2026-10-28 | 3 | 23 ファイル、+999 / −346 |
+| [03-20 → develop](#03-20--develop未リリース) | 2025-12-17 〜 2026-10-30 | 301（PR 41） | 1,216 ファイル、+101,000 / −10,489 |
+| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-10-30 〜 2026-11-05 | 39 | 257 ファイル、+73,029 / −1,330（うち 59,588 行は、サンプルに同梱した Bootstrap） |
 
 ## 詳細
 
@@ -123,8 +124,8 @@ Issue 単位の修正（#390〜#412）。差分の中心は**サンプルとテ�
 ### 03-20 → develop（未リリース）
 
 **未リリース。** 次版（03-30、`OpenTouryoVersion` は `3.3.0-alpha1`）に入る予定の変更で、確定ではない。\
-**コーディング・エージェントを使って進めた区間**で、PR は「1st_agent」〜「4th_agent」の 4 段（2026-07〜10）。\
-コミットの約半分が、**検証の機械化・文書・テスト**であり、フレームワーク本体の変更は 156 ファイル（+15,666 / −3,503）。
+**コーディング・エージェントを使って進めた区間**で、PR は「1st_agent」〜「5th_agent」の 5 段（2026-07〜10）。\
+コミットの約半分が、**検証の機械化・文書・テスト**であり、フレームワーク本体（`CS/Frameworks/Infrastructure`）の変更は 164 ファイル（+15,938 / −3,511）。
 
 #### 段階
 
@@ -134,6 +135,7 @@ Issue 単位の修正（#390〜#412）。差分の中心は**サンプルとテ�
 | 2nd_agent | 08-05〜08-08 | #517・#520・#522・#524・#528 | GitHub Actions の CI、単体テストの機械比較、ZIP 部品の作り直しと `DeployZipPackWithHTTP` の復活 |
 | 3rd_agent | 08-09〜08-21 | #531〜#582 | リリース作業の整理（版の一括更新）、CodeQL 対応、構成の突き合わせ、Docker のサンプル、疎通確認（`3_SmokeTest.ps1`） |
 | 4th_agent | 09-10〜10-22 | #584〜#634 | 認証・暗号の部品の修正、NUnit の単体テストとカバレッジ、Linux での単体テスト、汎用認証サイトからの部品の移設 |
+| 5th_agent | 10-28〜10-30 | #636・#637・#640 | SQL のリテラルの生成を `SQLSanitizer` に寄せる、**品質の羅針盤**（`QUALITY.md`・期待値の変更の承認・期待値の根拠） |
 
 #### フレームワーク本体：認証（`Infra/Framework/Authentication/`）
 
@@ -150,6 +152,7 @@ Issue 単位の修正（#390〜#412）。差分の中心は**サンプルとテ�
 | #603 | `aud` の照合を `OAuth2AndOidcClientID` / `OAuth2AndOidcClientIDs` のいずれかを含むか、に統一（配列の `aud` に対応） |
 | #604 | **SAML2 の `SigAlg` を、実際の署名から決める**（`GetSigAlg`。RSA の SHA1/256/384/512、DSA）。**それまでは SHA256 で署名しても `rsa-sha1` を名乗っていた。** `VerifyRedirect` が 2 つに（名乗りどおりに検証する版と、互換の版）。引数名 `dsRSAwithSHA1` → `ds` |
 | #634 | **汎用認証サイトから部品を移設**（すべて追加。既存のシグネチャは変えていない）：`DPoPProof`、`OAuth2AndOIDCClient` の DPoP・DCR、`RemoteJwkSetStore`、`SAML2Metadata`、`SAML2Attributes`、`SAML2Client.VerifyResponseWithReason`・`VerifyRequest`・`CreateRedirectResponse` / `CreatePostResponse`、`OAuth2AndOIDCSpec`、`JwkSetDocument`、`CmnServerParams`。`SAML2Client` などを partial class に分割 |
+| #640 | コメントのみ：`remarks` の仕様の節番号の誤りを直した（`OAuth2AndOIDCSpec`・`SAML2Bindings`・`SAML2Client.CreateResponse`・`SAML2Metadata`・`RegisterRequestObjectAsync`）。テストに根拠を付ける際に、原典で確かめて見つかったもの |
 | — | `Public/Security/Xml/SignedXml2.Verify` が**署名の数学的な正しさだけを見ていた**のを修正。**参照（`Reference`）が 1 つで、その URI が検証対象の要素の ID と一致し、同じ ID の要素が 1 つだけ**であることを確かめる（署名ラッピング攻撃への対策） |
 
 #### フレームワーク本体：暗号・JWT（`Infra/Public/Security/`）
@@ -182,6 +185,9 @@ Issue 単位の修正（#390〜#412）。差分の中心は**サンプルとテ�
 | #563 | `Xml/XmlLib` | `GetAttributeFromXPath` の `index` が効いていなかった。`GetAttributeFromXmlNode(XmlNode, string, int)` を `[Obsolete]` |
 | #567 | `Dto/DTRow`・`DTRowVersion`・`DTTableStatus` ほか | **変更前の値（`Original`）を保持**（`row[colName, DTRowVersion.Original]`）。WebAPI 越しに楽観排他ができる |
 | #612 | `Db/SQLUtility`、`Str/FormatConverter`、`Util/PubCmnFunction` | `null` を `NULL`（PostgreSQL は `DEFAULT`）に変換、**文字列リテラルの `'` のエスケープ** |
+| — | `Db/SQLSanitizer`（新規）、`Db/SQLUtility` | **リテラル・識別子の生成を `SQLSanitizer` に寄せた**（`QuoteIdentifier`・`ToStringLiteral`）。MySQL で `\` を含む値のリテラルが正しく閉じない問題を修正。PostgreSQL は `E'～'`、MySQL は 16 進リテラル（`_utf8mb4 0x～`）になる |
+| #636 | `Db/SQLSanitizer` | **SQL Server の文字列リテラルを `N'～'` にした**。`N` が無いと照合順序のコード・ページで解釈され、そこに無い文字（絵文字・ハングルなど）が `?` などに化けていた |
+| #637 | `Db/SQLUtility` | `ConvertParameterToSQL`：**数値・日時を `InvariantCulture` で文字列化**（de-DE などで `1.5` が `1,5` になり、SQL の値の数がずれていた。日時の `/` も `.` になっていた）。`double`・`float` は往復できる桁（`R`）。**`bool` を DBMS ごとの値に**（SQL Server・Oracle・DB2 は `1` / `0`、PostgreSQL・MySQL は `TRUE` / `FALSE`。以前は `True` / `False`） |
 | #616 | `Diagnostics/StackFrameOperator` | JIT のインライン展開でフレームがずれないよう `NoInlining` |
 | #618〜#621 | `Dto/DataToPoco`・`PocoToPoco`、`FastReflection/CompiledExpressionCreater` | **書き込めない・読めない項目を飛ばす**（以前は `NullReferenceException`）、**同名で型が違う項目を `Convert.ChangeType` で移す**（以前は `InvalidCastException`）、**移送先に構造体を許す**（以前は値が入らなかった） |
 | #622 | `Dto/DataToDictionary` | 重複キーで、専用のメッセージ（`DUPLICATE_DICTIONARY_KEY`）の例外 |
@@ -212,6 +218,8 @@ Issue 単位の修正（#390〜#412）。差分の中心は**サンプルとテ�
 - 構成の突き合わせ：`CompareConfig.ps1`・`CompareRedirect.ps1`・`ComparePackage.ps1`（CS 版と VB 版、`bindingRedirect`、パッケージの版。#553・#556・#557・#569）。
 - 脆弱性の確認：`CheckVulnerability.ps1`、`SelectTargets.ps1`（変更から回す範囲を決める。#610）。
 - NuGet：`*.nuspec` の版を `$version$` に、依存を `net10.0` に、パッケージ化の時に net48 と net10.0 のアセンブリの版の一致を検査（#531）。
+- **品質の羅針盤**（#640。[品質の羅針盤](OTR_QualityCompass)）：`QUALITY.md`（品質マップ・レビューの観点）、期待値の変更の承認（`Expectation-Change:` トレーラー。`.githooks/commit-msg`・`CheckExpectationChange.ps1`・CI の必須のチェック `expectation-change`）、\
+  テストの期待値の根拠の属性（`[Basis]`・`[Observation]`）、`CompareResult.ps1`。カバレッジの HTML の生成（`CoverageHtml`）。
 
 #### サンプル
 
@@ -241,20 +249,50 @@ Issue 単位の修正（#390〜#412）。差分の中心は**サンプルとテ�
 | `CipherMode_ECB` の非推奨（#536） | 警告 | CBC などを使う |
 | 未定義のプロトコルで `FrameworkException`（#543） | 以前は `null` が返っていた | 設定（`TMProtocolDefinition.xml`）を直す |
 | `DataToPoco` / `PocoToPoco` の振る舞い（#618〜#620） | 例外になっていた入力が、通るようになった | 例外を前提にした処理があれば見直す |
+| `SQLUtility` が生成する SQL の文字列（`SQLSanitizer`・#636・#637） | SQL Server の `N'～'`、MySQL の 16 進リテラル、PostgreSQL の `E'～'`、数値・日時の書式、`bool` の値が変わる | 生成された SQL の文字列を比較・保存している場合は見直す |
 
 #### 作業中ブランチ（develop に未マージ）
 
-**`develop` にもまだ入っていない。** `5th_agent` ブランチ（2026-10-28、3 コミット）の内容で、\
-レビュー・マージの前なので、変わりうる。
+**`develop` にもまだ入っていない。** `origin/5th_agent`（`f88db882`。2026-10-30 〜 11-05、39 コミット）の内容で、\
+レビュー・マージの前なので、変わりうる。差分の行数の大半は、#649 の Blazor のサンプルに同梱した Bootstrap（59,588 行）である。
 
-| Issue | 対象 | 内容 |
+**フレームワーク本体**（`Infra/` の 26 ファイル、+986 / −252。各 Issue の差分と `ANALYSIS.md` から）
+
+| Issue | 対象 | 変更 |
 | --- | --- | --- |
-| — | `Public/Db/SQLUtility` | **リテラル・識別子の生成を `SQLSanitizer` に寄せた**（`QuoteIdentifier`・`ToStringLiteral`）。MySQL で `\` を含む値のリテラルが正しく閉じない問題を修正。PostgreSQL は `E'～'`、MySQL は 16 進リテラルになる |
-| #636 | `Public/Db/SQLSanitizer` | **SQL Server の文字列リテラルを `N'～'` にした**。`N` が無いと照合順序のコード・ページで解釈され、そこに無い文字（絵文字・ハングルなど）が `?` などに化けていた |
-| — | テスト | `SQLSanitizer`・`SQLUtility`・`DamTests` などのテストの拡充、ゴールデン・ファイルの更新 |
+| #642 | `Framework/Authentication/DPoPProof` | **`htu` を、RFC 3986 の正規化の後に完全一致で比べる**（RFC 9449 4.3）。以前は、末尾の `/` とパスの大文字小文字を区別せずに比べていた。`%` エンコードの正規化を net48 と net10.0 で揃えた |
+| #643 | `OAuth2AndOIDCSpec`、`AuthenticationHeader` | **`response_type`・`prompt`・PKCE のメソッド名の大文字小文字を区別する**（RFC 6749 1.9・OIDC Core 3.1.2.1・RFC 7636 6.2.1。以前は小文字にしてから比べ、`CODE`・`NONE`・`s256` を受けていた）。**Basic の資格情報を最初の `:` で分ける**（RFC 7617 2。以前は 3 つ以上に分かれると `false`） |
+| #643 | `Public/Security/Jwt/JWS_*`・`JWE`・`Rsa*KeyConverter`、`JwtAssertion` | **JOSE の `alg`・`enc`・`kty`・`use` の大文字小文字を区別する**（RFC 7515・7516・7517。以前は `rs256`・`"kty":"rsa"` を受けていた）。`typ` は区別しない |
+| #643 | `SAML2Const`・`SAML2Bindings` | **Redirect の `SigAlg` を、RSA-PSS・ECDSA でも RFC 9231 の URI にする**（以前は `rsa-sha1` と名乗っていた）。決められないアルゴリズムは `ArgumentException`。RSA 版の `VerifyRedirect` は、`sigAlgs` に `RSAPSSwithSHA256` などを並べたときだけ PSS で検証する |
+| #643 | `AuthenticationHeader` | `GetCredentials(..., out bool usedRawValue)` を追加（復号前の値で通ったときだけ `true`。振る舞いは変えない）。**復号前の値での照合は、4.0 で既定ではやめる予定**（RFC 6749 2.3.1） |
+| #644 | `ResponseObject` | **JARM の `error` の応答も `iss`・`aud`・`exp` を確かめる**（JARM 2.1・2.4。以前は署名だけで `true`）。署名が正しければ、`false` でも `jobj` を返す（検証されていない値） |
+| #647 | `CmnJwtToken`、`IdToken`・`AccessToken`・`JwtAssertion`・`DPoPProof` | **`exp`・`nbf`・`iat` を、小数・指数表記でも読む**（RFC 7519 2。`TryReadNumericDate` に集約）。**無い・読めない値は、例外ではなく検証の失敗（`false`）**（以前は `long.Parse` の例外）。小数の double は 17 桁で読む（net48 の 15 桁の丸めで、`exp` が最大 1 秒長く通るのを防ぐ）。`long` を超える値は読めない |
+| #650 | `OAuth2AndOIDCClient` | Device AuthZ の認可要求に、`scope` を受ける版を追加（RFC 8628 3.1） |
+| #651 | `Business/Presentation/MyBaseAsyncApiController`・`MyBaseAsyncApiControllerCore`・`MyMVCCoreFilterAttribute` | **要求ごとの値（性能測定の記録器、Controller / Action 名）をフィールドに持っていた**ため、同時の要求で `NullReferenceException`（500）になり、ACCESS ログの Controller / Action 名も入れ替わりえた。属性のフィルタのインスタンスは要求をまたいで共有されるので、**ローカル変数（net48 の性能測定は要求の `Properties`）に持つ**ようにした |
+| #653 | `RequestObject` | **`Verify`・`VerifyCiba` が、署名に加えて必須のクレームと `exp`・`nbf` を確かめる**（以前は署名が正しければ `true`）。`Verify` の必須は `iss`・`aud`・`response_type`・`client_id`・`scope`、`VerifyCiba` は CIBA Core 7.1.1 の範囲とヒントがちょうど 1 つ。**期待する `aud` を受ける版**を追加し、受けない従来の版は `[Obsolete]`（振る舞いは変えない） |
+| — | `SAML2Client.VerifyResponse` | 従来の 2 つの版を `[Obsolete]`（Issuer・Audience・Recipient・InResponseTo を照合しないため。`VerifyResponseWithReason` を使う）。振る舞いは変えない |
 
-- 後方互換性（マージされた場合）：`SQLUtility` が生成する SQL の文字列が変わる（SQL Server の `N'～'`、MySQL の 16 進リテラルなど）。\
-  生成された SQL の文字列を比較・保存している場合は、見直しが要る。
+**その他**
+
+| Issue | 内容 |
+| --- | --- |
+| #649 | **`Sample4SpRp`（新規）**：SP / RP のサンプルを、汎用認証サイトのスタブ（MPAS の stub）で動かす。CLI（Device・PKCE・LIR）、WebApp（MVC・WebForms の C#・VB。OIDC と SAML2 の外部ログイン）、WS クライアント（ROPC から認可コード ＋ PKCE に）、SPA（React・Blazor。SPA 用の PKCE、Bearer でリソース サーバを呼ぶ）。スタブで通す E2E を足した |
+| — | Docker のサンプル（`Samples4NetCore/Docker`）を、リポジトリ直下の `container/` へ移した |
+| — | 別モデルのレビューの指摘への対応（#642〜#644）、Wiki を GitHub Pages に公開するツールとワークフロー |
+
+**後方互換性に影響する変更**（マージされた場合）
+
+| 変更 | 影響 | 対処 |
+| --- | --- | --- |
+| 大文字小文字の区別（#643） | `CODE`・`NONE`・`S256` や `rs256`・`"kty":"rsa"` を送る相手は断られる | 相手の値を仕様どおりにする |
+| Basic を最初の `:` で分ける（#643） | `:` を含むパスワードが通るようになる（以前は `false`） | — |
+| DPoP の `htu` の完全一致（#642） | 末尾の `/`・大文字小文字の違う `htu` が断られる | 期待値を、ディスカバリで広告した URL と同じ書き方にする |
+| SAML2 の RSA-PSS・ECDSA の `SigAlg`（#643） | 古い版の `rsa-sha1` の名乗りは、照合で落ちる | 送り手・受け手の版を揃える |
+| JARM の `error` の応答（#644） | `iss`・`aud`・`exp` を入れない認可サーバの `error` の応答が `false` になる | 認可サーバ側で入れる |
+| `exp`・`nbf`・`iat` の例外（#647） | 例外が出ていた入力が `false` になる | 例外を捕まえて判定していた処理を見直す |
+| `RequestObject` の検証（#653） | **`client_id` が新たに必須**。時計のずれを許さない（CIBA で `nbf` が断られうる）。従来の版は警告（CS0618） | 期待する `aud`（OP の `issuer`）を受ける版に移る。E2E で確かめる |
+| `SAML2Client.VerifyResponse` の `[Obsolete]` | 警告（CS0618）。警告をエラーにしている場合はビルドが通らない | `VerifyResponseWithReason` に移る |
+| フィルタの `protected` の `ControllerName` / `ActionName` / `UserInfo`（#651） | 互換のために残るが、同時の要求では当てにならない | 派生クラスで使っている場合は、要求のコンテキストから取る |
 
 ## 参考
 
