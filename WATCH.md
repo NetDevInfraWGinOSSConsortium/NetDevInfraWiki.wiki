@@ -73,8 +73,8 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 
 | リポジトリ | 基準の ref | コミット | 日付 | 備考 |
 | --- | --- | --- | --- | --- |
-| OpenTouryo | `origin/develop` | `8efc6e2f` | 2026-10-29 | PR #639（5th_agent。`f84e1192` まで）のマージ。最新のタグ `03-20`。マージ後の `5th_agent`（`16ae9b27`、2026-10-29。#640 の ph1-3）は未マージ |
-| MultiPurposeAuthSite | `origin/develop` | `d72c6a0f` | 2026-11-01 | PR #326（5th_agent）のマージ。最新のタグ `02-00`。#315（羅針盤）は完了。作業中ブランチ `5th_agent`（`8c2c2fa0`、2026-11-01。#325）は未マージ。詳細なリリース情報の本文への統合は未 |
+| OpenTouryo | `origin/develop` | `0be547ca` | 2026-10-30 | PR #641（5th_agent。#640 の羅針盤）のマージ。最新のタグ `03-20`。作業中ブランチ `5th_agent`（`f88db882`、2026-11-05。#643・#647・#649・#651・#653）は未マージ。詳細なリリース情報の作業中ブランチの節は 2026-10-28 の時点のまま |
+| MultiPurposeAuthSite | `origin/develop` | `d72c6a0f` | 2026-11-01 | PR #326（5th_agent）のマージ。最新のタグ `02-00`。#315（羅針盤）は完了。作業中ブランチ `5th_agent`（`1920decc`、2026-11-05。#320・#331・#332・#334 ほか）は未マージ。詳細なリリース情報の本文への統合は未 |
 | OpenTouryoCodingAgentAssets | `main` | `0f29d29` | 2026-09-03 | |
 | VerifyCaSkillsForOT | `main` | `fef435b` | 2026-09-04 | |
 | NorthwindDbSampleSpec | `main` | `6545f92` | 2026-08-05 | |
@@ -88,7 +88,7 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 | ASPNETMVCOnDocker | `main` | `dc3bd06` | 2026-07-15 | |
 | VerifyCodingAgentSkillsForOtTemplate | `main` | `43ef65d` | 2026-09-04 | |
 
-- ニュースの基準日：2026-10-29（この日までの情報は、Wiki に反映済みとみなす）。
+- ニュースの基準日：2026-11-05（この日までの情報は、Wiki に反映済みとみなす。ただし .NET 11 の GA（2026-11-10 の予定）は未確認なので、次回に確かめる）。
 
 ## 報告の形式
 

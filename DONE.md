@@ -6970,7 +6970,7 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 | カスタマイズ可能レイヤ一覧 | 1 | `OTR_Concept` の P・B・D 層の図と、ほぼ同じ内容 |
 | エラー・メッセージの共通編集処理方式 | 2 | `String.Format` の雛形の説明で、現在の `%1` / `%2` の方式と異なる |
 | NuGetからローカルに切り替える。 | 2 | Visual Studio の一般の操作で、個人の環境のパスが写っている |
-| ナレッジ生成用プロンプト | 2 | OTR に対応するページが無い |
+| ナレッジ生成用プロンプト | 2 | 当時は OTR に対応するページが無かった。2026-11-05 に `OTR_KnowledgeGenerationPrompt` を再構築して掲載した（下の節） |
 | 非同期処理サービス構築の覚書（新・旧） | 2 | 当時の DB の確認の画面 |
 | 親画面別Session領域（`SessionAreaPerParentScreen2`） | 1 | ブラウザ・ウィンドウ別の図に含まれる |
 | 通信制御機能（`TestBinaryFormatter`） | 1 | `BinaryFormatter` は .NET 9 で削除された |
@@ -6981,6 +6981,20 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 | Webデプロイツール | 1 | 対応するページが無い |
 
 残り：mpos の範囲の 60 枚（再構築の開始のときに扱う）。
+
+### 再構築フェーズ13：marketing の追加（1ページ、2026-11-05）
+
+| 再構築ページ | 配置先 | 情報源 | 備考 |
+| --- | --- | --- | --- |
+| [`OTR_KnowledgeGenerationPrompt.md`](OTR_KnowledgeGenerationPrompt) | marketing | ナレッジ生成用プロンプト、性能に関するナレッジ生成用プロンプト、移行に関するナレッジ生成用プロンプト（`_dump/opentouryo_20260729`）、作者が提供した Agentic RAG の出力の例（Oracle → SQL Server のデッドロック） | 新規。子ページ 2 つは節にまとめた。PM に関するナレッジ生成用プロンプトは中身が空なので作らない |
+
+- 図 2 枚（`ChatGPT_Image_20250409_1`・`_2`）を `OTR_KnowledgeGenerationPrompt_1.gif`・`_2.gif` として掲載した（上の「掲載しなかった」の表の行を更新）。
+- Agentic RAG のプロンプトの優先ナレッジを、旧 Wiki（osscons.jp）から GitHub Pages の公開サイトに替えた。
+- 出力の例は、案内された 5 ページを移行先の `MS_` に対応付け、移行済みのページと突き合わせた。\
+  エージェントが一般知識で補った部分の誤り（ロックのエスカレーションが行 → ページ → テーブルと段階を踏む、という記述）と古い記述（`sp_lock`）を注記した。
+- 元ページの出力の例（grok.com の共有リンク）は載せていない。結果の要旨だけを表にした。
+- 「LLM Wiki」（元ページの参考）との関係を、この Wiki の移行・公開と結び付けて書き足した。
+- `OTR_Marketing`（主張）と `DNET_LLMUseCases`（旧 Wiki への言及）からリンクした。
 
 ## dotnetdevelopmentinfrastructure
 

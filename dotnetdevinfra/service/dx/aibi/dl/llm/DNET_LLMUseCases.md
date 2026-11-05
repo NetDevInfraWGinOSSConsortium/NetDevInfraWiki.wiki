@@ -226,7 +226,7 @@ https://www.osscons.jp/joho108j0-537/#_537
 - 創造性が求められるコンテンツ制作
 
 - [LLMによる議事録自動作成について](DNET_LLMMinutesAutoGeneration)
-- ナレッジ抽出を目的としたVector RAG（Open棟梁 Wiki「ナレッジ生成用プロンプト」の該当節を参照）
+- ナレッジ抽出を目的としたVector RAG（[ナレッジ生成用プロンプト](OTR_KnowledgeGenerationPrompt)の「ドメイン・コンテキストの作り方」を参照。Agentic RAG の方が良好だった）
 - ローカルLLMのファインチューニング（[LLMのFT](DNET_LLMFT)）
 
 ## 参考

@@ -37,6 +37,7 @@ Open 棟梁のノウハウが「何を解決するか」を整理する。
   - [コアと枝葉](OTR_CoreAndBranches)
 - [コーディング・エージェント時代の開発基盤](OTR_CodingAgentAndDevInfra)
   - [標準化フレームワークの習得の需給とコーディング・エージェント](OTR_FrameworkLearningSupplyDemand)
+  - [ナレッジ生成用プロンプト](OTR_KnowledgeGenerationPrompt)
 - [Open 棟梁の課題と対応](OTR_CurrentChallenges)
 - [コンセプト](OTR_Concept)
   - [プロジェクト・テンプレート](OTR_ProjectTemplate)
