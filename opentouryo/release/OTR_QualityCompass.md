@@ -494,7 +494,7 @@ Open 棟梁（9 件。数えなかったもの：#649 の本体（サンプル�
 - **扱い**：Open 棟梁では 9 件中 3 件が、後方互換性のために旧版を温存した（または段階を分けた）。これらは期待値の変更に出ないので、トレーラーの数からは見えない。
 - **波及**：Open 棟梁の厳格化（#653〜#655 など）が、汎用認証サイトの #336 になった。ライブラリのバグの Issue が、利用する側のバグの Issue を生む流れも数えておく。
 - **記録の不足**：#647・#651 は、見つけた手段がコミットにも `ANALYSIS.md` にも無い。切り口を数えるには、修正のコミットか Issue に、見つけた手段を書く運用が要る。\
-  バグの修正のコミットに `Found-By:` のトレーラーを付ける案を起票した（[OpenTouryoCodingAgentAssets#5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5)。2026-11-06。本文は「起票した本文（記録）」）。
+  バグの修正のコミットに `Found-By:` のトレーラーを付ける案を起票した（[OpenTouryoCodingAgentAssets#5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5)。2026-11-06。「起票した Issue」）。
 
 #### 残り
 
@@ -527,190 +527,21 @@ Open 棟梁（9 件。数えなかったもの：#649 の本体（サンプル�
 - 検討事項は Issue に挙げた（E2E の道具（Web は Playwright、WinForms・WPF は後回し）、テストのフレームワーク、根拠の ID の書き方（属性なら「根拠の削除」を検出できる）、テスト仕様の承認の記録、DB の状態の準備）。
 - 効果は、VerifyCodingAgentSkillsForOtTemplate で、今の検証（いきなり実装）と比べて確かめる（仕様の取りこぼし・手戻り・人の確認の量）。
 
-### 起票した本文（記録）
+### 起票した Issue
 
-2026-10-29 に両方のリポジトリに起票した Issue の本文。導入の結果との差は、ここでは直さない。
+本文は、各 Issue を参照する（起票の後の経緯・完了の報告も、各 Issue にある）。
 
-- 両リポジトリの仕組み（`QUALITY.md` の構成・トレーラー・フック・CI）には、今は差がある。\
-  起票後の修正では、**互いの Issue を相互参照しながら差を埋めていく**（共通にできるものは揃える）。
-- 起票済み：[OpenTouryo #640](https://github.com/OpenTouryoProject/OpenTouryo/issues/640)、[MultiPurposeAuthSite #315](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/315)（2026-10-29。互いに「関連」として参照）。
-- その後の起票：[OpenTouryoCodingAgentAssets #5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5)（2026-11-06。`Found-By:` のトレーラー。#3 から参照）。
-
-#### OpenTouryo
-
-~~~markdown
-# 品質の羅針盤（QUALITY.md・期待値の変更の承認・レビューの観点）の導入
-
-## 背景
-コーディング・エージェントに書かせ、人はレビューの方針を決める（羅針盤）進め方を取る。
-方針は、品質マップ（名前空間ごとのリスク・検証の手段・人が必ず見る箇所）と同じ発想で、
-エージェントが常に読むインストラクション（QUALITY.md）と、スルーできない仕組み（フック・CI）に落とす。
-方針案：[NetDevInfraWiki の OTR_QualityCompass（品質の羅針盤）](https://github.com/NetDevInfraWGinOSSConsortium/NetDevInfraWiki/wiki/OTR_QualityCompass)
-関連：OpenTouryoProject/MultiPurposeAuthSite#315（相互参照しながら差を埋める）
-
-## エージェントの作業
-- [ ] `QUALITY.md` を作る（リポジトリのルート）
-  - 品質マップ（名前空間の単位）：`Public.Security.*`・`Framework.Authentication`・`Public.Db` を「高」〜「中〜高」とする案から始める
-  - 正の定義：期待値には根拠（仕様の該当箇所・Issue）を書く。外部の基準（CodeQL）を最終的な正とする
-  - 期待値の変更の定義：Golden の `Result*.txt` の変更、テストの削除、`[Ignore]`・`Assert.Ignore` などの追加
-  - レビューの観点（チェックリスト）：署名・暗号、SAML2・OAuth2 / OIDC のクライアント、DB（リテラル・識別子）
-  - フィードバックの輪：見つかった問題を、回帰テスト・観点・品質マップに戻す
-  - 別モデルによるレビュー：品質マップの「高」の名前空間に触れる変更は、書いたモデルとは別のモデルでレビューする
-- [ ] `AGENTS.md`・`CLAUDE.md` から `QUALITY.md` を読み込む（インストラクションにする）
-- [ ] 期待値の変更のトレーラー `Expectation-Change: <理由>` を規約にする
-- [ ] 段 1：Claude Code の PreToolUse フック（`.claude/settings.json`）で、期待値のファイルの編集を確認付きにする
-- [ ] 段 2：commit-msg フック（`.githooks/`）で、トレーラーの無い期待値の変更のコミットを拒否する
-- [ ] 段 3：GitHub Actions に、PR のコミットのトレーラーを検査するジョブを足す（develop・master 宛の PR）
-- [ ] NUnit・Golden の期待値に根拠を書く形式を、`Public.Security`・`Framework.Authentication` から入れる
-
-## 人の作業
-- [ ] 段 3 のジョブを、ブランチ保護の必須のチェックにする
-- [ ] 各自の手元で `git config core.hooksPath .githooks` を設定する（手順は QUALITY.md）
-- [ ] 品質マップのリスクと「人が必ず見る箇所」を確認する
-
-## 検討事項
-- アサーションの緩和（比較を弱めるなど）を、どこまで機械的に検出するか（残りはレビューの観点にする）
-- 別モデルのレビューで使うモデル（同じ提供元の別モデルか、別の提供元か）
-- Claude Code 以外のエージェントでの段 1 の扱い（段 2・3 で最終的には塞がる）
-
-## 完了条件
-- QUALITY.md・フック・CI がリポジトリにあり、トレーラーの無い期待値の変更が PR を通らない
-~~~
-
-#### MultiPurposeAuthSite
-
-~~~markdown
-# 品質の羅針盤（QUALITY.md・期待値の変更の承認・レビューの観点）の導入
-
-## 背景
-OpenTouryo の同名の Issue と同じ方針を、汎用認証サイトに入れる。
-方針案：[NetDevInfraWiki の OTR_QualityCompass（品質の羅針盤）](https://github.com/NetDevInfraWGinOSSConsortium/NetDevInfraWiki/wiki/OTR_QualityCompass)
-関連：OpenTouryoProject/OpenTouryo#640（相互参照しながら差を埋める）
-
-## エージェントの作業
-- [ ] `QUALITY.md` を作る（リポジトリのルート）
-  - 品質マップ（名前空間の単位）：`Extensions.Sts`・`TokenProviders`・`SamlProviders`・`Controllers`・`Extensions.FIDO` を「高」とする案から始める
-  - 正の定義：TESTCASES.md の根拠・「検証」と「観測」の区別を正式な規約にする。適合性テスト（D-14）を最終的な正として位置付ける（導入は品質の向上の後）
-  - 期待値の変更の定義：TESTCASES.md の「検証」の行の削除・「観測」への移動、テストの削除、Skip の追加
-  - レビューの観点（チェックリスト）：SAML2（XSW・リプレイ・Audience・有効期限）、OIDC / OAuth2（state・nonce・redirect_uri の完全一致・PKCE・トークンの紐付け・alg の固定）
-  - フィードバックの輪：見つかった問題を、回帰テスト（`RT-<Issue>`）・観点・品質マップに戻す
-  - 別モデルによるレビュー：OpenTouryo と同じ
-- [ ] `AGENTS.md`・`CLAUDE.md` から `QUALITY.md` を読み込む
-- [ ] 期待値の変更のトレーラー `Expectation-Change: <理由>` を規約にする（OpenTouryo と共通）
-- [ ] 段 1：PreToolUse フック（`.claude/settings.json`）
-- [ ] 段 2：commit-msg フック（`.githooks/`）
-- [ ] 段 3：GitHub Actions を新設する（このリポジトリには、まだワークフローが無い）
-  - PR のコミットのトレーラーを検査するジョブ
-  - テストを変えたのに TESTCASES.md が作り直されていないことを検出するジョブ（TESTCASES.md は生成物のため）
-
-## 人の作業
-- [ ] GitHub Actions の有効化と、段 3 のジョブのブランチ保護の必須のチェック化
-- [ ] 各自の手元で `git config core.hooksPath .githooks` を設定する
-- [ ] 品質マップのリスクと「人が必ず見る箇所」を確認する
-
-## 検討事項
-- OpenTouryo と同じ
-- TESTCASES.md の作り直しを CI で行うか、検出だけにするか（E2E の実行には DB・コンテナが要る）
-
-## 完了条件
-- OpenTouryo と同じ
-~~~
-
-#### OpenTouryoCodingAgentAssets（Found-By のトレーラー）
-
-2026-11-06 に起票した [OpenTouryoCodingAgentAssets #5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5) の本文。[#3](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/3) にも、#5 を参照するコメントを付けた。
-
-~~~markdown
-# バグの修正のコミットに、見つけた手段のトレーラー（Found-By）を付ける
-
-## 背景
-
-品質の羅針盤の計測に、期待値の変更（`Expectation-Change:`）に加えて、**バグの Issue** を入れることにした。
-テストを生成 AI とユニットテストのツールで量産する開発では、テストケースの件数を分母にしたバグの密度は意味が薄い。
-単位は粗いが、人が問題と認めたものとして Issue を数え、**どこで・何で見つかったか**を見る。
-
-- 期待値の変更のトレーラーは、不具合の場所の指標にならない。
-  - テストの追加だけで直した修正や、旧版を `[Obsolete]` で残した修正には付かない。
-  - 不具合と関係のない変更（形式の変更・テストの整理）にも付く。
-- 導入の後の初回の集計（OpenTouryo 9 件・MultiPurposeAuthSite 8 件。2026-11-06 の `5th_agent` まで）では、
-  **見つけた手段が原因の型と対応していた**。
-  - 原典の確認 → 仕様の読み違い・検証の省略
-  - 型ごとの見直し・テストの追加 → 同時実行・DB
-- ただし、OpenTouryo #647・#651 は、見つけた手段がコミットにも `ANALYSIS.md` にも残っておらず、分類できなかった。
-  **後から思い出して書くと抜ける**ので、直すときにコミットに残す。
-
-## 提案
-
-バグを直すコミット（`fixed #NNN`）に、次のトレーラーを付ける。
-
-```text
-Found-By: <手段> [<補足>]
-```
-
-`<手段>` は、次の語彙から選ぶ（集計できるよう、自由記述にしない）。
-
-| 手段 | 意味 | 例 |
+| 起票日 | Issue | 内容 |
 | --- | --- | --- |
-| `spec-check` | 原典（RFC・仕様）の確認。根拠（`[Basis]`）を付ける作業を含む | OpenTouryo #642〜#644・#653 |
-| `type-review` | 型ごと・類似不良の見直し | MultiPurposeAuthSite #331 |
-| `test-added` | テスト（単体・E2E）を足して見つかった | MultiPurposeAuthSite #327〜#329（#324） |
-| `test-failure` | 既存のテスト・CI の失敗（断続的なものを含む） | MultiPurposeAuthSite #325 |
-| `review-other-model` | 書いたモデルとは別のモデルのレビュー | — |
-| `review-same-model` | 書いたモデルのレビュー（別のセッションを含む） | — |
-| `static-analysis` | CodeQL などの静的解析 | — |
-| `downstream` | 利用する側（サンプル・汎用認証サイト・アプリ）の作業 | OpenTouryo #649 の追加の修正 |
-| `upstream` | ライブラリの変更の取り込み・波及 | MultiPurposeAuthSite #336 |
-| `user-report` | 利用者からの報告 | — |
+| 2026-10-29 | [OpenTouryo #640](https://github.com/OpenTouryoProject/OpenTouryo/issues/640) | 品質の羅針盤（`QUALITY.md`・期待値の変更の承認・レビューの観点）の導入。2026-10-30 に完了 |
+| 2026-10-29 | [MultiPurposeAuthSite #315](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/315) | 同上。2026-11-01 に完了 |
+| 2026-11-05 | [OpenTouryoCodingAgentAssets #3](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/3)、[OpenTouryo #657](https://github.com/OpenTouryoProject/OpenTouryo/issues/657)、[MultiPurposeAuthSite #335](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/335) | 期待値の変更の検出器を、共通の本体とリポジトリごとの規則に分ける（#657・#335 は各リポジトリでの置き換え） |
+| 2026-11-05 | [OpenTouryoCodingAgentAssets #4](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/4) | アプリ開発への展開（テスト先行のインストラクション。7.） |
+| 2026-11-06 | [OpenTouryoCodingAgentAssets #5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5) | バグの修正のコミットに、見つけた手段のトレーラー（`Found-By:`）を付ける。#3 から参照 |
+| 2026-11-07 | [OpenTouryo #671](https://github.com/OpenTouryoProject/OpenTouryo/issues/671)、[MultiPurposeAuthSite #343](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/343) | エージェント向けのインストラクションと CI の、両リポジトリの差（現状分析。取り込みは各リポジトリで判断する） |
 
-- `<補足>` には、派生元の Issue や、見つけた作業を書く（例：`Found-By: type-review (#653 の派生)`）。
-- **トレーラーがあることが、そのコミットがバグの修正である印になる。** 機能の追加・エンハンスには付けない。
-  これで、集計のときにバグと機能の追加を分けられる。
-- 1 つの Issue に複数の修正があるときは、Issue を閉じるコミット（`fixed #NNN`）に付ける。
-  手段が複数あるときは、トレーラーを複数行にする。
-- 集計は Git だけでできる。
-
-  ```text
-  git log --format='%h %(trailers:key=Found-By,valueonly,separator=|)' <範囲>
-  ```
-
-## エージェントの作業
-
-- 語彙と書き方を、共通の規約として定義する（配布物のインストラクション、または `QUALITY.md` の雛形）。
-- コミット メッセージの文案を作るときに、`fixed #NNN` がバグの修正なら `Found-By:` を入れる。
-  **見つけた経緯は、そのセッションのエージェントが最もよく知っている**ので、推測で埋めな
-- #3 の共通の commit-msg フック・CI に、検査を足す（止めるか警告に留めるかは、下の検討事項）。
-  - `Found-By:` の値が語彙にあるか
-  - `fixed #NNN` に `Found-By:` が無いか（バグの修正かどうかは機械に分からないので、警告
-- 集計の手順（上の `git log`）を、計測の手順に足す。
-- OpenTouryo・MultiPurposeAuthSite の `QUALITY.md`（5. フィードバックの輪）・`AGENTS.md` に反映する（各リポジトリの #657・#335、または別の Issue）。
-
-## 人の作業
-
-- 語彙の承認。
-- コミットするときに、`Found-By:` の値が経緯と合っているかを見る（`Expectation-Change:` と同じく、記録であって証明ではない）。
-- 必要なら、導入前の分を遡って付ける範囲を決める（遡るなら Wiki の集計で行い、コミットは書き換えない）。
-
-## 検討事項
-
-- **止めるか、警告か**。バグかどうかは判断なので、`fixed #NNN` にトレーラーが無いことで 。
-  当面は、値の誤り（語彙に無い）だけを止め、無いことは警告にする案。
-- 原因の型（同時実行・検証の省略など）と扱い（修正・`[Obsolete]` での温存）もトレーラー
-  当面は `Found-By:` だけにし、型と扱いはコミットの本文と `ANALYSIS.md` から読む案（トレーラーを増やすほど、書き漏れと形骸化が増える）。
-- `review-other-model` を、レビューの指摘（判定の後）の記録とどう揃えるか（羅針盤の「別モデルのレビューの指摘」の指標）。
-- アプリ開発（#4）では、仕様の ID（`EV-*` など）との対応も書くか。
-
-## 完了条件
-
-- 語彙と書き方が、共通の規約として配布物にある。
-- 共通の commit-msg フック・CI（#3）が、`Found-By:` の値を検査する。
-- OpenTouryo・MultiPurposeAuthSite の `QUALITY.md` に反映され、導入の後のバグの修正のコミットに `Found-By:` が付いている。
-
-## 参考
-
-- 関連：#3（検出器の共通化）、#4（アプリ開発への展開）
-- OpenTouryo #657、MultiPurposeAuthSite #335
-- Wiki：品質の羅針盤（6. 計測 →「バグの Issue」）、開発基盤のKPIとKGI（「バグの Issue」
-~~~
+- 両リポジトリの仕組み（`QUALITY.md` の構成・トレーラー・フック・CI）には差がある。\
+  起票後の修正では、**互いの Issue を相互参照しながら差を埋めていく**（共通にできるものは揃える）。差の現状は #671・#343 に記録した。
 
 ## 参考
 
