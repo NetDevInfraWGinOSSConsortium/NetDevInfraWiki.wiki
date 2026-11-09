@@ -6996,6 +6996,15 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - 「LLM Wiki」（元ページの参考）との関係を、この Wiki の移行・公開と結び付けて書き足した。
 - `OTR_Marketing`（主張）と `DNET_LLMUseCases`（旧 Wiki への言及）からリンクした。
 
+### 再構築フェーズ14：promotion の追加（1ページ、2026-11-10）
+
+| 再構築ページ | 配置先 | 情報源 | 備考 |
+| --- | --- | --- | --- |
+| [`OTR_CodingAgentAssetsPoints.md`](OTR_CodingAgentAssetsPoints) | promotion | OpenTouryoCodingAgentAssets の README・`DevelopmentHistory.md`（`main` = `815e3d7`、2026-11-10）、作者が提示した AI による README の評価 | 新規。評価の観点 1〜5 を事実に直し、観点 6（テスト先行と期待値の保護）と実測、言い過ぎの言い換えを足した |
+
+- `OTR_Marketing` の「価値の所在（AI で顕在化したもの）」を同じ時期に足し、観点 6 をその具体として結び付けた。
+- `OTR_Promotion`（営業・提案）からリンクした。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）

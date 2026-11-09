@@ -539,6 +539,7 @@ Open 棟梁（9 件。数えなかったもの：#649 の本体（サンプル�
 | 2026-11-05 | [OpenTouryoCodingAgentAssets #4](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/4) | アプリ開発への展開（テスト先行のインストラクション。7.） |
 | 2026-11-06 | [OpenTouryoCodingAgentAssets #5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5) | バグの修正のコミットに、見つけた手段のトレーラー（`Found-By:`）を付ける。#3 から参照 |
 | 2026-11-07 | [OpenTouryo #671](https://github.com/OpenTouryoProject/OpenTouryo/issues/671)、[MultiPurposeAuthSite #343](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/343) | エージェント向けのインストラクションと CI の、両リポジトリの差（現状分析。取り込みは各リポジトリで判断する） |
+| 2026-11-09 | [OpenTouryo #680](https://github.com/OpenTouryoProject/OpenTouryo/issues/680)、[MultiPurposeAuthSite #347](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/347) | 別モデルのレビューを、サブエージェントで行う（主は Opus の最新、レビュー役は Sonnet の最新。4.） |
 
 - 両リポジトリの仕組み（`QUALITY.md` の構成・トレーラー・フック・CI）には差がある。\
   起票後の修正では、**互いの Issue を相互参照しながら差を埋めていく**（共通にできるものは揃える）。差の現状は #671・#343 に記録した。

@@ -28,6 +28,7 @@
 - [導入前の御相談](OTR_PreAdoptionFAQ)
 - [評価](OTR_Evaluation)
 - [提案のポイント](OTR_ProposalPoints)
+- [エージェント用アセットの訴求点](OTR_CodingAgentAssetsPoints)
 
 ### チャネル・サポート
 
