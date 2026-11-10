@@ -31,11 +31,10 @@
 | 2024 | 12 | [OTP_V3(DX系)リサーチ状況のレポーティング 12.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQAWHEQc7I8CR704cEqEYRZNAQ-H_J8vZX8BpL0yvXdPhpE) |
 | 2024 | 13 | [OTP_V3(DX系)リサーチ状況のレポーティング 13.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQAuqIS3KccGT5Ji4rj4uwrkATlA8u87DgLXLzsZ5icceAw) |
 | 2024 | 14 | [OTP_V3(DX系)リサーチ状況のレポーティング 14.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQD2_n6L-OYzSa28cuqMb7u8AZQCfRWl0Ew87CxyGcgW58g) |
-| 2025 | 15 | [OTP_V3(DX系)リサーチ状況のレポーティング 15.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQAVMyZA8UM1SZCAKbuiBL8aAQcFH10tFAZEj5Gfh5GY8Og)（[別のリンク](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQAVMyZA8UM1SZCAKbuiBL8aAYCw-rIn0wwBhbOZm-kwrNc)） |
+| 2025 | 15 | [OTP_V3(DX系)リサーチ状況のレポーティング 15.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQAVMyZA8UM1SZCAKbuiBL8aAQcFH10tFAZEj5Gfh5GY8Og) |
 | 2026 | 16 | [OTP_V3(DX系)リサーチ状況のレポーティング 16.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/IQDTuZTXygJFTZw9ZuGRMahWAR96RQCQSxXFj0f1INE_mjE) |
 
 - 「X」は 2023 年のフォルダにある、番号の無い回である。
-- 第 15 回は、同じファイルに 2 つの共有リンクがある。
 
 ### 関連資料
 
@@ -44,7 +43,7 @@
 | 2021 | [OAuth2, OIDC&SAML2.pptx](https://1drv.ms/p/c/f9da3f8fc6e5ec67/UQBn7OXGjz_aIID58wYAAAAAAJygYeyByT2_WIc) | スライド |
 | 2024 | [GPT評価.xlsx](https://1drv.ms/x/c/f9da3f8fc6e5ec67/UQBn7OXGjz_aIID58wgAAAAAAL1W8gH5CgFUrNk) | 表 |
 | 2025 | [Python-LLM開発環境.pdf](https://1drv.ms/b/c/f9da3f8fc6e5ec67/IQDDy2wkt_ZcSLzq8yQSTZMeAbwC1kqb0YDiatT2cU89uU4) | PDF |
-| 2026 | [GenAIUseCaseMap.html](https://1drv.ms/u/c/f9da3f8fc6e5ec67/IQBnu2n46LOZTpV_U0E11l6DAVkmW4VFRWlnxMNR7x7W2XQ)（[別のリンク](https://1drv.ms/u/c/f9da3f8fc6e5ec67/IQBnu2n46LOZTpV_U0E11l6DAe3EqxRCB8SZvTdVSIlO2PM)） | HTML |
+| 2026 | [GenAIUseCaseMap.html](https://1drv.ms/u/c/f9da3f8fc6e5ec67/IQBnu2n46LOZTpV_U0E11l6DAVkmW4VFRWlnxMNR7x7W2XQ) | HTML |
 | 2026 | [How_Anthropic_Teams_Use_Claude_Code.ja.md](https://1drv.ms/t/c/f9da3f8fc6e5ec67/IQB-qnvUvhlwRaIcwk4UGFmPAaPj-SLvaZR8Y_1YmcZVtG0) | Markdown |
 | 2026 | [解説.txt](https://1drv.ms/t/c/f9da3f8fc6e5ec67/IQBiuJK-txMIRoi-hJlIPJx9Ae2DKn7yeNhpQAJZVKLyA6Y) | テキスト |
 
