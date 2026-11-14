@@ -170,6 +170,8 @@
 
 ### 現在地と次
 
+- 適合性テスト（Conformance Suite）で多数の不具合が見つかったことの振り返りと、関連する研究は、[汎用認証サイトの振り返り](OTR_MPASRetrospective) を参照。
+
 - `origin/develop` は **02-10 の候補**である。未リリースで、確定ではない（[詳細なリリース情報](OTR_MPASReleaseDetails#02-00--develop未リリース)）。
 - 残り（`ANALYSIS-IdP.md`）：D-14（適合性テスト：OpenID Foundation Conformance Suite を回す手順）、E-1（Minimal Hosting への移行）、E-8（`AccountController` からの STS 部分の切り出し）。
 - 02-10 のリリース後に、mpos（汎用認証サイト）の再構築を始める予定（開始は指示待ち）。
