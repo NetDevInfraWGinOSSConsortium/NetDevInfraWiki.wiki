@@ -42,6 +42,7 @@ Open 棟梁（OpenTouryo）と汎用認証サイト（MultiPurposeAuthSite）の
 
 - [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo)（利用者向け。01-00 〜 02-00、02-10（開発中））
 - [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails)（タグ間の差分から。02-00 → develop を含む）
+- [汎用認証サイトの開発履歴](OTR_MPASDevelopmentHistory)（時期の区切りと、各時期の動機。2017 〜 2026）
 
 ### 版の対応
 
