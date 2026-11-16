@@ -59,6 +59,7 @@ Open 棟梁への導入で、次を決めた（#640）。汎用認証サイト�
 - **インストラクションとして常に読ませる**：`AGENTS.md` から「変更の前に `QUALITY.md` を読む」と参照し、`CLAUDE.md` からも読み込む（`@QUALITY.md`）。\
   スキル（必要なときだけ読まれる）にしないのは、品質の方針が、どの作業にも掛かる前提だからである。
 - 長くなりすぎないよう、`QUALITY.md` には方針と表だけを置き、詳しい手順は既存の `TESTING.md` などを参照する。
+- **共通と固有に分ける**（2026-11-16。[OpenTouryoCodingAgentAssets#21](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/21)）：  どのリポジトリでも同じ決まり（3 段・トレーラー・CI で止まったとき・レビューの回し方・フィードバックの輪・計測の方法）は、OpenTouryoCodingAgentAssets が配る `QUALITY.common.md` に置く。  `QUALITY.md` には、そのリポジトリの値（検出器の置き場所・宛先のブランチ・必須のチェック・レビュー役の名前）・品質マップ・観点・根拠の書き方・計測の基準だけを書く。節の番号は 2 つで同じ。  `CLAUDE.md` は両方を読み込む（`@QUALITY.common.md`・`@QUALITY.md`）。Open 棟梁（397 → 204 行）・汎用認証サイト（479 → 303 行）とも分けた。
 
 ### 1. 品質マップ
 
@@ -533,24 +534,28 @@ Open 棟梁（9 件。数えなかったもの：#649 の本体（サンプル�
 
 ### 7. アプリ開発への展開（テスト先行のインストラクション）
 
-羅針盤は、フレームワーク本体（Open 棟梁・汎用認証サイト）の仕組みとして始まった。\
-同じ考え方を、**Open 棟梁を使うアプリ開発**に持ち込む（[OpenTouryoCodingAgentAssets#4](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/4)。2026-11-05 に起票、未着手）。
-
-- **今の状態**：OpenTouryoCodingAgentAssets の配布物のインストラクション（`src/instructions/AGENTS.md`）の進め方は spec → plan → 実装で、テストの段が無い。\
-  VerifyCodingAgentSkillsForOtTemplate の検証も、NorthwindDbSampleSpec の画面・DB・イベントの仕様から、いきなり実装している。
-- **案**：実装の前に、テストの仕様とテストを定義し、人が承認する。
+羅針盤は、フレームワーク本体（Open 棟梁・汎用認証サイト）の仕組みとして始まった。同じ考え方を、**Open 棟梁を使うアプリ開発**に持ち込んだ（OpenTouryoCodingAgentAssets の配布物。2026-11-05〜16）。
 
 | 段 | 内容 | 羅針盤との対応 |
 | --- | --- | --- |
-| テスト仕様 | イベント仕様から、**画面の E2E** と **B 層のルート メソッド（`DoBusinessLogic` の境界）の単体テスト**のケースを起こす。各ケースに根拠の ID（`EV-*`・`VAL-*`・`ERR-*`）を付け、付けられないものは仕様の漏れとして人に返す | 2. 正の定義（根拠） |
-| テスト（Red） | 失敗することを確かめ、人が承認してコミットする。これが期待値の基準になる | 3. テストの保護の起点 |
+| テスト仕様 | イベント仕様から、**画面の E2E** と **B 層のルート メソッド（`DoBusinessLogic` の境界）の単体テスト**のケースを起こす。各ケースに根拠の ID（`EV-*`・`VAL-*`・`ERR-*`・`DEC-*`）を付け、付けられないものは**仕様の決定**として人に上げる | 2. 正の定義（根拠） |
+| テスト（Red） | 失敗することを確かめ、レビュー役が承認してコミットする。これが期待値の基準になる | 3. テストの保護の起点 |
 | 実装（Green）・整理 | テストを変えずに通す | — |
-| テストの保護 | 承認の後の期待値の変更を、PreToolUse フック・commit-msg フック（・任意の CI）で検出し、`Expectation-Change:` のトレーラーを求める。仕様の変更による正当な変更は、トレーラーに仕様の ID を書く | 3. テストの保護（検出器は #3 の共通の本体に、アプリ開発用の規則を持たせる） |
+| テストの保護 | 承認の後の期待値の変更を、PreToolUse フック・commit-msg フック・CI で検出し、`Expectation-Change:` のトレーラーを求める | 3. テストの保護（#3 の共通の本体に、アプリ用の規則を持たせた） |
 
-- フレームワーク本体との違い：本体では、**既存のテストに後から根拠を付けた**（その作業が不具合の発見になった）。アプリ開発では、**仕様の ID を根拠にして、テストを先に書く**。\
-  NorthwindDbSampleSpec のイベント仕様書は、検証内容・エラーハンドリングと ID を持つので、根拠としてそのまま参照できる。
-- 検討事項は Issue に挙げた（E2E の道具（Web は Playwright、WinForms・WPF は後回し）、テストのフレームワーク、根拠の ID の書き方（属性なら「根拠の削除」を検出できる）、テスト仕様の承認の記録、DB の状態の準備）。
-- 効果は、VerifyCodingAgentSkillsForOtTemplate で、今の検証（いきなり実装）と比べて確かめる（仕様の取りこぼし・手戻り・人の確認の量）。
+- **入れたもの**
+  - 配布物の `TESTING.md`（テスト先行の進め方とテストの保護。#4）と、画面の E2E のスキル（#8）
+  - **エージェントどうしで回す形**（#10）：司令役（主）が、実装役とレビュー役（別モデル）を段ごとに回し、**人は仕様の決定だけを判断する**。    B 層を複数の P 層（MVC・MVC Core・Web Forms）で共用する構成も扱う（#17）
+  - 一般の変更（不具合の修正・機能の追加）の、**変更のレビュー役**（別モデル。#11）。`fixed` の前に回す
+  - 作業の見える化（ルートの `AGENT-DASHBOARD.md`。#19）、コミット メッセージの案の検査（`-Proposed`。#18）、入れ直しで導入先の手入れを残す取り込み（#20）
+  - **羅針盤そのもの**（`QUALITY.common.md` と、導入先が埋める `QUALITY.md` の見本。#21）。検出器と一緒に入る
+- **確かめたこと**（NorthwindDbSampleSpec を仕様にした検証。VerifyCodingAgentSkillsForOtTemplate から作るリポジトリ）
+  - レビュー役でだけ見つかった指摘（実装役のセルフレビューに無かったもの）：受注一覧のケース 1 で 12 件中 10 件、ケース 3 で 8 件中 8 件、並べ替え（EV-ORD-105）で 11 件
+  - 人に上げた仕様の決定は、記録先の仕様（`LLD/Decisions`）に `DEC-*` として残る（EV-ORD-105 では 7 件）
+  - 一般の変更（サンドボックス）では、Issue に書いていない同じ形の誤りを、主が `Found-By: type-review` として直した。主とレビュー役のモデルが違うときに、別モデルでだけ見つかった指摘は 1 件
+- **羅針盤がアプリで使われるには、手順の中で引く段を書く**（2026-11-16）：テスト先行の検証では、羅針盤は読み込まれていたが、作業中に節を引かず、報告の冒頭に「人が必ず見る箇所」が無かった。  Open 棟梁・汎用認証サイトでは `AGENTS.md` の作業の流れの「着手」に書いてあるのが違いで、司令役の手順書の着手と終わりに足した
+- フレームワーク本体との違い：本体では、**既存のテストに後から根拠を付けた**（その作業が不具合の発見になった）。アプリ開発では、**仕様の ID を根拠にして、テストを先に書く**。
+- 効果は、今の検証（いきなり実装）と比べて確かめる（仕様の取りこぼし・手戻り・人に上げた仕様の決定の数。数え方は、導入先の `QUALITY.md` 6 節）。
 
 ### 起票した Issue
 
@@ -565,6 +570,7 @@ Open 棟梁（9 件。数えなかったもの：#649 の本体（サンプル�
 | 2026-11-06 | [OpenTouryoCodingAgentAssets #5](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/5) | バグの修正のコミットに、見つけた手段のトレーラー（`Found-By:`）を付ける。#3 から参照 |
 | 2026-11-07 | [OpenTouryo #671](https://github.com/OpenTouryoProject/OpenTouryo/issues/671)、[MultiPurposeAuthSite #343](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/343) | エージェント向けのインストラクションと CI の、両リポジトリの差（現状分析。取り込みは各リポジトリで判断する） |
 | 2026-11-09 | [OpenTouryo #680](https://github.com/OpenTouryoProject/OpenTouryo/issues/680)、[MultiPurposeAuthSite #347](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/issues/347) | 別モデルのレビューを、サブエージェントで行う（主は Opus の最新、レビュー役は Sonnet の最新。4.） |
+| 2026-11-15 | [OpenTouryoCodingAgentAssets #21](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets/issues/21) | 羅針盤の原本を持ち、共通（`QUALITY.common.md`）と固有（`QUALITY.md`）に分けて各リポジトリへ入れる（置き場所・7.） |
 
 - 両リポジトリの仕組み（`QUALITY.md` の構成・トレーラー・フック・CI）には差がある。\
   起票後の修正では、**互いの Issue を相互参照しながら差を埋めていく**（共通にできるものは揃える）。差の現状は #671・#343 に記録した。
