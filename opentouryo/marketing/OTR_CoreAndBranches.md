@@ -26,20 +26,20 @@
 
 ### 検証1：コアと枝葉は、リポジトリの上でも分かれているか
 
-[OpenTouryoProject](https://github.com/OpenTouryoProject) と [NetDevInfraWGinOSSConsortium](https://github.com/NetDevInfraWGinOSSConsortium) のリポジトリを、主張に挙がった領域に当てはめた（2026-10 時点）。
+[OpenTouryoProject](https://github.com/OpenTouryoProject) と [NetDevInfraWGinOSSConsortium](https://github.com/NetDevInfraWGinOSSConsortium) のリポジトリを、主張に挙がった領域に当てはめた（2026-10 時点。最終更新の列は 2026-12-04 に見直した）。
 
 | 区分 | 領域 | リポジトリ | 最終更新 | コアとの関係 |
 | --- | --- | --- | --- | --- |
-| コア | 業務システム（SoR） | OpenTouryo | 2026-10 | — |
-| 枝葉（リファレンス実装） | IdP / STS | MultiPurposeAuthSite | 2026-10 | Open 棟梁の部品（JWT・SAML2・OAuth2 / OIDC）の上に作る。汎用的な部品は Open 棟梁へ戻している（後述の「コアと枝葉の境界は動く」） |
-| 枝葉 | テスト自動化 | OpenTouryo・MultiPurposeAuthSite の中のスクリプト | 2026-10 | 全テスト・E2E・スモークテスト（[リリース・エンジニアリング](OTR_ReleaseEngineering)） |
+| コア | 業務システム（SoR） | OpenTouryo | 2026-12 | — |
+| 枝葉（リファレンス実装） | IdP / STS | MultiPurposeAuthSite | 2026-12 | Open 棟梁の部品（JWT・SAML2・OAuth2 / OIDC）の上に作る。汎用的な部品は Open 棟梁へ戻している（後述の「コアと枝葉の境界は動く」） |
+| 枝葉 | テスト自動化 | OpenTouryo・MultiPurposeAuthSite の中のスクリプト | 2026-12 | 全テスト・E2E・スモークテスト（[リリース・エンジニアリング](OTR_ReleaseEngineering)）。汎用認証サイトの適合性テスト（手元と CI） |
 | 枝葉 | WebAPI | ResourceServerTemplates | 2026-10 | ビルドのスクリプトが OpenTouryo のソースを取得し、net48 版・.NET 10 版のアセンブリを作って取り込む |
 | 枝葉 | Frontend | FrontendTemplates（SPA・Hybrid・Native・XPlat） | 2026-06 | サンプルが Open 棟梁の WebAPI・汎用認証サイトを呼ぶ |
-| 枝葉 | コンテナ化 | LocalServicesOnDocker・ASPNETMVCOnDocker | 2026-10・2026-07 | ローカルの RDB・NoSQL、ASP.NET Core MVC の Docker 化 |
-| 枝葉 | クラウド・IoT・AI / BI | DxCommon（AzureIaC・Edge・Notebook・Agent） | 2026-03 | Edge のクライアント（Mosquitto・RabbitMQ）が Open 棟梁の設定の部品を使う |
+| 枝葉 | コンテナ化 | LocalServicesOnDocker・ASPNETMVCOnDocker | 2026-11・2026-07 | ローカルの RDB・NoSQL、ASP.NET Core MVC の Docker 化 |
+| 枝葉 | クラウド・IoT・AI / BI | DxCommon（AzureIaC・Edge・Notebook・Agent） | 2026-11 | Edge のクライアント（Mosquitto・RabbitMQ）が Open 棟梁の設定の部品を使う。2026-11 に Azure の IaC のツールを足した |
 | 枝葉 | IoT・データ・パイプライン | HubAndMsgSrv・DataPipeline | 2023-09・2022-12 | — |
 | 枝葉 | Docker 上の構成 | OAuth2OidcArchitOnDocker・ServicePlatformOnDocker・MVCSampleOnDocker | 2021 | Keycloak・Kong などの評価 |
-| エージェント | 方式の書き出し・検証 | OpenTouryoCodingAgentAssets・VerifyCaSkillsForOT・NorthwindDbSampleSpec・CodingAgentPlayground | 2026-07〜09 | コアの方式を、エージェントが読める形にする |
+| エージェント | 方式の書き出し・検証 | OpenTouryoCodingAgentAssets・VerifyCaTddForOT・VerifyCaSkillsForOT・NorthwindDbSampleSpec・CodingAgentPlayground | 2026-07〜12 | コアの方式を、エージェントが読める形にする |
 
 読み取れること
 
@@ -56,6 +56,8 @@
 
 - GitHub の 2025 年のレビューでは、新たに報告された脆弱性が前年比 19% 増え、npm のマルウェアの勧告は 69% 増えた（Shai-Hulud などのキャンペーン）。\
   脆弱性の型で最も多いのは、今もクロスサイト・スクリプティング（CWE-79）である。
+- .NET の文化圏も無縁ではない。2026-11 には、MSBuild のフック（ビルドの時に動くターゲット）を悪用する悪意のある NuGet パッケージ 13 件が報じられた（Socket の調査。Dark Reading、2026-11-23）。\
+  パッケージを参照してビルドするだけで動くので、**依存を増やすこと自体が攻撃面を広げる**。.NET の SoR の側でも、依存の選定と固定（版の固定・取得元の制限）は欠かせない。
 - JavaScript の MV* フレームワーク、モバイル、npm の文化圏は、世代交代が速い（[開発基盤のKPIとKGI](OTR_DevInfraKPIandKGI)の「バージョンアップの指標」）。
 - 認証の領域も、仕様の追加・改訂が続いている（OAuth 2.1、FAPI、DPoP など。[Open 棟梁の課題と対応](OTR_CurrentChallenges)の 2）。
 
@@ -146,10 +148,12 @@
   それを決めるのは、現時点では、**コーディング・エージェントでどこまで品質を上げられるか**である。
   - IdP は、仕様が広く、変化が速く、セキュリティの要求が厳しい。1 名の担い手で、プロダクトとして使える品質を保てるかが問われる。
   - 2026 年は、エージェントに仕様との差を洗い出させ（`ANALYSIS-IdP.md`）、項目ごとに直す進め方で、短期間に多くの差を埋めた\
-    （D 項目は D-14 を除いて対応済み。[Open 棟梁の課題と対応](OTR_CurrentChallenges)の 2）。
-  - 一方、適合性テスト（D-14）は残っていて、エージェントと自前のテストだけでは、仕様の読み違いを見逃しうる。\
-    機能の実装はおおかた完了しているので、品質の向上の後に、D-14 を導入する予定である。\
-    外部の適合性テストを通せるか、利用者の案件で使えるかが、コアに加える判断の材料になる。
+    （D 項目は対応済み。[Open 棟梁の課題と対応](OTR_CurrentChallenges)の 2）。
+  - エージェントと自前のテストだけでは、仕様の読み違いを見逃しうる。そのため、**外部の適合性テスト（D-14。OpenID Foundation の Conformance Suite）を導入した**（2026-11〜12）。\
+    導入の後、適合性テストを起点に約 30 件の不適合が見つかり、直した。エージェントの分析・レビューと自前の E2E を経た後にも、それだけ残っていたことになる。\
+    今は、OIDC・FAPI の 56 の組を、手元と CI で回せる。
+  - 残る判断の材料は、**リリースの前に全プランを通せるか**と、**利用者の案件で使えるか**である。\
+    また、適合性テストは仕様の全部を確かめるわけではない（各プランの代表の 1 通りを回す。net48 版・3 方言の DB・管理画面は E2E が受け持つ）。
 
 この揺らぎは弱みではなく、攻めの姿勢の表れである。
 

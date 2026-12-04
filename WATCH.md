@@ -73,22 +73,23 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 
 | リポジトリ | 基準の ref | コミット | 日付 | 備考 |
 | --- | --- | --- | --- | --- |
-| OpenTouryo | `origin/develop` | `0be547ca` | 2026-10-30 | PR #641（5th_agent。#640 の羅針盤）のマージ。最新のタグ `03-20`。作業中ブランチ `5th_agent`（`f88db882`、2026-11-05。#643・#647・#649・#651・#653）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-11-05） |
-| MultiPurposeAuthSite | `origin/develop` | `d72c6a0f` | 2026-11-01 | PR #326（5th_agent）のマージ。最新のタグ `02-00`。#315（羅針盤）は完了。作業中ブランチ `5th_agent`（`1920decc`、2026-11-05。#320・#331・#332・#334 ほか）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-11-05。10-28 時点の作業中ブランチの分は本文に統合） |
-| OpenTouryoCodingAgentAssets | `main` | `0f29d29` | 2026-09-03 | |
-| VerifyCaSkillsForOT | `main` | `fef435b` | 2026-09-04 | |
-| NorthwindDbSampleSpec | `main` | `6545f92` | 2026-08-05 | |
+| OpenTouryo | `origin/develop` | `310ef369` | 2026-12-03 | PR #742（6th_agent）のマージ。最新のタグ `03-20`（`OpenTouryoVersion` は `3.3.0-alpha1`）。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`602a4424`、2026-12-04。#743〜#745）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-12-04） |
+| MultiPurposeAuthSite | `origin/develop` | `d4b6efed` | 2026-12-04 | PR #464（6th_agent）のマージ。最新のタグ `02-00`。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`de8797ce`、2026-12-04。#465・#466）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-12-04） |
+| OpenTouryoCodingAgentAssets | `origin/main` | `786971e` | 2026-12-02 | スキル 46 本（前回 44） |
+| VerifyCaTddForOT | `origin/verify` | `da28c1d` | 2026-12-04 | 新しいリポジトリ（テスト先行の検証）。`origin/main` は `6429756`（2026-11-16） |
+| VerifyCaSkillsForOT | （クローン無し） | — | 2026-09-04 | GitHub の更新日（`gh repo list`）。更新なし |
+| NorthwindDbSampleSpec | `origin/main` | `384818f` | 2026-12-02 | 作業中 `origin/proxy/ord-management`（`de77dfc`、2026-12-04） |
 | CodingAgentPlayground | `main` | `304e009` | 2026-07-14 | |
 | FrontendTemplates | `develop` | `76bd771` | 2026-05-12 | GitHub の一覧では 2026-06-21 の更新あり（クローンが古い可能性） |
 | ResourceServerTemplates | `develop` | `c79b3f9` | 2026-04-03 | GitHub の一覧では 2026-10-19 の更新あり（クローンが古い可能性） |
-| DxCommon | `master` | `1ce0a13` | 2026-03-30 | |
+| DxCommon | `origin/master` | `7adc6f3` | 2026-11-25 | Azure の IaC ツール・AGENTS.md の追加 |
 | OpenTouryoDocuments | `master` | `ae11e39` | 2026-07-20 | |
-| OpenTouryo.wiki | `master` | `1249a46` | 2026-08-11 | |
-| LocalServicesOnDocker | `master` | `388ccb4` | 2026-10-17 | |
+| OpenTouryo.wiki | `master` | `1249a46` | 2026-08-11 | 2026-12-04 にはクローンが見当たらず未確認 |
+| LocalServicesOnDocker | `origin/master` | `269e717` | 2026-11-13 | スクリプト 13 本を `tools/` へ移動 |
 | ASPNETMVCOnDocker | `main` | `dc3bd06` | 2026-07-15 | |
-| VerifyCodingAgentSkillsForOtTemplate | `main` | `43ef65d` | 2026-09-04 | |
+| VerifyCodingAgentSkillsForOtTemplate | `origin/main` | `1070a56` | 2026-12-02 | |
 
-- ニュースの基準日：2026-11-05（この日までの情報は、Wiki に反映済みとみなす。ただし .NET 11 の GA（2026-11-10 の予定）は未確認なので、次回に確かめる）。
+- ニュースの基準日：2026-12-04（.NET 11 の GA（2026-11-10）と .NET 8・9 のサポート終了は確認済み。Wiki への反映は未了）。
 
 ## 報告の形式
 

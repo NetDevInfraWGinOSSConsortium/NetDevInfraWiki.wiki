@@ -15,7 +15,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 | 版 | タグの日付 | ターゲット・フレームワーク | 主な内容 |
 | --- | --- | --- | --- |
-| [03-30（開発中）](#03-30開発中) | — | .NET Framework 4.8 / .NET 10 | 品質の作り直し（検証の機械化・単体テスト）、セキュリティ部品の修正、汎用認証サイトからの部品の移設 |
+| [03-30（開発中）](#03-30開発中) | — | .NET Framework 4.8 / .NET 10 | 品質の作り直し（検証の機械化・単体テスト・CI）、認証・セキュリティ部品の厳格化と修正、汎用認証サイトからの部品の移設、SP / RP のサンプル |
 | [03-20](#03-20) | 2025-12-17 | .NET Framework 4.8 / .NET 10 | .NET 10 対応、.NET 8 のサポート終了 |
 | [03-10](#03-10) | 2025-07-01 | .NET Framework 4.8 / .NET 8 | 旧ターゲットの整理、NLog のサポート |
 | [03-00](#03-00) | 2022-04-04 | .NET Framework 4.5.2〜4.8 / .NET Standard 2.0・2.1（.NET 6） | .NET 6 対応、DX 系リポジトリの追加 |
@@ -45,13 +45,13 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 ### 03-30（開発中）
 
-**未リリース。** 2026-10-30 時点の `develop` ブランチ（`origin/develop` の `0be547ca`。`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
-`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く（2026-11-05 時点）。\
+**未リリース。** 2026-12-03 時点の `develop` ブランチ（`origin/develop` の `310ef369`。`OpenTouryoVersion` は `3.3.0-alpha1`）の内容で、確定ではない。\
+`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く（`origin/6th_agent` の `602a4424`、2026-12-04 時点）。\
 詳細は [詳細なリリース情報（03-20 → develop）](OTR_ReleaseDetails03) を参照。
 
 #### サポート終了
 
-- なし（`EnumSymmetricAlgorithm.CipherMode_ECB` を**非推奨**（`[Obsolete]`）にした。削除はしていない）
+- なし。次を**非推奨**（`[Obsolete]`）にした（削除はしていない）：`EnumSymmetricAlgorithm.CipherMode_ECB`、期待する `aud`・`iss` を受けない `RequestObject.Verify`・`VerifyCiba`・`JwtAssertion.Verify` 系、`SAML2Client.VerifyResponse`、`CmnJwtToken.CheckClaims`（#653・#654・#662）
 
 #### 追加物件
 
@@ -60,6 +60,8 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - **エージェント向けの文書**：`AGENTS.md`・`CODING.md`・`CONFIGURATION.md`・各領域の `ANALYSIS.md`・`RELEASE.md` など
 - **Docker のサンプル**：ASP.NET Core MVC と WebAPI のサンプルを Linux コンテナで動かす一式
 - **ツールの復活**：`DeployZipPackWithHTTP`（DotNetZip を使わない ZIP 部品 `ZipperV2` / `UnZipperV2` に置き換えて復活）
+- **SP / RP のサンプル `Sample4SpRp`**（#649・#668）：CLI・WebApp（MVC・WebForms の C#・VB）・WS クライアント・SPA（React・Blazor）、FAPI 1.0 / 2.0 の `SpRp_MVC`。相手の IdP は、汎用認証サイトのスタブと Keycloak（コンテナ）で、E2E を両方で回す（#690・#692）
+- **CI の拡充**：Linux のジョブ、Windows ランナー上の WSL2 の Docker を使うクロス DB・外部ログインの E2E、依存パッケージの脆弱性の確認（#681・#703・#712・#713）
 
 #### 追加機能
 
@@ -69,6 +71,10 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - **Cookie**：`FxCookieNamePrefix` で、フレームワークの Cookie 名に接頭辞を付けられる（同じホストに複数配備したときの衝突を避ける）
 - **ログ**：ログに出す値の改行を落とす `LogSanitizer`（ログ・インジェクション対策）
 - **D 層自動生成ツール**：CUI モード（`/CUI`）
+- **OAuth2 / OIDC のクライアント**（`OAuth2AndOIDCClient`）：トークン エンドポイント系の口で、クライアント認証の方式（`private_key_jwt`・`tls_client_auth` を含む）を選べる版、`private_key_jwt` ＋ PKCE（#670・#676）。**呼び出しごとに `HttpClient` を渡せる版**（40 口。`RemoteJwkSetStore`・`SAML2Metadata` も。#707・#718・#719）
+- **JWT の検証**：期待する `iss`・`aud` を受ける `JwtAssertion.Verify`・`RequestObject.Verify`（#653・#654）、署名の `alg` を選べる版（PS256 など。#664・#709）、時計のずれの許容幅 `CmnJwtToken.ClockSkewSeconds`（既定 10 秒。#689）、必須のハッシュ・クレームを指定する `IdToken.Verify`（#734）、`TryGetStringClaim`（#662）
+- **`RequestObject.Create`**：有効期間（`exp`・`nbf`・`iat`）、PKCE の値、署名の `alg` を入れる版（#660・#675・#709）
+- **共通部品**：定数時間の比較 `FixedTimeComparer`（#735）、OS によらず絶対 URI を読む `UriOperator.TryCreateAbsoluteUri`（#728）
 
 #### エンハンス
 
@@ -81,7 +87,16 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - **POCO 変換**：書き込めない・読めない項目を飛ばす、型が違う同名の項目を変換して移す、移送先に構造体を許す
 - **Cookie の `Secure` 属性**：HTTPS のときに付ける（リバース プロキシで TLS を終端する場合は `UseForwardedHeaders` が要る）
 - **通信制御**：未定義のプロトコルを指定したとき、`null` ではなく `FrameworkException` を投げる
-- **依存パッケージの更新**（log4net 3.3.0、System.Security.Cryptography.Xml / Pkcs など）と、脆弱性の確認スクリプト
+- **認証の部品を仕様どおりに厳しくした**（汎用認証サイトの適合性テストと、別モデルのレビューで見つかったもの）：`response_type`・PKCE・JOSE の値の大文字小文字（#643）、DPoP の `htu` の完全一致（#642）、JARM の `error` の応答の検証（#644）、`RequestObject` の必須のクレーム（#653）、設定を読む `AccessToken.Verify` の `aud` の照合（#655）、`client_assertion_type` の無い `client_assertion` を断る（#688）、SAML2 の Assertion の `NotBefore`（#733）
+- **認証の部品の不具合修正**
+  - `at_hash` などを、署名の `alg` のハッシュで照合する（SHA-256 固定だった。#730）。JWT の `exp` などの小数・指数表記（#647）。署名の `alg` を JWE の有無で決め打ちしていた（#683）
+  - SAML2：応答の値を文字列の置換で埋め込み、XML の構造が変わりえた（#700）。XML を `us_ascii` で扱い、ASCII 以外の文字が潰れていた（#736）。接頭辞の付いた署名（Keycloak など）を見つけられなかった（#739）
+  - Basic の資格情報と JWT のペイロードを `us_ascii` で読んでいた（#732）。MAC・パスワードのハッシュの比較が定数時間でなかった（#735）
+  - `RemoteJwkSetStore`：同じ URL を重ねて取りに行く、キャッシュの issuer を照合しない（#686・#715）
+  - ASP.NET の WebAPI・MVC のフィルタが要求ごとの値をフィールドに持ち、同時の要求で 500 になりえた（#651）
+  - ES256 / 384 / 512（`JWS_ES*_Param`）の OS ごとの扱いを揃えた（#729）
+- **サンプルの外部ログイン**：IdP が別のサイトにあると、戻りで SameSite の Cookie が送られず失敗していたのを直した（#737・#738・#741）。セッション タイムアウトの検出の誤検出と対処を文書にした（#740）
+- **依存パッケージの更新**（log4net 3.3.0、System.Security.Cryptography.Xml / Pkcs、`Microsoft.AspNetCore.*` 2.3.14 など）と、脆弱性の確認スクリプト
 
 #### 後方互換性に影響する変更
 
@@ -93,22 +108,22 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 - `XmlLib.GetAttributeFromXmlNode(XmlNode, string, int)` を非推奨にした（`index` は意味を持たなかった）。
 - `DataToDictionary` の重複キーで、専用のメッセージの例外を投げる。
 - **`SQLUtility` が生成する SQL の文字列が変わる**（SQL Server の `N'～'`、MySQL の 16 進リテラル、数値・日時の書式、`bool` の値）。生成された SQL を比較・保存している場合は見直す。
+- **設定キーの改名**（#666）：`SpRp_Isser` → `SpRp_Issuer`（古い名前も読む）。**`JwkSetUri`・`RequestObjectRegUri`・`AuthRequestPushUri` → `SpRp_JwkSetUri` ほか（古い名前は読まない）**。
+- **認証の部品が仕様どおりに厳しくなった**：`response_type`・`prompt`・PKCE・JOSE の `alg` などの大文字小文字を区別する（#643）。DPoP の `htu` は完全一致（#642）。JARM の `error` の応答も `iss`・`aud`・`exp` を確かめる（#644）。`RequestObject` の検証で `client_id` などが必須（#653）。`client_assertion_type` の無い `client_assertion` を断る（#688）。`OAuth2AndOidcClientID(s)` を設定していると、`AccessToken.Verify` が `aud` を照合する（#655）。
+- **例外から `false` へ**：JWT の検証の多く（読めない `exp`、扱わない `alg`、復号できない JWE、`CheckClaims`）は、例外ではなく検証の失敗を返す（#647・#662・#683）。
+- **時計のずれ**：既定で 10 秒先までの `nbf`・SAML の `NotBefore` を受け、未来の `iat` を断る（`ClockSkewSeconds = 0` で以前の幅）（#689・#733）。
+- **文字コード**：SAML2 の XML、Basic の資格情報、JWT のペイロードを UTF-8 で扱う。ASCII 以外を含む SAML を、古い Open 棟梁とやり取りすると失敗する（#732・#736）。
+- SAML2 の Redirect の `SigAlg` を、RSA-PSS・ECDSA でも RFC 9231 の URI にする（古い版と相互に通信するなら版を揃える。#643）。
+- 非推奨（`[Obsolete]`）にした版を呼ぶと CS0618 の警告が出る（上の「サポート終了」）。
+- **4.0 で既定を変える予定**（Issue を起票済み）：Basic 認証の復号前の値での照合をやめる（#645）、`AccessToken.Verify` で期待する `aud` が設定されていないときも断る（#656）、鍵を渡さない `CmnJwtToken.Verify` から `JwkSetFilePath` の枝を外す（#685）。
+- **リポジトリの運用**：`root/programs` の文書を番号付きの名前に（`CODING.md` → `11_CODING.md` など。#721）、ワークフローを `build-and-test.yml` に（#716）、補助スクリプトを `root/files/tools/PowerShell` へ（#687）、関連リポジトリの環境変数を `OT_` 付きに（#652）。
 
 #### 作業中ブランチの変更（develop に未マージ）
 
-2026-11-05 時点で `develop` にまだ入っていない変更（`origin/5th_agent`）。マージされれば 03-30 に入る見込みで、**認証の部品の多くが仕様どおりに厳しくなる**。
+2026-12-04 時点で `develop` にまだ入っていない変更（`origin/6th_agent`。10 コミット）。マージされれば 03-30 に入る見込み。フレームワーク本体の変更は無い。
 
-- **追加物件**：SP / RP のサンプル `Sample4SpRp`（CLI・WebApp・WS クライアント・SPA（React・Blazor）を、汎用認証サイトのスタブで動かす。#649）。Docker のサンプルを `container/` へ移す。
-- **追加機能**：`RequestObject` の検証に、期待する `aud` を受ける版（#653）。Device AuthZ の要求に `scope` を受ける版（#650）。Basic 認証が復号前の値で通ったかを返す `GetCredentials` の版（#643）。
-- **エンハンス**
-  - JWT の `exp`・`nbf`・`iat` を、小数・指数表記でも読む。無い・読めない値は、例外ではなく検証の失敗にする（#647）。
-  - ASP.NET の WebAPI・MVC のフィルタが要求ごとの値をフィールドに持ち、同時の要求で 500 になりえた問題の修正（#651）。
-- **後方互換性に影響する変更**
-  - **大文字小文字を区別する**：`response_type`・`prompt`・PKCE のメソッド名、JOSE の `alg`・`enc`・`kty`・`use`（#643）。
-  - **`RequestObject` の検証で、必須のクレームと `exp`・`nbf` を確かめる**。`client_id` が新たに必須になり、時計のずれを許さない。`aud` を受けない従来の版は非推奨（`[Obsolete]`）（#653）。
-  - DPoP の `htu` を完全一致で比べる（末尾の `/`・大文字小文字の違いを断る。#642）。JARM の `error` の応答も `iss`・`aud`・`exp` を確かめる（#644）。
-  - SAML2 の Redirect の `SigAlg` を、RSA-PSS・ECDSA でも RFC 9231 の URI にする（古い版と相互に通信するなら版を揃える。#643）。`SAML2Client.VerifyResponse` を非推奨にする（`VerifyResponseWithReason` を使う）。
-  - Basic 認証の復号前の値での照合は、4.0 で既定ではやめる予定（#643）。
+- **追加物件**：外部ログインの戻った直後の画面を、ヘッドレス ブラウザ（Playwright）で確かめる E2E。IdP が別のサイトにある構成を作り、Keycloak と汎用認証サイトのスタブの両方で回す（#743・#745）。
+- E2E が後から起動するアプリの設定を空で上書きしていた問題の修正（#744）。
 
 ### 03-20
 

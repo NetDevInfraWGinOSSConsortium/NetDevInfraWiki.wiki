@@ -18,7 +18,7 @@ Open 棟梁を使ったアプリケーション開発を、コーディング・
 ```
 src/
   instructions/AGENTS.md   概要・規約（導入先へ配布される原本）
-  skills/                  全スキル（2026 年 10 月時点で 44 件）
+  skills/                  全スキル（2026 年 12 月時点で 46 件）
   docs/                    spec / plan / prompt の見本（チュートリアル）
 install/
   install.ps1              導入先リポジトリへのインストーラ

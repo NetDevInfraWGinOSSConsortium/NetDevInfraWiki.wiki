@@ -15,7 +15,7 @@
 | [OpenTouryo](https://github.com/OpenTouryoProject/OpenTouryo) | 開発母体（フレームワーク・ツール・サンプル）。チュートリアルは同リポジトリの Wiki | Apache License 2.0 |
 | [OpenTouryoTemplates](https://github.com/OpenTouryoProject/OpenTouryoTemplates) | 利用者用。[プロジェクト・テンプレート](OTR_ProjectTemplate)作成のベース。チュートリアルと併せて評価に使える | Apache License 2.0 |
 | [OpenTouryoDocuments](https://github.com/OpenTouryoProject/OpenTouryoDocuments) | 紹介資料、機能一覧、利用ガイド、チュートリアル | CC BY 2.1 JP |
-| [OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets) | コーディング・エージェント用のスキル（処理方式ごと）と、アプリ開発向けの導入スクリプト | — |
+| [OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets) | コーディング・エージェント用のスキル（処理方式ごと。2026-12 時点で 46 本）と、アプリ開発向けの導入スクリプト。テスト先行の手順・エージェントの役の定義・[品質の羅針盤](OTR_QualityCompass)の原本も配る | — |
 
 - OpenTouryoCodingAgentAssets のスキルは、OpenTouryo 本体の開発でも `GetAgentSkills.ps1` で取得して使っている\
   （本体側では、アプリの新規構築・移行などのスキルを除いた 28 件。2026 年 10 月時点）。
@@ -54,7 +54,8 @@
 | リポジトリ | 内容 |
 | --- | --- |
 | [OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets) | コーディング・エージェント用のスキルと導入スクリプト（上記） |
-| [VerifyCaSkillsForOT](https://github.com/OpenTouryoProject/VerifyCaSkillsForOT) | Open 棟梁向けのエージェント用スキルの検証 |
+| [VerifyCaTddForOT](https://github.com/OpenTouryoProject/VerifyCaTddForOT) | **テスト先行（TDD）でのアプリ開発の検証**（2026-11-13〜）。NorthwindDbSampleSpec の受注管理を、司令役・実装役・レビュー役（別モデル）のエージェントで、テスト仕様 → テスト → 実装の順に作る。2026-11-24 からは、人の判断を代行役のエージェントに任せる形も試している（2026-12-04 時点で 14 回目を実施中） |
+| [VerifyCaSkillsForOT](https://github.com/OpenTouryoProject/VerifyCaSkillsForOT) | Open 棟梁向けのエージェント用スキルの検証（いきなり実装する形。更新は 2026-09-04 まで） |
 | [OpenTouryoVerifyCodingAgentSkills](https://github.com/OpenTouryoProject/OpenTouryoVerifyCodingAgentSkills) | 同上（実験と検証） |
 | [NorthwindDbSampleSpec](https://github.com/OpenTouryoProject/NorthwindDbSampleSpec) | エージェントに渡す、Northwind DB のサンプル・アプリの仕様 |
 | [CodingAgentPlayground](https://github.com/OpenTouryoProject/CodingAgentPlayground) | コーディング・エージェントの実験 |

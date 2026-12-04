@@ -14,7 +14,7 @@
 
 | 版 | タグの日付 | 組み合わせる Open 棟梁 | 主な内容 |
 | --- | --- | --- | --- |
-| [02-10（開発中）](#02-10開発中) | — | 03-30（予定） | 仕様への適合の作り直し、PAR・DPoP・DCR・ログアウト、ID 連携の n 件化 |
+| [02-10（開発中）](#02-10開発中) | — | 03-30（予定） | 仕様と適合性テストへの適合の作り直し、PAR・DPoP・DCR・ログアウト、ID 連携の n 件化、FAPI の要件の強制 |
 | [02-00](#02-00) | 2022-04-05 | 03-00 | .NET 6、CIBA の AD、プッシュ通知の 2FA |
 | [01-99](#01-99) | 2021-03-29 | 02-70 | .NET 5、Device Flow、Keycloak 互換 |
 | [01-95](#01-95) | 2020-06-16 | 02-60 | CIBA、PPID |
@@ -28,8 +28,8 @@
 
 ### 02-10（開発中）
 
-**未リリース。** 2026-11-09 時点の `develop` ブランチ（`origin/develop` の `8a1c8e4e`）の内容で、確定ではない（02-00 から、マージを除いて 493 コミット）。\
-`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く（`origin/5th_agent` の `131907e4`、2026-11-14 時点）。\
+**未リリース。** 2026-12-04 時点の `develop` ブランチ（`origin/develop` の `d4b6efed`）の内容で、確定ではない（02-00 から、マージを除いて 669 コミット）。\
+`develop` に未マージの作業中ブランチの変更は、末尾の「作業中ブランチの変更」に分けて書く（`origin/6th_agent` の `de8797ce`、2026-12-04 時点）。\
 「OAuth 2.0 ＋ OIDC Core ＋ FAPI・CIBA・Device の実験的実装」だったものを、**仕様と適合性テストに合わせて作り直している**。\
 詳細は [詳細なリリース情報（汎用認証サイト）](OTR_MPASReleaseDetails) を参照。
 
@@ -41,6 +41,8 @@
 - net48 版の WebAuthn（ライブラリが `netstandard2.0` を支えなくなったため。net10.0 版は `FIDOServerMode` で有効・無効を選ぶ）
 - 独自の scope `userid`
 - 設定キー `EnableOpenIDConnect`
+- SAML2 の IdP の応答の HTTP-Redirect Binding（応答は HTTP-POST だけで返す。SAML Profiles の MUST NOT）
+- 署名した UserInfo の応答は、対応を見送った（`/userinfo` は常に JSON）
 
 #### 追加機能
 
@@ -55,6 +57,13 @@
 - レート制限・ブルートフォース対策（Device Flow の `slow_down` など）
 - **テスト用のスタブ**：汎用認証サイトを docker compose で起動し、RP / SP の開発・E2E の相手にする（Open 棟梁のサンプルの接続先。MTLS のクライアント証明書も受けられる）
 - **FAPI の要件の登録ごとの強制**（#346）：登録で、PAR・署名付き Request Object・DPoP・クライアント証明書への紐付けを必須にできる（サーバ全体の設定 `RequirePushedAuthorizationRequests`・`RequireSignedRequestObject` もある）。必須の登録に、無い要求は断る
+- **適合性テスト**（OpenID Foundation の Conformance Suite。`container/CTS`）：OIDC（Basic・Config・Implicit・Hybrid・form_post・ログアウト・動的登録）、FAPI 2.0 Security Profile・Message Signing、FAPI 1.0 Advanced、FAPI-CIBA の 56 の組を、手元と CI（`conformance.yml`）で回す。**リリースの前には全プランを回す**。REVIEW の判定は、エージェントが合否を付けて人が承認する
+- **外部の `request_uri`**（登録した `request_uris` だけを取りに行く）、POST の認可要求、JARM の署名 `alg` の選択、動的登録の `sector_identifier_uri`・ログアウトの登録項目
+- **認可コードの再利用の検出**：再利用されたら、そのコードから出したトークンを失効させる（refresh_token の失効でも、同じ認可の access_token を失効）
+- 承認の画面に、クライアントのロゴ・規約・ポリシーのリンクと表示名を出す
+- `post_logout_redirect_uri`・SAML2 の ACS URL を n 件登録できる
+- OP が外へ出す要求（`jwks_uri`・ID 連携の上流・メタデータ）の時間・大きさの上限、行き先のアドレスの制限、要求先の分類ごとのプロキシ
+- **CI**：GitHub Actions でビルド・単体テストと、Windows・Linux の E2E（ストア：mem・SQL Server・Oracle・PostgreSQL）
 
 #### エンハンス
 
@@ -71,7 +80,13 @@
 - 認可サーバ自身の口と証明書の設定を、クライアント役の設定から分けた（#339）。
 - Basic 認証が復号前の値で通ったら、警告をログに出す（Open 棟梁 4.0 で、その照合をやめることへの備え）。
 - 認証デバイスの Android / iOS 版を、専用のクライアントに分けた（端末の登録が 401 になっていた）。
-- E2E テストの追加（SQL Server・Oracle・PostgreSQL の 3 方言）、単体テストのプロジェクトの新設、**品質の羅針盤**（#315・#335・#347。[品質の羅針盤](OTR_QualityCompass)）
+- **適合性テストで見つかった不適合の修正**：応答（`expires_in` の型、値の無いクレーム、`at_hash` などのハッシュの `alg`、fapi2 の暗号化した `id_token` の署名）、認可要求（引けない `request_uri`、`request` パラメタ、Request Object の値の型・文字コード）、クライアント認証（`client_assertion` の `aud` は issuer だけ・型の必須、`jwks_uri` の鍵の取り直しと署名した要求への利用、CIBA・Device の要求の持ち主の照合）
+- **FAPI 1.0 / 2.0・CIBA の要件の強制**：S256 の PKCE、JARM、`nonce`、redirect_uri、送信者の拘束（DPoP・mTLS）、PS256 / ES256（既定の署名を ES256 に）、CIBA の要求の寿命 60 分、`x-fapi-interaction-id`
+- **SAML2 の IdP を仕様に合わせた**：`Audience` を SP の entityID に、`Destination` の照合、署名を確かめられない要求を断る、形の合わない ID・NameID を入れない、応答は HTTP-POST だけ
+- **別のサイトに置かれた RP・SP・上流 IdP との間で、Cookie（SameSite）が付かずに失敗していた箇所を直した**（ID 連携の途中の状態、未サインインで届いた SAML2 の POST の要求、RP から POST した `/end_session`）。連携を始めていないブラウザへの上流の応答も断る
+- 動的登録の URI の確かめを強めた（`javascript:`・`file:` などを断る）。form_post は http・https の redirect_uri だけ
+- clone と雛形だけで net10.0 版が起動する。運用文書を番号付きの名前に、`ANALYSIS-IdP.md` を観点ごとの 5 本に
+- E2E テストの追加（SQL Server・Oracle・PostgreSQL の 3 方言。Linux でも通る）、単体テストのプロジェクトの新設、**品質の羅針盤**（#315・#335・#347。[品質の羅針盤](OTR_QualityCompass)）
 
 #### 後方互換性に影響する変更
 
@@ -89,25 +104,22 @@
 - **雛形**：テスト用のクライアントを役割の名前に改名（`client_id` は変わらない）、`SPA_Application` をパブリック クライアントに、雛形の ID 連携の設定をコメントに（既定では使わない）。
 - **スタブ**：環境変数（`STUB_*`）を廃し、`appsettings.json` に書く。`Container` → `container`（大文字小文字を区別する環境ではパスを直す）。
 - `mpas_dev.bat` は、環境変数 `OT_OTR_PATH`・`OT_MPAS_PATH` で Open 棟梁・MPAS の場所を指定できる（古い名前は読まない）。
+- **DDL**（02-10 の作業の後半）：`Saml2OAuth2Data` に `SectorIdentifierUri`・`RequestUris`・`ClientDisplayName`、`CibaData` に `ClientID`、`AuthenticationCodeDictionary` に `UsedDate` を足し、`RedirectUriSaml`・`PostLogoutRedirectUri` を 2000 文字に広げた（**`CibaData.ClientID` を足さないと CIBA が失敗する**）。
+- **FAPI の登録**：既定の署名 `alg` が ES256 になった（**OP に EC の署名鍵が要る**。RSA のままなら登録に PS256 を書く）。RS256 の `client_assertion`・Request Object を断る。fapi1 は JARM・`nonce`・PAR の S256 の PKCE、fapi2 は S256 の PKCE・送信者の拘束が必須。redirect_uri を省けない。fapi2 の `refresh_token` は入れ替わらない。
+- **クライアント認証の `client_assertion` の `aud` は、`issuer` の文字列だけを受ける**（トークン エンドポイント・PAR の口の URL を `aud` にする RP は断られる。CIBA の流れと JWT Bearer グラントは除く）。`client_assertion_type` が必須。
+- `expires_in` が JSON の数値になった。値の無い `email`・`phone_number` は名前ごと返さない。ROPC の資格情報の誤りは `invalid_grant`。
+- 認可要求の `request` パラメタ、引けない `request_uri`、文字列でない値を持つ Request Object は、エラーで断る。
+- **SAML2 の IdP**：`Audience` が SP の entityID になった（`Audience` を ACS の URL と照合する SP は通らない）。**SP の鍵の登録が必須**（署名の無い要求を断る）。応答は常に HTTP-POST（Redirect で受けていた SP は ACS で POST を受ける）。
+- OIDC の ID 連携は、上流の issuer と鍵（`jwks_uri` か証明書）を決める必要がある（鍵を共有する 1:1 の構成は不可）。
+- **外へ出す要求**：ループバックの `http`・内部のアドレスに解決される `jwks_uri` などを既定で断る（`OutboundUrlAllowLoopbackHttp`・`OutboundUrlAllowedHosts` で開ける）。時間 30 秒・応答 1MB の上限。
+- 動的登録で、以前は通った URI・`client_name` が `invalid_client_metadata` になる。
+- 新しい設定キー（`Outbound*`・`ProxyFor*`・`TestResourceWebAPI`）と net10.0 版の雛形の変更は、既存の `appsettings.json` に手で合わせる。運用文書の名前が変わった（`CONFIGURATION.md` → `13_CONFIGURATION.md` など）。
 - Open 棟梁へ移した部品（OTR #634 ほか）を使うので、**Open 棟梁 03-30 が必要**になる。
 
 #### 作業中ブランチの変更（develop に未マージ）
 
-2026-11-14 時点で `develop` にまだ入っていない変更（`origin/5th_agent`。2026-11-09 以降の 34 コミット）。マージされれば 02-10 に入る見込み。\
-中心は、**OpenID Foundation の Conformance Suite（適合性テスト）を手元で回す土台**（#350）と、それで見つかった仕様への不適合の修正である。
-
-- **追加機能**
-  - 適合性テストを回す環境（`container/CTS`）：OIDC（Basic・Implicit・Hybrid・form_post・ログアウト・動的登録）、FAPI 2.0 Security Profile・Message Signing、FAPI 1.0 Advanced、FAPI-CIBA。
-  - POST の認可要求の受け付け（OIDC Core §3.1.2.1）、JARM の署名 `alg` を登録で選ぶ（`authorization_signed_response_alg`）、動的登録の `sector_identifier_uri`。
-- **エンハンス**
-  - 応答：`expires_in` を JSON の数値で返す、値の無い `email`・`phone_number` を名前ごと返さない、`at_hash`・`nonce` の扱い、fapi2 の暗号化した `id_token` の署名（`kid`・`alg`）。
-  - 認可要求・クライアント認証：引けない `request_uri` を断る、`client_assertion_type` の無い `client_assertion` を断る、PAR・CIBA の口の URL を `aud` に受ける、`jwks_uri` の鍵の入れ替えへの追随、Request Object の `alg` の検証。
-  - FAPI 2.0 の登録：S256 の PKCE の必須化、`refresh_token` を入れ替えない、PAR の DPoP の鍵に認可コードを縛る。
-- **後方互換性に影響する変更**
-  - **DDL**：`SectorIdentifierUri` 列を足す（既存の行は NULL ＝ 以前どおり `client_id` が Sector）。
-  - `expires_in` が数値になる（文字列で読んでいた RP は数値で読む）。
-  - FAPI 2.0 の登録で、PKCE（S256）が必須、`refresh_token` が入れ替わらない、Request Object の `alg` が PS256・ES256 に限られる。
-  - 引けない `request_uri` は、エラー画面で断られる。
+2026-12-04 時点で `develop` にまだ入っていない変更（`origin/6th_agent`。2 コミット）。**テストと CI だけで、製品のコードの変更は無い**。\
+ブラウザの E2E で、別のサイトに置いた RP・下流 IdP のケースを、本物の別サイトの構成（`127.0.0.1` でもう 1 つ起動する）で回す（#465・#466）。
 
 ### 02-00
 
