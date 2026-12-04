@@ -18,7 +18,7 @@
 | [OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets) | コーディング・エージェント用のスキル（処理方式ごと。2026-12 時点で 46 本）と、アプリ開発向けの導入スクリプト。テスト先行の手順・エージェントの役の定義・[品質の羅針盤](OTR_QualityCompass)の原本も配る | — |
 
 - OpenTouryoCodingAgentAssets のスキルは、OpenTouryo 本体の開発でも `GetAgentSkills.ps1` で取得して使っている\
-  （本体側では、アプリの新規構築・移行などのスキルを除いた 28 件。2026 年 10 月時点）。
+  （本体側では、アプリの新規構築・移行・プロジェクト方針・コメント規約・基底クラスの改造のスキルを除いた 36 件。2026-12 時点。2026-10 時点は 28 件）。
 - スキルの例：B 層 / D 層 / P 層（MVC・Web Forms・Windows Forms）の実装、例外処理、ログ出力、トランザクション制御、\
   画面遷移、Dao 自動生成（CLI）、クエリ定義、OAuth2 クライアント、など。
 

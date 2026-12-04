@@ -6,7 +6,8 @@
 
 .NET（net10.0）版の Open 棟梁のアプリケーションを、Linux コンテナで動かすための方式。
 
-- サンプル一式は、OpenTouryo リポジトリの `root/programs/CS/Samples4NetCore/Docker/` にある（2026 年 10 月時点）。
+- サンプル一式は、OpenTouryo リポジトリの直下の `container/` にある（2026-12-04 時点の `origin/develop` `310ef369`）。\
+  2026-11-04 に、`root/programs/CS/Samples4NetCore/Docker/` から移した（中のフォルダ名は、compose のプロジェクト名とボリュームを保つため変えていない）。
 - 設定は「`appsettings.json` → `appsettings.Container.json` → 環境変数」の順に上書きする。
 
 ## 詳細
@@ -15,8 +16,8 @@
 
 | フォルダ | 対象 | ポート（ホスト側） |
 | --- | --- | --- |
-| `Docker/MVC_Sample/` | `Backend/MVC_Sample`（画面あり、Cookie 認証） | HTTP 8080 / HTTPS 8081 |
-| `Docker/ASPNETWebService/` | `Backend/ASPNETWebService`（Resource Server、Bearer） | HTTP 8090 / HTTPS 8091 |
+| `container/MVC_Sample/` | `Backend/MVC_Sample`（画面あり、Cookie 認証） | HTTP 8080 / HTTPS 8081 |
+| `container/ASPNETWebService/` | `Backend/ASPNETWebService`（Resource Server、Bearer） | HTTP 8090 / HTTPS 8091 |
 
 - ポートをずらしてあるので、2 つを同時に起動でき、MVC から Resource Server を呼ぶ構成を試せる。
 - **ホストビルド型**：ホストで `dotnet publish` した成果物を、ランタイム・イメージに置く。
@@ -71,7 +72,7 @@ v02-30 で追加した旧来の方式。`FxContainerization` を `ON` にする�
 
 ### コーディング・エージェントに任せる場合
 
-- リポジトリの `Samples4NetCore/Docker/README.md`（各フォルダの `README.md` が一次情報）と `root/programs/CONFIGURATION.md` を読ませる。
+- リポジトリの `container/README.md`（各フォルダの `README.md` が一次情報）と `root/programs/13_CONFIGURATION.md` を読ませる。
 - DB などのコンテナは、メモリを節約しないとホストごとハングすることがある。\
   エージェントに勝手に起動させず、1 つずつ起動して終わったら止める（LocalServicesOnDocker の `CHEATSHEET.md`）。
 

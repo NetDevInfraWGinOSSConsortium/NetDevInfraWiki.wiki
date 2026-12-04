@@ -96,7 +96,7 @@ Open 棟梁（OpenTouryo）と汎用認証サイト（MultiPurposeAuthSite）が
 **対応**
 
 - 方式を、エージェントが読める形で書き出している。
-  - リポジトリの `AGENTS.md`・`CODING.md`・領域ごとの `ANALYSIS.md`（19 個）。
+  - リポジトリの `AGENTS.md`・`11_CODING.md`（2026-11-20 に `CODING.md` から改名）・領域ごとの `ANALYSIS.md`（19 個。2026-12-04 時点も同じ）。
   - エージェント用スキル（[OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets)）。常に載せるインストラクションと、必要なときだけ読まれるスキルに分けている。
 - 開発者（エージェント）が触る固有の API を、`UOC_` メソッドなどのスロットに絞っている（[コーディング・エージェント時代の開発基盤](OTR_CodingAgentAndDevInfra)）。
 

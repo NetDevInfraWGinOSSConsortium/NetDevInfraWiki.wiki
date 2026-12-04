@@ -44,7 +44,7 @@
 | --- | --- | --- | --- |
 | マーケティング | `opentouryo/marketing/` | `OTR_Marketing.md` | 17 ページ（インデックス ページを含む。フェーズ1・6・11・12。`OTR_SolutionSupport`・`OTR_CurrentChallenges`・`OTR_CoreAndBranches` を含む。DONE.md 参照） |
 | プロモーション | `opentouryo/promotion/` | `OTR_Promotion.md` | 10 ページ（インデックス ページを含む。フェーズ2。DONE.md 参照） |
-| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | 63 ページ（インデックス ページ・FAQ 7 ページを含む。フェーズ3〜9。DONE.md 参照） |
+| 使い方（API 単体レベル） | `opentouryo/howtouse/` | `OTR_HowToUse.md` | 64 ページ（インデックス ページ・FAQ 7 ページを含む。フェーズ3〜9・15。DONE.md 参照） |
 | リリース | `opentouryo/release/` | `OTR_Release.md` | 10 ページ（インデックス ページを含む。フェーズ10・12。利用者向けと、Git のタグ間の差分からの詳細、`OTR_QualityCompass`。DONE.md 参照） |
 | 汎用認証サイト | `opentouryo/mpos/` | `OTR_MPOS.md`（予定） | 保留（02-10 リリース以降、開始時期は指示待ち） |
 

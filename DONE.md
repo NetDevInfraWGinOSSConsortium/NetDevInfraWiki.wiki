@@ -7005,6 +7005,14 @@ TODO.md の「再構築対象外」の予約ファイル名（8 件）を参照�
 - `OTR_Marketing` の「価値の所在（AI で顕在化したもの）」を同じ時期に足し、観点 6 をその具体として結び付けた。
 - `OTR_Promotion`（営業・提案）からリンクした。
 
+### 再構築フェーズ15：howtouse の追加（1ページ、2026-12-04）
+
+| 再構築ページ | 配置先 | 情報源 | 備考 |
+| --- | --- | --- | --- |
+| [`OTR_TestFirstDevelopment.md`](OTR_TestFirstDevelopment) | howtouse | OpenTouryoCodingAgentAssets の `src/instructions/TESTING.md`・`src/docs/plan/cmn-testfirst.md`・`cmn-testfirst-review.md`・`src/docs/spec/cmn-testfirst.md`・`test3-testfirst-OrdTf.md`・`src/agents/`（`main` = `786971e`、2026-12-02）、VerifyCaTddForOT の `Reporting.md`（`verify` = `da28c1d`） | 新規。`OTR_SpecDrivenDevelopment` のテスト先行の節を分けて、段・テスト仕様の書き方・役・人が判断すること・テストの保護・仕様の更新への追随を足した |
+
+- `OTR_SpecDrivenDevelopment` には概要と、このページへのリンクを残した。`OTR_HowToUse`・`OTR_CodingAgentAssets` からリンクした。
+
 ## dotnetdevelopmentinfrastructure
 
 ダンプ: `_dump/dotnetdevelopmentinfrastructure_20260729`（全 756 ページ）

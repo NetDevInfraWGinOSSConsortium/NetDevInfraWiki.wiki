@@ -51,6 +51,7 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 | タグ・Releases | 新しいバージョン・タグ（`03-30`・`02-10` など）、GitHub の Releases | `git tag`、`gh release list` | 利用者向け・詳細なリリース情報（未リリース → リリース済みへ）。**汎用認証サイトの 02-10 のリリースは、mpos の再構築の開始の合図**（開始は人の指示を待つ） |
 | Issue | 新しい Issue・閉じた Issue。`ANALYSIS.md` の項目の消化 | `gh issue list --state all`、`ANALYSIS*.md` の差分 | `OTR_CurrentChallenges`（課題の状況）、`OTR_CoreAndBranches`（D-14 など） |
 | 品質関連 | カバレッジ（`COVERAGE.md`）、テストケース一覧（`TESTCASES.md`）、期待値の変更（`Result*.txt`）、CodeQL のアラート、`QUALITY.md`・フック・CI の導入（品質の羅針盤：OpenTouryo #640・MultiPurposeAuthSite #315 の進み具合） | `git log`・`git show`、`gh api repos/<owner>/<repo>/code-scanning/alerts`（権限があれば） | `OTR_CurrentChallenges` の 7 の計測、`OTR_QualityCompass`（起票・導入の状況）、`OTR_DevInfraKPIandKGI` |
+| バグの収束（認証系） | 認証系のバグの Issue の週ごとの件数と、収束の傾向 | `opentouryo/release/OTR_QualityCompass_classify.py --otr <クローン> --mpas <クローン> --end <日>` で (1)〜(3) を行う（スクリプトの中身：(1) `gh issue list --state all --search 'created:>=2026-07-01' --json number,title,createdAt,labels` と、`git log --no-merges --format='%cs%x09%s%x09%(trailers:key=Found-By,valueonly,separator=;)' origin/develop` の `Found-By:` から、`bug` のラベルの Issue と `Found-By:` のある Issue の和を作る。(2) テストの足場・CI・DDL・雛形・機能の追加を除き、Open 棟梁はタイトルが認証系のものに絞り、サンプルを分ける。(3) Issue を作った日で週ごとに数え、ラプラス検定の U と、ゴエル・奥本のモデルの最尤推定を、全期間・11-09 以降・直近の山を除いた期間で出す。新しい Issue が増えたら、スクリプトの除外（`EXCL`）とサンプル（`SAMPLE`）を見直す）。(4) 判定は「新しい確かめ方を足さずに全テストを回し、2 週続けて週 1 件以下」 | `OTR_QualityCompass` の 6 の「収束の見通し」（表と予測を更新し、外れた予測はその旨を残す） |
 | エージェント資産 | `AGENTS.md`・`CODING.md`・`ANALYSIS.md` の変化、スキルの数 | `git diff <基準>..origin/develop -- '*.md'` | `OTR_CodingAgentAndDevInfra`、`OTR_GitHubRepositories` |
 | 依存関係 | 依存パッケージの更新・削除・リプレース | csproj の差分 | 詳細なリリース情報、`OTR_CoreAndBranches`（リプレースの事例） |
 
@@ -74,7 +75,7 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 | リポジトリ | 基準の ref | コミット | 日付 | 備考 |
 | --- | --- | --- | --- | --- |
 | OpenTouryo | `origin/develop` | `310ef369` | 2026-12-03 | PR #742（6th_agent）のマージ。最新のタグ `03-20`（`OpenTouryoVersion` は `3.3.0-alpha1`）。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`602a4424`、2026-12-04。#743〜#745）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-12-04） |
-| MultiPurposeAuthSite | `origin/develop` | `d4b6efed` | 2026-12-04 | PR #464（6th_agent）のマージ。最新のタグ `02-00`。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`de8797ce`、2026-12-04。#465・#466）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-12-04） |
+| MultiPurposeAuthSite | `origin/develop` | `d4b6efed` | 2026-12-04 | PR #464（6th_agent）のマージ。最新のタグ `02-00`。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`f6a35d30`、2026-12-04。#465・#466・#467）は未マージ。詳細なリリース情報は `d4b6efed` と `de8797ce` で更新済み（2026-12-04。#467 の 1 コミットは未反映） |
 | OpenTouryoCodingAgentAssets | `origin/main` | `786971e` | 2026-12-02 | スキル 46 本（前回 44） |
 | VerifyCaTddForOT | `origin/verify` | `da28c1d` | 2026-12-04 | 新しいリポジトリ（テスト先行の検証）。`origin/main` は `6429756`（2026-11-16） |
 | VerifyCaSkillsForOT | （クローン無し） | — | 2026-09-04 | GitHub の更新日（`gh repo list`）。更新なし |
@@ -89,7 +90,7 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 | ASPNETMVCOnDocker | `main` | `dc3bd06` | 2026-07-15 | |
 | VerifyCodingAgentSkillsForOtTemplate | `origin/main` | `1070a56` | 2026-12-02 | |
 
-- ニュースの基準日：2026-12-04（.NET 11 の GA（2026-11-10）と .NET 8・9 のサポート終了は確認済み。Wiki への反映は未了）。
+- ニュースの基準日：2026-12-04（.NET 11 の GA（2026-11-10）と .NET 8・9 のサポート終了は確認済みで、`OTR_VersionUpgrade`・`OTR_CurrentChallenges` に反映した。Microsoft の一次情報は未確認）。
 
 ## 報告の形式
 

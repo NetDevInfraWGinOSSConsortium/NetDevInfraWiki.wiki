@@ -38,9 +38,10 @@ OpenTouryo のリポジトリは、エージェントが読める形で一次情
 | 文書 | 内容 |
 | --- | --- |
 | `AGENTS.md` | 守るべき方針と、どの文書を見るかの入口 |
-| `root/programs/CODING.md` | コーディング規約（全領域共通） |
+| `root/programs/11_CODING.md` | コーディング規約（全領域共通） |
 | 領域ごとの `ANALYSIS.md` | アーキテクチャ・ビルド手順・条件コンパイル・既知の落とし穴 |
-| `root/programs/CHEATSHEET.md` | 検証・リリース・ツールの手順の早見 |
+| `root/programs/10_CHEATSHEET.md` | 検証・リリース・ツールの手順の早見（`11_`〜`16_` に、規約・ビルド・設定・テスト・スモークテスト・リリース） |
+| `QUALITY.md`・`QUALITY.common.md` | 何を正とするか・レビューの観点（[品質の羅針盤](OTR_QualityCompass)） |
 | エージェント用スキル | 処理方式ごとの書き方（[OpenTouryoCodingAgentAssets](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets)） |
 
 > 暗黙知に依存するとセルフ・サポート化は難しい（[開発基盤のプログラム・マネジメント](OTR_DevInfraProgramManagement)）。\

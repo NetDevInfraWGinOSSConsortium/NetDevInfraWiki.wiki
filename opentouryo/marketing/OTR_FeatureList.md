@@ -54,7 +54,7 @@ V1〜V4 はコンセプトのバージョンで、プロダクト（アセンブ
 
 | 区分 | 機能 |
 | --- | --- |
-| 方式の配布 | `AGENTS.md`・`CODING.md`・領域ごとの `ANALYSIS.md`、処理方式ごとのエージェント用スキルと導入スクリプト（OpenTouryoCodingAgentAssets） |
+| 方式の配布 | `AGENTS.md`・`11_CODING.md`・`QUALITY.md`・領域ごとの `ANALYSIS.md`、処理方式ごとのエージェント用スキルと導入スクリプト（OpenTouryoCodingAgentAssets） |
 | 検証の基盤 | NUnit・Golden（net48・net10.0・Linux）・3 方言の DB のテスト、カバレッジの自動集計、汎用認証サイトの E2E（根拠付きのテストケース一覧） |
 | 品質の羅針盤 | 品質マップ、期待値の変更の承認（フック・CI）、レビューの観点（[品質の羅針盤](OTR_QualityCompass)） |
 | 変更の情報 | Git のタグ間の差分から作る詳細なリリース情報（バージョンアップを任せるときの入力。[リリース](OTR_Release)） |

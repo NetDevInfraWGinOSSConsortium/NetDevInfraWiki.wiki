@@ -27,6 +27,7 @@ Open 棟梁の使い方を整理する。
 
 - [コーディング・エージェント用アセットの導入](OTR_CodingAgentAssets)
 - [仕様駆動の開発（spec → plan → 実装）](OTR_SpecDrivenDevelopment)
+  - [テスト先行の開発（テスト仕様 → Red → Green）](OTR_TestFirstDevelopment)
 - [新規プロジェクトのセットアップ](OTR_ProjectSetup)
   - [サンプルの変形](OTR_ProjectTransform)
 - [親クラス2 のカスタマイズ](OTR_Base2Customize)（纏め者向け・プロジェクト方針の確認）

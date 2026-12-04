@@ -66,7 +66,7 @@ Directory.SetCurrentDirectory(Path.GetDirectoryName(Assembly.GetEntryAssembly().
 
 ### コーディング・エージェントに任せる場合
 
-- 構成ファイルの扱いはスキル `opentouryo-config`、リポジトリの `root/programs/CONFIGURATION.md` を読ませる。
+- 構成ファイルの扱いはスキル `opentouryo-config`、リポジトリの `root/programs/13_CONFIGURATION.md` を読ませる。
 - 初期化処理はサンプルの `Startup.cs` からの写しを基本にし、エージェントに独自の書き方をさせない。
 
 ## 参考

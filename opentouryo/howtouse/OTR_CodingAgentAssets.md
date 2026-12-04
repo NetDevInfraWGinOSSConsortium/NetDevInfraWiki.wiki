@@ -82,6 +82,7 @@ cd OpenTouryoCodingAgentAssets
 - [OpenTouryoCodingAgentAssets - GitHub](https://github.com/OpenTouryoProject/OpenTouryoCodingAgentAssets)
 - [コーディング・エージェント時代の開発基盤](OTR_CodingAgentAndDevInfra)
 - [仕様駆動の開発](OTR_SpecDrivenDevelopment)
+- [テスト先行の開発](OTR_TestFirstDevelopment)
 - [新規プロジェクトのセットアップ](OTR_ProjectSetup)
 
 ---

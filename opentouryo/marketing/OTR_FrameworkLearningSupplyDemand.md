@@ -148,7 +148,7 @@ Open 棟梁に限らず、標準化カスタム・フレームワーク（開発
 
 | 条件 | Open 棟梁での対応 |
 | --- | --- |
-| 方式が書き出されている | OpenTouryo の `AGENTS.md`・`CODING.md`・`ANALYSIS.md`、OpenTouryoCodingAgentAssets のインストラクションとスキル |
+| 方式が書き出されている | OpenTouryo の `AGENTS.md`・`11_CODING.md`・`ANALYSIS.md`、OpenTouryoCodingAgentAssets のインストラクションとスキル |
 | 常に載せる文書が小さい | インストラクション（概要・規約）と、必要なときだけ読まれるスキルに分けている |
 | 固有 API の面が小さい | P・B・D 層のスロット（`UOC_` メソッドなど）。共通処理は親クラスとフレームワークが持つ |
 | 真似る具体例がある | サンプル・プロジェクト・テンプレート、セットアップと変形のスキル（[新規プロジェクトのセットアップ](OTR_ProjectSetup)） |

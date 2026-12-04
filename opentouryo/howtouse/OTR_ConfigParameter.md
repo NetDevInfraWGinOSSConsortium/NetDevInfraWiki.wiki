@@ -61,8 +61,8 @@ string conn = GetConfigParameter.GetConnectionString("ConnectionString_SQL");
 
 ### コーディング・エージェントに任せる場合
 
-- スキル `opentouryo-config` と、リポジトリの `root/programs/CONFIGURATION.md` を読ませる。
-- 設定ファイルの「仕組み」の説明は `CONFIGURATION.md` に集約されている。エージェントに設定ファイルへ長い説明を書き足させない。
+- スキル `opentouryo-config` と、リポジトリの `root/programs/13_CONFIGURATION.md` を読ませる（2026-11-20 に `CONFIGURATION.md` から改名）。
+- 設定ファイルの「仕組み」の説明は `13_CONFIGURATION.md` に集約されている。エージェントに設定ファイルへ長い説明を書き足させない。
 
 ## 参考
 
