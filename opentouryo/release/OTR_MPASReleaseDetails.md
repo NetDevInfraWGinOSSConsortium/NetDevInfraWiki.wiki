@@ -9,9 +9,9 @@
 MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git のタグ間の差分を読んで**作った、詳細なリリース情報。\
 利用者向けの要約は [汎用認証サイトのリリース情報](OTR_MPASReleaseInfo) を参照。
 
-- 対象：`C:\MultiPurposeAuthSite` のクローン。未リリース区間は **`origin/develop`**（`d4b6efed`、最終コミット 2026-12-04、PR #464 のマージ）を基準にする。\
-  `develop` に未マージの作業中ブランチ（`origin/6th_agent`、`de8797ce`、2026-12-04）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く。\
-  （2026-12-04 に、同日 04:08 に取得したローカルの参照で確認。前回（2026-11-14）に作業中ブランチだった #350〜#371 などは、PR #357 以降でマージされたので、[2026-11-09 〜 12-04 にマージした変更](#2026-11-09--12-04-にマージした変更)に統合した）
+- 対象：`C:\MultiPurposeAuthSite` のクローン。未リリース区間は **`origin/develop`**（`f9150ea7`、最終コミット 2026-12-13、PR #540 のマージ）を基準にする。\
+  `develop` に未マージの作業中ブランチ（`origin/6th_agent`、`b6af421a`、2026-12-14）は、[別の節](#作業中ブランチdevelop-に未マージ)に分けて書く。\
+  （2026-12-14 に、同日 15:09 に取得したローカルの参照で確認。前回（2026-12-04）に作業中ブランチだった #465・#466 は、PR #481 でマージされたので、[2026-12-04 〜 12-13 にマージした変更](#2026-12-04--12-13-にマージした変更)に統合した）
 - **パス**は `root/programs/` からの相対で書く。
 - **#番号**は MultiPurposeAuthSite リポジトリの Issue（Open 棟梁の Issue は「OTR #」と書く）。
 - 未リリース区間の **A-1・C-7 などの記号**は、リポジトリの `ANALYSIS-IdP.md`（IdP / STS の適合性分析）の項目番号である。
@@ -25,8 +25,8 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | [01-90 → 01-95](#01-90--01-95) | 2019-09-27 〜 2020-06-16 | 4 | 67 ファイル、+4,018 / −895 |
 | [01-95 → 01-99](#01-95--01-99) | 2020-06-16 〜 2021-03-29 | 26 | 64 ファイル、+3,415 / −853 |
 | [01-99 → 02-00](#01-99--02-00) | 2021-03-29 〜 2022-04-05 | 21 | 124 ファイル、+3,303 / −411 |
-| [02-00 → develop](#02-00--develop未リリース) | 2022-04-05 〜 2026-12-04 | 669（PR 41） | 1,050 ファイル、+374,690 / −57,882 |
-| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-12-04 | 2 | 11 ファイル、+382 / −219 |
+| [02-00 → develop](#02-00--develop未リリース) | 2022-04-05 〜 2026-12-13 | 774（PR 48） | 1,131 ファイル、+404,709 / −57,911 |
+| （参考）[develop → 作業中ブランチ](#作業中ブランチdevelop-に未マージ) | 2026-12-13 〜 12-14 | 6 | 11 ファイル、+1,226 / −7 |
 
 ## 詳細
 
@@ -98,7 +98,7 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 3rd_agent | 10-02 〜 10-08 | #137・#260〜#284 | `redirect_uri`・CORS・`response_type`・同意の永続化、WebAuthn の作り直し |
 | 4th_agent | 10-08 〜 10-23 | #277・#286〜#311 | ID 連携の n 件化、DCR、DPoP、ログアウトの拡充、レート制限 |
 | 5th_agent | 10-23 〜 11-21 | #294・#314〜#418 | **責務ごとの分割と、分割した単位ごとのレビュー**（#294。106 コミット。A-15〜A-17・B-9〜B-12・C-26〜C-57 を検出して修正）、設定の再編、Open 棟梁へ移した部品への切り替え、テスト用のスタブ、**品質の羅針盤**（#315）、**同時実行と DB の方言の不具合の水平展開**（#331・#332）、単体テスト（#324）、Open 棟梁の検証の厳格化への追随（#336・#337）、**FAPI の要件の登録ごとの強制**（#346）、**適合性テストの土台**（#350。D-14）と、それで見つかった不適合の修正、**FAPI 1.0・CIBA の要件の強制**、OP が外へ出す要求のポリシー、**SAML2 の IdP の仕様への適合** |
-| 6th_agent | 11-21 〜 12-04 | #348・#399・#419〜#463 | 適合性テストの拡充（56 の組・REVIEW の判定・**CI**）と、それで見つかった不適合の修正（認可コードの再利用、FAPI の要件、`request` パラメタ）、**SAML2 の応答を HTTP-POST に**、**別のサイトの RP・SP との Cookie（SameSite）への対応**、CI（Windows・Linux の E2E）、`ANALYSIS-IdP.md` の分割 |
+| 6th_agent | 11-21 〜 12-13 | #348・#399・#419〜#539 | 適合性テストの拡充（56 の組・REVIEW の判定・**CI**）と、それで見つかった不適合の修正（認可コードの再利用、FAPI の要件、`request` パラメタ）、**SAML2 の応答を HTTP-POST に**、**別のサイトの RP・SP との Cookie（SameSite）への対応**、CI（Windows・Linux の E2E）、`ANALYSIS-IdP.md` の分割。12-04 以降は、**要求の一覧（`ANALYSIS-IdP.requirement.md`）とプロファイルの表（`ANALYSIS-IdP.profile.md`）** と、それと突き合わせた不適合の修正（FAPI の要件の登録種別での強制、`client_assertion` の使い切り、`id_token_hint`、短い RSA の鍵）、秘密を持たないクライアント、読めない入力・同時の要求・長い値の網羅、SAML2 の IdP の役の `ForceAuthn`・`IsPassive`・`Subject`・`NameIDPolicy`、Keycloak との相互運用の E2E |
 
 #### A. 応答形式の不適合（RP・適合性テストが通らない）
 
@@ -405,15 +405,160 @@ MultiPurposeAuthSite（汎用認証サイト、MPAS）リポジトリの **Git �
 | 運用文書の改名（#419）、`ANALYSIS-IdP.md` の分割（#399） | 古い名前へのリンクは切れる |
 | `nbf` の許容幅 10 秒（#412） | 1 秒先でも断っていた JWT を受ける（緩和）。未来の `iat` を断る |
 
-#### 作業中ブランチ（develop に未マージ）
+#### 2026-12-04 〜 12-13 にマージした変更
 
-**`develop` にもまだ入っていない。** `origin/6th_agent`（`de8797ce`。2026-12-04、2 コミット、11 ファイル、+382 / −219）の内容で、\
-レビュー・マージの前なので、変わりうる。**製品のコードの変更は無く、テストと CI だけ**である（このブランチには、`develop` 側の PR #464 のマージ分がまだ入っていない）。
+前回（12-04）は作業中ブランチだった分（#465・#466）と、その後の `6th_agent`（PR #481・#493・#495・#512・#519・#530・#540 の 7 本）。\
+`d4b6efed` からの規模は、105 コミット（マージ除く）、269 ファイル、+31,537 / −1,547。\
+行数の大半はテストと文書で、`Tests/` 以下が 130 ファイル・+24,423 / −795（最大は作り直したテストケースの原本 `Tests/TESTCASES.md` の +3,193、次いで SAML2 の E2E `IdpRequestRulesTests.cs` の +1,481）、文書が 18 ファイル・+1,988 / −85（`14_TESTING.md` の +756、`ANALYSIS-IdP.requirement.md` の +471 など）。製品のコード（SQL・雛形・リソースを含む）は 106 ファイル・+4,593 / −637 である。\
+中心は、**仕様の MUST を 1 行 1 要求で抜き出した一覧（`ANALYSIS-IdP.requirement.md`）と、プロファイルの要件を登録種別 × 口で並べた表（`ANALYSIS-IdP.profile.md`）を作り、それと突き合わせて見つけた不適合を直したこと**（#469・#496・#484・#485）である。\
+あわせて、**FAPI の要件を登録の項目によらず登録種別で強制**し（#497〜#504）、**秘密を持たないクライアント**の口をそろえ（#506〜#508）、**読めない入力・同時の要求・長い値**で 500 になる箇所を表で網羅して直し（#483・#488・#513〜#526）、**SAML2 の IdP の役の要求**（`ForceAuthn`・`IsPassive`・`Subject`・`NameIDPolicy`）を読むようにした（#535〜#538）。\
+Open 棟梁の develop には 4 回追随した（#491・#510・#529・#539。CI の `OTR_REF` は `310ef369` → `0682572b`（OpenTouryo#795 のマージ））。
+
+**要求の一覧との突き合わせ（#469）で見つけた不適合**
 
 | Issue | 内容 |
 | --- | --- |
-| #465 | ブラウザの E2E の RT-449.1・RT-457.1 の「別のサイト」のケースを、本物の別サイト構成で回す（以前は上流のページを Playwright の経路で横取りして見立てていた）。下流を `127.0.0.1` でもう 1 つ起動する |
-| #466 | RT-457.3 で、受け口への移動が確定するまで待ってから次の移動を始める（CI の負荷で割り込まれていた） |
+| #475 | 画面の応答に、枠への埋め込みを防ぐヘッダ（`X-Frame-Options: SAMEORIGIN` と CSP の `frame-ancestors 'self'`）を、両版のグローバルなフィルタ（`FrameOptionsFilter`）で付ける。以前は偽造防止の部品の既定に任せており、net10.0 版の同意の画面には付いていなかった。form_post の応答の画面（`FormPost.cshtml`）は、RP が枠の中で `prompt=none` を送るので付けない |
+| #476 | **認可エンドポイントで `id_token_hint` を確かめる**（OIDC Core §3.1.2.1・§3.1.2.2）。自分が出した ID トークンでなければ `invalid_request`。ヒントの利用者が今の利用者と違えば、`prompt=none` なら `login_required`、そうでなければ 1 回だけサインインし直させる。期限切れのヒントは受ける。Request Object（PAR・`/ros`）の中の `id_token_hint` も読む。以前は `/end_session` だけが読み、認可エンドポイントは今の利用者で応答していた（判定を `IdTokenHint` に移して共用） |
+| #473 | `/introspect` の応答の `exp`・`iat`・`nbf` を JSON の数値で返す（RFC 7662 §2.2。以前はクレームの値の文字列） |
+| #474 | **エラー応答の `error_description` を、`Accept-Language` で地域化せず英語の文面で返す**（RFC 6749 §5.2 の文字の範囲）。以前は ja-JP の要求で、トークン エンドポイント・CIBA・認可エンドポイントの `error_description` が日本語になっていた（`ErrorDescriptions`。利用者に見せるエラー画面は、従来どおり要求の言語） |
+| #478 | 認可のとき（PAR と `/authorize` の共通の確かめ）、登録と一致した redirect_uri のスキームを登録種別と応答の経路で確かめる：fapi2 はループバックでない `http` を断り（FAPI 2.0 SP §5.3.2.2）、fapi1 は `https` 以外を断り（FAPI 1.0 Baseline §5.2.2 の 20）、Implicit はループバックでない `http` を断る（OIDC Core §3.2.2.1）。エラーは redirect_uri へ返さず画面に出す。登録（管理画面・動的登録）ではスキームを絞らないまま |
+| #477・#491・#490 | **クライアントの鍵で署名した JWT**（`client_assertion`・Request Object・CIBA の署名した要求・JWT Bearer の `assertion`）**の検証に、2048 ビットより短い RSA の鍵を使わない**（RFC 7518 §3.3・§3.5、FAPI 2.0 SP §5.4.1。登録の種別によらない。登録の列の鍵と `jwks_uri` の鍵の両方）。判定は Open 棟梁の `JwsFactory.HasAcceptableKeyLength`（OpenTouryo#754）に寄せた（#491）。DPoP の証明の鍵の長さは Open 棟梁の `DPoPProof.Verify` が見る（OpenTouryo#749。MPAS のコードは変えず、E2E で測る。#490） |
+| #471 | **fapi2 の登録に認可エンドポイントで出す認可コードの寿命を、設定の値と 60 秒の短い方に**（FAPI 2.0 SP §5.3.2.1 の 11）。以前は `OAuth2AuthorizationCodeExpireTimeSpanFromSeconds`（既定 600 秒）を種別によらず使っていた。期限はコードの中身（`code_exp`）に秒で持つ（DDL は変えない）。FAPI でない登録と、CIBA・デバイスの認可が内部で使うコードは設定の値のまま |
+| #472 | **`private_key_jwt` の `client_assertion` を 1 回だけ使える**ようにした（OIDC Core §9 の MUST。以前は `jti` を記録せず、`exp` まで何度でも使えた）。すべての確かめを通った後に `iss` と `jti` の組の指紋を `exp` の 60 秒後まで記録し（`ClientAssertionProvider`。新しい表 `ClientAssertion`。mem はプロセス内の辞書）、2 回目は口を問わず `invalid_client`。`jti` の無い・文字列でない JWT も断る。**記録できない（表が無い）配備では `private_key_jwt` で認証できない**。PAR は DPoP の証明を記録せずに下見するようにした（`CmnDPoP.PreVerify`。nonce を求める配備で `client_assertion` を先に使い切っていた）。JWT Bearer の `assertion` には当てない（RFC 7523 §3 の MAY） |
+| #479 | **確かめ済みの `phone_number` を E.164 の形**（`+` と国番号から始まる数字だけ）**で返す**（OIDC Core §5.1）。電話番号の画面で区切りを取り除いてそろえてから保存し（`PhoneNumberFormat`。国番号の無い入力・内線・全角の数字は画面で断る）、SMS もクレームも保存した値をそのまま使う（以前は SMS だけ先頭に `+` を付けていた）。保存済みの値は直さない |
+
+**FAPI の要件を登録種別で強制する（#496 の棚卸し）**
+
+`ANALYSIS-IdP.profile.md`（#496）で、プロファイルの要件が登録種別（normal・fapi1・fapi2・device・fapi_ciba）× 口のどこに掛かるかを並べ、**登録の項目を立てたときだけ掛かっていた要件**と、**クライアント認証の証明を捨てていた口**を見つけて直した。
+
+| Issue | 内容 |
+| --- | --- |
+| #499・#502 | **fapi1・fapi_ciba の登録も、登録の項目によらず、DPoP の鍵にも証明書にも縛れないトークン要求を `invalid_request` で断る**（FAPI 1.0 Advanced §5.2.2 の 5。FAPI-CIBA §5.2.2 が取り込む）。以前は fapi2 だけ（#429）。自己テストの FAPI1 のボタンと fapi_ciba のポーリングは DPoP の証明を添える |
+| #500 | **fapi1 の登録は、クライアント認証なしに（PKCE の S256 だけで）認可コードを引き換えられない**（FAPI 1.0 Advanced §5.2.2 の 14・16）。`ClientModePolicy` の「認可コード × PKCE だけ」の行から fapi1 を外した（normal・device は残す）。`unauthorized_client` で断る |
+| #501 | **fapi_ciba の登録は、CIBA（`/ciba_authz` とトークン要求）のクライアント認証を MTLS か `private_key_jwt` に限る**。`/ciba_authz` は認証の証明を捨てていたので、許されない証明なら利用者に通知を送る前に `unauthorized_client` で断る。雛形の `FAPI_CIBA_Client` に `token_endpoint_auth_method=private_key_jwt` を足した |
+| #503 | **`/par` も、クライアント認証の証明を登録種別と経路（`ClientModePolicy`）に突き合わせる**（RFC 9126 §2.1・FAPI 1.0 Advanced §5.2.2 の 14）。以前は、方法を明示していない fapi1・fapi2 の登録が `client_secret` で要求を預けられた（トークンは出なかった）。秘密を持つ device の登録も `/par` を使えなくなる |
+| #504・#505 | **`/revoke`・`/introspect` も、証明を登録種別と突き合わせ、許されなければ `unauthorized_client`（400）で断る**（経路の無い口なので、表のどれかの経路で許す証明だけを通す。`CheckProofOnTokenManagement`）。FAPI の種別は秘密を断り、normal・device は変わらない。RFC 7662 §2.1 の読み方を、コメントとテストの文面で直した（#505。振る舞いは変えていない） |
+| #497 | **fapi2 の登録は、`require_pushed_authorization_requests` によらず、PAR を使わない認可要求**（平文のクエリ・`/ros` に預けた `request_uri`）**を `invalid_request` で断る**（FAPI 2.0 SP §5.3.2.2 の 2・3）。`/ros` に預けること自体は断らない。自己テストの「Test Authorization Code Flow (FAPI2 CC)」のボタン（`/ros` に預ける形）を消した |
+| #498 | **fapi1 の登録は、`require_signed_request_object` によらず、署名した Request Object を伴わない認可要求**（平文のクエリ・フォームだけの PAR）**を `invalid_request` で断る**（FAPI 1.0 Advanced §5.2.2 の 1）。満たせるのは `/ros` の `request_uri` と PAR の `request`。自己テストの FAPI1 の 3 つのボタンは、署名した Request Object を `/ros` に預けて送るようにした |
+| #482 | **fapi2 の登録で、id_token を暗号化する RSA の鍵（`jwk_rsa_publickey`）が 2048 ビットより短ければ、その登録の要求を `unauthorized_client` で断り、トークンを出さない**（RFC 7518 §4.2・§4.3）。暗号化せずに返すことはしない（人の決め）。以前は暗号化の鍵の長さを見ていなかった |
+
+**秘密を持たないクライアント**
+
+秘密も鍵（`client_secret`・`jwk_rsa_publickey`・`jwk_ecdsa_publickey`・`jwks_uri`）も持たず、認証の方法が空か `none` の登録（`IsPublicClientRequest`）の扱いを、出す・使う・失効させる口でそろえた。Open 棟梁の SPA と CLI のサンプルの E2E（OTR #762）で見つかった。
+
+| Issue | 内容 |
+| --- | --- |
+| #506 | **`refresh_token` のグラントを `client_id` だけで受ける**（RFC 6749 §6）。以前は、PKCE で引き換えて受け取った `refresh_token` が更新で `invalid_client` になっていた。守りは、既にある入れ替え（#188）と DPoP の鍵の縛り（#311）。秘密を持つクライアントは、方法が空でも従来どおり認証が要る |
+| #508 | **`/revoke` を `client_id` だけで使い、自分に出したトークンを失効できる**（RFC 7009 §5）。以前はログアウトのときに `refresh_token` を失効できなかった。`/introspect` は開かない。**Discovery の `revocation_endpoint_auth_methods_supported` を、トークン エンドポイントと同じ一覧（`none` を含む）にした** |
+| #507 | **PAR を `client_id` だけで使える**（RFC 9126 §2）。以前は `invalid_client`（401）で、Discovery の PAR の口を既定で使うライブラリ（Duende.IdentityModel.OidcClient など）がサインインできなかった。証明は預ける要求の PKCE で決め、認可コードの経路で PKCE の無い要求は `unauthorized_client` |
+| #511 | **預ける口（`/par`・`/ros`、外部の `request_uri` を取りに行く `/authorize`）に、期限の内に預かる要求の数の上限**（#507 で資格情報なしに保管を使えるようになったため）。設定 `RequestObjectMaxCount`（未設定・数でない値は 10000 件、0 以下は上限なし）。当たったら `/par`・`/ros` は `503` ＋ `Retry-After`、外部の `request_uri` は `temporarily_unavailable` のエラー画面。全体の件数で、クライアントごとではない。`/ros` をレート制限の対象に足した |
+
+**同時の要求・長い値・読めない入力（#483・#488 の表）**
+
+`ANALYSIS-IdP.testcase.md` に、使い切りの値の状態遷移の表（2.3 節。#483）と、外から値を受ける口ごとの読めない入力の表（2.4 節。#488）を作り、mem・sql・ora・npg × 両版で測って、500 になったもの・仕様と合わなかったものを起票して直した。
+
+| Issue | 内容 |
+| --- | --- |
+| #520 | **PAR・`/ros` に預けた同じ `request_uri` の認可要求が同時に来たら、使い切れた 1 つだけがコード・トークンを返す**（RFC 9126 §4・§7.3）。以前は消せたかを見ておらず、net10.0 版では同時の 10 回に 5〜8 回認可コードを出していた（全ストア）。負けた要求は `invalid_request_uri` のエラー画面 |
+| #513 | **Oracle・PostgreSQL のストアで、預ける要求が 2000 文字を超えると 500 になっていた**。`RequestObject.Value` を NCLOB・text に広げ（DDL）、Oracle は NCLOB の型のパラメタで渡す。1 件の大きさの上限は列の幅でなく設定 `RequestObjectMaxLength`（未設定・数でない値は 65536 文字、0 以下は上限なし）で決め、超えたら PAR は `413`（RFC 9126 §2.3）、`/ros` と外部の `request_uri` は `invalid_request_object`。以前は SQL Server・mem に上限が無かった |
+| #514 | 同じ型で、`nonce` の長い要求に認可コードを出すところで 500 になっていた。`AuthenticationCodeDictionary.Value`・`RefreshTokenDictionary.Value`・`CustomizedConfirmation.Value` を、Oracle は NCLOB、PostgreSQL は text に広げた（DDL）。`OracleNClob` を `Data` に移して共有 |
+| #515・#517 | メアドの変更・サインアップ・管理者の利用者の作成と編集の画面で、256 文字（`Users.Email` の幅）を超えるメアドを入力の検証で断る（以前は DB のストアで書くところで失敗。メアドの変更は確認のリンクを踏んで 500）。管理者の編集の画面は、検証に失敗したら、エラーを捨ててリダイレクトせず、入力した値と項目ごとのエラーで出し直す（#517） |
+| #516・#518 | ID 連携（OIDC・SAML2）と外部ログインで、上流から受けたメアドが 256 文字、連携の鍵（`sub`・NameID・外部ログインの鍵）が 256 文字（`UserLogins.ProviderKey` の幅）を超えたら、利用者を作らず・結び付けずに理由の画面（`ExternalLoginFailure`）で断る。**新しく作る利用者の名前を、画面と同じ 64 文字までにそろえた**（上流の名前が長ければメアドの `@` より前、それも長ければ断る。以前は 256 文字まで作っていた） |
+| #521 | `/device_authz` で保管する要求（`DeviceAuthZData.TempData`。256 文字）に、発行する scope（`scopes_supported` と登録の範囲で絞った後）だけを入れる。以前は長い scope で DB のストアが 500。絞っても幅を超える（`client_id` が長い）ならストアによらず `invalid_request` |
+| #522 | `/SetDeviceToken` は 2000 文字（Oracle・PostgreSQL の `Users.DeviceToken` の幅）を超える `device_token` を 400 で断る（SQL Server・mem でも）。`/ciba_result` は 800 文字を超える `auth_req_id` を引かずに「無い」とする（以前は Oracle で 500） |
+| #523 | **`/ciba_authz` で、制御文字（NUL・改行・タブ・DEL・C1 を含む）を含む `binding_message` を `invalid_binding_message`（400。CIBA Core §13）で断る**（以前は PostgreSQL のストアだけ NUL で 500） |
+| #524 | **同意の判定と記録を、発行する scope だけで行う**（以前は要求の scope をそのまま `ConsentGrant.Scopes`（1024 文字）に書き、知らない scope を並べた長い要求で DB のストアが 500）。知らない scope を足しても同意を取り直さない。**発行する scope が 1 つも無い要求は記録しないので、毎回同意を求める**（`prompt=none` なら `consent_required`。以前は 2 回目から通っていた） |
+| #525 | サインインの画面で、利用者名（Email）の無い・空の・空白だけの通常のサインインを、利用者を引かずに `Login_Error` にする（以前は 500。net48 版は例外のエラー画面への 302） |
+| #526 | `aud` の照合（`IdTokenAudience.Matches`）で、文字列でない `aud`（オブジェクト・数・真偽・null）を例外にせず「一致しない」とする。署名の合う `software_statement` で動的登録が 500 になっていた（直した後は `invalid_software_statement`）。ID 連携の上流の ID トークンの照合にも効く |
+
+**SAML2**
+
+| Issue | 内容 |
+| --- | --- |
+| #510 | Open 棟梁（OpenTouryo#763・#765）で、AuthnRequest の `NameIDPolicy` が任意になり（SAML Core 3.4.1）、IdP は `NameIDPolicy` の無い要求に unspecified の NameID で応答する。応答の署名の正規化は Exclusive C14N になった（MPAS のコードは変えていない） |
+| #529 | Open 棟梁（OpenTouryo#789）への追随：SP の役が、Assertion だけを署名した応答（SAML Profiles §4.1.4.5）と Response の `Issuer` の無い応答を受け、IdP・SP の役が **DTD を含む XML を、署名が正しくても断る**（OpenTouryo#770）。Request Object・CIBA の要求の検証を、期待する `client_id` を受ける部品の版（`RequestObject.Verify`・`VerifyCiba`。OpenTouryo#780）に移した（変わるのは、署名が不正で `iss`・`client_id` も食い違う要求の `error_description` だけ） |
+| #533 | **ID 連携の ACS（Hybrid-IdP の SP の役）で、検証に通った上流の応答を 1 回だけ使わせる**（SAML Profiles §4.1.4.5）。以前は開始の状態の Cookie を消すだけで、写した Cookie と応答の組が 20 分まで何度でも通った。送った要求の ID を `ClientAssertion` の表に記録する（`IdFederationSaml2Replay`。DDL は増やさない。**表が無いと通らない**） |
+| #537 | **IdP の役（`/saml2request`）が、AuthnRequest の `Subject` を読む**。今の利用者と強く一致しなければ（NameID の値と Format。SAML Core 3.4.1.4）、Assertion を入れずに `Requester` / `UnknownPrincipal` で応答する。以前は別の利用者を名指しした要求にも、今の利用者の Assertion を返していた |
+| #535 | **`ForceAuthn="true"` を読み**、OIDC の `prompt=login` と同じく、この要求に結び付けた再認証の印が無ければサインアウトさせてサインインし直させてから応答する（SAML Core 3.4.1）。以前は今のセッションのまま返していた |
+| #536 | **`IsPassive="true"` を読み**、画面を出さずに認証できないなら、サインインへ送らずに `Responder` / `NoPassive` で応答する（Assertion なし）。`ForceAuthn` と `IsPassive` の両方が true の要求は、サインイン済みでも断る |
+| #538 | **受けられない `NameIDPolicy` の形式**（知らない形式・encrypted・transient）**を `Requester` / `InvalidNameIDPolicy` で断る**（SAML Core 3.4.1.1）。以前は unspecified に倒して Success を返し、encrypted には平文の NameID、transient には変わらない識別子を返していた |
+| #539 | Open 棟梁（OpenTouryo#788・#792〜#795）への追随：消えた `CibaAuthZRequestAsync(Uri, string)` を呼ぶラッパーを消し、`CreatePostRequest` を `CreatePostRequest2` に。**SP の役が、署名した応答の `Destination` を受けた ACS の URL と照合する**（無い・空も断る。SAML Bindings §3.4.5.2・§3.5.5.2）ので、理由の表示に `DestinationMismatch` を足した。IdP の役のエラーの応答に 2 段目の状態コード（`NoPassive`・`UnknownPrincipal`・`InvalidNameIDPolicy`）を入れた（OpenTouryo#794）。メタデータの根の要素に `cacheDuration` が入る（OpenTouryo#793） |
+| #484・#485 | IdP の役（31 行）・SP の役（16 行）の要求を `ANALYSIS-IdP.requirement.md` に足し、E2E（RT-484.1〜.8・RT-485.1〜.2）で測った。XML Signature Wrapping・コメントの挿入・XXE・外部の DTD・XML 爆弾・応答の書き換え（上流は MPAS と Keycloak）。見つけた不適合が #533・#535〜#538・OpenTouryo#792・#793（いずれも区間の中で直した）。SP のメタデータを読む口が無いこと（機能の追加）は #534 に起票した |
+
+**依存パッケージ**
+
+| Issue | 内容 |
+| --- | --- |
+| #528 | net48 版のサイトの `System.Text.Json` を 10.0.1 → 10.0.16（コミットに書かれた CVE-2026-128145・GHSA-jhxf-6qff-p2jg。.NET の DoS）。依存に合わせて `Microsoft.Bcl.AsyncInterfaces`・`System.IO.Pipelines`・`System.Text.Encodings.Web` を 10.0.16、`System.ValueTuple` を 4.6.2 に。`Web.config` の重複した `bindingRedirect` を 1 つにまとめ、10.0.0.16 に。Dependabot の PR #531（11.0.1）は使わなかった |
+| — | net10.0 版のサイトの `Microsoft.AspNetCore.Mvc.NewtonsoftJson` を 10.0.16 に（10.0.2 に GHSA-ffhp-5cmr-mj35。ASP.NET Core の DoS。`5c42ebd7`） |
+
+**相互運用・テスト・文書・CI**
+
+| Issue | 内容 |
+| --- | --- |
+| #469 | **要求の一覧 `ANALYSIS-IdP.requirement.md`**（FAPI 2.0 SP 46・Message Signing 7・CIBA Core 36・OIDC Core 132 の MUST に、ID `REQ-…` と、測る適合性テストのモジュール・E2E・単体テスト・判定）を作った。`ANALYSIS-IdP.testcase.md` を不具合の 8 つの種類（断るべき要求を受ける・出力の形が仕様と違う・受けるべき要求を断る ほか）を軸に組み直し、2026-02 以降の 117 件を分類した（適合性テストで見つかった 27 件はすべて仕様の文面に照らす 4 種類）。種類のラベル（`kind:` の 8 つ）。E2E のすべての JSON の応答に形の規則を当てる部品 `ResponseShape`（#473・#474 を見つけた。#494 で Linux の CI の誤りを直した）。`RT-469.*`。抜き出しは別のモデルでレビュー |
+| #470 | **他の実装（Keycloak）を相手にした ID 連携の相互運用の E2E**（RT-470.*。`container/E2E` に Keycloak（44308）を足した）。MPAS が Keycloak の上流の応答（OIDC・SAML2）を受ける、Keycloak の下流が MPAS の上流の応答を受ける、Keycloak の鍵の入れ替えの後も `jwks_uri` を読み直す。Open 棟梁の `GetAccessTokenByCodeAsync` の PKCE の版が `client_secret` を送らない不具合（OpenTouryo#758）を見つけた |
+| #496 | **プロファイルの表 `ANALYSIS-IdP.profile.md`**（認可要求の 3 つの口・トークン エンドポイントのグラントごと・CIBA・Device・資源・トークンの管理の表。マスに実装の場所と守るテスト）。棚卸しで #497〜#504 を見つけた |
+| #483 | 状態遷移の表（使い切りの値 × 再使用・期限切れ・別のクライアント・同時に 2 回）を埋めるテスト RT-483.2〜.11（同時の `client_assertion`・DPoP の証明、拒否した後のポーリング、ログアウトの後の `prompt=none` など）。#520 を見つけた |
+| #488 | 読めない入力のテスト RT-488.1〜.22（型の違い・形の崩れ・NUL と制御文字・列の幅ちょうどと 1 つ超え・70000 文字・同じ名前の値の 2 回）。判定は `UnreadableInput`。#521〜#526 を見つけた（#527 は判定の足場の修正） |
+| #465〜#468・#509 | ブラウザの E2E の「別のサイト」のケースを、本物の別サイト構成（下流を `127.0.0.1` でもう 1 つ起動。44306・44307）で回す（#465）。受け口への移動の確定を待つ（#466）。観測の差分のキーに Theory の引数を入れる（#467）。落ちたときの手掛かり `PageDiagnostics`（#468）。リダイレクトで移った画面のボタンを、スクリプトを待ってから押す（#509） |
+| #480 | 期待値の変更の検出器を `OpenTouryoCodingAgentAssets@9941bab62c41` に写し直し、`Found-By` に独自の語（`individual:conformance`・`individual:interop`）を足した |
+| #532 | CI の `e2e-linux (mem)` で、Keycloak のコンテナがテスト用の証明書を読めずに毎回落ちていた（`chmod a+r`）。待つ間にコンテナが終わったらログを出して止める |
+| #492 | テストケースの原本が作り直すたびに揺れる行（実行ごとに変わる利用者の Id）を無くした |
+| — | `13_CONFIGURATION.md` に、使うポートの一覧（13 節）を足した。E2E のカバレッジを測り直した（計 68.1% → 70.8%。`Tests/COVERAGE.md`） |
+
+- **ANALYSIS-IdP の状態**（`origin/develop` の時点）：区間で、**文書を 2 本足した**。**要求の一覧 `ANALYSIS-IdP.requirement.md`**（#469・#484・#485。FAPI 2.0 SP・Message Signing・CIBA Core・OIDC Core・SAML 2.0（SP の役・IdP の役）の 268 行。2026-12-13 の集計で「無い」「要確認」は 0、**不適合は OIDC Core の 1 行（#273。`prompt=select_account`）だけ**）と、**プロファイルの表 `ANALYSIS-IdP.profile.md`**（#496。掛かっていなかった要件は #497〜#504 で直した）。`ANALYSIS-IdP.testcase.md` は、不具合の種類・状態遷移の表（2.3 節）・読めない入力の表（2.4 節）を軸に組み直した。`history.md` の D-16 に決めたこと（#497〜#504）を、C-40 に公開クライアントの注記（#506〜#508）を足した。\
+  **残りは**、従来からの **E-1**（Minimal Hosting への移行）・**E-8**（`AccountController` からの STS の切り出し）・**E-15〜E-17**、要求の一覧の **#273**、機能の追加の **#534**（SP のメタデータを読む口）。PAR・DPoP・JARM・FAPI-CIBA・RFC 9700 の要求と脅威の一覧は、[作業中ブランチ](#作業中ブランチdevelop-に未マージ)で作っている。
+
+**構造の変化**
+
+| 区分 | 内容 |
+| --- | --- |
+| 追加 | `CommonLibrary/TokenProviders/ClientAssertionProvider`（`client_assertion` の台帳。#472）・`ErrorDescriptions`（#474）、`Extensions/Sts/IdTokenHint`（#476）、`SamlProviders/IdFederationSaml2Replay`（#533）、`Util/IdP/FrameOptions`・`PhoneNumberFormat`（#475・#479） |
+| 追加 | 両版の `FrameOptionsFilter`（net48 版は `App_Start/`。#475） |
+| 追加 | `root/programs/ANALYSIS-IdP/ANALYSIS-IdP.requirement.md`（#469）・`ANALYSIS-IdP.profile.md`（#496） |
+| 追加 | `container/E2E/keycloak/mpas-realm.json`（Keycloak の上流・下流。#470） |
+| 追加 | E2E の部品（`ResponseShape`・`Saml2ResponseShape`・`UnreadableInput`・`Saml2XmlSigner`・`XmlDtdAttacks`・`LocalHttpProbe`・`KeycloakIdP`・`PageDiagnostics`）と、E2E のテスト 46 本（`Tests/E2ETests/Tests` の `Issues` 40・`Saml` 5・`WebUI` 1）、単体テスト 12 本 |
+| 削除 | 自己テストの「Test Authorization Code Flow (FAPI2 CC)」のボタン（#497。画面の要素で、ファイルの削除・改名は区間に無い） |
+
+**後方互換性に影響する変更**
+
+| 変更 | 影響 |
+| --- | --- |
+| **DDL**：表 `ClientAssertion` を追加（#472）。Oracle・PostgreSQL の `RequestObject.Value`（#513）・`AuthenticationCodeDictionary.Value`・`RefreshTokenDictionary.Value`・`CustomizedConfirmation.Value`（#514）を NCLOB・text に | 配備済みの DB に表を足し、列を広げる（手順は `13_CONFIGURATION.md`）。**`ClientAssertion` が無いと、`private_key_jwt` の認証と SAML2 の ID 連携の ACS が通らない**（記録できないものは通さない）。mem は不要 |
+| 設定キー `RequestObjectMaxCount`（既定 10000 件）・`RequestObjectMaxLength`（既定 65536 文字）（#511・#513） | 上限に当たると、`/par`・`/ros` が `503` ＋ `Retry-After`（全体の件数なので、ほかのクライアントも断られる）、大きすぎる要求は PAR が `413`・`/ros` が `invalid_request_object`。**SQL Server・mem で 65536 文字を超える要求は、以前は通っていた**。0 で上限なし |
+| **`client_assertion` は 1 回だけ**（#472）。`jti` が必須 | 同じ JWT を使い回していた RP は、2 回目から `invalid_client`（要求ごとに作り直す） |
+| **2048 ビットより短い RSA の鍵**（#477・#482・#490） | その鍵で署名した `client_assertion`・Request Object・CIBA の要求・JWT Bearer・DPoP の証明は断られる（登録の種別によらない）。fapi2 で暗号化の鍵が短い登録は、どの経路でもトークンを受けられない（`unauthorized_client`） |
+| **fapi1・fapi_ciba も送信者の拘束が必須**（#499・#502）、**fapi1 は PKCE だけの引き換え不可**（#500）、**fapi_ciba の CIBA は MTLS か `private_key_jwt`**（#501）、**`/par`・`/revoke`・`/introspect` も登録種別の証明を確かめる**（#503・#504） | 項目を立てずに Bearer のトークンを取っていた fapi1・fapi_ciba の RP は、DPoP の証明を添えるか `tls_client_auth` で認証する。秘密で認証していた FAPI の登録の RP は、`token_endpoint_auth_method` を `private_key_jwt` か `tls_client_auth` にする（`unauthorized_client`・`invalid_client` になる）。`client_mode` を書き間違えた登録も、`/revoke`・`/introspect` で断られる |
+| **fapi2 は PAR が必須**（#497）、**fapi1 は署名した Request Object が必須**（#498） | 平文のクエリ・`/ros` で送っていた fapi2 の RP は `/par` に預ける。平文のクエリ・フォームだけの PAR で送っていた fapi1 の RP は、PAR の `request` か `/ros` で送る。自己テストの FAPI1 のボタンは `/ros` 経由になり（画面の `prompt`・`max_age` は効かない）、FAPI2 CC のボタンは消えた |
+| fapi2 の認可コードの寿命は 60 秒まで（#471） | 引き換えまでに 60 秒を超える fapi2 の RP は `invalid_grant` になる |
+| **redirect_uri のスキーム**（#478） | fapi2・Implicit でループバックでない `http`、fapi1 で `https` 以外の redirect_uri（登録済みでも）は、エラー画面で断られる |
+| **`id_token_hint` を確かめる**（#476） | 他の OP の ID トークンや壊れたヒントは `invalid_request`。ヒントの利用者と今の利用者が違えば、`login_required` か再サインインになる |
+| `error_description` が英語（#474） | 日本語の `error_description` を画面に出していたクライアントは、英語になる（`error` の値は変わらない） |
+| `/introspect` の `exp`・`iat`・`nbf` が数値（#473） | 文字列で読んでいた資源サーバは数値で読む |
+| 枠への埋め込みを防ぐヘッダ（#475） | 画面（サインイン・同意など）を他のオリジンの iframe に入れていた構成は、表示されなくなる（form_post の応答の画面は除く） |
+| 確かめ済みの `phone_number` が E.164（#479） | 電話番号の画面で、国番号の無い入力・内線・全角の数字は断られる。**保存済みの値は直さない**（以前に登録した番号は `+` の無いまま） |
+| **秘密を持たないクライアント**（#506〜#508）、Discovery の `revocation_endpoint_auth_methods_supported` に `none`（#508） | `refresh_token`・`/revoke`・`/par` を `client_id` だけで使える（緩和）。使わせたくなければ、`grant_types` から `refresh_token` を外す。秘密を持つクライアントは、方法が空でも従来どおり認証が要る |
+| 同じ `request_uri` の同時の要求（#520） | 2 つ目以降は `invalid_request_uri` のエラー画面になる |
+| 同意（#524） | 知らない scope は同意の記録に入らない。**発行する scope が無い要求は毎回同意を求める**（`prompt=none` なら `consent_required`） |
+| 長い値・読めない入力（#515〜#518・#521〜#523・#525） | 256 文字を超えるメアド、64 文字を超える上流の名前（メアドの前半に倒し、それも長ければ断る）、256 文字を超える連携の鍵、2000 文字を超える `device_token`、制御文字（改行・タブを含む）の `binding_message`（`invalid_binding_message`）は断られる。**ID 連携で新しく作る利用者の名前は 64 文字まで**（以前は 256 文字） |
+| **SAML2 の IdP の役**（#535〜#538・#510） | `ForceAuthn` の要求は再認証を求め、`IsPassive` で画面が要るなら `Responder` / `NoPassive`。名指しした `Subject` が今の利用者でなければ、受けられない `NameIDPolicy`（encrypted・transient・知らない形式）なら `Requester`（Assertion なし）。`NameIDPolicy` の無い要求は受ける（緩和）。応答の署名は Exclusive C14N（SP の検証は署名に書かれた方式に従う） |
+| **SAML2 の SP の役**（#529・#533・#539） | **`Destination` の無い・違う応答を断る**（Open 棟梁の部品。上流の IdP が `Destination` を入れる必要がある）。DTD を含む XML を断る。使った応答の送り直しを断る。Assertion だけを署名した応答・`Issuer` の無い Response は受ける（緩和） |
+| **Open 棟梁の版** | `JwsFactory.HasAcceptableKeyLength`（OpenTouryo#754）、`client_id` を受ける `RequestObject.Verify`（OpenTouryo#780）、`CreatePostRequest2`（OpenTouryo#785）、2 段目の状態コード（OpenTouryo#794）などを使うので、**OpenTouryo#795 のマージ（`0682572b`）以降の Open 棟梁が要る**（`CibaAuthZRequestAsync(Uri, string)` は消えた） |
+| 依存パッケージ（#528 ほか） | net48 版は `System.Text.Json` ほか 10.0.16 と `bindingRedirect`（10.0.0.16）を `Web.config` に合わせる。net10.0 版は `Microsoft.AspNetCore.Mvc.NewtonsoftJson` 10.0.16 |
+| 雛形の `FAPI_CIBA_Client` が `private_key_jwt`（#501） | 既存の設定ファイルは手で合わせる |
+
+#### 作業中ブランチ（develop に未マージ）
+
+**`develop` にもまだ入っていない。** `origin/6th_agent`（`b6af421a`。2026-12-13 〜 12-14、6 コミット、11 ファイル、+1,226 / −7）の内容で、\
+レビュー・マージの前なので、変わりうる。分岐点は `dc319036`（PR #540 でマージした `develop` の内容と同じ木）。\
+**製品のコードの変更は無く、文書（`ANALYSIS-IdP`）と E2E テストだけ**である。見つけた不適合は起票に留め、まだ直していない。
+
+| Issue | 内容 |
+| --- | --- |
+| #487 | **要求の一覧 `ANALYSIS-IdP.requirement.md` に、PAR（RFC 9126。17 行）・DPoP（RFC 9449。37 行）・JARM（14 行）・FAPI-CIBA（Implementer's Draft 1。14 行）・RFC 9700（OAuth 2.0 Security BCP の §2・§4。25 行）の MUST の 107 行を足した**（6〜10 節。集計は 11 節へ）。まず適合性テストのモジュールに当て、測れていない行だけを E2E（RT-487.1〜.6：PAR が登録に無い redirect_uri を断る、Hybrid の応答を暗号化しない `query.jwt` で返さない、fapi_ciba の CIBA のトークンの署名 `alg`、動的登録が `authorization_signed_response_alg` の `none` を断る、PKCE のダウングレード、`refresh_token` の更新で scope を広げない）で測った。**不適合の 8 件を起票した**：#541（`request_uri`・`refresh_token`・`device_code` の乱数が 122 ビットで、RFC 6749 §10.10 の 2^-128 に届かない）、#542（DPoP に縛ったトークンの照会の `token_type` が `bearer`）、#543（fapi_ciba の CIBA の要求が `binding_message` 無しで通る）、#544（`client_credentials` のトークンを資源の側が利用者のトークンと見分けられない）、#545（ループバックの redirect_uri のポートを完全一致させる）、#546（FAPI でない登録の code フローが、ループバックでない `http` の redirect_uri に応答する）、#547（未サインインの利用者の誤った要求を、認証の前に redirect_uri へエラーで返す）、OpenTouryo#797（JARM の JWT の `expires_in` などが文字列）。抜き出しは別のモデルでレビューした |
+| #486 | **脅威の一覧 `ANALYSIS-IdP/ANALYSIS-IdP.threat.md` を新設**し、1 節「RFC 9700 §4」の 36 行を書いた（測る 17・一部 6・不適合 6・測らない 7）。不適合は #541・#544・#545・#547 と、新たに起票した #548（サインインの画面が第三者の CDN のスクリプトを、版を固定せず SRI なしで読む）・#549（ID 連携の戻りが、上流の認可応答に `iss` が無くても受ける。RFC 9207 §2.4）。設計として取らない SHOULD（アクセス トークンの宛先を資源ごとに限る §4.10 など）は「測らない」と理由を書く。測るテストが無かった脅威に E2E（RT-486.1〜.4：付け足した・言い換えた redirect_uri に code を返さない、`/userinfo` がクエリとフォームのアクセス トークンを受けない、ID 連携の戻りが `iss` の違う応答を断る、上流への要求に S256 の PKCE・`nonce`・`state` を取引ごとに付ける）を足した。`ANALYSIS-IdP.md` の文書の表に足した。#486 は `fixing`（作業中） |
 
 ## 参考
 

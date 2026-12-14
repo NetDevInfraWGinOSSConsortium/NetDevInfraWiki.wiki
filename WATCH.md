@@ -25,8 +25,8 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 
 | リポジトリ | ローカルのクローン | 主に見るもの | 影響するページ |
 | --- | --- | --- | --- |
-| OpenTouryo | `C:\OpenTouryo` | 下の「観点」すべて | release の `OTR_ReleaseInfo`・`OTR_ReleaseDetails03`、marketing の `OTR_CurrentChallenges`、`OTR_QualityCompass` |
-| MultiPurposeAuthSite | `C:\MultiPurposeAuthSite` | 下の「観点」すべて。`root/programs/ANALYSIS-IdP.md` の残り（D-14・E-1・E-8） | `OTR_MPASReleaseInfo`・`OTR_MPASReleaseDetails`、`OTR_CurrentChallenges`、`OTR_CoreAndBranches`、mpos（02-10 のリリース後に着手） |
+| OpenTouryo | `C:\OpenTouryo` | 下の「観点」すべて。部品の要求の一覧（`root/programs/CS/Frameworks/Infrastructure/Framework/Authentication/ANALYSIS.requirement.md`。#756（作業中ブランチ））の「不適合」の行 | release の `OTR_ReleaseInfo`・`OTR_ReleaseDetails03`、marketing の `OTR_CurrentChallenges`、`OTR_QualityCompass` |
+| MultiPurposeAuthSite | `C:\MultiPurposeAuthSite` | 下の「観点」すべて。`root/programs/ANALYSIS-IdP.md` の残り（E-1・E-8・E-15〜E-17）。`ANALYSIS-IdP/` の要求の一覧（`requirement`）・脅威の一覧（`threat`）・登録種別の表（`profile`）の「不適合」の行（品質の羅針盤の #469） | `OTR_MPASReleaseInfo`・`OTR_MPASReleaseDetails`、`OTR_CurrentChallenges`、`OTR_CoreAndBranches`、mpos（02-10 のリリース後に着手） |
 | OpenTouryoCodingAgentAssets | `D:\git\local\OpenTouryoProject\OpenTouryoCodingAgentAssets` | スキルの数・構成、`install`、インストラクション | `OTR_CodingAgentAssets`、`OTR_GitHubRepositories`、`OTR_FrameworkLearningSupplyDemand` |
 | VerifyCaSkillsForOT・OpenTouryoVerifyCodingAgentSkills | `D:\git\local\OpenTouryoProject\VerifyCaSkillsForOT`（後者はクローン無し） | スキルの検証の結果 | `OTR_CurrentChallenges`（3・7） |
 | NorthwindDbSampleSpec・CodingAgentPlayground | `D:\git\local\OpenTouryoProject\` の下 | エージェントに渡す仕様・実験 | `OTR_Concept`（V4）、`OTR_GitHubRepositories` |
@@ -74,8 +74,8 @@ opentouryo の再構築ページを最新に保つために、**定期的に確�
 
 | リポジトリ | 基準の ref | コミット | 日付 | 備考 |
 | --- | --- | --- | --- | --- |
-| OpenTouryo | `origin/develop` | `310ef369` | 2026-12-03 | PR #742（6th_agent）のマージ。最新のタグ `03-20`（`OpenTouryoVersion` は `3.3.0-alpha1`）。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`602a4424`、2026-12-04。#743〜#745）は未マージ。詳細なリリース情報は、この 2 つの ref で更新済み（2026-12-04）。**2026-12-07 の確認**：`origin/develop` は `4b2fc08a`（PR #748、2026-12-05。カバレッジの再計測・#747）に進んだ。品質の羅針盤にだけ反映し、詳細なリリース情報は未反映。作業中 `6th_agent` は `61d529f4`。#749 が OPEN |
-| MultiPurposeAuthSite | `origin/develop` | `d4b6efed` | 2026-12-04 | PR #464（6th_agent）のマージ。最新のタグ `02-00`。`5th_agent` はマージ済み。作業中ブランチ `6th_agent`（`f6a35d30`、2026-12-04。#465・#466・#467）は未マージ。詳細なリリース情報は `d4b6efed` と `de8797ce` で更新済み（2026-12-04。#467 の 1 コミットは未反映）。**2026-12-07 の確認**：`origin/develop` は `f5b89213`（PR #481、2026-12-05。#465〜#469・#480、カバレッジの再計測）に進んだ。品質の羅針盤にだけ反映し、詳細なリリース情報は未反映。作業中 `6th_agent` は `eeba8400`（#471〜#478 の修正）。#470・#479・#482 が OPEN |
+| OpenTouryo | `origin/develop` | `3c0af9b9` | 2026-12-13 | PR #796（6th_agent）のマージ。前回の基準 `310ef369`（12-03）から PR 9 本（#746〜#796）・97 コミット。最新のタグは `03-20` のまま（`OpenTouryoVersion` は `3.3.0-alpha1`）。作業中ブランチ `6th_agent`（`1464e0e8`、2026-12-14。#756 の ph1〜ph5、5 コミット）は未マージ。OPEN の PR は Dependabot の #774（System.Text.Json）・#775（Microsoft.Bcl.Cryptography）。**詳細なリリース情報と品質の羅針盤は、この 2 つの ref で更新済み（2026-12-14）**。`origin/*` は 2026-12-14 15:09 に取得 |
+| MultiPurposeAuthSite | `origin/develop` | `f9150ea7` | 2026-12-13 | PR #540（6th_agent）のマージ。前回の基準 `d4b6efed`（12-04）から PR 7 本（#481〜#540）・105 コミット。最新のタグは `02-00` のまま。作業中ブランチ `6th_agent`（`b6af421a`、2026-12-14。#486・#487 の 6 コミット。製品のコードの変更なし）は未マージ。OPEN の PR は無い。**詳細なリリース情報と品質の羅針盤は、この 2 つの ref で更新済み（2026-12-14）**。`origin/*` は 2026-12-14 15:09 に取得 |
 | OpenTouryoCodingAgentAssets | `origin/main` | `786971e` | 2026-12-02 | スキル 46 本（前回 44） |
 | VerifyCaTddForOT | `origin/verify` | `da28c1d` | 2026-12-04 | 新しいリポジトリ（テスト先行の検証）。`origin/main` は `6429756`（2026-11-16） |
 | VerifyCaSkillsForOT | （クローン無し） | — | 2026-09-04 | GitHub の更新日（`gh repo list`）。更新なし |
