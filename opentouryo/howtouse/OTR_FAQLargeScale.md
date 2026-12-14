@@ -85,8 +85,8 @@ OSS なので保証ではなく AS-IS である。基本的にパッケージ・
 
 ## 参考
 
-- [Open棟梁、エンプラ大規模案件への導入系FAQを纏めてみた。 - OSSコンソーシアム](https://www.osscons.jp/jo170afhx-537/)
-- [大規模な基幹系案件にセルフサポートでOpen棟梁を導入するには？ - OSSコンソーシアム](https://www.osscons.jp/johl1lacw-537/)
+- Open棟梁、エンプラ大規模案件への導入系FAQを纏めてみた。 - OSSコンソーシアム（`https://www.osscons.jp/jo170afhx-537/`）
+- 大規模な基幹系案件にセルフサポートでOpen棟梁を導入するには？ - OSSコンソーシアム（`https://www.osscons.jp/johl1lacw-537/`）
 
 ---
 

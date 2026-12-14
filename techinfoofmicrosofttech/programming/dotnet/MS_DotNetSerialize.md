@@ -125,11 +125,11 @@ BinaryFormatter のバイナリシリアライズを使用すると、以下の�
 
 ### 相互運用性
 
-#### [バージョン間](https://opentouryo.osscons.jp/index.php?%E9%80%9A%E4%BF%A1%E5%88%B6%E5%BE%A1%E6%A9%9F%E8%83%BD#ea818437)
+#### バージョン間（`https://opentouryo.osscons.jp/index.php?通信制御機能#ea818437`）
 
 相互運用性あり
 
-#### [x86, 64間](https://opentouryo.osscons.jp/index.php?%E9%80%9A%E4%BF%A1%E5%88%B6%E5%BE%A1%E6%A9%9F%E8%83%BD#fcf48397)
+#### x86, 64間（`https://opentouryo.osscons.jp/index.php?通信制御機能#fcf48397`）
 
 相互運用性あり（ポインタだけ注意）
 

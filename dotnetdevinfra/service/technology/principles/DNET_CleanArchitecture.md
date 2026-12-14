@@ -41,7 +41,7 @@
   - 疑問と言えば疑問。
   - ただし、コンパチ・シナリオの可能性は増えつつある。
     - RDB、NoSQL、WebAPI
-    - エンジニアリングの[配管工化](https://www.google.com/search?q=site%3Aosscons.jp+%E9%85%8D%E7%AE%A1%E5%B7%A5)
+    - エンジニアリングの配管工化
 
 - MVC系の例が多いが、DesktopやFrontend系では、また別途検討が必要になる。
 
@@ -136,12 +136,12 @@
 #### 開発基盤部会 Blog
 
 - DDDに関して思った事（難し過ぎるとOOADの二の舞になるよ。的な話）。\
-  https://www.osscons.jp/jok7exzd5-537/
+  `https://www.osscons.jp/jok7exzd5-537/`
 
   > https://twitter.com/openhishopjpo/status/1237548569696985088
 
 - 色々考え、汎用認証サイトのクリーン・アーキテクチャを放棄した件\
-  https://www.osscons.jp/jobvap48p-537/
+  `https://www.osscons.jp/jobvap48p-537/`
 
   > https://twitter.com/openhishopjpo/status/1284107881344757761
 

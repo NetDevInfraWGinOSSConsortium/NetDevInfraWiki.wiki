@@ -109,9 +109,9 @@
 些細な雑談の中に潜む価値のヒント。
 
 - ...OSC広島前日に某社営業氏と酒を飲んだ話。\
-  https://www.osscons.jp/jopsqlgav-537/
+  `https://www.osscons.jp/jopsqlgav-537/`
 - ...生産技術界隈人達と酒を飲んだ話。\
-  https://www.osscons.jp/jolj724pu-537/
+  `https://www.osscons.jp/jolj724pu-537/`
 
 #### コンピテンシー
 
@@ -129,11 +129,11 @@
 価値を創出するプロセスについて考える
 
 - ①\
-  https://www.osscons.jp/jofivus3j-537/
+  `https://www.osscons.jp/jofivus3j-537/`
 - ②\
-  https://www.osscons.jp/joauniwnt-537/
+  `https://www.osscons.jp/joauniwnt-537/`
 - ③\
-  https://www.osscons.jp/jooc3evs5-537/
+  `https://www.osscons.jp/jooc3evs5-537/`
 
 - どうやって「価値」を産むか？（SlideShare）
   - 本編：https://www.slideshare.net/daisukenishino/ss-161117436
@@ -142,13 +142,13 @@
 #### 三方よし
 
 - ベネフィット・マップの「三方よし」版を書いてみた。\
-  https://www.osscons.jp/jo53pw9aq-537/
+  `https://www.osscons.jp/jo53pw9aq-537/`
 
 - 繋がり ≒ 価値
   - ダンバー数なる数値があるらしい。繋がり ≒ 価値と言う評価の提案。\
-    https://www.osscons.jp/jo5ys9mf2-537/
+    `https://www.osscons.jp/jo5ys9mf2-537/`
   - オーガナイザー的役割が重要視されつつあると言うが、何すりゃエエの？\
-    https://www.osscons.jp/jo7y2iz06-537/
+    `https://www.osscons.jp/jo7y2iz06-537/`
 
 #### 漫画家
 
@@ -157,10 +157,10 @@
 #### その他
 
 - 在宅勤務を始めて思った。価値とは何処から来るモノなんだろうか？\
-  https://www.osscons.jp/jobg4r50i-537/
+  `https://www.osscons.jp/jobg4r50i-537/`
 
 - 「その施策は、あんまりベネフィットが出ないですよ」「はぁ...」\
-  https://www.osscons.jp/jomkjswk0-537/
+  `https://www.osscons.jp/jomkjswk0-537/`
 
 ### [プロジェクト選定](DNET_ProjectSelectionCommittee)
 

@@ -105,7 +105,7 @@
 
 - マイクロソフトのUIサブシステムが流行らない\
   説の源はどの辺なのか？ - OSSコンソーシアム\
-  https://www.osscons.jp/jopcgrqrt-537
+  `https://www.osscons.jp/jopcgrqrt-537`
 
 ### Qiita
 

@@ -269,13 +269,13 @@ Roslyn ベースのアナライザー
 #### .NET Core 2.0
 
 - .NET Core2.0移行の移行性に関する報告 - OSSコンソーシアム\
-  https://www.osscons.jp/jofbwaon0-537/
+  `https://www.osscons.jp/jofbwaon0-537/`
 
 #### .NET Core 3 DesktopPack
 
 - .NET Core 3 DesktopPack への\
   移行対応をしてみた（Open棟梁） - OSSコンソーシアム\
-  https://www.osscons.jp/jo0d1tu6a-537/
+  `https://www.osscons.jp/jo0d1tu6a-537/`
 
 #### [.NET 5への移行](MS_MigrationToDotNet5)
 

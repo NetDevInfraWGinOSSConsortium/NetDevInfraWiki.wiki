@@ -208,10 +208,10 @@ IIS Express上などでの実行。
 #### Blog
 
 - 第7回 部会 新Organization＆Repositoryのコンセプト等の説明をしてみる。\
-  https://www.osscons.jp/joh22kyyf-537/
+  `https://www.osscons.jp/joh22kyyf-537/`
 
 - 第9回 部会 言うなれば、Open棟梁 for Dockerといった感じの物件のご紹介。\
-  https://www.osscons.jp/jofvzdsx9-537/
+  `https://www.osscons.jp/jofvzdsx9-537/`
 
 > **移行メモ**
 >

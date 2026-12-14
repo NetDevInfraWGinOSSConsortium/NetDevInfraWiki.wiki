@@ -233,7 +233,7 @@
 - **libsodium**
   - C 言語で開発された、クロスプラットフォームの暗号化ライブラリを含む。
   - PHP では PECL で提供されていたがコアに標準的に組み込まれた等の経緯がある。
-- [Open棟梁 の暗号・復号化 部品](https://opentouryo.osscons.jp/index.php?%E6%9A%97%E5%8F%B7%E3%83%BB%E5%BE%A9%E5%8F%B7%E5%8C%96%20%E9%83%A8%E5%93%81)
+- Open棟梁 の暗号・復号化 部品（`https://opentouryo.osscons.jp/index.php?%E6%9A%97%E5%8F%B7%E3%83%BB%E5%BE%A9%E5%8F%B7%E5%8C%96%20%E9%83%A8%E5%93%81`）
 
 ## 参考
 
@@ -242,7 +242,7 @@
 - [BouncyCastle](MS_BouncyCastle)
 - [.NET Framework の暗号モデル - Microsoft Learn](https://learn.microsoft.com/ja-jp/dotnet/standard/security/cryptography-model)
 - [暗号ライブラリの比較 - Wikipedia](https://ja.wikipedia.org/wiki/%E6%9A%97%E5%8F%B7%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E6%AF%94%E8%BC%83)
-- [.NETの暗号ライブラリが進化している件について。 - 開発基盤部会 Blog](https://www.osscons.jp/jo0xhcron-537)
+- .NETの暗号ライブラリが進化している件について。 - 開発基盤部会 Blog（`https://www.osscons.jp/jo0xhcron-537`）
 
 ---
 

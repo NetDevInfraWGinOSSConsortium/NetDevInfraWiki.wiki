@@ -194,7 +194,7 @@ https://github.com/OpenTouryoProject/FrontendTemplates/tree/develop/SPA/React/re
 以下のレイアウト崩れの解消を行う。
 
 - 新設されたFrontendTemplateリポジトリの紹介 - OSSコンソーシアム\
-  https://www.osscons.jp/joex3y5gs-537/
+  `https://www.osscons.jp/joex3y5gs-537/`
 
 色々調べてみると、
 

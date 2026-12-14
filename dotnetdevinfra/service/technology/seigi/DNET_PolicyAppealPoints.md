@@ -90,9 +90,9 @@
 ### OSSコンソーシアム > 開発基盤部会 Blog
 
 - 未来予測のマインドマップ（2021）\
-  https://www.osscons.jp/jojvygyhv-537/
+  `https://www.osscons.jp/jojvygyhv-537/`
 - 未来予測のマインドマップ（2021）の続きの話\
-  https://www.osscons.jp/joihwai80-537/
+  `https://www.osscons.jp/joihwai80-537/`
 
 > **移行メモ**
 >

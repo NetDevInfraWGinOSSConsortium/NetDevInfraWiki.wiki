@@ -18,7 +18,7 @@
 ## 参考
 
 - 深層学習についてのレポート（画像系、CNN画像認識以外）\
-  https://www.osscons.jp/joy1y64w3-537/#_537
+  `https://www.osscons.jp/joy1y64w3-537/#_537`
 
 - YouTube
 

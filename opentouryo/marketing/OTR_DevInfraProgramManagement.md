@@ -107,9 +107,9 @@ Open 棟梁では、このプログラム・マネジメントから次のプロ
   - [プログラム・ライフサイクル](DNET_PMPOPMProgramLifecycle)
 - [スタック＆コラボレーション](DNET_StackAndCollaboration)
 - OSSコンソーシアム 開発基盤部会 Blog
-  - [PMP視点で見る開発基盤開発プロジェクトのマネジメントについて。](https://www.osscons.jp/jort25ufk-537/)
-  - [プログラム・マネジメントについて書いてみた。 開発基盤編](https://www.osscons.jp/jodfa0hou-537/)
-  - [自出を知ればプロダクトのコンセプトが見えて来る。的な。](https://www.osscons.jp/jovd515w1-537/)
+  - PMP視点で見る開発基盤開発プロジェクトのマネジメントについて。（`https://www.osscons.jp/jort25ufk-537/`）
+  - プログラム・マネジメントについて書いてみた。 開発基盤編（`https://www.osscons.jp/jodfa0hou-537/`）
+  - 自出を知ればプロダクトのコンセプトが見えて来る。的な。（`https://www.osscons.jp/jovd515w1-537/`）
 
 ---
 

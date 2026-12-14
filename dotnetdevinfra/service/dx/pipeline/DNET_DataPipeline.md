@@ -30,7 +30,7 @@ DXは＝[IoT](DNET_IoT), [ビッグデータ](DNET_BigData)（[分散処理](DNE
 ＝IoT, ビッグデータ（分散処理）, AI になってしまってます♨。
 
 - DXを体系的に説明する説明会向けコンテンツ。 - OSSコンソーシアム\
-  https://www.osscons.jp/joo6fh11o-537/
+  `https://www.osscons.jp/joo6fh11o-537/`
 
 まぁ、技術マッピング中に含まれているから良いのでは？と。
 

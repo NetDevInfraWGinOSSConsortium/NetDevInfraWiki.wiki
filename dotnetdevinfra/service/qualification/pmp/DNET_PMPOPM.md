@@ -191,58 +191,58 @@
 
 #### 開発基盤部会 Blog
 
-- [開発基盤のプログラム・マネジメント](https://opentouryo.osscons.jp/index.php?%E9%96%8B%E7%99%BA%E5%9F%BA%E7%9B%A4%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%83%BB%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88)
+- 開発基盤のプログラム・マネジメント（`https://opentouryo.osscons.jp/index.php?開発基盤のプログラム・マネジメント`）
 
 - 組織的プロジェクトマネジメント（OPM）に関する、まとめ。\
-  https://www.osscons.jp/jowyz4luu-537/
+  `https://www.osscons.jp/jowyz4luu-537/`
 
   - ステークホルダーも納得する\
     ポートフォリオ・プログラムを再定義する。\
-    https://www.osscons.jp/joz2vckgh-537/
+    `https://www.osscons.jp/joz2vckgh-537/`
 
   - 組織的プロジェクトマネジメント（OPM）について考える。\
-    https://www.osscons.jp/joyxvre8h-537/
+    `https://www.osscons.jp/joyxvre8h-537/`
 
   - ポートフォリオを読みプログラムを造り込む準備をする。\
-    https://www.osscons.jp/jo6hgeb0j-537/
+    `https://www.osscons.jp/jo6hgeb0j-537/`
 
   - 組織的プロジェクトマネジメント（OPM）に関する現時点の問題点。\
-    https://www.osscons.jp/jol4hhbjg-537/
+    `https://www.osscons.jp/jol4hhbjg-537/`
 
   - 日式エッスアイはスペシャリスト育成にホント失敗しているのでは？\
-    https://www.osscons.jp/joyushls7-537/
+    `https://www.osscons.jp/joyushls7-537/`
 
   - QCDよりベネフィット。プログラム・マネジメントの必要性
 
     - （前編）\
-      https://www.osscons.jp/jo9mda53s-537/
+      `https://www.osscons.jp/jo9mda53s-537/`
 
     - （後編）\
-      https://www.osscons.jp/jo7lzgvc1-537/
+      `https://www.osscons.jp/jo7lzgvc1-537/`
 
 - 研究開発でもマネジメントしてみたらどうだろうか？\
-  https://www.osscons.jp/jovzz7ewe-537/
+  `https://www.osscons.jp/jovzz7ewe-537/`
 
 - ネーム、シナリオ
 
   - ネームを書く（≒ プログラム・マネジメントする）\
-    https://www.osscons.jp/jo5nh8fip-537/
+    `https://www.osscons.jp/jo5nh8fip-537/`
 
   - シナリオ・ライティングから始める、プログラム・マネジメント。\
-    https://www.osscons.jp/jo0oh99i4-537/
+    `https://www.osscons.jp/jo0oh99i4-537/`
 
 - ポートフォリオ → プログラム → プロジェクト、戦略 → 戦術っぽい。\
-  https://www.osscons.jp/jom99jl44-537/
+  `https://www.osscons.jp/jom99jl44-537/`
 
 - 次のインプットは、ITストラテジストかPfMP（PgMP）辺りにしようかと。\
-  https://www.osscons.jp/joyp604g1-537/
+  `https://www.osscons.jp/joyp604g1-537/`
 
 - PgMで失われた個別Pjのモチベーションの蒔き直し回
 
   - （１）\
-    https://www.osscons.jp/jot6rl8tv-537/
+    `https://www.osscons.jp/jot6rl8tv-537/`
   - （２）\
-    https://www.osscons.jp/joyxfp0x1-537/
+    `https://www.osscons.jp/joyxfp0x1-537/`
 
 > 移行メモ
 >

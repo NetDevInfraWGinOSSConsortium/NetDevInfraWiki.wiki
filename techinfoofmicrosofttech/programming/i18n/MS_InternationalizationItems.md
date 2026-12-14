@@ -1362,7 +1362,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\TimeZoneInformation
   https://community.embarcadero.com/blogs/entry/year-convert-between-gregorian-and-japanese-new-era
 
 - FAQ - その他 - Open 棟梁 Wiki > その他 > 改元対応\
-  https://opentouryo.osscons.jp/index.php?FAQ%20-%20%E3%81%9D%E3%81%AE%E4%BB%96
+  `https://opentouryo.osscons.jp/index.php?FAQ%20-%20%E3%81%9D%E3%81%AE%E4%BB%96`
 
 - "新元号対応セミナー"で聞いた情シス担当の苦悩｢7年間、\
   未更新のMS Office｣｢8000台のPCが……｣ | BUSINESS INSIDER JAPAN\
@@ -1386,7 +1386,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\TimeZoneInformation
     https://learn.microsoft.com/ja-jp/windows/uwp/design/globalizing/japanese-era-change
 
 - 今更（直前もイイとこ）ですが、"令和"対応について。 - OSSコンソーシアム\
-  https://www.osscons.jp/joeuir4kl-537/
+  `https://www.osscons.jp/joeuir4kl-537/`
 
 ### .NET Core
 

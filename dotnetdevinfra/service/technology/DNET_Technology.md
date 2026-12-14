@@ -202,13 +202,13 @@ https://ja.wikipedia.org/wiki/科学
 #### 開発基盤部会 Blog
 
 - 「技術の消費者」（テクノロジー・コンシューマー）の話\
-  https://www.osscons.jp/joz15apje-537/
+  `https://www.osscons.jp/joz15apje-537/`
 
 - 目の悪いスポーツ選手みたいなICTエンジニアの話。\
-  https://www.osscons.jp/jo5ihzdmb-537/
+  `https://www.osscons.jp/jo5ihzdmb-537/`
 
 - そもそも、技術力って何なんだろう？という疑問への回答を書いてみた。\
-  https://www.osscons.jp/jocsyhzjk-537/
+  `https://www.osscons.jp/jocsyhzjk-537/`
 
 ---
 

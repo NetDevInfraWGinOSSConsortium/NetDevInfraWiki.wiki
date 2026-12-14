@@ -8,9 +8,9 @@
 
 - OSSコンソーシアム
   - .NET開発基盤部会の方向性について\
-    https://www.osscons.jp/jokjfpson-537/
+    `https://www.osscons.jp/jokjfpson-537/`
   - 第10回総会も差し迫ってきたので、2018年度、部会活動計画について。\
-    https://www.osscons.jp/jour2prxk-537/
+    `https://www.osscons.jp/jour2prxk-537/`
 
 ### ７月 部会
 
@@ -28,22 +28,22 @@
 #### 部会概要
 
 開発基盤部会 - OSSコンソーシアム\
-https://www.osscons.jp/dotNetDevelopmentInfrastructure/
+`https://www.osscons.jp/dotNetDevelopmentInfrastructure/`
 
 - Open棟梁について\
-  https://www.osscons.jp/dotNetDevelopmentInfrastructure/OpenTouryo/
+  `https://www.osscons.jp/dotNetDevelopmentInfrastructure/OpenTouryo/`
 
 - 開発基盤部会 Blog\
-  https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/
+  `https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/`
 
   - Open棟梁プロジェクトの取り組みについて。\
-    http://www.osscons.jp/joekupi0t-537/
+    `http://www.osscons.jp/joekupi0t-537/`
 
     - Open棟梁プロジェクトの取り組み\
       https://www.slideshare.net/daisukenishino/open-99481611
 
   - Open棟梁プロジェクトの背景について。\
-    http://www.osscons.jp/joekupi0t-537/
+    `http://www.osscons.jp/joekupi0t-537/`
 
     - Open棟梁プロジェクトの背景\
       https://www.slideshare.net/daisukenishino/open-105528529
@@ -107,17 +107,17 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 - サブ・ワーキング
 
   - ★ Apache NiFi 応用 SW\
-    https://www.osscons.jp/jodqs94fu-537/
+    `https://www.osscons.jp/jodqs94fu-537/`
 
   - ★ 汎用認証サイト + FIDO2認証器 連携 SW\
-    https://www.osscons.jp/joi5xu2en-537/
+    `https://www.osscons.jp/joi5xu2en-537/`
 
   - Webサービス開発 SW（停止中）
 
 #### 最近、重要だと思っていること。
 
 - Open棟梁プロジェクトの背景について。 - OSSコンソーシアム\
-  https://www.osscons.jp/joxn6orp7-537/
+  `https://www.osscons.jp/joxn6orp7-537/`
 
   - ★ [前述の生産技術の変化](#部会でやっていること)に加え、\
     R&D系の要素技術のコモディティ化を感じる。\
@@ -146,9 +146,9 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
   - OSSコンソーシアム > 開発基盤部会 Blog
     - 変えたくないけどオープン化の波。どう対応する？的な話。\
-      https://www.osscons.jp/joe6v0pst-537/
+      `https://www.osscons.jp/joe6v0pst-537/`
     - 解決すべき問題に向けテクノロジという手段を選択し前進しているか？\
-      https://www.osscons.jp/jo5a7zd28-537/
+      `https://www.osscons.jp/jo5a7zd28-537/`
 
 - ★ ステークホルダー・マネジメントしていると、結果的に、\
   マーケティング & プロモーションが重要になってくる。
@@ -169,7 +169,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 [前述の検討結果](#最近重要だと思っていること)を踏まえて事業的側面を強化する。
 
 - Open棟梁プロジェクトの取組について。 - OSSコンソーシアム\
-  https://www.osscons.jp/joekupi0t-537/
+  `https://www.osscons.jp/joekupi0t-537/`
 
   - サービス・アプリ開発基盤（v2）の開発目標\
     https://www.slideshare.net/daisukenishino/open-99481611/18
@@ -262,25 +262,25 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 - OSC 2018 広島
   - ...に申し込みをしました。\
-    https://www.osscons.jp/johzfm304-537/
+    `https://www.osscons.jp/johzfm304-537/`
   - 参加報告\
-    https://www.osscons.jp/jo2allmgh-537/
+    `https://www.osscons.jp/jo2allmgh-537/`
   - Open棟梁 v02-30 デモ手順
-    - （１）：https://www.osscons.jp/jotx0u0e4-537/
-    - （２）：https://www.osscons.jp/jobf9l4ac-537/
-    - （３）：https://www.osscons.jp/jov4foi2y-537/
-    - （４）：https://www.osscons.jp/joyt1eud9-537/
+    - （１）：`https://www.osscons.jp/jotx0u0e4-537/`
+    - （２）：`https://www.osscons.jp/jobf9l4ac-537/`
+    - （３）：`https://www.osscons.jp/jov4foi2y-537/`
+    - （４）：`https://www.osscons.jp/joyt1eud9-537/`
 
 ### ネット情報発信（2018年）
 
 投稿記事とWikiアクセス・カウント
 
 - 第1Q\
-  https://www.osscons.jp/jo3t6yoiq-537/
+  `https://www.osscons.jp/jo3t6yoiq-537/`
 - 第2Q\
-  https://www.osscons.jp/jo3t6yoiq-537/
+  `https://www.osscons.jp/jo3t6yoiq-537/`
 - 第3, 4Q\
-  https://www.osscons.jp/jog2ubp4p-537/
+  `https://www.osscons.jp/jog2ubp4p-537/`
 
 ### リリース情報（2018年）
 
@@ -303,7 +303,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 ### 活動方針・部会紹介（2019年）
 
 - 第11回総会も差し迫ってきたので、2019年度、部会活動計画について。 - OSSコンソーシアム\
-  https://www.osscons.jp/jodbfp02s-537/
+  `https://www.osscons.jp/jodbfp02s-537/`
 
 ### ２、４月 部会
 
@@ -323,7 +323,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
   - 2019年度 第1, 2Q 投稿記事とWiki\
     アクセス・カウントまとめ - OSSコンソーシアム\
-    https://www.osscons.jp/joob5i1zy-537/
+    `https://www.osscons.jp/joob5i1zy-537/`
 
     - 開発系\
       ・Open棟梁\
@@ -365,7 +365,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
     - 2018/04（？）に調査した際の事例数は180件程度だった。
 
-    - [2019/02に調査した際の事例数は203件だった](https://www.osscons.jp/joa9xjqoq-537)ので、\
+    - 2019/02に調査した際の事例数は203件だった（`https://www.osscons.jp/joa9xjqoq-537`）ので、\
       「だいたい、**30 - 40 案件 / 年** 程度の導入実績がある。」\
       （PMIS（[PMP：監視・制御](DNET_PMPMonitoringControl)の該当節を参照）に\
       入っていない案件も幾つか把握しているタメ）
@@ -393,13 +393,13 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
   - OSSコンソーシアム\
     マイクロサービスやクラウドネイティブ、クラウドインテグレーション的な案件。
     - オレオレPKCE実装とマイクロサービスやクラウドネイティブ開発の浸透\
-      https://www.osscons.jp/jom4szpyu-537/
+      `https://www.osscons.jp/jom4szpyu-537/`
     - クラウドネイティブ開発の浸透と、トークン・チェックのカスタマイズ\
-      https://www.osscons.jp/jospv68kt-537/
+      `https://www.osscons.jp/jospv68kt-537/`
     - 某ペイの件でPPIDが話題になっていたので調べてみた。\
-      https://www.osscons.jp/joaobcik3-537/
+      `https://www.osscons.jp/joaobcik3-537/`
     - PPIDを考えていたら、その周辺まで考えることになった。\
-      https://www.osscons.jp/joxow0mh8-537/
+      `https://www.osscons.jp/joxow0mh8-537/`
 
 #### マイブーム（2019年）
 
@@ -473,19 +473,19 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
     - [センサー・ツイート](https://pbs.twimg.com/media/DAMiPYIVYAE4xfI?format=jpg&name=medium)\
       （Win10 IoT Core → Raspbian？）
 
-    - [NiFiファースト & セカンド・ステップ](https://www.osscons.jp/jodqs94fu-537/)（忘却の彼方）
+    - NiFiファースト & セカンド・ステップ（`https://www.osscons.jp/jodqs94fu-537/`）（忘却の彼方）
 
-    - [某社OCS展示物](https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/?action=common_download_main&upload_id=999)（**Node-RED**？）
+    - 某社OCS展示物（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/?action=common_download_main&upload_id=999`）（**Node-RED**？）
 
     - 汎用認証サイトに「[Device Flow](MS_OAuthDeviceFlow)」を実装したい。
 
 - osscons.jp
 
   - サプライサイドとデマンドサイド以外の対立軸を分析してみる。\
-    https://www.osscons.jp/jovtqd9vo-537/
+    `https://www.osscons.jp/jovtqd9vo-537/`
 
   - こないだ、OSC広島前日に某社営業氏と酒を飲んだ話。\
-    https://www.osscons.jp/jopsqlgav-537/
+    `https://www.osscons.jp/jopsqlgav-537/`
 
 - slideshare.net
 
@@ -542,9 +542,9 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 投稿記事とWikiアクセス・カウントまとめ
 
 - 第1, 2Q\
-  https://www.osscons.jp/joob5i1zy-537/
+  `https://www.osscons.jp/joob5i1zy-537/`
 - 第3, 4Q\
-  https://www.osscons.jp/jo8utmabj-537/
+  `https://www.osscons.jp/jo8utmabj-537/`
 
 ### リリース情報（2019年）
 
@@ -564,9 +564,9 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 - OSSコンソーシアム
   - 2020年度 活動方針・部会紹介（発表動画）\
-    https://www.osscons.jp/jo8h74jij-537/
+    `https://www.osscons.jp/jo8h74jij-537/`
   - 第3, 4Q 活動予定まとめ\
-    https://www.osscons.jp/joymtg463-537/
+    `https://www.osscons.jp/joymtg463-537/`
 
 ### セルフZoom部会（2020年）
 
@@ -579,7 +579,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 今年も、部会発表は１１月になりました。
 
 - 2020年度 部会発表 - OSSコンソーシアム\
-  https://www.osscons.jp/jo84rh8h8-537/#_537
+  `https://www.osscons.jp/jo84rh8h8-537/#_537`
 
 #### 活動方針など（2020年）
 
@@ -587,7 +587,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 - 基本的なことは、「年度 活動方針」に書いてある。
   - 2020年度活動方針・部会紹介（発表動画） - OSSコンソーシアム\
-    https://www.osscons.jp/jo8h74jij-537/
+    `https://www.osscons.jp/jo8h74jij-537/`
     - SlideShare\
       https://www.slideshare.net/nishi_74322014/oss-2020
     - （発表動画） - YouTube\
@@ -655,27 +655,27 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
   - OSSコンソーシアム
     - 組織的プロジェクトマネジメント（OPM）\
       ・...について考える。（2019/05/10）\
-      　https://www.osscons.jp/joyxvre8h-537/ \
+      　`https://www.osscons.jp/joyxvre8h-537/` \
       ・...に関する現時点の問題点。（2019/05/22）\
-      　https://www.osscons.jp/jol4hhbjg-537/ \
+      　`https://www.osscons.jp/jol4hhbjg-537/` \
       ・...に関する、まとめ。（2019/07/31）\
-      　https://www.osscons.jp/jowyz4luu-537/
+      　`https://www.osscons.jp/jowyz4luu-537/`
 
     - 価値を創出するプロセスについて考える\
-      ・①（2019/08/05）：https://www.osscons.jp/jofivus3j-537/ \
-      ・②（2019/08/12）：https://www.osscons.jp/joauniwnt-537/ \
-      ・③（2019/09/02）：https://www.osscons.jp/jooc3evs5-537/
+      ・①（2019/08/05）：`https://www.osscons.jp/jofivus3j-537/` \
+      ・②（2019/08/12）：`https://www.osscons.jp/joauniwnt-537/` \
+      ・③（2019/09/02）：`https://www.osscons.jp/jooc3evs5-537/`
 
     - オーガナイザー的役割\
       ・こないだ、生産技術界隈人達と\
       　酒を飲んだ話。（2019/09/27）\
-      　https://www.osscons.jp/jolj724pu-537/ \
+      　`https://www.osscons.jp/jolj724pu-537/` \
       ・ベネフィット・マップの\
       　「三方よし」版を書いてみた。（2019/09/30）\
-      　https://www.osscons.jp/jo53pw9aq-537/ \
+      　`https://www.osscons.jp/jo53pw9aq-537/` \
       ・オーガナイザー的役割が重要視されつつある\
       　と言うが、何すりゃエエの？（2019/10/11）\
-      　https://www.osscons.jp/jo7y2iz06-537/
+      　`https://www.osscons.jp/jo7y2iz06-537/`
 
 #### 技術的な話（2020年）
 
@@ -689,7 +689,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
     - CIBA、Device Flow等の新規格等への追随
   - 2.5は、IaC：[Docker Compose](DNET_DockerCompose)、[Kubernetes](DNET_Kubernetes)、[Helm Charts](DNET_HelmCharts)
 
-  > ※ いつの間にか、[Linux上での動作や開発も可能になった](https://www.osscons.jp/joazwac6h-537/)。\
+  > ※ いつの間にか、Linux上での動作や開発も可能になった（`https://www.osscons.jp/joazwac6h-537/`）。\
   > ※ 近日、.NET 5 への対応を実施する予定。
 
 - v3系は、新規。
@@ -711,7 +711,7 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
   技術職と企画職にも差が無くなってきたような気がしています。
 
   - ソフトウェアの生産技術と研究開発の歴史と、その融合。 - OSSコンソーシアム\
-    https://www.osscons.jp/jow7n5vww-537/
+    `https://www.osscons.jp/jow7n5vww-537/`
 
 #### 背景の空気感（2020年）
 
@@ -798,9 +798,9 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 投稿記事とWikiアクセス・カウントまとめ
 
 - 第1, 2Q\
-  https://www.osscons.jp/jo5x2ply0-537/
+  `https://www.osscons.jp/jo5x2ply0-537/`
 - 第3, 4Q\
-  https://www.osscons.jp/.../
+  `https://www.osscons.jp/.../`
 
 ### リリース情報（2020年）
 
@@ -817,10 +817,10 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 - OSSコンソーシアム
 
   - OSSコンソーシアム 開発基盤部会 2021年度 活動方針・部会紹介\
-    https://www.osscons.jp/joir4yg60-537/
+    `https://www.osscons.jp/joir4yg60-537/`
 
   - 第25回 部会 2021年度 活動方針・部会紹介の説明（総会リハ）\
-    https://www.osscons.jp/jo190vhqf-537/
+    `https://www.osscons.jp/jo190vhqf-537/`
 
 ### セルフZoom部会（2021年）
 
@@ -910,29 +910,29 @@ https://www.osscons.jp/dotNetDevelopmentInfrastructure/
 
 ### 部会メモ（Open棟梁 Wiki）
 
-- [部会メモ（Open棟梁 Wiki）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2)（旧 Open 棟梁 Wiki。再構築の対象外）
+- 部会メモ（Open棟梁 Wiki）（`https://opentouryo.osscons.jp/index.php?部会メモ`）（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### 部会メモ（2020年）
 
-- [部会メモ（2020年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2)（旧 Open 棟梁 Wiki。再構築の対象外）の該当節
+- 部会メモ（2020年）（`https://opentouryo.osscons.jp/index.php?部会メモ`）（旧 Open 棟梁 Wiki。再構築の対象外）の該当節
 
 #### 部会メモ（2021年）
 
-- [部会メモ（2021年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882021%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
+- 部会メモ（2021年）（`https://opentouryo.osscons.jp/index.php?部会メモ（2021年）`）（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### 部会メモ（2022年）
 
-- [部会メモ（2022年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882022%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
+- 部会メモ（2022年）（`https://opentouryo.osscons.jp/index.php?部会メモ（2022年）`）（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### 部会メモ（2023年）
 
-- [部会メモ（2023年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882023%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
+- 部会メモ（2023年）（`https://opentouryo.osscons.jp/index.php?部会メモ（2023年）`）（旧 Open 棟梁 Wiki。再構築の対象外）
 
 #### <del>部会メモ（2024年）</del>
 
 #### 部会メモ（2025年）
 
-- [部会メモ（2025年）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882025%E5%B9%B4%EF%BC%89)（旧 Open 棟梁 Wiki。再構築の対象外）
+- 部会メモ（2025年）（`https://opentouryo.osscons.jp/index.php?部会メモ（2025年）`）（旧 Open 棟梁 Wiki。再構築の対象外）
 
 > **移行メモ**
 >

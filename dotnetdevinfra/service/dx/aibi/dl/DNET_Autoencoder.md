@@ -250,7 +250,7 @@ x をより良く表現する p(X) のパラメタを学習するには、\
 ## 参考
 
 - 深層学習についてのレポート（画像系、CNN画像認識以外）\
-  https://www.osscons.jp/joy1y64w3-537/#_537
+  `https://www.osscons.jp/joy1y64w3-537/#_537`
 
 - YouTube
   - AI教室 AIRS-Lab（[深層学習（deep learning）](DNET_DeepLearning)の該当節を参照）

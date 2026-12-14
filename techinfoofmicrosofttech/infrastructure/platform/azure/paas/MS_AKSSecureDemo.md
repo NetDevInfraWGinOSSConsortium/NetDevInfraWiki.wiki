@@ -1411,7 +1411,7 @@ Pod Template:
 ### OSSC > 開発基盤部会 Blog
 
 - セキュアなプライベートAKS構築が出来たので報告。\
-  https://www.osscons.jp/jo64zcvfj-537/
+  `https://www.osscons.jp/jo64zcvfj-537/`
 
 ---
 

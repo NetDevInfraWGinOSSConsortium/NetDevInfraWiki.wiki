@@ -112,7 +112,7 @@
 
 - **IdP 側のテスト**\
   汎用認証サイトのSAML2連携テスト、.NET Core版へのマージが完了。\
-  https://www.osscons.jp/jo021eogb-537/
+  `https://www.osscons.jp/jo021eogb-537/`
 
 ### Okta Developer
 

@@ -619,7 +619,7 @@ RPA、ローコード / ノーコード等も組み合わせられている。
     - ツール類の開発\
       ・ステップカウント＆カバレッジメジャーの開発\
       ・[開発支援ツール](MS_DevelopmentSupportTools)、\
-      　[開発基盤](https://opentouryo.osscons.jp/index.php?開発基盤とは)の開発や仲介
+      　[開発基盤](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)の開発や仲介
 
     - ドキュメント類の作成\
       ・処理方式設計書\
@@ -633,11 +633,11 @@ RPA、ローコード / ノーコード等も組み合わせられている。
       （[PMP：試験 - 共通、環境、役割](DNET_PMPExamCommon)の該当節を参照）として\
       検討される事が多い。
     - サイマル活動には、\
-      [ドキュメント標準の策定](https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント)や\
-      [開発基盤類の導入](https://opentouryo.osscons.jp/index.php?開発基盤とは)などがある。
+      [ドキュメント標準の策定](`https://opentouryo.osscons.jp/index.php?`ドキュメント標準のポイント)や\
+      [開発基盤類の導入](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)などがある。
 
   - 開発言語や、統合開発環境の知識を活かした\
-    設計実装ノウハウ（[プロジェクト・テンプレート](https://opentouryo.osscons.jp/index.php?プロジェクト・テンプレート)）の提供。
+    設計実装ノウハウ（[プロジェクト・テンプレート](`https://opentouryo.osscons.jp/index.php?`プロジェクト・テンプレート)）の提供。
 
 ### 生産性の考え方
 
@@ -757,7 +757,7 @@ RPA、ローコード / ノーコード等も組み合わせられている。
 
 - システム開発方法論には差別化要素がなく、\
   在って当たり前のモノになって来た。
-  - [ドキュメント標準](https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント)の\
+  - [ドキュメント標準](`https://opentouryo.osscons.jp/index.php?`ドキュメント標準のポイント)の\
     基本形は経年により変化しない。
   - 代わりに、以下の辺りが新規開拓された。
     - 超上流工程の知識・技法を体系化
@@ -952,7 +952,7 @@ RPA、ローコード / ノーコード等も組み合わせられている。
 
 - 生成AI活用による新しい傾向
   - Vibe Coding（技術の新旧を問わずスコープを広げる意味合い）
-  - [ドキュメント標準化ワークフロー](https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント)\
+  - [ドキュメント標準化ワークフロー](`https://opentouryo.osscons.jp/index.php?`ドキュメント標準のポイント)\
     （フォワード＆リバース）
   - ライブラリをAIに学習させた上でチュートリアルなどを実行
 
@@ -998,7 +998,7 @@ QCDよりデマンドサイドへのベネフィット提供が重要になっ�
 - 大規模
   - システム開発方法論
   - [開発支援ツール](MS_DevelopmentSupportTools)、\
-    [開発基盤](https://opentouryo.osscons.jp/index.php?開発基盤とは)の開発
+    [開発基盤](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)の開発
 
 - 小規模
   - [開発支援ツール](MS_DevelopmentSupportTools)類の仲介
@@ -1030,7 +1030,7 @@ QCDよりデマンドサイドへのベネフィット提供が重要になっ�
     - プラットフォーム
     - フレームワーク
     - [開発支援ツール](MS_DevelopmentSupportTools)
-    - [開発基盤](https://opentouryo.osscons.jp/index.php?開発基盤とは)
+    - [開発基盤](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)
 
 ## 参考
 
@@ -1082,44 +1082,44 @@ https://ja.wikipedia.org/wiki/品質管理
   （[プロジェクト選定委員会運営](DNET_ProjectSelectionCommittee)の該当節を参照）
 
 - 業務系ソフトウェア開発の生産性についての話\
-  https://www.osscons.jp/joba6c0jr-537/
+  `https://www.osscons.jp/joba6c0jr-537/`
 
 - 生産技術界隈でBuzzったケド、\
   ダメだった過去の生産性向上施策の一覧\
-  https://www.osscons.jp/joy5hs42t-537/
+  `https://www.osscons.jp/joy5hs42t-537/`
 
 - ドキュメント標準化って\
   どこまで効果あるのか？（生産技術ネタ）\
-  https://www.osscons.jp/jo0jixmdl-537/
+  `https://www.osscons.jp/jo0jixmdl-537/`
 
 - 仲介の必要性は減っているが、\
   求められるレベルは上がっている。話。\
-  https://www.osscons.jp/jo6kw6u35-537/
+  `https://www.osscons.jp/jo6kw6u35-537/`
 
 - 展開計画について考える\
   （外部を巻き込んだ、雰囲気造りをする話）。\
-  https://www.osscons.jp/jozzudbqh-537/
+  `https://www.osscons.jp/jozzudbqh-537/`
 
 - ソフトウェアの生産技術と研究開発の歴史と、その融合。\
-  https://www.osscons.jp/jow7n5vww-537/
+  `https://www.osscons.jp/jow7n5vww-537/`
 
 - ソフトウェア界隈の生産技術部ってどんな仕事してんの？\
-  https://www.osscons.jp/jo2m19jlv-537
+  `https://www.osscons.jp/jo2m19jlv-537`
 
 - 最近の生技は、プロトタイプモデル検証から、ユースケース検証に変化\
-  https://www.osscons.jp/jofei7k1m-537/
+  `https://www.osscons.jp/jofei7k1m-537/`
 
 - 生産性向上施策を検討していた時に捻り出したポエム。\
-  https://www.osscons.jp/jox3tcnbv-537/
+  `https://www.osscons.jp/jox3tcnbv-537/`
 
 - １人＊１ヶ月＝１人月的なリサーチは何故しょぼいのか？的な話。\
-  https://www.osscons.jp/jop1i2ubc-537/
+  `https://www.osscons.jp/jop1i2ubc-537/`
 
 - 「情報の非対称性の破壊」芸の重要性について考える。\
-  https://www.osscons.jp/jonxjlj54-537/
+  `https://www.osscons.jp/jonxjlj54-537/`
 
 - 物理的な動きが減ったことで浮き彫りになったムダ感\
-  https://www.osscons.jp/jo7h1rioe-537/
+  `https://www.osscons.jp/jo7h1rioe-537/`
 
 - 関連
   - OPM関連、開発基盤、共通基盤\

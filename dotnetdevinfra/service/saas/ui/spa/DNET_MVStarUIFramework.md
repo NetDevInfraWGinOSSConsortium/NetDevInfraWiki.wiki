@@ -170,7 +170,7 @@ SPAをラップしてネイティブアプリにしてしまう\
 #### 開発基盤部会 Blog
 
 - HTML / JavaScript / CSSな人を、npmでSPAな方面に引き込むには？\
-  https://www.osscons.jp/jotj393an-537/
+  `https://www.osscons.jp/jotj393an-537/`
 
 > 移行メモ
 >

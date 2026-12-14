@@ -13,12 +13,12 @@
 
 | ポイント | 内容 | 出典（開発基盤部会 Blog） |
 | --- | --- | --- |
-| 開発標準とのフィッティング | ユーザ様の開発標準とフィッティングする提案をベースにする | [Open棟梁と、さまざまな開発標準とのフィッティング案](https://www.osscons.jp/jomanyt0z-537) |
-| ステークホルダーのマネジメント | 提案型営業では、ステークホルダーのマネジメントが要になる | [ユーザ様 向けに提案型営業をしていて思ったこと。](https://www.osscons.jp/joavnz129-537) |
-| 不安の払拭と優位性の明示 | 性能測定結果などで「不安の払拭」と「優位性の明示」を行う | [ユーザ様 向け提案活動で必要となった性能測定結果](https://www.osscons.jp/joh0w2vqn-537) |
-| 変化を促す | 技術の有用性を理解してもらい、「新しいモノに変えたくない」というスタンスから変化を促す | [変えたくないけどオープン化の波。どう対応する？的な話。](https://www.osscons.jp/joe6v0pst-537) |
-| 手段と目的の整合 | 解決すべき問題に向けてテクノロジを選んでいるか。トレンドに乗っているだけだとアンマッチが起きる | [解決すべき問題に向けテクノロジという手段を選択し前進しているか？](https://www.osscons.jp/jo5a7zd28-537/) |
-| 「個」との共生 | 企業であっても、「個」との共生（CSR やコミュニケーション）が重要になっている | [導入（プレ）の際、どんな提案（コミュニケーション）をしているか？](https://www.osscons.jp/jo2g78n1k-537/) |
+| 開発標準とのフィッティング | ユーザ様の開発標準とフィッティングする提案をベースにする | Open棟梁と、さまざまな開発標準とのフィッティング案（`https://www.osscons.jp/jomanyt0z-537`） |
+| ステークホルダーのマネジメント | 提案型営業では、ステークホルダーのマネジメントが要になる | ユーザ様 向けに提案型営業をしていて思ったこと。（`https://www.osscons.jp/joavnz129-537`） |
+| 不安の払拭と優位性の明示 | 性能測定結果などで「不安の払拭」と「優位性の明示」を行う | ユーザ様 向け提案活動で必要となった性能測定結果（`https://www.osscons.jp/joh0w2vqn-537`） |
+| 変化を促す | 技術の有用性を理解してもらい、「新しいモノに変えたくない」というスタンスから変化を促す | 変えたくないけどオープン化の波。どう対応する？的な話。（`https://www.osscons.jp/joe6v0pst-537`） |
+| 手段と目的の整合 | 解決すべき問題に向けてテクノロジを選んでいるか。トレンドに乗っているだけだとアンマッチが起きる | 解決すべき問題に向けテクノロジという手段を選択し前進しているか？（`https://www.osscons.jp/jo5a7zd28-537/`） |
+| 「個」との共生 | 企業であっても、「個」との共生（CSR やコミュニケーション）が重要になっている | 導入（プレ）の際、どんな提案（コミュニケーション）をしているか？（`https://www.osscons.jp/jo2g78n1k-537/`） |
 
 #### コーディング・エージェントを絡めた提案
 
@@ -33,35 +33,35 @@
 
 如何に少数精鋭で良いモノを作るか（良い設計・実装、良いマネジメント、コスト削減努力）に尽きる。
 
-- [10年以上、継続するプロダクト（開発基盤）の設計ポイント](https://www.osscons.jp/jo20ti77y-537)
-- [PMP視点で見る開発基盤開発プロジェクトのマネジメントについて。](https://www.osscons.jp/jort25ufk-537)
+- 10年以上、継続するプロダクト（開発基盤）の設計ポイント（`https://www.osscons.jp/jo20ti77y-537`）
+- PMP視点で見る開発基盤開発プロジェクトのマネジメントについて。（`https://www.osscons.jp/jort25ufk-537`）
 - セルフ・サポート化（[サポートについて](OTR_Support)）
 - ペイライン
-  - [ペイライン上げたらなんもできなくなるので下げる。と言う話。](https://www.osscons.jp/joi8vd2dp-537)
-  - [産み出す価値をペイラインまで上げる。と言う話。](https://www.osscons.jp/jofoui0bg-537)
-  - [結構あるYO！自分でプログラムを組まないとイケナイCASE。](https://www.osscons.jp/jojlmn5kq-537/)
+  - ペイライン上げたらなんもできなくなるので下げる。と言う話。（`https://www.osscons.jp/joi8vd2dp-537`）
+  - 産み出す価値をペイラインまで上げる。と言う話。（`https://www.osscons.jp/jofoui0bg-537`）
+  - 結構あるYO！自分でプログラムを組まないとイケナイCASE。（`https://www.osscons.jp/jojlmn5kq-537/`）
 - DISCON 対策
-  - [某弊コミュニティのdisconリスクへの対応について考える回](https://www.osscons.jp/jo08zvcbz-537/)
-  - [discon話を続ける事になった件について。](https://www.osscons.jp/jonjcsuy4-537/)
+  - 某弊コミュニティのdisconリスクへの対応について考える回（`https://www.osscons.jp/jo08zvcbz-537/`）
+  - discon話を続ける事になった件について。（`https://www.osscons.jp/jonjcsuy4-537/`）
 
 > 少数精鋭で長続きさせる、という課題に対しても、コーディング・エージェントは効く。\
 > Open 棟梁本体の開発自体が、`AGENTS.md` とスキルを整備したうえでエージェントを使って進められている。
 
 ### プロジェクトの背景・起源
 
-- [Open棟梁プロジェクトの取組について。](https://www.osscons.jp/joekupi0t-537)
-- [Open棟梁プロジェクトの背景について。](https://www.osscons.jp/joxn6orp7-537)（生産技術ミッションの QCDF 向上）
+- Open棟梁プロジェクトの取組について。（`https://www.osscons.jp/joekupi0t-537`）
+- Open棟梁プロジェクトの背景について。（`https://www.osscons.jp/joxn6orp7-537`）（生産技術ミッションの QCDF 向上）
 - Open棟梁プロジェクトの起源について。
-  [第 1 回](https://www.osscons.jp/jovhb4u5u-537)・
-  [第 2 回](https://www.osscons.jp/joiwseup2-537)・
-  [第 3 回](https://www.osscons.jp/jovplg4up-537)・
-  [第 4 回](https://www.osscons.jp/jooifez5q-537)
+  第 1 回（`https://www.osscons.jp/jovhb4u5u-537`）・
+  第 2 回（`https://www.osscons.jp/joiwseup2-537`）・
+  第 3 回（`https://www.osscons.jp/jovplg4up-537`）・
+  第 4 回（`https://www.osscons.jp/jooifez5q-537`）
 
 ### イベント開催・参加
 
-- [“Microsoft + OSS” Meetupでライトニング トークをしてきました。](https://www.osscons.jp/joql8elk1-537/)
-- [中堅、中小企業の業務に最適なオープンソース活用セミナー参加報告](https://www.osscons.jp/jo1gelbe5-537/)
-- [OSC 2018 広島 参加報告](https://www.osscons.jp/jo2allmgh-537/)
+- “Microsoft + OSS” Meetupでライトニング トークをしてきました。（`https://www.osscons.jp/joql8elk1-537/`）
+- 中堅、中小企業の業務に最適なオープンソース活用セミナー参加報告（`https://www.osscons.jp/jo1gelbe5-537/`）
+- OSC 2018 広島 参加報告（`https://www.osscons.jp/jo2allmgh-537/`）
 
 ## 参考
 

@@ -326,7 +326,7 @@ http://www.hitachi.co.jp/products/it/lumada/usecase/index.html
 #### Blog
 
 - 最近の生技は、プロトタイプモデル検証から、ユースケース検証に変化\
-  https://www.osscons.jp/jofei7k1m-537/
+  `https://www.osscons.jp/jofei7k1m-537/`
 
 ---
 

@@ -526,64 +526,64 @@ Subsystem & Framework
 
 - ASP.NET Forms認証 vs ASP.NET Identity
 
-### [OSSコンソーシアム > 開発基盤部会 Blog](https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/)
+### OSSコンソーシアム > 開発基盤部会 Blog（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/`）
 
-#### [生産技術界隈でBuzzったケド、ダメだった...](https://www.osscons.jp/joy5hs42t-537/)
+#### 生産技術界隈でBuzzったケド、ダメだった...（`https://www.osscons.jp/joy5hs42t-537/`）
 
-#### [カタストロフィ的芸風について考える。](https://www.osscons.jp/jo4lb1fp9-537/)
+#### カタストロフィ的芸風について考える。（`https://www.osscons.jp/jo4lb1fp9-537/`）
 
 #### UIサブシステム関連（Blog）
 
-- [結局、WebAPIのフロントエンドUIの使いドコロってさぁ。](https://www.osscons.jp/jorwrrjui-537/)
-- [マイクロソフトのUIサブシステムが流行らない説の源はどの辺なのか？](https://www.osscons.jp/jopcgrqrt-537/)
+- 結局、WebAPIのフロントエンドUIの使いドコロってさぁ。（`https://www.osscons.jp/jorwrrjui-537/`）
+- マイクロソフトのUIサブシステムが流行らない説の源はどの辺なのか？（`https://www.osscons.jp/jopcgrqrt-537/`）
 
 #### データ・アクセス関連（Blog）
 
-- [エンプラ界隈でのEntity Framework離れ進んでますね。](https://www.osscons.jp/jowlrb9pr-537/)
+- エンプラ界隈でのEntity Framework離れ進んでますね。（`https://www.osscons.jp/jowlrb9pr-537/`）
 
 #### テスト技法ツール関連（Blog）
 
-- [SIでCIやテスト自動化が、なかなか上手く行かない理由](https://www.osscons.jp/jo46pq2ts-537/)
-- [CIを軽くdisったケド、ライブラリ開発でプラクティスを実践している件。](https://www.osscons.jp/jorwiwj0d-537/)
+- SIでCIやテスト自動化が、なかなか上手く行かない理由（`https://www.osscons.jp/jo46pq2ts-537/`）
+- CIを軽くdisったケド、ライブラリ開発でプラクティスを実践している件。（`https://www.osscons.jp/jorwiwj0d-537/`）
 
 > → , etc.（[CI/CD](MS_CICD)の該当節を参照）
 
 #### プライベート・クラウド関連（Blog）
 
-- [Open PaaS系が某弊界隈で微妙だった件について分析してみた。](https://www.osscons.jp/joqtakc2c-537/)
-- [共通基盤の類は仕訳時？となると、ラストマン戦略が有効では？](https://www.osscons.jp/jobq5vsln-537/)
+- Open PaaS系が某弊界隈で微妙だった件について分析してみた。（`https://www.osscons.jp/joqtakc2c-537/`）
+- 共通基盤の類は仕訳時？となると、ラストマン戦略が有効では？（`https://www.osscons.jp/jobq5vsln-537/`）
 
 > → , etc.（[PMP：PDU - コンピテンシー](DNET_PMPPDUCompetency)の該当節を参照）
 
 #### アーキテクチャ関連（Blog）
 
-- [ガイドライン適用の際はフィッティングが重要な件（リトライ実装の例）](https://www.osscons.jp/joww525n6-537)
-- [生産技術界隈でBuzzったケド、ダメだった...](https://www.osscons.jp/joy5hs42t-537/)
-- [カタストロフィ的芸風について考える。](https://www.osscons.jp/jo4lb1fp9-537/)
-- [DDDに関して思った事（難し過ぎるとOOADの二の舞になるよ。的な話）。](https://www.osscons.jp/jok7exzd5-537/)
-- [ベネフィット人材にとっての反面教師、アーキテクチャ宇宙飛行士。](https://www.osscons.jp/jo1x41s8x-537/)
+- ガイドライン適用の際はフィッティングが重要な件（リトライ実装の例）（`https://www.osscons.jp/joww525n6-537`）
+- 生産技術界隈でBuzzったケド、ダメだった...（`https://www.osscons.jp/joy5hs42t-537/`）
+- カタストロフィ的芸風について考える。（`https://www.osscons.jp/jo4lb1fp9-537/`）
+- DDDに関して思った事（難し過ぎるとOOADの二の舞になるよ。的な話）。（`https://www.osscons.jp/jok7exzd5-537/`）
+- ベネフィット人材にとっての反面教師、アーキテクチャ宇宙飛行士。（`https://www.osscons.jp/jo1x41s8x-537/`）
 
 #### ゲームチェンジやパラダイムシフト
 
 - クラウドネイティブ開発の浸透
-  - [オレオレPKCE実装とマイクロサービスやクラウドネイティブ開発の浸透](https://www.osscons.jp/jom4szpyu-537/)
-  - [クラウドネイティブ開発の浸透と、トークン・チェックのカスタマイズ](https://www.osscons.jp/jospv68kt-537/)
+  - オレオレPKCE実装とマイクロサービスやクラウドネイティブ開発の浸透（`https://www.osscons.jp/jom4szpyu-537/`）
+  - クラウドネイティブ開発の浸透と、トークン・チェックのカスタマイズ（`https://www.osscons.jp/jospv68kt-537/`）
 
-- [ソフトウェアの生産技術と研究開発の歴史と、その融合。](https://www.osscons.jp/jow7n5vww-537/)
-- [オンプレSIが無理ゲーに成り行く世界観。](https://www.osscons.jp/jo2qr4k3i-537/)
-- [デマンドサイドのほうが適切な技術選定が可能である。と言う問題。](https://www.osscons.jp/jokn58aq6-537/)
-- [パッケージとSaaSで、基盤に対するオーナーシップに差がある感。](https://www.osscons.jp/jolohrqmd-537/)
-- [ReactにFragmentのPKCEを実装してて思った事、要件のコンテキストが違う。](https://www.osscons.jp/jo8x24w2i-537/)
-- [今更、受託開発からサービス開発へのゲームチェンジの話](https://www.osscons.jp/jop9sn62a-537/)
+- ソフトウェアの生産技術と研究開発の歴史と、その融合。（`https://www.osscons.jp/jow7n5vww-537/`）
+- オンプレSIが無理ゲーに成り行く世界観。（`https://www.osscons.jp/jo2qr4k3i-537/`）
+- デマンドサイドのほうが適切な技術選定が可能である。と言う問題。（`https://www.osscons.jp/jokn58aq6-537/`）
+- パッケージとSaaSで、基盤に対するオーナーシップに差がある感。（`https://www.osscons.jp/jolohrqmd-537/`）
+- ReactにFragmentのPKCEを実装してて思った事、要件のコンテキストが違う。（`https://www.osscons.jp/jo8x24w2i-537/`）
+- 今更、受託開発からサービス開発へのゲームチェンジの話（`https://www.osscons.jp/jop9sn62a-537/`）
 
 #### 時勢を読む
 
-- [「減らすが勝ち」（価値）の社会になる気がする今日この頃。](https://www.osscons.jp/joz073qqz-537/)
-- [最近の若者が、「会社との距離が重要。」と言う様に...、](https://www.osscons.jp/jo8rdw2qs-537/)
-- [世代を問わず求められていることは、専門性とオーナーシップかも？](https://www.osscons.jp/joz1aahtt-537/)
-- [プロジェクトのプログラム化により淘汰されるサプライサイド](https://www.osscons.jp/jo9ht61ag-537/)
-- [SI事業って今後どうなっていくのか？を考えてみた。](https://www.osscons.jp/jo2v990s6-537/)
-- [基幹系システムのスクラッチ開発が出来なくなる時代が来る（かも）。](https://www.osscons.jp/jom64y1yw-537/)
+- 「減らすが勝ち」（価値）の社会になる気がする今日この頃。（`https://www.osscons.jp/joz073qqz-537/`）
+- 最近の若者が、「会社との距離が重要。」と言う様に...、（`https://www.osscons.jp/jo8rdw2qs-537/`）
+- 世代を問わず求められていることは、専門性とオーナーシップかも？（`https://www.osscons.jp/joz1aahtt-537/`）
+- プロジェクトのプログラム化により淘汰されるサプライサイド（`https://www.osscons.jp/jo9ht61ag-537/`）
+- SI事業って今後どうなっていくのか？を考えてみた。（`https://www.osscons.jp/jo2v990s6-537/`）
+- 基幹系システムのスクラッチ開発が出来なくなる時代が来る（かも）。（`https://www.osscons.jp/jom64y1yw-537/`）
 
 ---
 

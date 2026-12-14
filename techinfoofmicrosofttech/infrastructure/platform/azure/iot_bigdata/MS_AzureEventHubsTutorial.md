@@ -119,7 +119,7 @@ Basic レベル、Standard レベルを選択できるらしい。
       ```
 
     - 参考\
-      ・https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882021%E5%B9%B4%EF%BC%89 \
+      ・`https://opentouryo.osscons.jp/index.php?部会メモ（2021年）` \
       ・https://github.com/OpenTouryoProject/DataPipeline/tree/develop/Gateway/EventHubs/IaC
 
 > **移行メモ（脱字）**: IP アドレス制限のコマンド例が\

@@ -94,7 +94,7 @@ Windows OS付属の簡易的な各種リソース監視ツール。
 
 #### アプリケーション固有ログ
 
-[例えば](https://opentouryo.osscons.jp/index.php?%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7#u9bb0faa)。
+例えば（`https://opentouryo.osscons.jp/index.php?機能一覧#u9bb0faa`）。
 
 ### DB監視
 

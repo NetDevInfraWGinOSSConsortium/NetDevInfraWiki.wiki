@@ -320,7 +320,7 @@ Simple Agentテンプレートは、最も簡単なAgentのサンプル
 - （Wikipedia APIツールの接続を外し）Calculator＋URLツールが接続されている状態で、
 
   - Chat Input：日本の2021年と2024年の夏季オリンピックの金メダル数の合計は？\
-    [https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LangFlowのURLComponentのテスト](https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LangFlow%E3%81%AEURLComponent%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88)
+    `https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?LangFlowのURLComponentのテスト`
 
   - Chat Output：手短で、且つ、正しい情報を取得するため、以下のような情報を出力する。
 

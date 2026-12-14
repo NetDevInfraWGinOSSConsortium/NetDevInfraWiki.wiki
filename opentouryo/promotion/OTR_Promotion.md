@@ -41,7 +41,7 @@
 - [OpenTouryoProject - GitHub](https://github.com/OpenTouryoProject)
 - [NuGet Gallery | Packages matching OpenTouryo](https://www.nuget.org/packages?q=OpenTouryo)
 - [Open棟梁 - YouTube](https://www.youtube.com/playlist?list=PLBLCf3w5hsJcniuqCDE1U_p7_SHmWnHV5)
-- [開発基盤部会 Blog - OSSコンソーシアム](https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/)
+- 開発基盤部会 Blog - OSSコンソーシアム（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/`）
 
 ---
 

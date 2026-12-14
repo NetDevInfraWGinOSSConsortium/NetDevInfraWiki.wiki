@@ -285,13 +285,13 @@
     https://www.defense.gov/News/News-Stories/Article/Article/2432855/milley-makes-case-for-us-military-keeping-up-with-global-technology-changes/
 
   - 2021年以後の世界とICTみたいな話
-    - （１）：https://www.osscons.jp/jopwdfi9c-537/
-    - （２）：https://www.osscons.jp/jowv9o7fi-537/
-    - （３）：https://www.osscons.jp/jogsila9z-537/
-    - （４）：https://www.osscons.jp/joy6bucja-537/
-    - （５）：https://www.osscons.jp/jok2n0kzg-537/
-    - （６）：https://www.osscons.jp/jooevkef1-537/
-    - （７）：https://www.osscons.jp/jo17kszpq-537/
+    - （１）：`https://www.osscons.jp/jopwdfi9c-537/`
+    - （２）：`https://www.osscons.jp/jowv9o7fi-537/`
+    - （３）：`https://www.osscons.jp/jogsila9z-537/`
+    - （４）：`https://www.osscons.jp/joy6bucja-537/`
+    - （５）：`https://www.osscons.jp/jok2n0kzg-537/`
+    - （６）：`https://www.osscons.jp/jooevkef1-537/`
+    - （７）：`https://www.osscons.jp/jo17kszpq-537/`
 
 #### 911、CIA説
 

@@ -375,14 +375,14 @@ ASP.NET のビルドシステムに [npm](DNET_npm) を使用している場合�
 #### Visual Studioや.NETのバージョンアップの度に苦しむ
 
 - ビルド・システム問題\
-  https://www.osscons.jp/joc41qz48-537/
+  `https://www.osscons.jp/joc41qz48-537/`
 
 - Startupクラス修正問題\
-  https://www.osscons.jp/jo7bdq086-537/
+  `https://www.osscons.jp/jo7bdq086-537/`
 
 #### 「Open棟梁」を.NET Core 3.0 から、3.1 へアップグレードしてみる。
 
-https://www.osscons.jp/jov00r1c7-537/
+`https://www.osscons.jp/jov00r1c7-537/`
 
 ---
 

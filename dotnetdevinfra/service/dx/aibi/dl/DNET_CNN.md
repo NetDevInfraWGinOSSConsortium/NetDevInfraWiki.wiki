@@ -759,7 +759,7 @@ https://nisshingeppo.com/ai/whats-deconvolution/
 ## 参考
 
 - コンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
 
   - 深層学習についてのレポート（CNN編）\
     https://1drv.ms/p/s!Amfs5caPP9r5jlAZEt6cg2zg_2cU

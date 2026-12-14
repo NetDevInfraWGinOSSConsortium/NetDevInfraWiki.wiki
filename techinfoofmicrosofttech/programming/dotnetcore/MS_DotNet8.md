@@ -38,7 +38,7 @@
 - `System.Data.SqlClient`（.NET Fx 側でもワーニング）→ `Microsoft.Data.SqlClient`
 - その他、一部の OSS の .NET Fx 側の非サポートが始まっている。
 
-- 参考：[（2025年）4-6月 セルフ＆オフライン部会（第42-44回）](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882025%E5%B9%B4%EF%BC%89)
+- 参考：（2025年）4-6月 セルフ＆オフライン部会（第42-44回）（`https://opentouryo.osscons.jp/index.php?部会メモ（2025年）`）
 
 > **移行メモ（補足）**: `BinaryFormatter` は .NET 8 では\
 > **「既定で無効かつコンパイル警告（`SYSLIB0011`）」** の段階で、\

@@ -400,7 +400,7 @@ LLMのセーフティガードレールを迂回し、非倫理的な内容を�
 ## 参考
 
 - 深層学習についてのレポート（LLM編）\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 - プロンプトエンジニアリングとは？ChatGPTで代表的な12個のプロンプトを実演！\
   https://aismiley.co.jp/ai_news/what-is-prompt-engineering/

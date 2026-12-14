@@ -99,7 +99,7 @@
 ## 参考
 
 - ガイドライン適用の際はフィッティングが重要な件（リトライ実装の例） - OSS コンソーシアム\
-  https://www.osscons.jp/joww525n6-537/#_537
+  `https://www.osscons.jp/joww525n6-537/#_537`
 
 ### Microsoft Learn
 

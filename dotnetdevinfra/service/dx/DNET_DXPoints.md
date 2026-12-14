@@ -325,65 +325,65 @@ LAERモデル
 #### Blog
 
 - 今後の予定をメモしてみました。\
-  https://www.osscons.jp/joe5n9qnb-537/
+  `https://www.osscons.jp/joe5n9qnb-537/`
 
 - ビッグデータ関連の技術リサーチをして思ったこと。\
-  https://www.osscons.jp/joxnbsufd-537/
+  `https://www.osscons.jp/joxnbsufd-537/`
 
 - 弱点分析で明らかになる「...で、なにやる？」問題\
-  https://www.osscons.jp/jof1vo0qv-537/
+  `https://www.osscons.jp/jof1vo0qv-537/`
 
 - 内製化の波って、ユーザ側にPOが立つ所から始まるんじゃない？\
-  https://www.osscons.jp/jop9i2xq3-537/
+  `https://www.osscons.jp/jop9i2xq3-537/`
 
 - 「DXが既定路線」的な雰囲気は、一体、誰が醸し出しているのか？\
-  https://www.osscons.jp/jos0ujyr6-537/
+  `https://www.osscons.jp/jos0ujyr6-537/`
 
 - Elastic Stackをスタック＆コラボの事例として研究する
-  - （１）：https://www.osscons.jp/jot0xhxkv-537/
-  - （２）：https://www.osscons.jp/jokr7q4qq-537/
-  - （３）：https://www.osscons.jp/jopie3zid-537/
+  - （１）：`https://www.osscons.jp/jot0xhxkv-537/`
+  - （２）：`https://www.osscons.jp/jokr7q4qq-537/`
+  - （３）：`https://www.osscons.jp/jopie3zid-537/`
 
 - 最近の生技は、プロトタイプモデル検証から、ユースケース検証に変化\
-  https://www.osscons.jp/jofei7k1m-537/
+  `https://www.osscons.jp/jofei7k1m-537/`
 
 - 今期のDX系のスタック＆コラボレーションを段階的詳細化する。\
-  https://www.osscons.jp/jo74ru4oq-537/
+  `https://www.osscons.jp/jo74ru4oq-537/`
 
 - モジュラー・アーキテクチャとジョブ型雇用でトランスフォーメーション\
-  https://www.osscons.jp/joln323p5-537/
+  `https://www.osscons.jp/joln323p5-537/`
 
 - ...を体系的に説明する説明会向けコンテンツ。
   - DockerとK8s\
-    https://www.osscons.jp/jo0czb0qu-537/
+    `https://www.osscons.jp/jo0czb0qu-537/`
   - DX\
-    https://www.osscons.jp/joo6fh11o-537/
+    `https://www.osscons.jp/joo6fh11o-537/`
 
 - で、「一人、デジタル・イニシアティブ実⾏体制」ってどうやんねん。\
-  https://www.osscons.jp/jo5caq1up-537/
+  `https://www.osscons.jp/jo5caq1up-537/`
 
 - デマンドサイド主導のDX、\
   サプライサイドにも戦略は必要よ。\
-  https://www.osscons.jp/jo6gufsng-537/
+  `https://www.osscons.jp/jo6gufsng-537/`
 
 - .NET Core On Docker On Rasbianをヤッてみた感想。\
-  https://www.osscons.jp/johlgb4bm-537/
+  `https://www.osscons.jp/johlgb4bm-537/`
 
 - 2019年度から検討をはじめた、\
   新ネタの企画状況（2021年度計画）。\
-  https://www.osscons.jp/jo37qm7lr-537/
+  `https://www.osscons.jp/jo37qm7lr-537/`
 
 - IoTとかDX関連のリサーチを行っていて思ったこと。\
-  https://www.osscons.jp/jozhj2eu6-537/
+  `https://www.osscons.jp/jozhj2eu6-537/`
 
 - アジャイル
 
   - 適応型ライフサイクル（アジャイル）について思う事
-    - １：https://www.osscons.jp/jo1jwmjq0-537/
-    - ２：https://www.osscons.jp/jo8wna3wv-537/
+    - １：`https://www.osscons.jp/jo1jwmjq0-537/`
+    - ２：`https://www.osscons.jp/jo8wna3wv-537/`
 
   - 「アジャイル概説と適用のポイント」を 聞いてきた\
-    https://www.osscons.jp/jo1ek2s0u-537/
+    `https://www.osscons.jp/jo1ek2s0u-537/`
 
 - 関連
 
@@ -402,23 +402,23 @@ LAERモデル
 - 配管工おじさん
 
   - 最近、話題になった「配管工」問題についての言及。\
-    https://www.osscons.jp/joadgp2ut-537/
+    `https://www.osscons.jp/joadgp2ut-537/`
 
   - 配管工ランキングを書いてみたケド、ミッション次第と言う感じ。\
-    https://www.osscons.jp/johbgswa8-537/
+    `https://www.osscons.jp/johbgswa8-537/`
 
   - 次世代「項目移送おじさん」としての「配管工おじさん」爆誕の予感\
-    https://www.osscons.jp/jo3u1oxx5-537/
+    `https://www.osscons.jp/jo3u1oxx5-537/`
 
   - .NET for Apache Sparkで見えた、配管工おじさん入門への道
     - （１）\
-      https://www.osscons.jp/joj7rztvv-537/
+      `https://www.osscons.jp/joj7rztvv-537/`
     - （２）\
-      https://www.osscons.jp/jo3mlxuqw-537/
+      `https://www.osscons.jp/jo3mlxuqw-537/`
     - （３）\
-      https://www.osscons.jp/jofhxaho0-537/
+      `https://www.osscons.jp/jofhxaho0-537/`
     - （４）\
-      https://www.osscons.jp/jo0qukdfk-537/
+      `https://www.osscons.jp/jo0qukdfk-537/`
 
 ---
 

@@ -736,7 +736,7 @@ Docker Desktop は、Docker Desktop for Windows で、Windows コンテナもサ
 上手く行かなかった。
 
 - プログラム・サービス一式をDocker Compose化した。 - OSSコンソーシアム\
-  https://www.osscons.jp/jo99tfumm-537/#_537
+  `https://www.osscons.jp/jo99tfumm-537/#_537`
 
 ### ココまでで解った事。
 
@@ -750,7 +750,7 @@ Docker Desktop は、Docker Desktop for Windows で、Windows コンテナもサ
 - その後、networks でブリッジさせると上手く行く事が解った。
   - 第0.5回 セルフZoom 部会 - OSSコンソーシアム\
     ２つのDocker Composeを統合・分割する。\
-    https://www.osscons.jp/jogfiigaw-537/
+    `https://www.osscons.jp/jogfiigaw-537/`
 
 > **補足（Compose を分割して `networks` で繋ぐ作法）**: 作者が到達した\
 > この解は**現在も定石**である。書き方を明示しておく。
@@ -810,7 +810,7 @@ K8s で実行。
 上手く行かなかった。
 
 - プログラム・サービス一式をDocker Compose化した。 - OSSコンソーシアム\
-  https://www.osscons.jp/jo99tfumm-537/#_537
+  `https://www.osscons.jp/jo99tfumm-537/#_537`
 
 ### ココまでで解った事。
 
@@ -1029,9 +1029,9 @@ https://github.com/daisukenishino2/EvaluateAspNetCoreOnK8s/tree/master/MVC_Sampl
 
 - Docker for Windows上で Docker Composeでテストし、Open PaaSにデプロイできる。
   - その１\
-    https://www.osscons.jp/joweexgq6-537/
+    `https://www.osscons.jp/joweexgq6-537/`
   - その２\
-    https://www.osscons.jp/jo6610sfd-537/
+    `https://www.osscons.jp/jo6610sfd-537/`
 
 #### Wiki
 

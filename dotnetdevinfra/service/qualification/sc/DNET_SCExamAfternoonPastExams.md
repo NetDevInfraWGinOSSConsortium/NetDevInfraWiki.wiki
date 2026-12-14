@@ -380,7 +380,7 @@
       ・Secure属性：HTTPSの時ダケ送出\
       ・HttpOnly属性：JSアクセス不可能
 
-    - [オープン・リダイレクタ](https://www.google.com/search?q=site%3Aosscons.jp+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%E3%82%BF)対策は、\
+    - オープン・リダイレクタ対策は、\
       ホワイトリストの完全一致（これはOAuth2でやったね）。
 
     - ブラウザによっては、XSSフィルタ機能があり、\

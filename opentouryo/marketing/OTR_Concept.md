@@ -116,9 +116,9 @@ V1 の当時の図である。製品の機能の説明は、現在の[機能一�
   - [Open棟梁機能紹介 v02-00](https://www.slideshare.net/daisukenishino/open-0150)
   - [Open棟梁 v02-00 コンセプト](https://www.slideshare.net/daisukenishino/open-v02-00)
 - OSSコンソーシアム 開発基盤部会 Blog
-  - [Open棟梁2.0 迅速なスタートアップの立ち上げを実現する（第1回）](https://www.osscons.jp/joltwvyc1-537/)
-  - [サービス開発基盤で、どんなサービスを開発できる？（第2回）](https://www.osscons.jp/jo24f2khj-537/)
-  - [SoRとSoEを融合させる、企業向けシステム開発基盤（第3回）](https://www.osscons.jp/jo9proccg-537/)
+  - Open棟梁2.0 迅速なスタートアップの立ち上げを実現する（第1回）（`https://www.osscons.jp/joltwvyc1-537/`）
+  - サービス開発基盤で、どんなサービスを開発できる？（第2回）（`https://www.osscons.jp/jo24f2khj-537/`）
+  - SoRとSoEを融合させる、企業向けシステム開発基盤（第3回）（`https://www.osscons.jp/jo9proccg-537/`）
 
 ---
 

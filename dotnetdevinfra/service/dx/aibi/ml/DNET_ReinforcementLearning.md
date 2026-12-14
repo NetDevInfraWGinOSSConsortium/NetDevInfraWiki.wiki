@@ -50,7 +50,7 @@
 ## 参考
 
 - コンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joy1y64w3-537
+  `https://www.osscons.jp/joy1y64w3-537`
   - 深層学習についてのレポート（強化学習、深層強化学習）\
     https://1drv.ms/p/s!Amfs5caPP9r5kDBBIzKQ-QAF1tWl
   - 機械学習・深層学習についてのNotebook\

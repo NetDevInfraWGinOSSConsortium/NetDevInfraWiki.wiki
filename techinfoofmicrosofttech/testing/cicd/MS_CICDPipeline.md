@@ -95,7 +95,7 @@ Azure の機能として提供される、[CI/CD](MS_CICD) パイプライン。
 
 ### OSSコンソーシアム
 
-- [GitHub Actionsの導入を考えてみた（...が、...）。](https://www.osscons.jp/jox8w22xj-537/#_537)
+- GitHub Actionsの導入を考えてみた（...が、...）。（`https://www.osscons.jp/jox8w22xj-537/#_537`）
 
 ---
 

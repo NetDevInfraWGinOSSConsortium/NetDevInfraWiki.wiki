@@ -175,37 +175,37 @@ https://ja.wikipedia.org/wiki/ジョエル・スポルスキ
 
 - 生産技術界隈でBuzzったケド、\
   ダメだった過去の生産性向上施策の一覧\
-  https://www.osscons.jp/joy5hs42t-537/
+  `https://www.osscons.jp/joy5hs42t-537/`
 
 - 「技術の消費者」\
   （テクノロジー・コンシューマー）の話\
-  https://www.osscons.jp/joz15apje-537/
+  `https://www.osscons.jp/joz15apje-537/`
 
 - 新技術導入とか言うアレに対してチョット思った事を書いた。\
-  https://www.osscons.jp/joyscfx4b-537/
+  `https://www.osscons.jp/joyscfx4b-537/`
 
 - DDDに関して思った事\
   （難し過ぎるとOOADの二の舞になるよ。的な話）。\
-  https://www.osscons.jp/jok7exzd5-537/
+  `https://www.osscons.jp/jok7exzd5-537/`
 
 - ベネフィット人材にとっての反面教師、\
   アーキテクチャ宇宙飛行士とは？\
-  https://www.osscons.jp/jo1x41s8x-537/
+  `https://www.osscons.jp/jo1x41s8x-537/`
 
 - カタストロフィ
 
   - 右肩下がりが生むカタストロフィ。\
     小忠実(コマメ)に変化するとイイ。\
-    https://www.osscons.jp/job3rg5iz-537/
+    `https://www.osscons.jp/job3rg5iz-537/`
 
   - カタストロフィ的芸風について考える。\
-    https://www.osscons.jp/jo4lb1fp9-537/
+    `https://www.osscons.jp/jo4lb1fp9-537/`
 
   - 一方で「若者のカタストロフィ芸」という問題もあるのだが...、\
-    https://www.osscons.jp/jo1hyewe6-537/
+    `https://www.osscons.jp/jo1hyewe6-537/`
 
   - カタストロフィ芸が難しくなってきている理由について語る。\
-    https://www.osscons.jp/joz8pti6w-537/
+    `https://www.osscons.jp/joz8pti6w-537/`
 
 - 関連
   - [クリーン・アーキテクチャ](DNET_CleanArchitecture)

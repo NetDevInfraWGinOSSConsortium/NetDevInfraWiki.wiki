@@ -57,7 +57,7 @@
 - [静的パラメタライズド・クエリ](OTR_StaticParameterizedQuery)
 - [Tutorial_DPQ_analytical_tool.ja - OpenTouryo Wiki](https://github.com/OpenTouryoProject/OpenTouryo/wiki/Tutorial_DPQ_analytical_tool.ja)
 - [Demo: dynamic parametrized query analysis tool of Open棟梁 - YouTube](https://www.youtube.com/watch?v=6_8baBTVcRM)
-- [クエリビルダ、SQLビルダ、クエリデザイナ、SQLデザイナ等のツール - OSSコンソーシアム](https://www.osscons.jp/jotqgw9za-537/)
+- クエリビルダ、SQLビルダ、クエリデザイナ、SQLデザイナ等のツール - OSSコンソーシアム（`https://www.osscons.jp/jotqgw9za-537/`）
 
 ---
 

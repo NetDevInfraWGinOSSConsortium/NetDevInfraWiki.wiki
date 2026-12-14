@@ -229,7 +229,7 @@ https://github.com/AileenNielsen/TimeSeriesAnalysisWithPython/blob/master/data/A
 ## 参考
 
 - 作成中のコンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
 
 - [scikit-learn](DNET_ScikitLearn)
 - [TensorFlow・Keras](DNET_TensorFlowKeras)

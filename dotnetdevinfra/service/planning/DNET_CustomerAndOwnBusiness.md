@@ -129,19 +129,19 @@
 ### OSSコンソーシアム
 
 - ポートフォリオを読みプログラムを造り込む準備をする。\
-  https://www.osscons.jp/jo6hgeb0j-537/
+  `https://www.osscons.jp/jo6hgeb0j-537/`
 
 - セグメンテーション（マーケティング）のプラクティスをしてみた。\
-  https://www.osscons.jp/joia5y22a-537/
+  `https://www.osscons.jp/joia5y22a-537/`
 
 - マーケティングやってて思った。プロダクト開発でも超上流が大切。\
-  https://www.osscons.jp/jo9gcd1l2-537/
+  `https://www.osscons.jp/jo9gcd1l2-537/`
 
 - 「項おじ」系飽きた感（...と言うか投資対象じゃ無い感）。\
-  https://www.osscons.jp/joz9nsxz0-537/
+  `https://www.osscons.jp/joz9nsxz0-537/`
 
 - 世間の「売れ筋」が、自社事業ドメインにフィットしていない場合の話。\
-  https://www.osscons.jp/joyc08e1v-537/
+  `https://www.osscons.jp/joyc08e1v-537/`
 
 ---
 

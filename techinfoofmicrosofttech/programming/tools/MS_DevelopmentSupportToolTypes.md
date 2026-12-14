@@ -10,7 +10,7 @@
 
 - 参考
   - 開発支援ツールとは？ その種類と特徴を、まとめてみした。 - OSSコンソーシアム\
-    https://www.osscons.jp/jowaxn8yr-537/
+    `https://www.osscons.jp/jowaxn8yr-537/`
 
 ## IDE
 
@@ -468,7 +468,7 @@ Dynamics CRM とアーキテクチャが異なる。
   http://www.itmedia.co.jp/im/articles/1109/09/news128.html
 
 - 統合CASEツールの類は何故、廃れたのか？ - OSSコンソーシアム\
-  https://www.osscons.jp/joeii3bn2-537/
+  `https://www.osscons.jp/joeii3bn2-537/`
 
 > **補足（CASE ツールが遺したもの）**: 統合 CASE ツールは廃れたが、\
 > **個々の要素は現在も別の形で生きている**。

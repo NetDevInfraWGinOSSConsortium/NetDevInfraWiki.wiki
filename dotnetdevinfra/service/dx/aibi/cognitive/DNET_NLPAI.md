@@ -1043,7 +1043,7 @@ Web検索で仕事が変化したように、LLMでも変化するものと考�
 ## 参考
 
 - コンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
   - 深層学習についてのレポート（LLM編）\
     https://1drv.ms/p/s!Amfs5caPP9r5kAtLiKqOHge-zTzs
   - 機械学習・深層学習についてのNotebook\

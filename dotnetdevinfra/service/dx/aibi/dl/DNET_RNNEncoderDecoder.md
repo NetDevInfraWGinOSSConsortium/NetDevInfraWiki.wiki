@@ -261,7 +261,7 @@ Attention については[言語処理（AI）](DNET_NLPAI)の該当節も参照
 ## 参考
 
 - 深層学習についてのレポート（RNN編）（LLM編）\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 ### ゼロつく２
 

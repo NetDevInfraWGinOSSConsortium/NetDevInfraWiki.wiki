@@ -133,7 +133,7 @@ OSS、Webサービス隆盛の要因の一つにもなっているものと考�
 - [CI（継続的インテグレーション）](MS_CI)
 - [CD（継続的デリバリー）](MS_CD)
 
-### [テスト自動化について - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?%E3%83%86%E3%82%B9%E3%83%88%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+### テスト自動化について - Open 棟梁 Wiki（`https://opentouryo.osscons.jp/index.php?テスト自動化について`）
 
 ---
 

@@ -83,11 +83,11 @@ Asakusa Framework のバッチアプリケーション開発をサポートす�
 
 ### OSSコンソーシアム > asakusafw部会
 
-https://www.osscons.jp/asakusafw
+`https://www.osscons.jp/asakusafw`
 
 #### セミナー資料＆成果物 キャビネット
 
-https://www.osscons.jp/asakusafw/files/
+`https://www.osscons.jp/asakusafw/files/`
 
 > **移行メモ**
 >

@@ -47,11 +47,11 @@
 
 #### 開発基盤部会 Blog
 
-- [SIでCIやテスト自動化が、なかなか上手く行かない理由](https://www.osscons.jp/jo46pq2ts-537/)
-- [CIを軽くdisったケド、ライブラリ開発でプラクティスを実践している件。](https://www.osscons.jp/jorwiwj0d-537/)
-- [GitHub Actionsの導入を考えてみた（...が、...）。](https://www.osscons.jp/jox8w22xj-537/)
-- [GitLab CI、GitHub Actionsの理解が進んだケド、（結局の所）batでタスクを流せば良くない？](https://www.osscons.jp/jo0ku590w-537/)
-- [第8回 部会 あまり慣例に従ってないCI/CD実践例のご紹介。](https://www.osscons.jp/jo0wmbkc8-537/)
+- SIでCIやテスト自動化が、なかなか上手く行かない理由（`https://www.osscons.jp/jo46pq2ts-537/`）
+- CIを軽くdisったケド、ライブラリ開発でプラクティスを実践している件。（`https://www.osscons.jp/jorwiwj0d-537/`）
+- GitHub Actionsの導入を考えてみた（...が、...）。（`https://www.osscons.jp/jox8w22xj-537/`）
+- GitLab CI、GitHub Actionsの理解が進んだケド、（結局の所）batでタスクを流せば良くない？（`https://www.osscons.jp/jo0ku590w-537/`）
+- 第8回 部会 あまり慣例に従ってないCI/CD実践例のご紹介。（`https://www.osscons.jp/jo0wmbkc8-537/`）
 
 ---
 

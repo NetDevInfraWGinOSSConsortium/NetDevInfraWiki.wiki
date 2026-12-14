@@ -141,7 +141,7 @@ IDE を中心とした言語・ライブラリ・開発ツールのエコシス�
   - [DI](MS_DI) & [AOP](MS_AOP) や OOP の技術を使用して、共通化とその呼出を行う。
 
 - 事例
-  - [Open棟梁](http://opentouryo.osscons.jp/) は、初期からこの設計思想で開発されている。\
+  - Open棟梁（`http://opentouryo.osscons.jp/`） は、初期からこの設計思想で開発されている。\
     また、IDE と同様に、設計情報（デザイナ操作、スキーマ定義）型の自動生成方式\
     （[開発支援ツールの自動生成方式](MS_DevSupportToolCodeGen)）を採用している。
 
@@ -347,7 +347,7 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
 
 #### Wiki
 
-- [Open棟梁](http://opentouryo.osscons.jp/)
+- Open棟梁（`http://opentouryo.osscons.jp/`）
   - [ランタイム・フレームワーク](OTR_RuntimeFramework)
   - [プロジェクト・テンプレート](OTR_ProjectTemplate)
   - [開発基盤とは](OTR_WhatIsDevelopmentInfrastructure)
@@ -360,35 +360,35 @@ ST（セグメンテーション・ターゲティング）ぐらいは、\
 #### Blog
 
 - 開発支援ツールとは？ その種類と特徴を、まとめてみした。\
-  https://www.osscons.jp/jowaxn8yr-537/
+  `https://www.osscons.jp/jowaxn8yr-537/`
 
   > そもそも、開発支援ツールとは？
 
 - 自動生成 ⇔ ランタイム・ライブラリ\
   という開発基盤の方式変遷の話。\
-  https://www.osscons.jp/jo2blwgfh-537/
+  `https://www.osscons.jp/jo2blwgfh-537/`
 
   > 開発基盤の方式変遷の話、最近は、\
   > リポジトリや Excel 設計書からの自動生成が廃れ気味です。
 
 - 本質的なエンジニアリング・ツール？\
   テンプレートについて再考する。\
-  https://www.osscons.jp/josbadhor-537/
+  `https://www.osscons.jp/josbadhor-537/`
 
   > 最近は「 IDE + テンプレート + パッケージ」方式が強力。
 
 - 最近重宝している開発環境、ツール、ライブラリなどの紹介\
-  https://www.osscons.jp/jo0gmt3qu-537
+  `https://www.osscons.jp/jo0gmt3qu-537`
 
   > 最近重宝している開発環境、ツール、ライブラリなどを紹介します。
 
 - 統合CASEツールの類は何故、廃れたのか？\
-  https://www.osscons.jp/joeii3bn2-537/
+  `https://www.osscons.jp/joeii3bn2-537/`
 
   > 技術トレンドと、開発支援ツールの盛衰の一例。
 
 - そろそろノーコード・ローコードについて言及しておく。\
-  https://www.osscons.jp/jonn28s49-537/
+  `https://www.osscons.jp/jonn28s49-537/`
 
   > 最近流行りのノーコード・ローコード、RPA と同じで、新しいモノではない。
 

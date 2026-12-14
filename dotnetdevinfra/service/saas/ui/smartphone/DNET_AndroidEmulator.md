@@ -91,7 +91,7 @@ IDEやエミュレータなど環境によって様々
   - IIS Express ---> IISホストへ変更するか、
   - 設定で、IIS Expressを外部アクセス可能にしておく。
     - Open 棟梁の使い方（実践編）第2回 - OSSコンソーシアム\
-      https://www.osscons.jp/jo8zq1hj9-537/#_537
+      `https://www.osscons.jp/jo8zq1hj9-537/#_537`
 
 #### Android Studio環境
 

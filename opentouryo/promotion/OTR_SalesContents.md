@@ -15,8 +15,8 @@
 
 #### コミュニティ
 
-- [OSSコンソーシアム](https://www.osscons.jp/)
-  - [開発基盤部会 - OSSコンソーシアム](https://www.osscons.jp/dotNetDevelopmentInfrastructure/)
+- OSSコンソーシアム（`https://www.osscons.jp/`）
+  - 開発基盤部会 - OSSコンソーシアム（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/`）
 - GitHub 上の Organization：[OpenTouryoProject](https://github.com/OpenTouryoProject)（[GitHub上の成果物](OTR_GitHubRepositories)）
 
 #### オンライン・サポート情報
@@ -33,7 +33,7 @@
 
 | 種類 | リンク | 備考 |
 | --- | --- | --- |
-| 部会ブログ | [開発基盤部会 Blog - OSSコンソーシアム](https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/) | |
+| 部会ブログ | 開発基盤部会 Blog - OSSコンソーシアム（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/Blog/`） | |
 | NuGet | [NuGet Gallery - OpenTouryo](https://www.nuget.org/packages?q=OpenTouryo) | 2017 年 10 月から登録。ダウンロード件数から開発のアクティビティを観測できる |
 | SlideShare | [Presentations on SlideShare](https://www.slideshare.net/daisukenishino/presentations) | 概要説明・機能紹介・コンセプト資料 |
 | YouTube | [Open棟梁 - YouTube](https://www.youtube.com/playlist?list=PLBLCf3w5hsJcniuqCDE1U_p7_SHmWnHV5) | [動画コンテンツ](OTR_VideoContents) |

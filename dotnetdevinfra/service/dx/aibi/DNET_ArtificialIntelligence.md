@@ -790,7 +790,7 @@ AI自身が学習する仕組みに、[機械学習と深層学習](#機械学�
   https://atmarkit.itmedia.co.jp/ait/series/14323/
 
 - 作成中のコンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
 
 ### Qiita
 

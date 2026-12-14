@@ -60,7 +60,7 @@
 
 #### 車輪の再開発（経緯）
 
-- [ランタイム・フレームワーク](https://opentouryo.osscons.jp/index.php?%E3%83%A9%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%BB%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)と同一のレイヤを開発するケース
+- ランタイム・フレームワーク（`https://opentouryo.osscons.jp/index.php?ランタイム・フレームワーク`）と同一のレイヤを開発するケース
   - .NET系は純正品の完成度が高く、コレの開発をヤルことは殆どなかったが、
   - 黎明期のJavaでは、フレームワークが乱立した時代があった模様。
 
@@ -87,7 +87,7 @@
 
   > 等が考えられる。
 
-- [開発基盤](https://opentouryo.osscons.jp/index.php?%E9%96%8B%E7%99%BA%E5%9F%BA%E7%9B%A4%E3%81%A8%E3%81%AF)の開発などはこのケースに該当する。
+- 開発基盤（`https://opentouryo.osscons.jp/index.php?開発基盤とは`）の開発などはこのケースに該当する。
 
 ### オレオレ・フレームワークの十分条件
 
@@ -127,25 +127,25 @@
 #### 開発基盤部会 Blog
 
 - 結局オレオレ・フレームワークってどんなモノ？定義を明確にしてみた。\
-  https://www.osscons.jp/jows0y6mi-537/
+  `https://www.osscons.jp/jows0y6mi-537/`
 
 - タイムライン上で「自作フレームワーク」的な文字列を観測した件。\
-  https://www.osscons.jp/jozpkgczv-537/
+  `https://www.osscons.jp/jozpkgczv-537/`
 
 - 使いやすいフレームワークって、どうやって開発するの？\
-  https://www.osscons.jp/jonpyeir0-537/
+  `https://www.osscons.jp/jonpyeir0-537/`
 
 - ランタイム・フレームワークについて少々、思ったことを書く。\
-  https://www.osscons.jp/jodumpwiu-537/
+  `https://www.osscons.jp/jodumpwiu-537/`
 
 - 第三のオレオレ産地は、パッケージ、SIテンプレート（基盤実装）かも。\
-  https://www.osscons.jp/joz3vkccu-537/
+  `https://www.osscons.jp/joz3vkccu-537/`
 
 - オレオレ・フレームワーク ならぬ オレオレ・プラットフォーム的な。\
-  https://www.osscons.jp/jopt8sb31-537/
+  `https://www.osscons.jp/jopt8sb31-537/`
 
 - オレがフレームワークと言うかエンジニアリングがオレ（的な極地\
-  https://www.osscons.jp/jowangap0-537/
+  `https://www.osscons.jp/jowangap0-537/`
 
 > **移行メモ**
 >

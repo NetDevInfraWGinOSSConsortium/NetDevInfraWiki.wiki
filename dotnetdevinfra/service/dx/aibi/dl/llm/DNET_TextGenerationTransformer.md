@@ -946,7 +946,7 @@ Udemyの英語版は、公開コンテンツ（GitHub）もあるしなかなか
 ## 参考
 
 - 深層学習についてのレポート（LLM編）\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 - 【図解】誰でもわかるTransformer入門！\
   凄さ・仕組みをわかりやすく解説 - すえつぐのNLP&LLM\

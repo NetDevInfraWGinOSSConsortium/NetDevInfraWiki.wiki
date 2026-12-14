@@ -132,7 +132,7 @@
   https://www.kaizenprogrammer.com/entry/2019/08/18/205010#GitHub-Actions-%E3%81%A8-Azure-Pipelines
 
 - GitHub Actionsの導入を考えてみた（...が、...）。 - OSSコンソーシアム\
-  https://www.osscons.jp/jox8w22xj-537/
+  `https://www.osscons.jp/jox8w22xj-537/`
 
 > **補足（一次情報）**: 公式ドキュメントは以下。
 >

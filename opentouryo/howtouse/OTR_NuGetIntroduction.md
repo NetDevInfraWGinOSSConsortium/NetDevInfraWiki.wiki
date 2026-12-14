@@ -72,8 +72,8 @@ Open 棟梁のライブラリは NuGet に登録されており、パッケー�
 - [Open棟梁のバージョン番号付与ポリシー](OTR_VersioningPolicy)
 - [NuGet](MS_NuGet)
 - [NuGetパッケージの開発と公開](MS_NuGetPackageDevelopment)
-- [Open棟梁のNuGetダウンロード数が1,000に到達しました。 - OSSコンソーシアム](https://www.osscons.jp/jol3lq7ue-537/)
-- [エンプラPJでNuGetプライベート・リポジトリを運用し柔軟な対応を可能に。 - OSSコンソーシアム](https://www.osscons.jp/jo6807wki-537/)
+- Open棟梁のNuGetダウンロード数が1,000に到達しました。 - OSSコンソーシアム（`https://www.osscons.jp/jol3lq7ue-537/`）
+- エンプラPJでNuGetプライベート・リポジトリを運用し柔軟な対応を可能に。 - OSSコンソーシアム（`https://www.osscons.jp/jo6807wki-537/`）
 
 ---
 

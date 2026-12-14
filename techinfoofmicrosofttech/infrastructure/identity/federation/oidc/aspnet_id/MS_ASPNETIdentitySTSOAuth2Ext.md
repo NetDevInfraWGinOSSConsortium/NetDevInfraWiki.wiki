@@ -20,7 +20,7 @@
 
 ## 詳細
 
-- Open棟梁の[汎用認証サイト](https://opentouryo.osscons.jp/index.php?%E6%B1%8E%E7%94%A8%E8%AA%8D%E8%A8%BC%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%88Multi-purpose%20Authentication%20Site%EF%BC%89)\
+- Open棟梁の汎用認証サイト（`https://opentouryo.osscons.jp/index.php?%E6%B1%8E%E7%94%A8%E8%AA%8D%E8%A8%BC%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%88Multi-purpose%20Authentication%20Site%EF%BC%89`）\
   では、[ASP.NET Identity（Identity 2.0）](MS_ASPNETIdentity)（net45）を使用している。
 
 - `OAuthAuthorizationServerMiddleware` は\

@@ -171,17 +171,17 @@ RPA (Robotic Process Automation)（[RPA (Robotic Process Automation)](MS_RPA)の
 #### 開発基盤 Blog
 
 - 開発支援ツールとは？ その種類と特徴を、まめてみした。\
-  https://www.osscons.jp/jowaxn8yr-537/
+  `https://www.osscons.jp/jowaxn8yr-537/`
 - そろそろノーコード・ローコードについて言及しておく。\
-  https://www.osscons.jp/jonn28s49-537/
+  `https://www.osscons.jp/jonn28s49-537/`
 - 統合CASEツールとローコード・ノーコードの話\
-  https://www.osscons.jp/josgfwp03-537/
+  `https://www.osscons.jp/josgfwp03-537/`
 - ローコード・ノーコードで見える\
   UP開発案件のAS-ISだったモノ
   - （過去形）\
-    https://www.osscons.jp/joelsh77n-537/
+    `https://www.osscons.jp/joelsh77n-537/`
   - （未来形）\
-    https://www.osscons.jp/jody3fzw8-537/
+    `https://www.osscons.jp/jody3fzw8-537/`
 
 #### マイクロソフト系技術情報 Wiki
 

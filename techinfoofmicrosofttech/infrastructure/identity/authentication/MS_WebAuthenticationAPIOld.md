@@ -162,7 +162,7 @@ private key を用いた challenge data のデジタル署名
 
 ### FIDO2.0対応 - Open 棟梁 Wiki
 
-https://opentouryo.osscons.jp/index.php?FIDO2.0%E5%AF%BE%E5%BF%9C
+`https://opentouryo.osscons.jp/index.php?FIDO2.0対応`
 
 ### 本 Wiki 内
 

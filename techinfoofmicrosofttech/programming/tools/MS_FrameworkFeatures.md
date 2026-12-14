@@ -134,9 +134,9 @@ Open 棟梁 Wiki のコンテンツに飛びます。
 ### OSSコンソーシアム
 
 - タイムライン上で「自作フレームワーク」的な文字列を観測した件。\
-  https://www.osscons.jp/jozpkgczv-537/
+  `https://www.osscons.jp/jozpkgczv-537/`
 - 「現代の黒魔術」と言える段階に居る、使いやすいフレームワークとは？\
-  https://www.osscons.jp/jonpyeir0-537/
+  `https://www.osscons.jp/jonpyeir0-537/`
 
 ### 本 Wiki 内
 

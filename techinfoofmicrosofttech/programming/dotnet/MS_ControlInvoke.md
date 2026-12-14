@@ -111,7 +111,7 @@
 
 #### [BackgroundWorker クラス](https://learn.microsoft.com/ja-jp/dotnet/api/system.componentmodel.backgroundworker)
 
-#### [Open棟梁の非同期呼出フレームワーク](https://opentouryo.osscons.jp/index.php?%E9%9D%9E%E5%90%8C%E6%9C%9F%E5%91%BC%E5%87%BA%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
+#### Open棟梁の非同期呼出フレームワーク（`https://opentouryo.osscons.jp/index.php?非同期呼出フレームワーク`）
 
 > **補足（`BackgroundWorker` の仕組みと現況）**: `BackgroundWorker` は\
 > **`Invoke` を隠蔽してくれる**点が価値だった。

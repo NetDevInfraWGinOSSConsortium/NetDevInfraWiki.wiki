@@ -155,10 +155,10 @@ Microsoft Windowsで動作する。
 ### OSSコンソーシアム
 
 - 最近重宝している開発環境、ツール、ライブラリなどの紹介\
-  https://www.osscons.jp/jo0gmt3qu-537
+  `https://www.osscons.jp/jo0gmt3qu-537`
 
 - クエリビルダ、SQLビルダ、クエリデザイナ、SQLデザイナ等のツール\
-  https://www.osscons.jp/jotqgw9za-537
+  `https://www.osscons.jp/jotqgw9za-537`
 
 ---
 

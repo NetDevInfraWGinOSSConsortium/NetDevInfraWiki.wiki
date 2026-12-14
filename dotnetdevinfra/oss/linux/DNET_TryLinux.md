@@ -7,7 +7,7 @@
 ## 概要
 
 - 最近、流行っているし、[.NET Core](MS_DotNetCore)の準備でもある。
-- [OSSコンソーシアム](https://www.osscons.jp/)は、元Linuxコンソーシアムである。ということもある。
+- OSSコンソーシアム（`https://www.osscons.jp/`）は、元Linuxコンソーシアムである。ということもある。
 
 ## 詳細
 

@@ -101,7 +101,7 @@ https://github.com/Cysharp/ConsoleAppFramework
 #### ログイン
 
 - [Azure CLI](MS_AzureCLI) が参考になる。
-- [テンプレートを作成した。](https://opentouryo.osscons.jp/index.php?%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%20-%20%E5%AF%BE%E5%BF%9C%E3%81%99%E3%82%8B%E5%87%A6%E7%90%86%E6%96%B9%E5%BC%8F%E3%81%A8%E3%80%81%E3%81%9D%E3%81%AE%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%20-%20V1%E7%B3%BB#e1a9875e)
+- テンプレートを作成した。（`https://opentouryo.osscons.jp/index.php?%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7%20-%20%E5%AF%BE%E5%BF%9C%E3%81%99%E3%82%8B%E5%87%A6%E7%90%86%E6%96%B9%E5%BC%8F%E3%81%A8%E3%80%81%E3%81%9D%E3%81%AE%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%20-%20V1%E7%B3%BB#e1a9875e`）
 
 > **補足（CLI のログインの定石）**: [Azure CLI](MS_AzureCLI) を参考にする\
 > という原文の指摘は妥当で、**ブラウザに認証を委ねる**のが要点である。
@@ -304,14 +304,14 @@ https://github.com/OpenTouryoProject/SampleProgram/tree/master/Other/PipesFamily
 #### 開発基盤部会 Blog
 
 - SPAのIDEのRADサポートはないケド、ツールキットは出ているらしい。\
-  https://www.osscons.jp/jo97gd2il-537/
+  `https://www.osscons.jp/jo97gd2il-537/`
 
 - CUI系のツールの時代が来ているのかも知れない（と言うか来ている）。\
-  https://www.osscons.jp/jo4sxysx7-537/
+  `https://www.osscons.jp/jo4sxysx7-537/`
 
 - 第20回 部会 新テンプレ、CLIテンプレートの紹介動画\
   （Sharprompt、System.CommandLine を使用しています）\
-  https://www.osscons.jp/jodqpha64-537/
+  `https://www.osscons.jp/jodqpha64-537/`
 
 ### Microsoft Learn
 

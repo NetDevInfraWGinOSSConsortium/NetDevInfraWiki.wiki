@@ -1401,8 +1401,8 @@ https://tech-lab.sios.jp/archives/category/azure/
 #### Blog
 
 - Docker for Windows 上で Docker Compose でテストし、Open PaaS にデプロイできる
-  - （1）https://www.osscons.jp/joweexgq6-537/
-  - （2）https://www.osscons.jp/jo6610sfd-537/
+  - （1）`https://www.osscons.jp/joweexgq6-537/`
+  - （2）`https://www.osscons.jp/jo6610sfd-537/`
 
 #### Wiki
 

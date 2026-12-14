@@ -125,7 +125,7 @@ dao.ExecSelectFill_DT(dt);
 - [脆弱性対策のポイント](OTR_VulnerabilityCountermeasurePoints)
 - [ADO.NET vs ORM (Entity Framework, Dapper)](MS_ADONETVsORM)
 - [クロスDB対応](MS_CrossDBSupport)
-- [改めて、【Open棟梁 動的パラメタライズド・クエリ】のご紹介。 - OSSコンソーシアム](https://www.osscons.jp/jo5uigfjn-537/)
+- 改めて、【Open棟梁 動的パラメタライズド・クエリ】のご紹介。 - OSSコンソーシアム（`https://www.osscons.jp/jo5uigfjn-537/`）
 - [Open棟梁の動的パラメタライズド・クエリ分析ツールのチュートリアル - YouTube](https://www.youtube.com/watch?v=6_8baBTVcRM)
 
 ---

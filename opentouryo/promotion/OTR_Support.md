@@ -76,9 +76,9 @@ OpenTouryo のリポジトリは、エージェントが読める形で一次情
 - [GitHub上の成果物](OTR_GitHubRepositories)
 - [導入前の御相談](OTR_PreAdoptionFAQ)
 - 開発基盤部会 Blog
-  - [Open棟梁のサポートとか、脆弱性対応とか、について。](https://www.osscons.jp/jo8sy3nj0-537/)
-  - [【Open棟梁】コレから新規採用される方向けの情報。](https://www.osscons.jp/joylz3qfi-537/)
-  - [某弊コミュニティのdisconリスクへの対応について考える回](https://www.osscons.jp/jo08zvcbz-537/)
+  - Open棟梁のサポートとか、脆弱性対応とか、について。（`https://www.osscons.jp/jo8sy3nj0-537/`）
+  - 【Open棟梁】コレから新規採用される方向けの情報。（`https://www.osscons.jp/joylz3qfi-537/`）
+  - 某弊コミュニティのdisconリスクへの対応について考える回（`https://www.osscons.jp/jo08zvcbz-537/`）
 
 ---
 

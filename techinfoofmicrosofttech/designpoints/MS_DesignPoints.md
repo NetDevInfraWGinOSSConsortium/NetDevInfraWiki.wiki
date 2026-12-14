@@ -14,7 +14,7 @@
 
 ## 外部リンク
 
-- [アプリケーション設計のポイント - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%AD%E8%A8%88%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
+- アプリケーション設計のポイント - Open 棟梁 Wiki（`https://opentouryo.osscons.jp/index.php?アプリケーション設計のポイント`）
 - [SaaS設計のポイント - 開発基盤部会 Wiki](DNET_SaaSDesignPoints)
 
 ---

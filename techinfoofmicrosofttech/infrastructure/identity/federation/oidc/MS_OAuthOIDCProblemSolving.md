@@ -121,7 +121,7 @@ Authorization Server を使用して Resource Server の WebAPI に\
 
 - 参考
   - 第 4 回（2018/06/11 予定）\
-    https://www.osscons.jp/jozpnvi15-537/
+    `https://www.osscons.jp/jozpnvi15-537/`
 
     > 以前の投稿（第 2 回）で認証対象がユーザだった場合。
 
@@ -129,7 +129,7 @@ Authorization Server を使用して Resource Server の WebAPI に\
 
 - 参考
   - 第 2 回（2018/05/21 予定）\
-    https://www.osscons.jp/joyyxnads-537/
+    `https://www.osscons.jp/joyyxnads-537/`
 
     > 何故かエンプラで採用の多い、Client Credentials グラント種別
 
@@ -137,7 +137,7 @@ Authorization Server を使用して Resource Server の WebAPI に\
 
 - 参考
   - 第 3 回（2018/05/28 予定）\
-    https://www.osscons.jp/jouqhleqc-537/
+    `https://www.osscons.jp/jouqhleqc-537/`
 
     > PKCE をサポートしない場合 Client 側で疑似 PKCE する。
 
@@ -185,7 +185,7 @@ Authorization Server を使用して Resource Server の WebAPI に\
 
 - OSS コンソーシアム
   - OAuth2 / OpenID Connect 課題解決 備忘録 5（2018/06/18 予定）\
-    https://www.osscons.jp/joq7suwpb-537/
+    `https://www.osscons.jp/joq7suwpb-537/`
 
     > パッケージに IdP/STS を組み込もうとしてしまう現象について。
 
@@ -354,9 +354,9 @@ Hybrid-IdP (Client ←--- IdP2 ←--- IdP1)
 
 - OSS コンソーシアム
   - 汎用認証サイトの ASP.NET Core 化について\
-    https://www.osscons.jp/jorgwf57r-537
+    `https://www.osscons.jp/jorgwf57r-537`
   - 汎用認証サイト ASP.NET Core 版の実装が完了しました。\
-    https://www.osscons.jp/jo4cm3lif-537
+    `https://www.osscons.jp/jo4cm3lif-537`
 
 ## 参考
 
@@ -371,29 +371,29 @@ Hybrid-IdP (Client ←--- IdP2 ←--- IdP1)
 #### 課題解決
 
 - OAuth / OpenID Connect による課題解決\
-  https://www.osscons.jp/jo879cthe-537/
+  `https://www.osscons.jp/jo879cthe-537/`
 
 #### 備忘録
 
 - OAuth2 / OpenID Connect 課題解決 備忘録
 
   - 第 1 回\
-    https://www.osscons.jp/joab17h5n-537/\
+    `https://www.osscons.jp/joab17h5n-537/`\
     　独自認証と、OAuth2 / OpenID Connect のプロトコル群
   - 第 2 回\
-    https://www.osscons.jp/joyyxnads-537/\
+    `https://www.osscons.jp/joyyxnads-537/`\
     　何故かエンプラで採用の多い、Client Credentials グラント種別
   - 第 3 回\
-    https://www.osscons.jp/jouqhleqc-537/\
+    `https://www.osscons.jp/jouqhleqc-537/`\
     　PKCE をサポートしない場合 Client 側で疑似 PKCE する。
   - 第 4 回\
-    https://www.osscons.jp/jozpnvi15-537/\
+    `https://www.osscons.jp/jozpnvi15-537/`\
     　以前の投稿（第 2 回）で認証対象がユーザだった場合。
   - 第 5 回\
-    https://www.osscons.jp/joq7suwpb-537/\
+    `https://www.osscons.jp/joq7suwpb-537/`\
     　パッケージに IdP/STS を組み込もうとしてしまう現象について。
   - 第 6 回\
-    https://www.osscons.jp/jovzty1xk-537/\
+    `https://www.osscons.jp/jovzty1xk-537/`\
     　SMS からのアクセス時の簡易的な認証方法について。
 
 #### 個別テーマ
@@ -402,26 +402,26 @@ Hybrid-IdP (Client ←--- IdP2 ←--- IdP1)
 - [PPID](MS_PPID)
 - [Financial API](MS_FAPI)
 - [CIBA](MS_CIBA)
-- [IdP/STS 自作](https://opentouryo.osscons.jp/index.php?%E6%B1%8E%E7%94%A8%E8%AA%8D%E8%A8%BC%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%88Multi-purpose%20Authentication%20Site%EF%BC%89)\
+- IdP/STS 自作（`https://opentouryo.osscons.jp/index.php?%E6%B1%8E%E7%94%A8%E8%AA%8D%E8%A8%BC%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%88Multi-purpose%20Authentication%20Site%EF%BC%89`）\
   [SAML](MS_SAML)2、[FIDO](MS_FIDO)等を含む。
 
 #### その他
 
 - オレオレ PKCE 実装とマイクロサービスやクラウドネイティブ開発の浸透\
-  https://www.osscons.jp/jom4szpyu-537/
+  `https://www.osscons.jp/jom4szpyu-537/`
 
 - 話題になった IdP/STS の実装パターン、\
   ASP.NET Identity が結構、参考になる。\
-  https://www.osscons.jp/jos8ktrsk-537/
+  `https://www.osscons.jp/jos8ktrsk-537/`
 
 - PKCE のトークンリクエストはフロントエンドから？バックエンドから？
   - ①\
-    https://www.osscons.jp/jorfs4g6d-537/
+    `https://www.osscons.jp/jorfs4g6d-537/`
   - ②\
-    https://www.osscons.jp/joxql6yjz-537/
+    `https://www.osscons.jp/joxql6yjz-537/`
 
 - クラウドネイティブ開発の浸透と、トークン・チェックのカスタマイズ\
-  https://www.osscons.jp/jospv68kt-537/
+  `https://www.osscons.jp/jospv68kt-537/`
 
 ### 本 Wiki 内
 

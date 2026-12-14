@@ -215,7 +215,7 @@
 #### Blog
 
 - .NET for Apache Spark で見えた、配管工おじさん入門への道\
-  https://www.osscons.jp/joj7rztvv-537/
+  `https://www.osscons.jp/joj7rztvv-537/`
 
 ---
 

@@ -814,7 +814,7 @@ TMPDIR=/mnt/tmp pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 -
 ## 参考
 
 - 深層学習についてのレポート（LLM編）\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 ### 環境準備
 

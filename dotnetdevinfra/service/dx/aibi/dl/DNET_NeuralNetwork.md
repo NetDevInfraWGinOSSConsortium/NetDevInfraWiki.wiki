@@ -892,7 +892,7 @@ DNNの説明は本項で行われています。
 ## 参考
 
 - 機械学習・深層学習についてのレポート\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 ### Wikipedia
 

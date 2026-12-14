@@ -114,13 +114,13 @@
 ### OSSコンソーシアム（開発基盤部会 Blog）
 
 - そう言えば、.NET 5 がアナウンスされていましたね。\
-  https://www.osscons.jp/jo74jm34c-537/
+  `https://www.osscons.jp/jo74jm34c-537/`
 
 - 第14回 部会 Open棟梁の機能のデモを.NET 5でやってみる。\
-  https://www.osscons.jp/jof8hchcy-537/
+  `https://www.osscons.jp/jof8hchcy-537/`
 
 - Open棟梁 v1.0系 の新規採用、マイグレーションの案内（第二版）\
-  https://www.osscons.jp/jom1z8jge-537/
+  `https://www.osscons.jp/jom1z8jge-537/`
 
 ---
 

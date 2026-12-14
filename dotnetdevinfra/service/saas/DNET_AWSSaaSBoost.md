@@ -36,7 +36,7 @@
 
 - 参考：
   - [スタック＆コラボレーション](DNET_StackAndCollaboration)
-  - [Open棟梁のV2サービス開発基盤](https://opentouryo.osscons.jp/index.php?%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7#h044e912)
+  - Open棟梁のV2サービス開発基盤（`https://opentouryo.osscons.jp/index.php?機能一覧#h044e912`）
 
 ## 参考
 

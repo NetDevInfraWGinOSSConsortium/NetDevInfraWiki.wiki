@@ -465,7 +465,7 @@ SQL が、LINQ to Entity のエンジンに生成される形であり、\
 
 ### エンプラ界隈でのEntity Framework離れ進んでますね。
 
-https://www.osscons.jp/jowlrb9pr-537/
+`https://www.osscons.jp/jowlrb9pr-537/`
 
 ### NoSQL用のEntity Frameworkが流行っていない。
 

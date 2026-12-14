@@ -484,7 +484,7 @@ NiFiのGUIで改行コードを入力するのにshiftが必要ということ�
 HTTPSアクセスのため、以下の手順を参考にして、Truststore.jksファイルを作成する。
 
 - 以下のURL（HTTPSアクセスするURL）をChromeのロケーション・バーに打ち込んで、\
-  https://dotnetdevelopmentinfrastructure.osscons.jp/
+  `https://dotnetdevelopmentinfrastructure.osscons.jp/`
 
 - ロケーション・バーの保護された通信をクリックし、[証明書]を選択。
 
@@ -538,7 +538,7 @@ HTTPSアクセスのため、以下の手順を参考にして、Truststore.jks�
 以下のProcessorを設定する。
 
 - GetHTTP\
-  - URL : https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?FrontPage
+  - URL : `https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?FrontPage`
   - Filename : FrontPage_dnetdevinf${now():format("HHmmssSSS")}.html
   - SSL Context Service : [前述の要領](#processorを設定するwebapiを作成してみる)で、Control Serviceを追加する。\
     [Add Controller Service]ダイアログでDDLからStandardSSLContextServiceを選択し、\

@@ -57,7 +57,7 @@
 - Web APIによるデータ連携デザインパターンとツール活用：CodeZine（コードジン）\
   https://codezine.jp/article/detail/9760
 - 中堅、中小企業の業務に最適なオープンソース活用セミナー参加報告 - OSSコンソーシアム\
-  https://www.osscons.jp/jo1gelbe5-537/#_537
+  `https://www.osscons.jp/jo1gelbe5-537/#_537`
   - マイクロサービスの終焉 | 開発手法・プロジェクト管理 | POSTD\
     http://postd.cc/the-end-of-microservices/
 

@@ -207,7 +207,7 @@ ODAC 12c は Oracle 12c で追加されたコンポーネントだが、Oracle 1
 
 - Oracle の ODP.NET のフェッチサイズと配列バインド\
   が強力だという話。 - OSS コンソーシアム\
-  https://www.osscons.jp/jo1pgfhtx-537/#_537
+  `https://www.osscons.jp/jo1pgfhtx-537/#_537`
 
 ### PostgreSQL
 

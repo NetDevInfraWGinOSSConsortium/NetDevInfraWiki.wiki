@@ -348,7 +348,7 @@ https://aka.ms/titanic0611
 
 [糖尿病データセット](DNET_DataMiningDataSet)
 
-https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?plugin=attach&pcmd=open&file=diabetes.csv&refer=FrontPage
+`https://dotnetdevelopmentinfrastructure.osscons.jp/index.php?plugin=attach&pcmd=open&file=diabetes.csv&refer=FrontPage`
 
 ### Designer（GUI機械学習）で、
 

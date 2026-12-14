@@ -238,7 +238,7 @@ Kinect等を使用した動作計測、解析
 ## 参考
 
 - 深層学習についてのレポート（CNN編）\
-  https://www.osscons.jp/joy1y64w3-537/#_537
+  `https://www.osscons.jp/joy1y64w3-537/#_537`
 
 - O'Reilly Japan - ゼロから作るDeep Learning\
   （[ニューラルネットワーク](DNET_NeuralNetwork)の該当節を参照）\

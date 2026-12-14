@@ -160,7 +160,7 @@ OpenTouryoTemplates リポジトリは、03-10 で役割を終えた（Visual St
 - [GitHub上の成果物](OTR_GitHubRepositories)
 - [GitHub - Security関連](DNET_GithubSecurity)
 - 旧 Open 棟梁 Wiki
-  - [リリース・エンジニアリング](https://opentouryo.osscons.jp/index.php?%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0)
+  - リリース・エンジニアリング（`https://opentouryo.osscons.jp/index.php?リリース・エンジニアリング`）
 
 ---
 

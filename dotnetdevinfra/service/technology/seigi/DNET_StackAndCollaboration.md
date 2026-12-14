@@ -58,7 +58,7 @@
 
   - 2018/11/09\
     初出の図\
-    https://www.osscons.jp/jofoui0bg-537/
+    `https://www.osscons.jp/jofoui0bg-537/`
 
 ![スタック＆コラボレーションの例](DNET_StackAndCollaboration_1.png)
 
@@ -86,7 +86,7 @@
     - 自社事業のセグメント＆ターゲットに適合するか？
 
   - 適切なスタックの要素を選定するには\
-    [KPI、KGI](https://opentouryo.osscons.jp/index.php?%E9%96%8B%E7%99%BA%E5%9F%BA%E7%9B%A4%E3%81%AEKPI%E3%81%A8KGI)が\
+    KPI、KGI（`https://opentouryo.osscons.jp/index.php?開発基盤のKPIとKGI`）が\
     重要になる。\
     （選定の結果、目的が達成される。と言う（明確な）根拠が必要になる）
 
@@ -119,37 +119,37 @@
 #### 開発基盤部会 Blog
 
 - 自分のやったアウトプットに対する反応にもスタックできる状況は強い。\
-  https://www.osscons.jp/jo6o9e14n-537/
+  `https://www.osscons.jp/jo6o9e14n-537/`
 
 - ドキュメントもオブジェクトモデル設計的になってきた感（Word / Excel 笑）\
-  https://www.osscons.jp/jol4dn611-537/
+  `https://www.osscons.jp/jol4dn611-537/`
 
 - 若者は将来のスタックの上。老人は...現在のスタックの下に入ってる？\
-  https://www.osscons.jp/jolnruh3w-537/
+  `https://www.osscons.jp/jolnruh3w-537/`
 
 - CIBA開発に見た。スタックは出来るがコラボが難しい件のディティール\
-  https://www.osscons.jp/jonqvf8zp-537/
+  `https://www.osscons.jp/jonqvf8zp-537/`
 
 - 「執筆活動を無期限休止」のBuzzツイートを見て思ったこと。\
-  https://www.osscons.jp/jo9unuv6h-537/
+  `https://www.osscons.jp/jo9unuv6h-537/`
 
 - 今期のDX系のスタック＆コラボレーションを段階的詳細化する。\
-  https://www.osscons.jp/jo74ru4oq-537/
+  `https://www.osscons.jp/jo74ru4oq-537/`
 
 - 某弊部会のスコープ図（スタック＆コラボ図）の更新\
-  https://www.osscons.jp/jotsgoxzx-537/
+  `https://www.osscons.jp/jotsgoxzx-537/`
 
 - エコシステム関連
 
   - マイクロソフトのUIサブシステムが流行らない説の源はどの辺なのか？\
-    https://www.osscons.jp/jopcgrqrt-537/
+    `https://www.osscons.jp/jopcgrqrt-537/`
   - SPAのIDEのRADサポートはないケド、ツールキットは出ているらしい。\
-    https://www.osscons.jp/jo97gd2il-537/
+    `https://www.osscons.jp/jo97gd2il-537/`
 
 #### Open 棟梁 Wiki
 
-- [開発基盤のプログラム・マネジメント](https://opentouryo.osscons.jp/index.php?%E9%96%8B%E7%99%BA%E5%9F%BA%E7%9B%A4%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%83%BB%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88)
-- [開発基盤のKPIとKGI](https://opentouryo.osscons.jp/index.php?%E9%96%8B%E7%99%BA%E5%9F%BA%E7%9B%A4%E3%81%AEKPI%E3%81%A8KGI)
+- 開発基盤のプログラム・マネジメント（`https://opentouryo.osscons.jp/index.php?開発基盤のプログラム・マネジメント`）
+- 開発基盤のKPIとKGI（`https://opentouryo.osscons.jp/index.php?開発基盤のKPIとKGI`）
 
 ## 付図
 

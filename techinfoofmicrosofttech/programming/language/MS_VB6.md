@@ -9,7 +9,7 @@
 
 - [Visual Studio](MS_VisualStudio) 6.0 までの [Visual Basic](MS_VisualBasic) 系の\
   主力開発言語。
-- [GUI の RAD 機能](https://www.osscons.jp/jopcgrqrt-537)のインパクトによって\
+- GUI の RAD 機能（`https://www.osscons.jp/jopcgrqrt-537`）のインパクトによって\
   EUC や業務系の主力開発言語の地位へ。
 - 後継は、[VB.NET](MS_VBNET) となっている。
 - また、言語仕様は [VBA](MS_VBA) として残っている。

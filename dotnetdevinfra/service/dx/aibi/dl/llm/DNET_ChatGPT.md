@@ -328,7 +328,7 @@ GPTは自然言語を理解する能力を持っていると言う。
   https://qiita.com/tags/chatgpt
 
 - 深層学習についてのレポート（LLM編）\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 ### ChatGPTとは？
 

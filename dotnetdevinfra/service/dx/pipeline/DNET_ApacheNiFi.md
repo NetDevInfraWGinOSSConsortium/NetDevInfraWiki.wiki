@@ -530,9 +530,9 @@ https://qiita.com/kimutansk
 #### 開発基盤部会 Blog
 
 - Apache NiFiのファースト・ステップをしてみました。\
-  https://www.osscons.jp/joq3c6bgf-537/
+  `https://www.osscons.jp/joq3c6bgf-537/`
 - Apache NiFiのセカンド・ステップをしてみました。\
-  https://www.osscons.jp/jodqs94fu-537/
+  `https://www.osscons.jp/jodqs94fu-537/`
 
 > **移行メモ**
 >

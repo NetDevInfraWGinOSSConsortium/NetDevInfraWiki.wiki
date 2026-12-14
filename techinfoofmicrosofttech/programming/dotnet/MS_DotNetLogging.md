@@ -206,7 +206,7 @@
 ## 参考
 
 - ログ出力方式 - Open 棟梁 Wiki\
-  https://opentouryo.osscons.jp/index.php?%E3%83%AD%E3%82%B0%E5%87%BA%E5%8A%9B%E6%96%B9%E5%BC%8F
+  `https://opentouryo.osscons.jp/index.php?ログ出力方式`
 
 ### Microsoft Learn
 

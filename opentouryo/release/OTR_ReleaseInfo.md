@@ -188,7 +188,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [「Open棟梁」v03-10をリリースしました。](https://www.osscons.jp/joh28xbiy-537/)
+- 「Open棟梁」v03-10をリリースしました。（`https://www.osscons.jp/joh28xbiy-537/`）
 - [Release of 03-10 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/13?closed=1)
 - [The 03-10 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/03-10)
 - [詳細なリリース情報（03-00 → 03-10）](OTR_ReleaseDetails03)
@@ -230,7 +230,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [「Open棟梁」v03-00リリースは半年遅れます。](https://www.osscons.jp/jodw2kkkw-537/)
+- 「Open棟梁」v03-00リリースは半年遅れます。（`https://www.osscons.jp/jodw2kkkw-537/`）
 - [Release of 03-00 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/12?closed=1)
 - [The 03-00 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/03-00)
 - 汎用認証サイト：[02-00](OTR_MPASReleaseInfo)
@@ -258,8 +258,8 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [新Organization＆Repository公開、Linux開発環境等。](https://www.osscons.jp/joez0yt30-537/)
-- [リリース遅延中の「Open棟梁」v02-70、.NET5対応し、先日、リリース。](https://www.osscons.jp/jotq81r7w-537/)
+- 新Organization＆Repository公開、Linux開発環境等。（`https://www.osscons.jp/joez0yt30-537/`）
+- リリース遅延中の「Open棟梁」v02-70、.NET5対応し、先日、リリース。（`https://www.osscons.jp/jotq81r7w-537/`）
 - [Release of 02-70 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/11?closed=1)
 - [The 02-70 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-70)
 - 汎用認証サイト：[01-99](OTR_MPASReleaseInfo)
@@ -291,8 +291,8 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [.NET Core 3 DesktopPack対応等「Open棟梁」v02-60リリース（のお知らせ）](https://www.osscons.jp/jo9z6daxg-537/)
-- [Open棟梁 OAuth2 / OIDC アーキテクチャ対応版リリース（のお知らせ）](https://www.osscons.jp/jow52vlpx-537/)
+- .NET Core 3 DesktopPack対応等「Open棟梁」v02-60リリース（のお知らせ）（`https://www.osscons.jp/jo9z6daxg-537/`）
+- Open棟梁 OAuth2 / OIDC アーキテクチャ対応版リリース（のお知らせ）（`https://www.osscons.jp/jow52vlpx-537/`）
 - [Release of 02-60 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/10?closed=1)
 - [The 02-60 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-60)
 - 汎用認証サイト：[01-95](OTR_MPASReleaseInfo)
@@ -330,7 +330,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [SAML2、FAPI2、.NET Fx 4.8、.NET Core 3.0対応等「Open棟梁」v02-50リリース（のお知らせ）](https://www.osscons.jp/jon0ilkrf-537/)
+- SAML2、FAPI2、.NET Fx 4.8、.NET Core 3.0対応等「Open棟梁」v02-50リリース（のお知らせ）（`https://www.osscons.jp/jon0ilkrf-537/`）
 - [Release of 02-50 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/9?closed=1)
 - [The 02-50 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-50)
 - 汎用認証サイト：[01-90](OTR_MPASReleaseInfo)
@@ -360,7 +360,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [FIDO2(WebAuthn)、FAPI2(Confidential Client) 対応等「Open棟梁」v02-40リリース（のお知らせ）](https://www.osscons.jp/joyvexbrx-537/)
+- FIDO2(WebAuthn)、FAPI2(Confidential Client) 対応等「Open棟梁」v02-40リリース（のお知らせ）（`https://www.osscons.jp/joyvexbrx-537/`）
 - [Release of 02-40 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/8?closed=1)
 - [The 02-40 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-40)
 - 汎用認証サイト：[01-80](OTR_MPASReleaseInfo)
@@ -376,7 +376,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [リフレクション性能を式木でアップした話（POCO対応）](https://www.osscons.jp/jo1e4pqn2-537/)
+- リフレクション性能を式木でアップした話（POCO対応）（`https://www.osscons.jp/jo1e4pqn2-537/`）
 - 当時は tag・Release を作らず、NuGet パッケージのみのリリースとしていた（現在はタグがある）。
 - [詳細なリリース情報（02-30 → 02-32）](OTR_ReleaseDetails02)
 
@@ -420,7 +420,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [.NET Core、Frontend、Financial-API1対応等、「Open棟梁」v02-30 リリースのお知らせ](https://www.osscons.jp/jo728w1hr-537/)
+- .NET Core、Frontend、Financial-API1対応等、「Open棟梁」v02-30 リリースのお知らせ（`https://www.osscons.jp/jo728w1hr-537/`）
 - [Release of 02-30 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/7?closed=1)
 - [The 02-30 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-30)
 - 汎用認証サイト：[01-20](OTR_MPASReleaseInfo)
@@ -451,7 +451,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [進歩し続けるフレームワーク「Open棟梁」v02-20 リリースのお知らせ](https://www.osscons.jp/joudsqq8b-537/)
+- 進歩し続けるフレームワーク「Open棟梁」v02-20 リリースのお知らせ（`https://www.osscons.jp/joudsqq8b-537/`）
 - [Release of 02-20 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/5?closed=1)
 - [The 02-20 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-20)
 - 汎用認証サイト：[01-10](OTR_MPASReleaseInfo)
@@ -508,7 +508,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [Microservices 開発にも対応した「Open棟梁 02-10」リリースのお知らせ](https://www.osscons.jp/jo649rubf-537/)
+- Microservices 開発にも対応した「Open棟梁 02-10」リリースのお知らせ（`https://www.osscons.jp/jo649rubf-537/`）
 - [Release of 02-10 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/4?closed=1)
 - [The 02-10 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-10)
 - 汎用認証サイト：[01-00](OTR_MPASReleaseInfo)
@@ -549,7 +549,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- OSSコンソーシアム「Open棟梁2.0」：[第1回](https://www.osscons.jp/joltwvyc1-537/)、[第2回](https://www.osscons.jp/jo24f2khj-537/)、[第3回](https://www.osscons.jp/jo9proccg-537/)
+- OSSコンソーシアム「Open棟梁2.0」：第1回（`https://www.osscons.jp/joltwvyc1-537/`）、第2回（`https://www.osscons.jp/jo24f2khj-537/`）、第3回（`https://www.osscons.jp/jo9proccg-537/`）
 - [Release of 02-00 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/3?closed=1)
 - [The 02-00 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/02-00)
 - [詳細なリリース情報（01-80 → 02-00）](OTR_ReleaseDetails01)
@@ -603,7 +603,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [「Open棟梁 v01-72」リリースのお知らせ](https://www.osscons.jp/jom2extb2-537/)
+- 「Open棟梁 v01-72」リリースのお知らせ（`https://www.osscons.jp/jom2extb2-537/`）
 - [Release of 01-72 version Milestone](https://github.com/OpenTouryoProject/OpenTouryo/milestone/1?closed=1)
 - [The 01-72 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/01-72)
 - [詳細なリリース情報（01-71 → 01-72）](OTR_ReleaseDetails01)
@@ -655,7 +655,7 @@ Open 棟梁（OpenTouryo）の、**利用者向けのリリース情報**をま�
 
 #### 詳細情報
 
-- [Open 棟梁 01-50 リリース](http://www.osscons.jp/joi94ey46-537/)
+- Open 棟梁 01-50 リリース（`http://www.osscons.jp/joi94ey46-537/`）
 - [The 01-50 version was released.](https://github.com/OpenTouryoProject/OpenTouryo/releases/tag/01-50)
 
 ### 01-10
@@ -685,7 +685,7 @@ OSS としての初期リリース（ライセンス・ヘッダの誤りの修�
 - [Milestones · OpenTouryoProject/OpenTouryo](https://github.com/OpenTouryoProject/OpenTouryo/milestones?state=closed)
 - [リリース・エンジニアリング](OTR_ReleaseEngineering)
 - [バージョンアップの進め方](OTR_VersionUpgrade)
-- 旧 Open 棟梁 Wiki：[リリース情報](https://opentouryo.osscons.jp/index.php?%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%83%85%E5%A0%B1)
+- 旧 Open 棟梁 Wiki：リリース情報（`https://opentouryo.osscons.jp/index.php?リリース情報`）
 
 ---
 

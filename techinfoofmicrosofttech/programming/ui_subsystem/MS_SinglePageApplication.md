@@ -88,7 +88,7 @@ Facebook のようなサービスを
 #### 参考
 
 - 結局、WebAPIのフロントエンドUIの使いドコロってさぁ。 - OSSコンソーシアム\
-  https://www.osscons.jp/jorwrrjui-537/
+  `https://www.osscons.jp/jorwrrjui-537/`
 
 ### 適合しないケース
 

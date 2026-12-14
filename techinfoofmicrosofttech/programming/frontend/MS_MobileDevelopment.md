@@ -147,14 +147,14 @@
 #### 開発基盤部会 Blog
 
 - フロントエンドと単位画面あたりの単価的な話\
-  https://www.osscons.jp/joicpdhoq-537/#_537
+  `https://www.osscons.jp/joicpdhoq-537/#_537`
 
 - ReactにFragmentのPKCEを実装してて\
   思った事、要件のコンテキストが違う。\
-  https://www.osscons.jp/jo8x24w2i-537/
+  `https://www.osscons.jp/jo8x24w2i-537/`
 
 - 結局、WebAPIのフロントエンドUIの使いドコロってさぁ。\
-  https://www.osscons.jp/jorwrrjui-537/
+  `https://www.osscons.jp/jorwrrjui-537/`
 
 ### Microsoft Learn
 

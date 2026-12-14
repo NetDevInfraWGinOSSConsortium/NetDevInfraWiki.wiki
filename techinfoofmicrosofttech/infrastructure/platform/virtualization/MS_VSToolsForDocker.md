@@ -358,7 +358,7 @@
     設定の仕方は、以下の「Azure Web Apps」で動作させる方法が参考になる。
 
     - Open 棟梁の使い方（実践編）第6回 - OSSコンソーシアム\
-      https://www.osscons.jp/joywo3d7c-537/#_537
+      `https://www.osscons.jp/joywo3d7c-537/#_537`
 
 > **補足（設定ファイルの扱いはコンテナ化の核心）**: この節でつまずいたことは、\
 > **コンテナ化における最も重要な設計変更**である。
@@ -2125,13 +2125,13 @@ https://github.com/daisukenishino2/EvaluateAspNetCoreOnDocker/tree/master/WebApp
 #### Blog
 
 - ASP.NET CoreのLinux開発環境についての考察(WSL or Docker)\
-  https://www.osscons.jp/jotmuz8dq-537/
+  `https://www.osscons.jp/jotmuz8dq-537/`
 
 - Open棟梁 @ ASP.NET CoreをDockerで動作確認しました。\
-  https://www.osscons.jp/joerypz9u-537/
+  `https://www.osscons.jp/joerypz9u-537/`
 
 - 複数のDockerコンテナを使ったASP.NET Core検証環境を構築してみました。\
-  https://www.osscons.jp/joq3nj6gs-537/
+  `https://www.osscons.jp/joq3nj6gs-537/`
 
 > **移行メモ（リンク切れ）**: 本ページの `docs.microsoft.com` は\
 > **Microsoft Learn へ統合**されており、\

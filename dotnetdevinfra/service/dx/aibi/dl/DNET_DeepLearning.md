@@ -609,7 +609,7 @@ C++、Python、.NET、BrainScript
 ## 参考
 
 - コンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
   - 機械学習・深層学習についてのレポート\
     https://1drv.ms/p/s!Amfs5caPP9r5jh-m6pIMwKgDln1N
   - 機械学習・深層学習についてのNotebook\

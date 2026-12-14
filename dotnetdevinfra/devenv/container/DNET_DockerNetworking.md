@@ -63,7 +63,7 @@
 - ブリッジ・ネットワークを作成し、そこにコンテナを参加させる。
 - これにより、別々の[Dockerコンポーズ](DNET_DockerCompose)・ファイルのコンテナに接続可能になる。
 
-  > ※ 具体的には [部会メモ](https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2)（旧 Open 棟梁 Wiki。再構築の対象外）の該当節を参照。
+  > ※ 具体的には 部会メモ（`https://opentouryo.osscons.jp/index.php?部会メモ`）（旧 Open 棟梁 Wiki。再構築の対象外）の該当節を参照。
 
 ### ホストへの接続
 

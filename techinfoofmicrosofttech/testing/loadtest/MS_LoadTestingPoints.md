@@ -429,7 +429,7 @@ TcpTimedWaitDelayレジストリ・パラメタを短くする。
 
 - [Apache JMeter](MS_ApacheJMeter)
 - [Azure上でのテスト](MS_TestingOnAzure)
-- [負荷テストのポイント - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?%E8%B2%A0%E8%8D%B7%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
+- 負荷テストのポイント - Open 棟梁 Wiki（`https://opentouryo.osscons.jp/index.php?負荷テストのポイント`）
 
 ---
 

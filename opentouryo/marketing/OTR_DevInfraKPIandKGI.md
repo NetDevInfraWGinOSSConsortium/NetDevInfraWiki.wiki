@@ -139,9 +139,9 @@
 - [適用効果](OTR_ApplicationEffects)（QCD の定量的な効果）
 - [開発基盤の選定ガイドライン](OTR_DevInfraSelectionGuideline)
 - OSSコンソーシアム
-  - [ユーザ様 向けに提案型営業をしていて思ったこと。](https://www.osscons.jp/joavnz129-537/)
+  - ユーザ様 向けに提案型営業をしていて思ったこと。（`https://www.osscons.jp/joavnz129-537/`）
   - [開発基盤に求められること。 - SlideShare](https://www.slideshare.net/daisukenishino/ss-108172098)
-  - [予算の立て方と、KPIの設定の仕方。](https://www.osscons.jp/jobv47yav-537/)
+  - 予算の立て方と、KPIの設定の仕方。（`https://www.osscons.jp/jobv47yav-537/`）
 
 ---
 

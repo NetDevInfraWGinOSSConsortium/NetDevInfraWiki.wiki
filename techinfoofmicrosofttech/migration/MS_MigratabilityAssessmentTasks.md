@@ -43,7 +43,7 @@
 #### 作業の概要
 
 - [.NETバージョンアップ](MS_DotNetVersionUpgrade)移行の場合\
-  [コチラ](https://opentouryo.osscons.jp/index.php?targetFramework%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97#s81eeae9)に書かれているような手順で、実際に、「targetFrameworkのバージョンアップ」を行い、\
+  コチラ（`https://opentouryo.osscons.jp/index.php?targetFrameworkのバージョンアップ#s81eeae9`）に書かれているような手順で、実際に、「targetFrameworkのバージョンアップ」を行い、\
   ビルドが通るまでに必要な作業量を見積もってみる。
 
 - [VB6.0からVB（.NET）へのコンバージョン](MS_VB6ToVBNETConversion)移行の場合、\

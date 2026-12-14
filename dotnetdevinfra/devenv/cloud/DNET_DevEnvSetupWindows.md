@@ -220,13 +220,13 @@ Additionalに[npm](DNET_npm)系開発ツールを使うこともある。
   - 第2回 部会
 
     - 在宅に適した分散型バージョン管理システム、Gitの利用方法\
-      https://www.osscons.jp/jo5t4453u-537/
+      `https://www.osscons.jp/jo5t4453u-537/`
 
     - おまけ動画（WSLとDocker Desktopをインストールして使用する）\
-      https://www.osscons.jp/jo4be1po3-537/
+      `https://www.osscons.jp/jo4be1po3-537/`
 
   - Git、GitHubの説明で思った、Conflict解消のシナリオも幾つかあるね。\
-    https://www.osscons.jp/jotfhd8w9-537/
+    `https://www.osscons.jp/jotfhd8w9-537/`
 
 > **移行メモ**
 >

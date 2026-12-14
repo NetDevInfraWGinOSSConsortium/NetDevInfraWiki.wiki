@@ -582,7 +582,7 @@ https://zenn.dev/topics/flutter
 #### OSSコンソーシアム Blog
 
 - Flutterをヤッてみたが、Flutter、イイ感じでは？と言う感想。\
-  https://www.osscons.jp/joxe28r0g-537/#_537
+  `https://www.osscons.jp/joxe28r0g-537/#_537`
 
 > **移行メモ**
 >

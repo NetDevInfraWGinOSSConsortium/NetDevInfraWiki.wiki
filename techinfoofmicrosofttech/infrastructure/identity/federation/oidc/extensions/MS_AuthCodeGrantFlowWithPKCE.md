@@ -122,7 +122,7 @@
 #### 開発基盤部会 Blog
 
 - PKCE 4 SPA（Authorization Code Grant Flow with PKCE）実装ノウハウ\
-  https://www.osscons.jp/joar0xbhj-537/
+  `https://www.osscons.jp/joar0xbhj-537/`
 
 ### 本 Wiki 内
 

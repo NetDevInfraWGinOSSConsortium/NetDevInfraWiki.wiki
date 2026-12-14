@@ -153,7 +153,7 @@ Azure Databricks のチュートリアル。
       ```
 
     - 参考\
-      ・https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882021%E5%B9%B4%EF%BC%89 \
+      ・`https://opentouryo.osscons.jp/index.php?部会メモ（2021年）` \
       ・https://github.com/OpenTouryoProject/DataPipeline/blob/develop/Batch/AzDatabricks/README.md
 
 - 参考
@@ -363,7 +363,7 @@ Notebook のセルに記述可能。\
 
 - 上記の Parquet ファイルを [Azure ストレージ](MS_AzureStorage)に配置
   - [Azure ストレージ](MS_AzureStorage)作成のスクリプトは\
-    https://opentouryo.osscons.jp/index.php?%E9%83%A8%E4%BC%9A%E3%83%A1%E3%83%A2%EF%BC%882021%E5%B9%B4%EF%BC%89
+    `https://opentouryo.osscons.jp/index.php?部会メモ（2021年）`
   - Parquet ファイルはポータルからアップロード可能
 
 - [Jupyter Notebook](MS_AzureDatabricksNotebook)上の PySpark から読込んでみる。

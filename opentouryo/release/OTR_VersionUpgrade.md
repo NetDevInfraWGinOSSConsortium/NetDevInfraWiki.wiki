@@ -90,10 +90,10 @@ Open 棟梁は、基本的に**後方互換性を維持している**ので、�
 - [.NETバージョンアップ](MS_DotNetVersionUpgrade)
 - [移行・マイグレーション](MS_Migration)
 - OSSコンソーシアム
-  - [.NETがLinux上でも動作する。.NET Core移行とOpen棟梁の.NET Core対応情報](https://www.osscons.jp/jovxsnjzb-537/)
-  - [.NET Core2.0移行の移行性に関する報告](https://www.osscons.jp/jofbwaon0-537/)
-  - [【Open棟梁】新テンプレートへの乗せ換え移行方式の手順](https://www.osscons.jp/jo28c2iki-537/)
-  - [「Open棟梁」を .NET Core 3.0 から、.NET Core 3.1 へアップグレードしてみる。](https://www.osscons.jp/jov00r1c7-537/)
+  - .NETがLinux上でも動作する。.NET Core移行とOpen棟梁の.NET Core対応情報（`https://www.osscons.jp/jovxsnjzb-537/`）
+  - .NET Core2.0移行の移行性に関する報告（`https://www.osscons.jp/jofbwaon0-537/`）
+  - 【Open棟梁】新テンプレートへの乗せ換え移行方式の手順（`https://www.osscons.jp/jo28c2iki-537/`）
+  - 「Open棟梁」を .NET Core 3.0 から、.NET Core 3.1 へアップグレードしてみる。（`https://www.osscons.jp/jov00r1c7-537/`）
 
 ---
 

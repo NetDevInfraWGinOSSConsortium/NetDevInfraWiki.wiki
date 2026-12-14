@@ -10,7 +10,7 @@
 
 ## 現在の（2026）
 
-https://www.osscons.jp/jo6sedrui-537/#_537
+`https://www.osscons.jp/jo6sedrui-537/#_537`
 
 の「2025年度まとめレポート（LLM中心の生成AI編）」を参照。
 

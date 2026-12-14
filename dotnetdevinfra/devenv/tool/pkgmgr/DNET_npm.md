@@ -230,9 +230,9 @@ JavaScriptライブラリを利用したいHTMLを\
 #### 開発基盤部会 Blog
 
 - npm登録。SPAにPKCEを実装する処理をJavaScriptライブラリ化したい。\
-  https://www.osscons.jp/jogq56iuf-537/
+  `https://www.osscons.jp/jogq56iuf-537/`
 - HTML / JavaScript / CSSな人を、npmでSPAな方面に引き込むには？\
-  https://www.osscons.jp/jotj393an-537/
+  `https://www.osscons.jp/jotj393an-537/`
 
 > 移行メモ
 >

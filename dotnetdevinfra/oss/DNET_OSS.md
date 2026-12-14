@@ -210,38 +210,38 @@ OSSから類推によって作られた文章・画像・音楽などの著作�
 #### 開発基盤部会 Blog
 
 - サポートWikiのPVアップが何になるのか？考えてみた。\
-  https://www.osscons.jp/jozzkskes-537/
+  `https://www.osscons.jp/jozzkskes-537/`
 
 - OSSへのコントリビュート（貢献）について再考する。\
-  https://www.osscons.jp/joy6wf5xs-537/
+  `https://www.osscons.jp/joy6wf5xs-537/`
 
 - 最近重宝している開発環境、ツール、ライブラリなどの紹介\
-  https://www.osscons.jp/jo0gmt3qu-537/
+  `https://www.osscons.jp/jo0gmt3qu-537/`
 
 - 日式的 著名OSS(.NET)の使用する\
   開発環境/ツール/ライブラリを調査する。\
-  https://www.osscons.jp/jo0yzh0ik-537/
+  `https://www.osscons.jp/jo0yzh0ik-537/`
 
 - クローズドなライブラリが結果的に discon（中断） になる理由。\
-  https://www.osscons.jp/jobhz9xd6-537/
+  `https://www.osscons.jp/jobhz9xd6-537/`
 
 - クエリビルダ、SQLビルダ、クエリデザイナ、SQLデザイナ等のツール\
-  https://www.osscons.jp/jotqgw9za-537/
+  `https://www.osscons.jp/jotqgw9za-537/`
 
 - 無駄な事で頑張りたくない。無駄 ≒ クローズドと言う話。\
-  https://www.osscons.jp/jo08szs0t-537/
+  `https://www.osscons.jp/jo08szs0t-537/`
 
 - 社内コンテンツと社外コンテンツのPV特徴について。\
-  https://www.osscons.jp/jo9h7jvba-537/
+  `https://www.osscons.jp/jo9h7jvba-537/`
 
 - フリーライドしていたら、いつの間にか信頼の輪に加わっていた的な話。\
-  https://www.osscons.jp/jo2wxm2ga-537/
+  `https://www.osscons.jp/jo2wxm2ga-537/`
 
 - 数年間OSSコミュニティ活動して改めて思う、開発基盤のOSS化が必要な理由\
-  https://www.osscons.jp/jozfznozw-537/
+  `https://www.osscons.jp/jozfznozw-537/`
 
 - クレームベース認証とか、2要素認証とか、OSSを使えば出来るよね？\
-  https://www.osscons.jp/jo32pwonb-537/
+  `https://www.osscons.jp/jo32pwonb-537/`
 
 ---
 

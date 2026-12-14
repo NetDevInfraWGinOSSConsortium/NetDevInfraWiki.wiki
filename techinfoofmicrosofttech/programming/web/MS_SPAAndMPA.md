@@ -121,11 +121,11 @@ JavaScript 系のモノ（[VS系コンテンツ](MS_VisualStudioContents)）が�
 ### OSSコンソーシアム
 
 - フロントエンドと単位画面あたりの単価的な話\
-  https://www.osscons.jp/joicpdhoq-537/
+  `https://www.osscons.jp/joicpdhoq-537/`
 - SPAに対する2つの見解。と言うかハマるところにハメれば良い。みたいな話\
-  https://www.osscons.jp/jodlnmgck-537/
+  `https://www.osscons.jp/jodlnmgck-537/`
 - 結局、WebAPIのフロントエンドUIの使いドコロってさぁ。\
-  https://www.osscons.jp/jorwrrjui-537/
+  `https://www.osscons.jp/jorwrrjui-537/`
 
 ---
 

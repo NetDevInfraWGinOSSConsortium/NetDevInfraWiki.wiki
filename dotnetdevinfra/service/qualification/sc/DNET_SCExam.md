@@ -356,7 +356,7 @@
 
 - 情報処理安全確保支援士試験に合格してたので\
   試験対策方法を書く。 - OSSコンソーシアム\
-  https://www.osscons.jp/jog4g9des-537/
+  `https://www.osscons.jp/jog4g9des-537/`
 
 ### IT資格の歩き方
 

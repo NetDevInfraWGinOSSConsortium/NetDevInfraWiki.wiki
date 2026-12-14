@@ -928,11 +928,11 @@ DrvFs の VFS ファイルシステムプラグイン。\
 #### 開発基盤部会 Blog
 
 - ASP.NET CoreのLinux開発環境についての考察(WSL or Docker)\
-  https://www.osscons.jp/jotmuz8dq-537/
+  `https://www.osscons.jp/jotmuz8dq-537/`
 
 - WSL開発環境、大方、出来上がった感。最新の開発環境についての考察
-  - ① : https://www.osscons.jp/joroqfht0-537/
-  - ② : https://www.osscons.jp/jo1ocsdgb-537/
+  - ① : `https://www.osscons.jp/joroqfht0-537/`
+  - ② : `https://www.osscons.jp/jo1ocsdgb-537/`
 
 > **移行メモ（リンク切れ）**: **Build Insider は 2019 年に更新を終了**しており、\
 > 今後の到達性は保証されない。\

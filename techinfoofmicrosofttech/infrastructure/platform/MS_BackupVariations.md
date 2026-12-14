@@ -50,7 +50,7 @@
 
 ### ソリューション
 
-以下で[単語検索](https://techinfoofmicrosofttech.osscons.jp/index.php?cmd=search)してください。
+以下で単語検索（`https://techinfoofmicrosofttech.osscons.jp/index.php?cmd=search`）してください。
 
 - Arcserve
 - Acronis

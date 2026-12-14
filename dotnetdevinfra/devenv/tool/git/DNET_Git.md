@@ -123,7 +123,7 @@
 ### OSSコンソーシアム
 
 - OSC 2018 広島 > Open棟梁 v02-30 デモ手順（２） > 前提環境構築\
-  https://www.osscons.jp/jobf9l4ac-537/#_537
+  `https://www.osscons.jp/jobf9l4ac-537/#_537`
 
 - 在宅に適した分散型バージョン管理システム、Gitの利用方法\
   （[VM起動後の開発環境のセットアップ（Windows）](DNET_DevEnvSetupWindows)の該当節を参照）

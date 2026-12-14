@@ -87,8 +87,8 @@ Open 棟梁の適用効果を説明する。
 
 - [開発基盤のKPIとKGI](OTR_DevInfraKPIandKGI)（QCD に加え、F・規格/標準・サポート力・ブランド認知の KPI）
 - [移行見積もりの概要](MS_MigrationEstimationOverview)
-- [業務系ソフトウェア開発の生産性についての話 - OSSコンソーシアム](https://www.osscons.jp/joba6c0jr-537/)
-- [.NET Core2.0移行の移行性に関する報告 - OSSコンソーシアム](https://www.osscons.jp/jofbwaon0-537/)
+- 業務系ソフトウェア開発の生産性についての話 - OSSコンソーシアム（`https://www.osscons.jp/joba6c0jr-537/`）
+- .NET Core2.0移行の移行性に関する報告 - OSSコンソーシアム（`https://www.osscons.jp/jofbwaon0-537/`）
 - 事例：[大林組の営業情報システムを再構築し、情報共有と業務効率向上を実現 - 日立ソリューションズ](http://www.hitachi-solutions.co.jp/company/press/news/2017/0330_2.html)
 
 ---

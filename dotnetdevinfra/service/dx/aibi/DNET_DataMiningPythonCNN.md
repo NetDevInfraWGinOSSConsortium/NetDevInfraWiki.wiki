@@ -966,7 +966,7 @@ CNN（[ニューラルネットワーク](DNET_NeuralNetwork)の該当節を参�
 ## 参考
 
 - 作成中のコンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
 
 - [scikit-learn](DNET_ScikitLearn)
 - [TensorFlow・Keras](DNET_TensorFlowKeras)

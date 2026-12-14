@@ -559,7 +559,7 @@ RS256 は署名に使用した秘密鍵に対応する公開鍵を指定する�
 #### Open棟梁
 
 - JWTの生成と検証 - Open 棟梁 Wiki\
-  https://opentouryo.osscons.jp/index.php?JWT%E3%81%AE%E7%94%9F%E6%88%90%E3%81%A8%E6%A4%9C%E8%A8%BC
+  `https://opentouryo.osscons.jp/index.php?JWTの生成と検証`
 
 ## 参考
 

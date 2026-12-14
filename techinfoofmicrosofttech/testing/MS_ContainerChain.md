@@ -120,7 +120,7 @@
 - ローカルのサービス群に対しては、\
   10.0.75.1でブリッジ（最新の環境では変更されている）（[Docker for Windowsのネットワーク設定](MS_DockerForWindowsNetwork)）。
 - 参考
-  - [Docker→Docker Compose→K8sと、チェーン＆リフトして行く開発のサポート方式 - OSSコンソーシアム](https://www.osscons.jp/joerypz9u-537/)
+  - Docker→Docker Compose→K8sと、チェーン＆リフトして行く開発のサポート方式 - OSSコンソーシアム（`https://www.osscons.jp/joerypz9u-537/`）
 
 #### ③ ②のサービス類だけ、Docker Compose化、
 
@@ -130,7 +130,7 @@
   （portsの指定は、ホスト:コンテナなので、xxxx:xxxxにする）\
   このUXは、① の開発のUXと、あまり大きく変わらない。
 - 参考
-  - [サービス類だけ、Docker Compose化するプロジェクトが出来上がった。 - OSSコンソーシアム](https://www.osscons.jp/jor9mt8li-537/)
+  - サービス類だけ、Docker Compose化するプロジェクトが出来上がった。 - OSSコンソーシアム（`https://www.osscons.jp/jor9mt8li-537/`）
 
 #### ④ ③にプログラムも加える。
 
@@ -205,7 +205,7 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 
 #### Open棟梁 Wiki
 
-- [Docker対応](https://opentouryo.osscons.jp/index.php?Docker%E5%AF%BE%E5%BF%9C)
+- Docker対応（`https://opentouryo.osscons.jp/index.php?Docker対応`）
 
 #### 開発基盤部会 Wiki
 
@@ -223,12 +223,12 @@ Nested VirtualizationをサポートするハイスペックなVMが必要にな
 #### 開発基盤部会 Blog
 
 - Docker for Windows上で Docker Compose でテストし、Open PaaSにデプロイできる
-  - [(1)](https://www.osscons.jp/joweexgq6-537/)
-  - [(2)](https://www.osscons.jp/jo6610sfd-537/)
-- [Docker→Docker Compose→K8sと、チェーン＆リフトして行く開発のサポート方式](https://www.osscons.jp/jo7mpxy19-537/)
-  - [第7回 部会 新Organization＆Repositoryのコンセプト等の説明をしてみる。](https://www.osscons.jp/joh22kyyf-537/)
-  - [第9回 部会 言うなれば、Open棟梁 for Dockerと言った感じの物件のご紹介。](https://www.osscons.jp/jofvzdsx9-537/)
-  - [第11回 部会 .NET開発をLinux上で行う（Open棟梁 for OAuth2 / OIDC をLinux上で）](https://www.osscons.jp/joazwac6h-537/)
+  - (1)（`https://www.osscons.jp/joweexgq6-537/`）
+  - (2)（`https://www.osscons.jp/jo6610sfd-537/`）
+- Docker→Docker Compose→K8sと、チェーン＆リフトして行く開発のサポート方式（`https://www.osscons.jp/jo7mpxy19-537/`）
+  - 第7回 部会 新Organization＆Repositoryのコンセプト等の説明をしてみる。（`https://www.osscons.jp/joh22kyyf-537/`）
+  - 第9回 部会 言うなれば、Open棟梁 for Dockerと言った感じの物件のご紹介。（`https://www.osscons.jp/jofvzdsx9-537/`）
+  - 第11回 部会 .NET開発をLinux上で行う（Open棟梁 for OAuth2 / OIDC をLinux上で）（`https://www.osscons.jp/joazwac6h-537/`）
 
 ---
 

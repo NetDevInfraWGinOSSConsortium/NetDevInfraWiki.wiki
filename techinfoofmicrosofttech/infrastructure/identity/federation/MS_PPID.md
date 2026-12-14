@@ -270,7 +270,7 @@ SAML では明示されていないが、OIDC では明示されている。
 - [各社のログインAPIで返ってくるIDは何であるのかと、PPIDの現状について - Gist](https://gist.github.com/mala/a01e543bdc54ff476868baa58fdcc9a9)
 - [OpenID Connect Core 1.0（日本語訳）](https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html)
 - [OpenIDでPPIDの実装方法を確認した。 - r-weblife](https://ritou.hatenablog.com/entry/20100609/1276019940)
-- [某ペイの件でPPIDが話題になっていたので調べてみた。 - 開発基盤部会 Blog](https://www.osscons.jp/joaobcik3-537/)
+- 某ペイの件でPPIDが話題になっていたので調べてみた。 - 開発基盤部会 Blog（`https://www.osscons.jp/joaobcik3-537/`）
 
 ---
 

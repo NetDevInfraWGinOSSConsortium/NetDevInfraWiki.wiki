@@ -453,7 +453,7 @@ Sentence BERTの論文（＋α）を実装したもの
 ## 参考
 
 - 深層学習についてのレポート（LLM編）\
-  https://www.osscons.jp/joho108j0-537/#_537
+  `https://www.osscons.jp/joho108j0-537/#_537`
 
 ### 理論
 

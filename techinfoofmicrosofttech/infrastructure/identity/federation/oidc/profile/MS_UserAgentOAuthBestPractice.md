@@ -176,10 +176,10 @@ SPA での[Implicit 代替](#implicitが使用できるが非推奨)としてデ
 ### OSSコンソーシアム
 
 - UserAgentでOAuth2のTokenを取得するベスト・プラクティス\
-  https://www.osscons.jp/joavafb1i-537/#_537
+  `https://www.osscons.jp/joavafb1i-537/#_537`
 
 - Single Sign-On user experience with OAuth PKCE by Open棟梁 and Cordova.\
-  https://www.osscons.jp/jobgbko8n-537/#_537
+  `https://www.osscons.jp/jobgbko8n-537/#_537`
 
 ### 本 Wiki 内
 

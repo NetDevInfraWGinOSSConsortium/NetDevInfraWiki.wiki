@@ -17,7 +17,7 @@
 
 ### テスト用ページ
 
-- [テスト用ページ](https://www.osscons.jp/jo5v2ne7n-537/)
+- テスト用ページ（`https://www.osscons.jp/jo5v2ne7n-537/`）
 
 ## 参考
 

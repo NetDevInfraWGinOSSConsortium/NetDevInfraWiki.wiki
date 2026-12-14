@@ -809,11 +809,11 @@
 
 #### ポートフォリオを読みプログラムを造り込む準備をする。
 
-https://www.osscons.jp/jo6hgeb0j-537
+`https://www.osscons.jp/jo6hgeb0j-537`
 
 #### セグメンテーション（マーケティング）のプラクティスをしてみた。
 
-https://www.osscons.jp/joia5y22a-537
+`https://www.osscons.jp/joia5y22a-537`
 
 > **移行メモ**
 >

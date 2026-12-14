@@ -171,7 +171,7 @@
 
 #### 詳細情報
 
-- [Open棟梁 OAuth2 / OIDC アーキテクチャ対応版リリース（のお知らせ）](https://www.osscons.jp/jow52vlpx-537/)
+- Open棟梁 OAuth2 / OIDC アーキテクチャ対応版リリース（のお知らせ）（`https://www.osscons.jp/jow52vlpx-537/`）
 - [Release of 01-95 version Milestone](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/milestone/6?closed=1)
 - [The 01-95 version was released.](https://github.com/OpenTouryoProject/MultiPurposeAuthSite/releases/tag/01-95)
 

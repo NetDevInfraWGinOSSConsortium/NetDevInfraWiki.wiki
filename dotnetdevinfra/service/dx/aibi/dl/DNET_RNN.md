@@ -328,7 +328,7 @@ Bidirectional RNN については[長短期記憶ニューラルネットワー�
 ## 参考
 
 - コンテンツへのリンク - OSSコンソーシアム\
-  https://www.osscons.jp/joho108j0-537
+  `https://www.osscons.jp/joho108j0-537`
 
   - 深層学習についてのレポート（RNN編）\
     https://1drv.ms/p/s!Amfs5caPP9r5jzVgO9xfbO2sbvkF

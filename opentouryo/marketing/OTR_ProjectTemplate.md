@@ -51,7 +51,7 @@
 ## 参考
 
 - [OpenTouryoProject/OpenTouryoTemplates - GitHub](https://github.com/OpenTouryoProject/OpenTouryoTemplates)
-- [本質的なエンジニアリング・ツール？テンプレートについて再考する。 - OSSコンソーシアム](https://www.osscons.jp/josbadhor-537)
+- 本質的なエンジニアリング・ツール？テンプレートについて再考する。 - OSSコンソーシアム（`https://www.osscons.jp/josbadhor-537`）
 
 ---
 

@@ -140,46 +140,46 @@ PDCA、OODA（いずれも [高度午前 - システム戦略](DNET_AdvancedAMSy
 ### OSSコンソーシアム ＞ 開発基盤部会 Blog
 
 - ガバナンス → 体制仕事の正体は、護送船団方式の問題では？\
-  https://www.osscons.jp/joweparfh-537/
+  `https://www.osscons.jp/joweparfh-537/`
 
 #### 予算立案とプロジェクト選定の問題
 
 - まだ仕事始めじゃないケド、予算立案のポイントをサマリしておく回。\
-  https://www.osscons.jp/joa0wzomm-537/
+  `https://www.osscons.jp/joa0wzomm-537/`
 
 - 「ICT生技系プロジェクト選定委員会運営方針」的なモノを書いてみた。\
-  https://www.osscons.jp/jo3rulngj-537/
+  `https://www.osscons.jp/jo3rulngj-537/`
 
 - ベネフィット系プロジェクトを映画製作に例えた予算編成の話\
-  https://www.osscons.jp/jo11if7av-537/
+  `https://www.osscons.jp/jo11if7av-537/`
 
 - 予算立案と選定がおかしいと感じるのは何故か？と言う話。\
-  https://www.osscons.jp/joxpsyvbi-537/
+  `https://www.osscons.jp/joxpsyvbi-537/`
 
 - １人＊１ヶ月＝１人月的なリサーチは何故しょぼいのか？的な話。\
-  https://www.osscons.jp/jop1i2ubc-537/
+  `https://www.osscons.jp/jop1i2ubc-537/`
 
 #### プログラム・マネジメントが上手く機能しない理由
 
 - 三大欲求より強い「繋がり欲求」から\
   見たプロジェクト立上プロセスの話\
-  https://www.osscons.jp/jow2r975q-537/
+  `https://www.osscons.jp/jow2r975q-537/`
 
 - 要素ではなくソリューションにフォーカスしている人が残っている件
 
-  - ①：https://www.osscons.jp/jo88zlv8h-537/
-  - ②：https://www.osscons.jp/jom3vyijn-537/
+  - ①：`https://www.osscons.jp/jo88zlv8h-537/`
+  - ②：`https://www.osscons.jp/jom3vyijn-537/`
 
 - プログラムはコンテンツ産業の方が高度化している（のかも）
 
-  - ①：https://www.osscons.jp/jo364ef2v-537/
-  - ②：https://www.osscons.jp/jovciqs2f-537/
+  - ①：`https://www.osscons.jp/jo364ef2v-537/`
+  - ②：`https://www.osscons.jp/jovciqs2f-537/`
 
 - ICT系の生産技術について再考してみる。\
-  https://www.osscons.jp/jodaltwl0-537/
+  `https://www.osscons.jp/jodaltwl0-537/`
 
 - 御社のプログラム・マネジメントがダメな理由（オチ）\
-  https://www.osscons.jp/jo69iohow-537/
+  `https://www.osscons.jp/jo69iohow-537/`
 
 #### 新プログラムの起案と計画の経過
 

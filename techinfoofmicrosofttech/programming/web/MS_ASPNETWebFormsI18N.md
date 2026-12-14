@@ -116,7 +116,7 @@ Text="<%$ Resources:リソースファイル名, キー名 %>"
 
 ### 参考
 
-- [国際化（多言語化）辞書テーブル - Open 棟梁 Wiki](https://opentouryo.osscons.jp/index.php?%E5%9B%BD%E9%9A%9B%E5%8C%96%EF%BC%88%E5%A4%9A%E8%A8%80%E8%AA%9E%E5%8C%96%EF%BC%89%E8%BE%9E%E6%9B%B8%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB)
+- 国際化（多言語化）辞書テーブル - Open 棟梁 Wiki（`https://opentouryo.osscons.jp/index.php?国際化（多言語化）辞書テーブル`）
 
 > **補足（DB 方式の利点と代償）**: [リソースファイル](MS_ResourceFiles) で\
 > 述べた **「再ビルドが必要」という制約を回避する**方式である。

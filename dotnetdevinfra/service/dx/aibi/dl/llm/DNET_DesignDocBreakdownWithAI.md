@@ -660,7 +660,7 @@ https://raw.githubusercontent.com/microsoft/sql-server-samples/master/samples/da
 
 ### ドキュメント標準のポイント
 
-- [ドキュメント標準のポイント](https://opentouryo.osscons.jp/index.php?%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E6%A8%99%E6%BA%96%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
+- ドキュメント標準のポイント（`https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント`）
 
 > **移行メモ**
 >

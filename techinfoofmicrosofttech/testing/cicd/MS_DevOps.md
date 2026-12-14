@@ -131,7 +131,7 @@ IaC的なマニフェストをGitで管理し、DevOps的に運用する。
 
 #### 開発基盤部会 Blog
 
-- [DevOpsとかGitOpsとか、今更、そのルーツを探る話。](https://www.osscons.jp/jozrdq534-537/)
+- DevOpsとかGitOpsとか、今更、そのルーツを探る話。（`https://www.osscons.jp/jozrdq534-537/`）
 
 ---
 

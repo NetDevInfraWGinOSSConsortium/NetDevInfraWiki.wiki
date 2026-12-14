@@ -194,7 +194,7 @@ ARR や ISA などをフロントに立て、\
 フロントの IIS/ASP.NET とバックの IIS/ASP.NET の通信方法。
 
 - ASP.NET Web サービスや [WCF](MS_WCF)、[ASP.NET Web API](MS_ASPNETWebAPI)を使用する。\
-  Open棟梁では、[通信制御機能](http://opentouryo.osscons.jp/index.php?%E9%80%9A%E4%BF%A1%E5%88%B6%E5%BE%A1%E6%A9%9F%E8%83%BD)を持つので、それを使用しても良い。
+  Open棟梁では、通信制御機能（`http://opentouryo.osscons.jp/index.php?通信制御機能`）を持つので、それを使用しても良い。
 - 他にも ASP.NET から COM+（DCOM）や、.NET Remoting を使用して\
   DMZ の裏のバックエンドの Internal ポートに引き込むパターンもあるが、\
   [これらのプロトコルは主流ではなくなってきている。](MS_RPC)

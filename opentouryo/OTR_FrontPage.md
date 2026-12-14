@@ -6,9 +6,9 @@
 
 このWikiは
 - .NET 用アプリケーション・フレームワーク「Open 棟梁」のサポート技術情報を纏めています。
-- 「[Open棟梁Project](https://github.com/OpenTouryoProject/)」、「[OSSコンソーシアム 開発基盤部会](https://www.osscons.jp/dotNetDevelopmentInfrastructure/)」によって運営されています。
+- 「[Open棟梁Project](https://github.com/OpenTouryoProject/)」、「OSSコンソーシアム 開発基盤部会（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/`）」によって運営されています。
 
-旧 Wiki（https://opentouryo.osscons.jp/ ）のページを 1 対 1 で移行するのではなく、\
+旧 Wiki（`https://opentouryo.osscons.jp/` ）のページを 1 対 1 で移行するのではなく、\
 以下の観点で**再構築**しています。
 
 ### 姉妹 Wiki
@@ -58,9 +58,9 @@
 
 - [OpenTouryoProject - GitHub](https://github.com/OpenTouryoProject)
 - [Open棟梁 - Wikipedia](https://ja.wikipedia.org/wiki/Open%E6%A3%9F%E6%A2%81)
-- [開発基盤部会 - OSSコンソーシアム](https://www.osscons.jp/dotNetDevelopmentInfrastructure/)
-  - [Open棟梁について](https://www.osscons.jp/dotNetDevelopmentInfrastructure/OpenTouryo/)
-  - [提供サービス一覧](https://www.osscons.jp/dotNetDevelopmentInfrastructure/Service/)
+- 開発基盤部会 - OSSコンソーシアム（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/`）
+  - Open棟梁について（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/OpenTouryo/`）
+  - 提供サービス一覧（`https://www.osscons.jp/dotNetDevelopmentInfrastructure/Service/`）
 
 ---
 
