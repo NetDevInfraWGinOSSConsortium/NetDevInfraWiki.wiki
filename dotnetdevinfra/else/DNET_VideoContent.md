@@ -38,7 +38,7 @@
 ## 参考
 
 - 動画コンテンツ - Open 棟梁 Wiki\
-  `https://opentouryo.osscons.jp/index.php?`動画コンテンツ
+  `https://opentouryo.osscons.jp/index.php?動画コンテンツ`
 
 ---
 

@@ -325,7 +325,7 @@ C言語、C++、VC++ゲームプログラミング習得
   - [署名・暗号化アルゴリズム](MS_DotNetCryptoAlgorithms)
 
 - パッケージ・マネージャ
-  - [NuGet](`https://opentouryo.osscons.jp/index.php?NuGet`対応)
+  - NuGet（`https://opentouryo.osscons.jp/index.php?NuGet対応`）
   - [npm](DNET_npm)
 
 - フロントエンド系
@@ -350,7 +350,7 @@ C言語、C++、VC++ゲームプログラミング習得
   - [WSL1](MS_DotNetCoreOnWSL)
 
   - コンテナ系
-    - [コンテナ化](`https://opentouryo.osscons.jp/index.php?Docker`対応)
+    - コンテナ化（`https://opentouryo.osscons.jp/index.php?Docker対応`）
     - [コンテナのチェーン](MS_ContainerChain)
     - [K8S（AKS）](MS_AKSSecureDemo)
 
@@ -380,12 +380,12 @@ C言語、C++、VC++ゲームプログラミング習得
 #### 開発基盤、共通基盤
 
 - 開発基盤
-  - [開発基盤とは](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)
-  - [評価](`https://opentouryo.osscons.jp/index.php?`評価) >
-    [評価方法](`https://opentouryo.osscons.jp/index.php?`評価方法)
-  - [サポートについて](`https://opentouryo.osscons.jp/index.php?`サポートについて)
-  - [営業コンテンツ](`https://opentouryo.osscons.jp/index.php?`営業コンテンツ)
-  - [リリース情報](`https://opentouryo.osscons.jp/index.php?`リリース情報)
+  - 開発基盤とは（`https://opentouryo.osscons.jp/index.php?開発基盤とは`）
+  - 評価（`https://opentouryo.osscons.jp/index.php?評価`） >
+    評価方法（`https://opentouryo.osscons.jp/index.php?評価方法`）
+  - サポートについて（`https://opentouryo.osscons.jp/index.php?サポートについて`）
+  - 営業コンテンツ（`https://opentouryo.osscons.jp/index.php?営業コンテンツ`）
+  - リリース情報（`https://opentouryo.osscons.jp/index.php?リリース情報`）
 
 - 共通基盤
 
@@ -467,9 +467,9 @@ C言語、C++、VC++ゲームプログラミング習得
 
 #### 予算系
 
-- [開発基盤のKPIとKGI](`https://opentouryo.osscons.jp/index.php?`開発基盤のKPIとKGI)
+- 開発基盤のKPIとKGI（`https://opentouryo.osscons.jp/index.php?開発基盤のKPIとKGI`）
 
-- [プロジェクトを長続きさせる秘訣](`https://opentouryo.osscons.jp/index.php?`営業コンテンツ)
+- プロジェクトを長続きさせる秘訣（`https://opentouryo.osscons.jp/index.php?営業コンテンツ`）
 
 - [プロジェクト選定委員会系](DNET_ProjectSelectionCommittee)
 
@@ -498,7 +498,7 @@ C言語、C++、VC++ゲームプログラミング習得
 
 - [スタック＆コラボレーション](DNET_StackAndCollaboration)
 
-- [開発基盤のケーススタディ](`https://opentouryo.osscons.jp/index.php?`開発基盤のプログラム・マネジメント)
+- 開発基盤のケーススタディ（`https://opentouryo.osscons.jp/index.php?開発基盤のプログラム・マネジメント`）
 
 #### ビジネス系
 

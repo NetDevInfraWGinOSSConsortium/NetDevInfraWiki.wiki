@@ -619,7 +619,7 @@ RPA、ローコード / ノーコード等も組み合わせられている。
     - ツール類の開発\
       ・ステップカウント＆カバレッジメジャーの開発\
       ・[開発支援ツール](MS_DevelopmentSupportTools)、\
-      　[開発基盤](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)の開発や仲介
+      　開発基盤（`https://opentouryo.osscons.jp/index.php?開発基盤とは`）の開発や仲介
 
     - ドキュメント類の作成\
       ・処理方式設計書\
@@ -633,11 +633,11 @@ RPA、ローコード / ノーコード等も組み合わせられている。
       （[PMP：試験 - 共通、環境、役割](DNET_PMPExamCommon)の該当節を参照）として\
       検討される事が多い。
     - サイマル活動には、\
-      [ドキュメント標準の策定](`https://opentouryo.osscons.jp/index.php?`ドキュメント標準のポイント)や\
-      [開発基盤類の導入](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)などがある。
+      ドキュメント標準の策定（`https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント`）や\
+      開発基盤類の導入（`https://opentouryo.osscons.jp/index.php?開発基盤とは`）などがある。
 
   - 開発言語や、統合開発環境の知識を活かした\
-    設計実装ノウハウ（[プロジェクト・テンプレート](`https://opentouryo.osscons.jp/index.php?`プロジェクト・テンプレート)）の提供。
+    設計実装ノウハウ（プロジェクト・テンプレート（`https://opentouryo.osscons.jp/index.php?プロジェクト・テンプレート`））の提供。
 
 ### 生産性の考え方
 
@@ -757,7 +757,7 @@ RPA、ローコード / ノーコード等も組み合わせられている。
 
 - システム開発方法論には差別化要素がなく、\
   在って当たり前のモノになって来た。
-  - [ドキュメント標準](`https://opentouryo.osscons.jp/index.php?`ドキュメント標準のポイント)の\
+  - ドキュメント標準（`https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント`）の\
     基本形は経年により変化しない。
   - 代わりに、以下の辺りが新規開拓された。
     - 超上流工程の知識・技法を体系化
@@ -952,7 +952,7 @@ RPA、ローコード / ノーコード等も組み合わせられている。
 
 - 生成AI活用による新しい傾向
   - Vibe Coding（技術の新旧を問わずスコープを広げる意味合い）
-  - [ドキュメント標準化ワークフロー](`https://opentouryo.osscons.jp/index.php?`ドキュメント標準のポイント)\
+  - ドキュメント標準化ワークフロー（`https://opentouryo.osscons.jp/index.php?ドキュメント標準のポイント`）\
     （フォワード＆リバース）
   - ライブラリをAIに学習させた上でチュートリアルなどを実行
 
@@ -998,7 +998,7 @@ QCDよりデマンドサイドへのベネフィット提供が重要になっ�
 - 大規模
   - システム開発方法論
   - [開発支援ツール](MS_DevelopmentSupportTools)、\
-    [開発基盤](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)の開発
+    開発基盤（`https://opentouryo.osscons.jp/index.php?開発基盤とは`）の開発
 
 - 小規模
   - [開発支援ツール](MS_DevelopmentSupportTools)類の仲介
@@ -1030,7 +1030,7 @@ QCDよりデマンドサイドへのベネフィット提供が重要になっ�
     - プラットフォーム
     - フレームワーク
     - [開発支援ツール](MS_DevelopmentSupportTools)
-    - [開発基盤](`https://opentouryo.osscons.jp/index.php?`開発基盤とは)
+    - 開発基盤（`https://opentouryo.osscons.jp/index.php?開発基盤とは`）
 
 ## 参考
 
